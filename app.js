@@ -1,716 +1,509 @@
 'use strict';
-
-const MODE_KEY = 'suomi200.mode';
-const LANG_KEY = 'suomi200.lang';
-const SVP_TAB_KEY = 'suomi200.svpTab'; // remembers which in-progress tab was last open
-
-// Each language is a self-contained dataset. `fi`/`fiSentence` in the JSON hold
-// the *target* word/sentence; `label` is shown on the target-sentence badge.
-// Finnish keeps the original (unsuffixed) storage keys so existing state is kept.
-// `enAudio` = whether English example sentences have spoken clips for this
-// language. Swedish only voices word/meaning/sentence, so its English sentence
-// is read-only reference (no checkbox, never queued for playback).
-const LANGS = {
-  fi: { title: 'Suomi 200', flag: '🇫🇮', label: 'FI', name: 'Finnish',
-        file: 'words.json',   audioDir: 'audio',    enAudio: true },
-  sv: { title: 'Svenska',   flag: '🇸🇪', label: 'SV', name: 'Swedish',
-        file: 'swedish.json', audioDir: 'audio/sv', enAudio: false },
-  // Swedish "in-progress": study tabs, each its own dataset but grouped under
-  // one language button (group: 'svp'). Both tabs share one audio pool
-  // (audio/svp) keyed by index — every row comes from the same Kelly Sheet2,
-  // so an index's word/meaning/sentence clips are identical across tabs.
-  // "Learn Today" is the daily batch (may be empty between refills); "Yello"
-  // is the running yellow list. Red-status words carry status:'red' -> red dot.
-  svp1: { title: 'Learn Today',   flag: '🇸🇪', label: 'SV', name: 'Swedish', group: 'svp',
-          file: 'svp/learn-today.json',   audioDir: 'audio/svp', enAudio: false },
-  svpy: { title: 'Yello',         flag: '🇸🇪', label: 'SV', name: 'Swedish', group: 'svp',
-          file: 'svp/yellow.json',        audioDir: 'audio/svp', enAudio: false },
+const $ = selector => document.querySelector(selector);
+const main = $('#main');
+const header = $('#top');
+const dialog = $('#modal');
+const icons = {
+  list: '<path d="M8 6h13M8 12h13M8 18h13M3 6h.1m-.1 6h.1m-.1 6h.1"/>',
+  home: '<rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/>',
+  bookmark: '<path d="M5 5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16l-7-4.5L5 21z"/>',
+  settings: '<path d="m9.5 2-.6 2.4L7 5.5 4.5 5 2 9.1 4 11v2l-2 1.9L4.5 19l2.5-.5 1.9 1.1.6 2.4h5l.6-2.4 1.9-1.1 2.5.5 2.5-4.1-2-1.9v-2l2-1.9L19.5 5l-2.5.5-1.9-1.1-.6-2.4Z"/><circle cx="12" cy="12" r="3.3"/>',
+  time: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+  shuffle: '<path d="M3 6h2c6 0 8 12 14 12h2m-3-3 3 3-3 3M3 18h2q2 0 4-3m6-6q2-3 4-3h2m-3-3 3 3-3 3"/>',
+  arrow: '<path d="M4 12h16m-7-7 7 7-7 7"/>',
+  back: '<path d="M20 12H4m7-7-7 7 7 7"/>',
+  close: '<path d="m6 6 12 12M18 6 6 18"/>',
+  book: '<path d="M12 6c-3-2-6-2-10-1v14c4-1 7-1 10 1 3-2 6-2 10-1V5c-4-1-7-1-10 1Zm0 0v14"/>',
+  down: '<path d="m6 9 6 6 6-6"/>',
+  chat: '<path d="M4 16a9 9 0 1 1 4 4l-5 1z"/><path d="M8 10h8m-8 4h5"/>'
 };
-
-// True when `l` is one of the Swedish in-progress tabs.
-function isSvp(l) { return !!(LANGS[l] && LANGS[l].group === 'svp'); }
-
-const els = {
-  list: document.getElementById('list'),
-  empty: document.getElementById('empty'),
-  search: document.getElementById('search'),
-  clearSearch: document.getElementById('clearSearch'),
-  appTitle: document.getElementById('appTitle'),
-  appFlag: document.getElementById('appFlag'),
-  langSeg: document.getElementById('langSeg'),
-  svpTabs: document.getElementById('svpTabs'),
-  selCount: document.getElementById('selCount'),
-  selectAll: document.getElementById('selectAll'),
-  clearSel: document.getElementById('clearSel'),
-  play: document.getElementById('play'),
-  chips: document.getElementById('chips'),
-  npWord: document.getElementById('npWord'),
-  npMeta: document.getElementById('npMeta'),
-  npParts: document.getElementById('npParts'),
-  npPrev: document.getElementById('npPrev'),
-  npNext: document.getElementById('npNext'),
-  modeSeg: document.getElementById('modeSeg'),
-};
-
-let lang = loadLang(); // 'fi' | 'sv' — must be set before selection/skip load
-let words = [];
-let selected = loadSelection();
-let sentenceSkip = loadSentenceSkip(); // { index: { fi: true, en: true } } — true means skip
-let query = '';
-let filter = 'all'; // 'all' | 'selected' | 'audio'
-let mode = loadMode(); // 'listen' | 'quiz' | 'produce'
-let hasRendered = false;
-
-// Per-language localStorage keys (Finnish keeps the original keys).
-function selectionKey() { return lang === 'fi' ? 'suomi200.selected' : `suomi200.selected.${lang}`; }
-function skipKey()      { return lang === 'fi' ? 'suomi200.sentenceSkip' : `suomi200.sentenceSkip.${lang}`; }
-
-const CHECK_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 13l4 4L19 7" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>';
-const CHEV_SVG = '<svg class="chev" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>';
-const SPEAKER_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3.5L12 19V5L7.5 9.5H4z" fill="currentColor"/><path d="M15.5 8.5a4 4 0 0 1 0 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>';
-// Speech bubble = "spoken form"
-const SPOKEN_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4a1 1 0 0 0-1 1v10a1 1 0 0 0 1 1h3v4l5-4h8a1 1 0 0 0 1-1V5a1 1 0 0 0-1-1z" fill="currentColor"/></svg>';
-
-init();
-
-async function init() {
-  applyLangChrome();
-  const ok = await loadWords();
-  if (!ok) return;
-  render();
-  updateSelectionUI();
-  updateModeUI();
-  bindEvents();
-  registerSW();
+const icon = key => `<svg class="icon ${key}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${icons[key]}</svg>`;
+const logo = `<svg viewBox="0 0 42 42" width="40" height="40" aria-hidden="true">
+  <path fill="#08695e" d="M2 20C2 9 9 2 21 2c11 0 19 7 19 18s-8 18-19 18c-3 0-5-.4-7-1L4 40l2-9a18 18 0 0 1-4-11"/>
+  <path d="M11 18v4m5-8v12m10-11v10m5-7v4" stroke="#fff" stroke-width="3" stroke-linecap="round"/>
+  <path d="M21 11v18" stroke="#ffce63" stroke-width="3" stroke-linecap="round"/></svg>`;
+const byId = id => TASKS.find(t => t.id === id);
+const total = TASKS.length;
+const key = 'tala-yki:1';
+let canSave = true;
+function load() {
+  try {return JSON.parse(localStorage.getItem(key)) || {};}
+  catch {return {};}
 }
-
-// Fetch the current language's word list into `words`. Returns false on failure.
-async function loadWords() {
-  try {
-    const res = await fetch(LANGS[lang].file);
-    words = await res.json();
-    return true;
-  } catch (e) {
-    els.empty.hidden = false;
-    els.empty.textContent = `Could not load ${LANGS[lang].file}`;
-    return false;
+const state = {saved: [], recent: [], line: {}, single: false, compact: false, large: false, silent: false, ...load()};
+function save() {
+  try {localStorage.setItem(key, JSON.stringify(state));}
+  catch {
+    if (canSave) toast('Den här webbläsaren kan inte spara din läsposition.');
+    canSave = false;
   }
 }
-
-// Update the header title/flag and active language button for the current lang.
-function applyLangChrome() {
-  const cfg = LANGS[lang];
-  els.appTitle.textContent = cfg.title;
-  els.appFlag.textContent = cfg.flag;
-  document.title = `${cfg.title} — ${cfg.name} Words`;
-  // Top-level buttons: the in-progress button (data-lang="svp") is active for
-  // any of its tabs; the others match their own lang exactly.
-  els.langSeg.querySelectorAll('[data-lang]').forEach(b =>
-    b.classList.toggle('active',
-      b.dataset.lang === lang || (b.dataset.lang === 'svp' && isSvp(lang))));
-  updateSvpTabsUI();
-  // Hide the EN part pill in the now-playing dock when EN isn't voiced.
-  const enPill = els.npParts.querySelector('[data-part="en"]');
-  if (enPill) enPill.hidden = !cfg.enAudio;
+let toastTimer;
+function toast(text) {
+  const el = $('#notice');
+  el.textContent = text;
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => el.textContent = '', 2300);
 }
+const label = t => `Berätta ${t.id.slice(1)}`;
+const suggested = () => byId(state.featured) || TASKS[0];
+const saved = t => state.saved.includes(t.id);
+const art = archipelago();
+const pages = [['amnen','Ämnen','home'],['sparade','Sparade','bookmark'],['senaste','Senaste','time']];
+let current, page, returnPage = 'amnen', returnY = 0;
 
-// Show the 3-tab bar only in the in-progress group and mark the active tab.
-function updateSvpTabsUI() {
-  const show = isSvp(lang);
-  els.svpTabs.hidden = !show;
-  if (show) {
-    els.svpTabs.querySelectorAll('[data-tab]').forEach(b =>
-      b.classList.toggle('active', b.dataset.tab === lang));
-  }
+Object.assign(icons,{
+  play:'<path fill="currentColor" stroke-width="1.25" d="M6 4.7q0-2 1.8-1l12 7.2q1.8 1.1 0 2.2l-12 7.2q-1.8 1-1.8-1z"/>',
+  pause:'<path stroke-width="4.5" d="M8 5v14M16 5v14"/>',
+  stop:'<rect x="5" y="5" width="14" height="14" fill="currentColor" rx="2"/>',
+  prevTrack:'<path d="M5 5v14"/><path d="M19 5 9 12l10 7z" fill="currentColor"/>',
+  nextTrack:'<path d="M19 5v14"/><path d="m5 5 10 7-10 7z" fill="currentColor"/>',
+  loop:'<path d="m16 2 3.5 3.5L16 9M19 5.5H8a5 5 0 0 0-5 5V12m5 10-3.5-3.5L8 15m-3 3.5h11a5 5 0 0 0 5-5V12"/>',
+  wave:'<path d="M3 10v4m4.5-8v12M12 3v18m4.5-14v10m4.5-7v4" stroke-width="2.5"/>',
+  download:'<path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/>',
+  headphones:'<path d="M3 16v-4a9 9 0 0 1 18 0v4"/><rect x="3" y="12" width="5" height="8" rx="2"/><rect x="16" y="12" width="5" height="8" rx="2"/>'
+});
+const player = new TalaPlayer($('#sound'),TASKS,CLIPS,syncSound,toast);
+const hasAudio = t => t && t.lines.some(line=>CLIPS[line.id]);
+const available = TASKS.filter(hasAudio);
+const audioBar = $('#playerbar');
+const included = id => !player.prefs.skip[id];
+let offlineStatus='';
+const aButton = (action,symbol,title,other='') =>
+  `<button class="round sound-${action}" data-do="${action}" aria-label="${title}" title="${title}" ${other}>${icon(symbol)}</button>`;
+const toggleButton = () => aButton('toggle',player.active?'pause':'play',player.active?'Pausa':player.item?'Fortsätt':'Spela valda meningar');
+const checkbox = (id,title) => `<label class="include"><input type="checkbox" data-include="${id}" aria-label="${title}" ${included(id)?'checked':''}></label>`;
+const savedForOffline = () => location.protocol==='file:' ?
+  '<p class="foot">Ljudfilerna ligger redan lokalt på enheten.</p>' :
+  `<button class="soft download" data-do="download" ${player.downloading?'disabled':''}>${icon('download')}Spara ljud offline</button>
+   <p class="foot" id="download-status" role="status">${offlineStatus || `${player.tracks.length} inspelade meningar`}</p>`;
+
+function lineButtons(line,i) {
+  return !CLIPS[line.id]?'':`${checkbox(line.id,`Ta med mening ${i+1}`)}
+    ${aButton('clip','play',`Spela mening ${i+1}`,`data-clip="${line.id}"`)}`;
 }
-
-// Switch language: reload that dataset and its saved selection/skip state.
-async function setLanguage(next) {
-  if (next === lang || !LANGS[next]) return;
-  if (player.playing) stopPlayback();
-  lang = next;
-  saveLang();
-  if (isSvp(lang)) saveSvpTab(); // remember the tab for the in-progress button
-  selected = loadSelection();
-  sentenceSkip = loadSentenceSkip();
-  applyLangChrome();
-  const ok = await loadWords();
-  if (!ok) return;
-  hasRendered = false; // replay the entrance animation on language change
-  render();
-  updateSelectionUI();
+function selectionBar() {
+  return `<div class="selection">
+    <label><input type="checkbox" data-topic="${current.id}"><span id="selectedCount"></span></label>
+    <button data-do="known" class="plain"></button>
+  </div>`;
 }
-
-/* ---------- Rendering ---------- */
-function render() {
-  const q = query.trim().toLowerCase();
-  const matches = visibleWords();
-
-  els.empty.hidden = matches.length > 0;
-  if (matches.length === 0) {
-    els.empty.textContent = (filter === 'selected' && !q)
-      ? 'Nothing selected yet — tap words to add them.'
-      : 'No matches.';
-  }
-  els.list.innerHTML = matches.map(w => rowHTML(w, q)).join('');
-
-  // Play the entrance animation only on the very first paint.
-  els.list.classList.toggle('animate-in', !hasRendered);
-  hasRendered = true;
-
-  // Re-apply playing highlight/auto-expand lost in the DOM rebuild.
-  if (player.playing && player.currentIndex != null) {
-    player.autoOpened = null;
-    highlightPlaying(player.currentIndex);
-  }
-}
-
-function rowHTML(w, q) {
-  const isSel = selected.has(w.index);
-  return `
-  <li class="word-item${isSel ? ' selected' : ''}" data-index="${esc(w.index)}">
-    <div class="row-main" role="button" tabindex="0" aria-pressed="${isSel}" aria-label="Select ${esc(w.fi)}">
-      <span class="idx">${esc(w.index)}</span>
-      <span class="fi-word">${highlight(w.fi, q)}${w.status === 'red' ? '<span class="status-dot red" title="Red status — don\'t know yet" aria-label="Red status"></span>' : ''}</span>
-      ${w.hasAudio ? `<span class="has-audio" role="button" title="Tap to play this word" aria-label="Play ${esc(w.fi)}">${SPEAKER_SVG}</span>` : ''}
-      <button class="expand-btn" type="button" aria-expanded="false" aria-label="Show details" tabindex="0">
-        ${CHEV_SVG}
-      </button>
-      <label class="check" aria-label="Select ${esc(w.fi)}">
-        <input type="checkbox" tabindex="-1" ${isSel ? 'checked' : ''} />
-        <span class="box">${CHECK_SVG}</span>
-      </label>
+function playBar() {
+  const {item,scope,prefs,status} = player;
+  const queue = player.queue(item ? scope : current.id);
+  const single = scope.startsWith('y');
+  const waiting = status==='gap' && prefs.gap;
+  const pos=item ? queue.indexOf(item)+1 : 0;
+  const text=waiting?'Din tur att upprepa':single?`Mening ${item.index+1}`:scope==='all'?'Alla ämnen':'Modellsvar';
+  return `<div class="transport">
+    <div class="transport-top">
+      <span class="playing-label">${icon('wave')}${text}${single?'':` · ${item?`${pos}/`:''}${queue.length}${item?'':' valda'}`}</span>
+      <button class="speed" data-do="rate" aria-label="Hastighet ${prefs.rate} gånger">${prefs.rate===1?'1×':'0,75×'}</button>
+      <button class="echo" data-do="gap" aria-pressed="${prefs.gap}" title="Paus efter varje mening">Upprepa-paus</button>
     </div>
-    <div class="detail">
-      <div class="detail-inner">
-        <div class="detail-body">
-          <div class="detail-head">
-            <p class="meaning">${highlight(w.en, q)}</p>
-            ${w.pos ? `<span class="pos-tag">${esc(w.pos)}</span>` : ''}
-          </div>
-          ${spokenHTML(w)}
-          <label class="sentence-row">
-            <input type="checkbox" class="sent-check" data-part="fi" ${skipped(w.index, 'fi') ? '' : 'checked'} aria-label="Include ${LANGS[lang].name} sentence in playback" />
-            <span class="sbox">${CHECK_SVG}</span>
-            <span class="sentence fi"><span class="lbl">${LANGS[lang].label}</span><b>${esc(w.fiSentence)}</b></span>
-          </label>
-          ${LANGS[lang].enAudio ? `<label class="sentence-row">
-            <input type="checkbox" class="sent-check" data-part="en" ${skipped(w.index, 'en') ? '' : 'checked'} aria-label="Include English sentence in playback" />
-            <span class="sbox">${CHECK_SVG}</span>
-            <span class="sentence en"><span class="lbl">EN</span>${esc(w.enSentence)}</span>
-          </label>` : `<div class="ref-row">
-            <span class="sentence en"><span class="lbl">EN</span>${esc(w.enSentence)}</span>
-          </div>`}
-        </div>
-      </div>
+    <div class="transport-keys">
+      ${aButton('stop','stop','Stoppa',item?'':'disabled')}
+      ${aButton('previous','prevTrack','Föregående mening')}
+      ${toggleButton()}
+      ${aButton('forward','nextTrack','Nästa mening')}
+      ${aButton('loop','loop','Loopa',`aria-pressed="${prefs.loop}"`)}
     </div>
-  </li>`;
+  </div>`;
 }
-
-// Spoken-form variants (Swedish): shown inside the dropdown, no checkbox.
-function spokenHTML(w) {
-  if (!Array.isArray(w.spoken) || w.spoken.length === 0) return '';
-  return w.spoken.map(s => `
-          <div class="spoken-row">
-            <span class="spoken-icon" title="Spoken form" aria-label="Spoken form">${SPOKEN_SVG}</span>
-            <span class="spoken-text"><b>${esc(s.fi)}</b>${s.fiSentence ? `<span class="spoken-sent">${esc(s.fiSentence)}</span>` : ''}</span>
-          </div>`).join('');
-}
-
-/* ---------- Row interactions ---------- */
-function toggleOpen(item) {
-  const open = item.classList.toggle('open');
-  const btn = item.querySelector('.expand-btn');
-  if (btn) btn.setAttribute('aria-expanded', open);
-}
-
-function toggleSelect(item) {
-  buzz();
-  const cb = item.querySelector('input[type="checkbox"]');
-  const idx = item.dataset.index;
-  const next = !cb.checked;
-  cb.checked = next;
-  if (next) selected.add(idx);
-  else selected.delete(idx);
-  item.classList.toggle('selected', next);
-  const main = item.querySelector('.row-main');
-  if (main) main.setAttribute('aria-pressed', next);
-  saveSelection();
-  updateSelectionUI();
-}
-
-/* ---------- Events ---------- */
-function bindEvents() {
-  // Tap anywhere on the row (except the dropdown button) to select/deselect.
-  // Tap the dropdown button to expand/collapse details.
-  els.list.addEventListener('click', (e) => {
-    const item = e.target.closest('.word-item');
-    if (!item) return;
-
-    if (e.target.closest('.expand-btn')) {
-      toggleOpen(item);
+function syncSound(follow=false) {
+  const {item,active,prefs} = player;
+  if (follow && item) {
+    state.line[item.task.id]=item.index;
+    if (current && current!==item.task) {
+      history.replaceState(null,'','#'+item.task.id);
+      render();
       return;
     }
-
-    // Speaker icon: play just this word once — or jump the running loop to it.
-    if (e.target.closest('.has-audio')) {
-      const w = words.find(x => x.index === item.dataset.index);
-      if (w && w.hasAudio) {
-        buzz();
-        if (player.playing && !player.once) {
-          const qi = player.queue.findIndex(it => it.index === w.index);
-          if (qi !== -1) jumpTo(qi);
-        } else {
-          if (player.playing) stopPlayback();
-          startPlayback(queueForWords([w]), true);
-        }
-      }
-      return;
+    if (current) setLine(item.index);
+    else {
+      state.featured=item.task.id;
+      state.recent=[item.task.id,...state.recent.filter(id=>id!==item.task.id)].slice(0,total);
+      save();
     }
-
-    // Only the main row toggles selection; clicks inside the open detail do nothing.
-    if (!e.target.closest('.row-main')) return;
-    toggleSelect(item);
+  }
+  audioBar.hidden = !item || !!current;
+  document.body.classList.toggle('mini-open',!audioBar.hidden);
+  if (!audioBar.hidden) {
+    audioBar.innerHTML=`<div class="mini"><a href="#${item.task.id}"><b>${item.task.title}</b><span>${item.text}</span></a>
+      ${toggleButton()}${aButton('forward','nextTrack','Nästa mening')}${aButton('stop','stop','Stoppa')}</div>`;
+  }
+  if (!hasAudio(current)) return;
+  const ids = current.lines.filter(l=>CLIPS[l.id]).map(l=>l.id);
+  const n = ids.filter(included).length;
+  const topicBox = $('[data-topic]');
+  topicBox.checked = n===ids.length;
+  topicBox.indeterminate = n>0 && n<ids.length;
+  $('#selectedCount').textContent = `${n} av ${ids.length} valda`;
+  const hide=$('[data-do=known]');
+  hide.textContent=prefs.hideKnown?'Visa kända':'Göm kända';
+  hide.setAttribute('aria-pressed',String(prefs.hideKnown));
+  document.querySelectorAll('[data-include]').forEach(input=>{
+    const id=input.dataset.include;
+    input.checked=included(id);
+    const row=input.closest('.line-row');
+    if (!row) return;
+    row.classList.toggle('excluded',!input.checked);
+    row.hidden=prefs.hideKnown && !input.checked && item?.id!==id;
+    row.classList.toggle('playing-row',item?.id===id);
   });
-
-  // Keyboard: Enter/Space on the row selects; the dropdown button handles its own.
-  els.list.addEventListener('keydown', (e) => {
-    if (e.key !== 'Enter' && e.key !== ' ') return;
-    if (e.target.closest('.expand-btn')) return; // native button activation
-    const main = e.target.closest('.row-main');
-    if (!main) return;
-    e.preventDefault();
-    toggleSelect(main.closest('.word-item'));
+  document.querySelectorAll('[data-clip]').forEach(button=>{
+    const on=item?.id===button.dataset.clip && active;
+    button.innerHTML=icon(on?'pause':'play');
+    const index=current.lines.findIndex(l=>l.id===button.dataset.clip);
+    const title=(on?'Pausa':'Spela')+' mening '+(index+1);
+    button.setAttribute('aria-label',title);
+    button.title=title;
   });
-
-  // Per-sentence include/skip checkboxes (inside the expanded detail).
-  els.list.addEventListener('change', (e) => {
-    if (!e.target.classList.contains('sent-check')) return;
-    const item = e.target.closest('.word-item');
-    const idx = item.dataset.index;
-    const part = e.target.dataset.part; // 'fi' or 'en'
-    setSkipped(idx, part, !e.target.checked);
-  });
-
-  // Search
-  els.search.addEventListener('input', () => {
-    query = els.search.value;
-    els.clearSearch.hidden = query.length === 0;
-    render();
-  });
-  els.clearSearch.addEventListener('click', () => {
-    query = '';
-    els.search.value = '';
-    els.clearSearch.hidden = true;
-    render();
-    els.search.focus();
-  });
-
-  // Filter chips
-  els.chips.addEventListener('click', (e) => {
-    const chip = e.target.closest('.chip');
-    if (!chip) return;
-    buzz();
-    filter = chip.dataset.filter;
-    els.chips.querySelectorAll('.chip').forEach(c => c.classList.toggle('active', c === chip));
-    render();
-  });
-
-  // Selection actions
-  els.selectAll.addEventListener('click', () => {
-    buzz();
-    visibleWords().forEach(w => selected.add(w.index));
-    saveSelection();
-    render();
-    updateSelectionUI();
-  });
-  els.clearSel.addEventListener('click', () => {
-    buzz();
-    selected.clear();
-    saveSelection();
-    render();
-    updateSelectionUI();
-  });
-
-  // Play / Stop
-  els.play.addEventListener('click', () => {
-    buzz();
-    if (player.playing) stopPlayback();
-    else startPlayback();
-  });
-
-  // Skip to previous / next word while playing
-  els.npPrev.addEventListener('click', () => { if (player.playing) { buzz(); jumpTo(wordBoundary(-1)); } });
-  els.npNext.addEventListener('click', () => { if (player.playing) { buzz(); jumpTo(wordBoundary(1)); } });
-
-  // Language toggle (Finnish / Swedish / Swedish in-progress).
-  // The in-progress button (data-lang="svp") is a group: it opens the tab that
-  // was last active, then the tab bar switches between the three datasets.
-  els.langSeg.addEventListener('click', (e) => {
-    const btn = e.target.closest('[data-lang]');
-    if (!btn) return;
-    let next = btn.dataset.lang;
-    if (next === 'svp') next = loadSvpTab();
-    if (next === lang) return;
-    buzz();
-    setLanguage(next);
-  });
-
-  // In-progress tab bar (Learn Today / Yello).
-  els.svpTabs.addEventListener('click', (e) => {
-    const btn = e.target.closest('[data-tab]');
-    if (!btn || btn.dataset.tab === lang) return;
-    buzz();
-    setLanguage(btn.dataset.tab);
-  });
-
-  // Playback mode — applies immediately, even mid-loop (restarts the current word).
-  els.modeSeg.addEventListener('click', (e) => {
-    const btn = e.target.closest('[data-mode]');
-    if (!btn || btn.dataset.mode === mode) return;
-    buzz();
-    mode = btn.dataset.mode;
-    saveMode();
-    updateModeUI();
-    if (player.playing && !player.once) {
-      clearTimeout(player.timer);
-      player.queue = buildQueue();
-      if (player.queue.length === 0) { stopPlayback(); return; }
-      const qi = player.queue.findIndex(it => it.index === player.currentIndex);
-      jumpTo(qi !== -1 ? qi : 0);
-    }
-  });
+  $('.transport-slot').innerHTML=playBar();
+  const bulk=$('[data-do=topic]');
+  bulk.innerHTML=player.scope===current.id && active ? icon('pause')+'Pausa' : icon('play')+'Spela valda';
+  const empty=$('.empty-selection');
+  if (empty) empty.hidden=n>0 || !prefs.hideKnown;
+  if (follow && item) revealLine();
 }
-
-function visibleWords() {
-  let list = words;
-  if (filter === 'selected') list = list.filter(w => selected.has(w.index));
-  else if (filter === 'audio') list = list.filter(w => w.hasAudio);
-  const q = query.trim().toLowerCase();
-  if (!q) return list;
-  return list.filter(w =>
-    w.fi.toLowerCase().includes(q) ||
-    w.en.toLowerCase().includes(q) ||
-    w.index.toLowerCase().includes(q));
-}
-
-/* ---------- Selection state ---------- */
-function updateSelectionUI() {
-  const n = selected.size;
-  els.selCount.textContent = n;
-  const playable = selectedAudioWords().length;
-  els.play.disabled = playable === 0 && !player.playing;
-  els.play.title = playable === 0 ? 'Select words that have audio' : 'Play selected words';
-  updateChipCounts();
-}
-
-function updateChipCounts() {
-  const set = (f, v) => {
-    const el = els.chips.querySelector(`[data-filter="${f}"] .n`);
-    if (el) el.textContent = v;
-  };
-  set('all', words.length);
-  set('selected', selected.size);
-  set('audio', words.filter(w => w.hasAudio).length);
-}
-
-/* ---------- Audio playback (Phase 2) ---------- */
-// Each mode defines the clip order within a word and the silent gap (ms)
-// AFTER each part. Quiz and Produce leave a long recall gap before the answer:
-//   listen  — word, meaning right away (passive listening)
-//   quiz    — word … pause to recall the meaning … meaning (recognition)
-//   produce — meaning … pause to say it in Finnish … word (production)
-const MODE_CONFIG = {
-  listen:  { parts: ['word', 'meaning', 'fi', 'en'], gaps: { word: 300,  meaning: 600, fi: 300 } },
-  quiz:    { parts: ['word', 'meaning', 'fi', 'en'], gaps: { word: 2500, meaning: 600, fi: 300 } },
-  produce: { parts: ['meaning', 'word', 'fi', 'en'], gaps: { meaning: 2500, word: 600, fi: 300 } },
-};
-const GAP_WORD = 1000;  // between one word's last part and the next word
-
-const player = {
-  playing: false, queue: [], i: 0, audio: new Audio(), timer: null,
-  currentIndex: null, autoOpened: null,
-  loop: 1,      // which pass of the auto-replay loop we're on
-  once: false,  // true for single-word previews: play through once, no loop
-};
-
-function audioSrc(index, part) {
-  const safe = index.replace(/[^\w.-]/g, '_');
-  return `${LANGS[lang].audioDir}/${safe}-${part}.mp3`;
-}
-
-// Selected words that have audio, kept in list order.
-function selectedAudioWords() {
-  return words.filter(w => selected.has(w.index) && w.hasAudio);
-}
-
-function queueForWords(list) {
-  const q = [];
-  const cfg = MODE_CONFIG[mode] || MODE_CONFIG.listen;
-  list.forEach((w, wi) => {
-    // word & meaning always play; sentences only if their checkbox is on.
-    // English sentence is dropped entirely for languages without en audio.
-    const parts = cfg.parts.filter(p => {
-      if (p === 'fi') return !skipped(w.index, 'fi');
-      if (p === 'en') return LANGS[lang].enAudio && !skipped(w.index, 'en');
-      return true;
-    });
-    const lastWord = wi === list.length - 1;
-    parts.forEach((part, pi) => {
-      const lastPart = pi === parts.length - 1;
-      // gap after this clip: word-boundary on the last part, else this part's gap
-      let gapAfter = lastPart ? (lastWord ? 0 : GAP_WORD) : (cfg.gaps[part] ?? 0);
-      q.push({
-        index: w.index, fi: w.fi, part, src: audioSrc(w.index, part), gapAfter,
-        wpos: wi + 1, wtotal: list.length,
-      });
-    });
-  });
-  return q;
-}
-
-function buildQueue() {
-  return queueForWords(selectedAudioWords());
-}
-
-function startPlayback(queue, once = false) {
-  player.queue = queue || buildQueue();
-  if (player.queue.length === 0) return;
-  player.playing = true;
-  player.once = once;
-  player.loop = 1;
-  player.i = 0;
-  player.currentIndex = null;
-  document.body.classList.add('is-playing');
-  setPlayButton(true);
-  playNext();
-}
-
-function playNext() {
-  if (!player.playing) return;
-  if (player.i >= player.queue.length) {
-    if (player.once) { stopPlayback(); return; }
-    // Loop: rebuild (so selection/skip edits during playback take effect) and restart.
-    player.queue = buildQueue();
-    if (player.queue.length === 0) { stopPlayback(); return; }
-    player.i = 0;
-    player.currentIndex = null;
-    player.loop++;
-    player.timer = setTimeout(playNext, GAP_WORD);
+function openQueue(scope,first) {
+  const queue=player.queue(scope);
+  if (!queue.length) {
+    if (!current && scope!=='all') location.hash=scope;
+    toast('Markera minst en mening för att lyssna.');
     return;
   }
-
-  const item = player.queue[player.i];
-  if (item.index !== player.currentIndex) {
-    player.currentIndex = item.index;
-    highlightPlaying(item.index);
+  if (!current) {
+    history.pushState(null,'','#'+queue[0].task.id);
+    render();
   }
-  updateNowPlaying(item);
-
-  const a = player.audio;
-  a.src = item.src;
-  a.onended = () => {
-    if (!player.playing) return;
-    player.timer = setTimeout(() => { player.i++; playNext(); }, item.gapAfter);
-  };
-  a.onerror = () => {
-    if (!player.playing) return;
-    player.i++; playNext(); // skip a missing/broken clip
-  };
-  a.play().catch(() => { /* autoplay blocked or interrupted */ if (player.playing) { player.i++; playNext(); } });
+  player.start(scope,first);
 }
-
-function stopPlayback() {
-  player.playing = false;
-  player.once = false;
-  clearTimeout(player.timer);
-  try { player.audio.pause(); } catch {}
-  player.audio.onended = null;
-  player.audio.onerror = null;
-  player.i = 0;
-  document.body.classList.remove('is-playing');
-  els.npParts.querySelectorAll('.active').forEach(p => p.classList.remove('active'));
-  highlightPlaying(null);
-  setPlayButton(false);
-  updateSelectionUI();
-}
-
-/* ---------- Now-playing dock ---------- */
-function updateNowPlaying(item) {
-  els.npWord.textContent = item.fi;
-  els.npMeta.textContent = player.once
-    ? 'preview'
-    : `${item.wpos}/${item.wtotal} · loop ${player.loop}`;
-  els.npParts.querySelectorAll('[data-part]').forEach(p =>
-    p.classList.toggle('active', p.dataset.part === item.part));
-}
-
-// Jump the loop to a given queue position (clip boundary).
-function jumpTo(i) {
-  clearTimeout(player.timer);
-  player.i = i;
-  player.currentIndex = null; // force re-highlight
-  playNext();
-}
-
-// Queue position of the next (+1) or previous (-1) word's first clip, wrapping.
-function wordBoundary(dir) {
-  const q = player.queue;
-  if (q.length === 0) return 0;
-  const cur = q[Math.min(player.i, q.length - 1)].index;
-  if (dir > 0) {
-    let i = player.i;
-    while (i < q.length && q[i].index === cur) i++;
-    return i < q.length ? i : 0;
+function stepLine(dir) {
+  const from=indexOfLine();
+  const candidates=current.lines.map((l,i)=>i).filter(i=>!player.prefs.hideKnown || included(current.lines[i].id));
+  const next=(dir>0?candidates:candidates.reverse()).find(i=>(i-from)*dir>0);
+  if (next!==undefined) {
+    if (player.item) player.start(current.id,current.lines[next].id);
+    else { setLine(next); syncSound(); }
   }
-  let start = Math.min(player.i, q.length - 1);
-  while (start > 0 && q[start - 1].index === cur) start--;
-  let p = start - 1;
-  if (p < 0) p = q.length - 1;
-  const prevIdx = q[p].index;
-  while (p > 0 && q[p - 1].index === prevIdx) p--;
-  return p;
 }
-
-function setPlayButton(playing) {
-  els.play.classList.toggle('playing', playing);
-  els.play.disabled = false;
-  els.play.innerHTML = playing
-    ? '<svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="6" width="12" height="12" rx="2" fill="currentColor"/></svg> Stop'
-    : '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg> Play';
-}
-
-function highlightPlaying(index) {
-  // Collapse the card we auto-opened for the previous word (leave manually-opened ones).
-  if (player.autoOpened) {
-    setOpen(player.autoOpened, false);
-    player.autoOpened = null;
-  }
-  els.list.querySelectorAll('.word-item.playing').forEach(el => el.classList.remove('playing'));
-  if (index == null) return;
-
-  const el = els.list.querySelector(`.word-item[data-index="${cssEscape(index)}"]`);
-  if (el) {
-    el.classList.add('playing');
-    if (!el.classList.contains('open')) {
-      setOpen(el, true);
-      player.autoOpened = el; // remember so we can auto-collapse it next
+function operate(btn) {
+  switch (btn.dataset.do) {
+    case 'listen':
+      if (player.item?.task.id===btn.dataset.id) {
+        if (!player.active) player.toggle();
+        location.hash=btn.dataset.id;
+      } else openQueue(btn.dataset.id);
+      break;
+    case 'all': openQueue('all'); break;
+    case 'topic': player.scope===current.id ? player.toggle():player.start(current.id); break;
+    case 'clip':
+      if (player.item?.id===btn.dataset.clip) player.toggle();
+      else player.start(btn.dataset.clip);
+      break;
+    case 'toggle':
+      if (player.item) player.toggle();
+      else player.start(current.id, current.lines[indexOfLine()].id);
+      break;
+    case 'stop': player.stop(); break;
+    case 'previous':
+    case 'forward': {
+      const dir=btn.dataset.do==='previous'?-1:1;
+      if (player.item && !player.scope.startsWith('y')) player.move(dir);
+      else stepLine(dir);
+      break;
     }
-    el.scrollIntoView({ block: 'center', behavior: 'smooth' });
+    case 'gap':
+    case 'loop':
+    case 'known': {
+      const option=btn.dataset.do==='known'?'hideKnown':btn.dataset.do;
+      player.option(option,!player.prefs[option]);
+      break;
+    }
+    case 'rate': player.option('rate',player.prefs.rate===1 ? .75 : 1); break;
+    case 'download':
+      btn.disabled=true;
+      player.download(text=>{
+        offlineStatus=text;
+        const out=$('#download-status');
+        if(out) out.textContent=text;
+      }).finally(()=>{const b=$('[data-do=download]');if(b) b.disabled=false;});
+      break;
   }
 }
 
-function setOpen(item, open) {
-  item.classList.toggle('open', open);
-  const btn = item.querySelector('.expand-btn');
-  if (btn) btn.setAttribute('aria-expanded', open);
+function navigation() {
+  header.innerHTML = `<div class="wrap bar">
+    <a class="brand" href="#amnen" aria-label="Tala YKI – hem">${logo}Tala<span>YKI</span></a>
+    <nav aria-label="Huvudmeny">${pages.map(([id,name,i]) =>
+    `<a href="#${id}" ${page===id?'aria-current="page"':''}>${icon(i)}${name}</a>`).join('')}</nav>
+    <button class="round" data-do="settings" aria-label="Inställningar">${icon('settings')}</button>
+  </div>`;
+}
+function bookmark(t) {
+  return `<button class="save round" data-do="save" data-id="${t.id}" aria-label="Spara ${t.title}" aria-pressed="${saved(t)}">${icon('bookmark')}</button>`;
+}
+function hero(t) {
+  const resume = state.recent[0] === t.id;
+  return `<section class="hero" aria-label="Modellsvar">
+    ${art}
+    <div class="hero-copy">
+      <div class="eyebrow badge">${icon('chat')}${label(t)}</div>
+      <h1 class="${t.title.length>17?'long':''}"><a href="#${t.id}">${t.title}</a></h1>
+      <div class="meta"><span>${icon('book')}${t.lines.length} meningar</span><span>${icon('chat')}${t.questions.length} frågor</span></div>
+      <div class="actions">${hasAudio(t)?`<button class="primary" data-do="listen" data-id="${t.id}">${icon('play')}Lyssna</button>`:`<a class="primary" href="#${t.id}">${resume?'Fortsätt läsa':'Läs modellsvar'}${icon('arrow')}</a>`}
+        <button class="soft" data-do="shuffle">${icon('shuffle')}Slumpa</button>
+      </div>
+    </div>
+  </section>`;
+}
+function grid(list) {
+  return `<div class="grid">${list.map(t => `
+    <article class="card">
+      <a class="open" href="#${t.id}">
+        <div class="thumb">${topicArt(t.id)}</div>
+        <div class="card-copy">
+          <div class="eyebrow">${label(t)}</div>
+          <h3>${t.title}</h3>
+          <div class="muted">${hasAudio(t)?`<span class="recorded" aria-label="Ljud finns">${icon('wave')}</span>`:''}${state.line[t.id] ? `Mening ${state.line[t.id]+1} av ${t.lines.length}` : `${t.lines.length} meningar`}</div>
+        </div>
+      </a>
+      ${bookmark(t)}
+    </article>`).join('')}</div>`;
+}
+function home() {
+  main.innerHTML = `<div class="wrap">${hero(suggested())}
+    <div class="section-title"><h2>Alla ämnen <span class="count">${total}</span></h2>
+      <div class="list-tools">
+        ${player.tracks.length?`<button class="plain play-all" data-do="all" title="Spela alla valda meningar">${icon('play')}Spela alla</button>`:''}
+        <button class="round compact" data-do="compact" aria-pressed="${state.compact}" aria-label="Kompakt lista">${icon('list')}</button>
+      </div>
+    </div>${grid(TASKS)}</div>`;
+}
+function collection() {
+  const recent = page==='senaste';
+  const list = recent ? state.recent.map(byId).filter(Boolean) : TASKS.filter(saved);
+  main.innerHTML = `<div class="wrap"><h1 class="title">${recent?'Senast öppnade':'Sparade ämnen'}</h1>${list.length ?
+    grid(list) : `<div class="empty">${icon(recent?'time':'bookmark')}
+    <h2>${recent?'Inga öppnade ämnen än':'Här samlas dina sparade ämnen'}</h2>
+    <p>${recent?'När du har läst ett modellsvar hittar du det här.':'Tryck på bokmärket vid ett ämne för att hitta det här.'}</p>
+    <a class="primary" href="#amnen">Visa alla ämnen${icon('arrow')}</a></div>`}</div>`;
 }
 
-function cssEscape(s) {
-  return (window.CSS && CSS.escape) ? CSS.escape(s) : s.replace(/["\\]/g, '\\$&');
-}
-
-function loadSelection() {
-  try {
-    const raw = localStorage.getItem(selectionKey());
-    return new Set(raw ? JSON.parse(raw) : []);
-  } catch { return new Set(); }
-}
-function saveSelection() {
-  try { localStorage.setItem(selectionKey(), JSON.stringify([...selected])); } catch {}
-}
-
-/* ---------- Language ---------- */
-function loadLang() {
-  try {
-    const l = localStorage.getItem(LANG_KEY);
-    return LANGS[l] ? l : 'fi';
-  } catch { return 'fi'; }
-}
-function saveLang() {
-  try { localStorage.setItem(LANG_KEY, lang); } catch {}
-}
-// Which in-progress tab the group button reopens (defaults to the first tab).
-function loadSvpTab() {
-  try {
-    const t = localStorage.getItem(SVP_TAB_KEY);
-    return isSvp(t) ? t : 'svp1';
-  } catch { return 'svp1'; }
-}
-function saveSvpTab() {
-  try { localStorage.setItem(SVP_TAB_KEY, lang); } catch {}
-}
-
-/* ---------- Playback mode ---------- */
-function updateModeUI() {
-  els.modeSeg.querySelectorAll('[data-mode]').forEach(b =>
-    b.classList.toggle('active', b.dataset.mode === mode));
-  // Reorder the now-playing part pills to match this mode's playback order.
-  const cfg = MODE_CONFIG[mode] || MODE_CONFIG.listen;
-  cfg.parts.forEach(p => {
-    const pill = els.npParts.querySelector(`[data-part="${p}"]`);
-    if (pill) els.npParts.appendChild(pill);
-  });
-}
-function loadMode() {
-  try {
-    const m = localStorage.getItem(MODE_KEY);
-    return ['listen', 'quiz', 'produce'].includes(m) ? m : 'listen';
-  } catch { return 'listen'; }
-}
-function saveMode() {
-  try { localStorage.setItem(MODE_KEY, mode); } catch {}
-}
-
-/* ---------- Per-sentence skip state ---------- */
-// Default = include both sentences. We only store the parts a word should SKIP.
-function skipped(index, part) {
-  return !!(sentenceSkip[index] && sentenceSkip[index][part]);
-}
-function setSkipped(index, part, skip) {
-  if (skip) {
-    sentenceSkip[index] = sentenceSkip[index] || {};
-    sentenceSkip[index][part] = true;
-  } else if (sentenceSkip[index]) {
-    delete sentenceSkip[index][part];
-    if (Object.keys(sentenceSkip[index]).length === 0) delete sentenceSkip[index];
+const indexOfLine = () => Math.min(state.line[current.id] || 0, current.lines.length-1);
+function transcript() {
+  const i = indexOfLine();
+  const lines = current.lines;
+  if (state.single) {
+    return `<div class="single" aria-live="polite">
+      <div class="single-buttons"><div class="eyebrow">Mening ${i+1} av ${lines.length}</div>${lineButtons(lines[i],i)}</div>
+      <p data-line="${lines[i].id}">${lines[i].marked}</p>
+      <progress value="${i+1}" max="${lines.length}" aria-label="Mening"></progress>
+    </div>`;
   }
-  saveSentenceSkip();
+  return `<div class="answer">${lines.map((line,n) => `
+    <div class="line-row ${CLIPS[line.id]?'voiced':''}">
+    <button class="sentence" data-do="line" data-index="${n}" data-line="${line.id}"
+      aria-current="${state.line[current.id]===n}">
+      <span class="number">${String(n+1).padStart(2,'0')}</span>
+      <span>${line.marked}</span>
+    </button>${lineButtons(line,n)}</div>`).join('')}
+    <p class="empty-selection" hidden>Markera alla meningar ovan eller visa kända för att välja fler.</p></div>`;
 }
-function loadSentenceSkip() {
-  try {
-    const raw = localStorage.getItem(skipKey());
-    return raw ? JSON.parse(raw) : {};
-  } catch { return {}; }
+function controls() {
+  const n = TASKS.indexOf(current);
+  const atStart = indexOfLine()===0;
+  const atEnd = indexOfLine()===current.lines.length-1;
+  const prev = TASKS[(n-1+total)%total], next = TASKS[(n+1)%total];
+  const prevLink = `<a class="soft" href="#${prev.id}">${icon('back')}Förra ämnet</a>`;
+  const nextLink = `<a class="primary" href="#${next.id}">Nästa ämne${icon('arrow')}</a>`;
+  if (!state.single || hasAudio(current)) return prevLink + nextLink;
+  return (atStart ? prevLink : `<button class="soft" data-do="prev">${icon('back')}Föregående</button>`) +
+    (atEnd ? nextLink : `<button class="primary" data-do="next">Nästa mening${icon('arrow')}</button>`);
 }
-function saveSentenceSkip() {
-  try { localStorage.setItem(skipKey(), JSON.stringify(sentenceSkip)); } catch {}
+function reader(t) {
+  state.featured = t.id;
+  state.recent = [t.id,...state.recent.filter(id=>id!==t.id)].slice(0,total);
+  save();
+  header.innerHTML = `<div class="narrow bar">
+    <a class="plain" href="#${returnPage}">${icon('back')}Tillbaka</a>
+    <span class="eyebrow">${label(t)}</span>
+    <div class="reader-tools"><button class="round" data-do="settings" aria-label="Textinställningar">Aa</button>${bookmark(t)}</div>
+    </div>`;
+  main.innerHTML = `<div class="narrow study ${hasAudio(t)?'listening':''}">
+    <div class="task-title"><div class="thumb">${topicArt(t.id)}</div>
+      <div><h1>${t.title}</h1><p class="muted">Modellsvar · ${t.lines.length} meningar</p></div>
+    </div>
+    ${hasAudio(t)?`<div class="topic-queue"><button class="plain" data-do="topic">Spela valda</button>
+      <button class="plain" data-do="all">${icon('list')}Spela alla ämnen</button></div>`:''}
+    <details class="model">
+      <summary>${icon('chat')}Frågor (${t.questions.length})${icon('down')}</summary>
+      <ol>${t.questions.map(q=>`<li>${q}</li>`).join('')}</ol>
+    </details>
+    <div class="mode" role="group" aria-label="Visning">
+      <button data-do="full" aria-pressed="${!state.single}">Hela svaret</button>
+      <button data-do="single" aria-pressed="${state.single}">En mening i taget</button>
+    </div>
+    ${hasAudio(t)?selectionBar():''}
+    <section id="transcript" aria-label="Modellsvar">${transcript()}</section>
+    ${hasAudio(t)?`<div class="controls inline-nav">${controls()}</div>
+      <div class="dock transport-slot">${playBar()}</div>`:
+      `<div class="dock"><div class="controls">${controls()}</div></div>`}
+  </div>`;
 }
-
-/* ---------- Helpers ---------- */
-// Light haptic tick on devices that support it (Android); no-op elsewhere.
-function buzz(ms = 8) {
-  try { if (navigator.vibrate) navigator.vibrate(ms); } catch {}
-}
-
-function esc(s) {
-  return String(s).replace(/[&<>"']/g, c => (
-    { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]
-  ));
-}
-
-function highlight(text, q) {
-  const safe = esc(text);
-  if (!q) return safe;
-  const idx = safe.toLowerCase().indexOf(q.toLowerCase());
-  if (idx === -1) return safe;
-  // Re-find on the escaped string length basis using a simple case-insensitive split
-  const re = new RegExp(`(${q.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')})`, 'ig');
-  return safe.replace(re, '<mark>$1</mark>');
-}
-
-function registerSW() {
-  if ('serviceWorker' in navigator) {
-    navigator.serviceWorker.register('service-worker.js').catch(() => {});
+function revealLine() {
+  const line = state.single ? $('.single p') : $('.sentence[aria-current=true]');
+  if (line) {
+    const rect = line.getBoundingClientRect();
+    if (rect.height && (rect.bottom > $('.dock').getBoundingClientRect().top || rect.top < header.offsetHeight))
+      line.scrollIntoView({block:'center'});
   }
+}
+function setLine(i) {
+  if (i<0 || i>=current.lines.length) return;
+  state.line[current.id] = i;
+  save();
+  if (state.single) {
+    $('#transcript').innerHTML = transcript();
+    const action = document.activeElement?.dataset.do;
+    $('.controls').innerHTML = controls();
+    if (action==='next' || action==='prev') {
+      const position = action==='next' ? 'last' : 'first';
+      $('.controls > :'+position+'-child').focus({preventScroll:true});
+    }
+  } else {
+    document.querySelectorAll('.sentence').forEach(el=>el.setAttribute('aria-current',String(+el.dataset.index===i)));
+  }
+  revealLine();
+}
+function setMode(single) {
+  state.single = single;
+  save();
+  $('[data-do=full]').setAttribute('aria-pressed',String(!single));
+  $('[data-do=single]').setAttribute('aria-pressed',String(single));
+  $('#transcript').innerHTML = transcript();
+  $('.controls').innerHTML = controls();
+  revealLine();
+}
+function switchControl(name, text) {
+  return `<label class="switch">${text}<input type="checkbox" role="switch" data-option="${name}" ${state[name]?'checked':''}></label>`;
+}
+function applyOptions() {
+  for (const name of ['large','silent','compact']) document.body.classList.toggle(name,state[name]);
+}
+function settings() {
+  dialog.innerHTML = `<div class="dialog-head"><h2 id="dialog-title">Inställningar</h2>
+    <button class="round" data-do="close" aria-label="Stäng">${icon('close')}</button></div>
+    ${switchControl('large','Större text i modellsvar')}
+    ${switchControl('silent','Markera stumma bokstäver')}
+    ${player.voices>1?`<label class="switch">Röst<select id="voices">${[...Array.from({length:player.voices},(_,i)=>String(i+1)),'mix'].map(v=>`<option value="${v}" ${v===player.prefs.voice?'selected':''}>${v==='mix'?'Blanda':'Röst '+v}</option>`).join('')}</select></label>`:''}
+    ${player.tracks.length?savedForOffline():''}
+    <p class="foot">Tala YKI · Svenska · Mellannivå</p>`;
+  dialog.showModal();
+}
+function render() {
+  if (dialog.open) dialog.close();
+  const previousTask = current;
+  const hash = location.hash.slice(1);
+  const target=byId(hash);
+  if (target && player.item && player.item.task!==target) player.stop();
+  current = target;
+  if (current) {
+    if (!previousTask && page) {
+      returnPage = page;
+      returnY = window.scrollY;
+    }
+    page = 'topic';
+    reader(current);
+  } else {
+    page = pages.some(p=>p[0]===hash)?hash:'amnen';
+    navigation();
+    if (page==='amnen') home();
+    else collection();
+  }
+  document.body.classList.toggle('inside',!!current);
+  document.title = `${current ? current.title : pages.find(p=>p[0]===page)[1]} · Tala YKI`;
+  window.scrollTo(0,previousTask && page===returnPage ? returnY : 0);
+  main.focus({preventScroll:true});
+  syncSound();
+  if (current) revealLine();
+}
+document.addEventListener('click', event => {
+  const btn = event.target.closest('[data-do]');
+  if (!btn) return;
+  const t = byId(btn.dataset.id);
+  switch(btn.dataset.do) {
+    case 'save': {
+      if (saved(t)) state.saved = state.saved.filter(id=>id!==t.id);
+      else state.saved.push(t.id);
+      save();
+      btn.setAttribute('aria-pressed',String(saved(t)));
+      if (page==='sparade') collection();
+      toast(saved(t)? 'Ämnet har sparats' : 'Borttaget från sparade');
+      break;
+    }
+    case 'shuffle': {
+      const options = TASKS.filter(t => t!==suggested());
+      state.featured = options[Math.floor(Math.random()*options.length)].id;
+      save();
+      $('.hero').outerHTML = hero(suggested());
+      $('[data-do=shuffle]').focus({preventScroll:true});
+      break;
+    }
+    case 'settings': settings(); break;
+    case 'close': dialog.close(); break;
+    case 'compact':
+      state.compact = !state.compact;
+      btn.setAttribute('aria-pressed',String(state.compact));
+      applyOptions();
+      save();
+      break;
+    case 'line': {
+      const i=+btn.dataset.index;
+      if (player.item && CLIPS[btn.dataset.line]) {
+        if (player.item.id===btn.dataset.line) player.toggle();
+        else if (included(btn.dataset.line)) player.start(player.scope.startsWith('y')?current.id:player.scope,btn.dataset.line);
+        else player.start(btn.dataset.line);
+      } else setLine(i);
+      break;
+    }
+    case 'full': setMode(false); syncSound(); break;
+    case 'single': setMode(true); syncSound(); break;
+    case 'prev': setLine(indexOfLine()-1); break;
+    case 'next': setLine(indexOfLine()+1); break;
+    default: operate(btn);
+  }
+});
+document.addEventListener('change', event => {
+  const target=event.target;
+  if (target.dataset.include) return player.check([target.dataset.include],target.checked);
+  if (target.dataset.topic) return player.check(current.lines.filter(l=>CLIPS[l.id]).map(l=>l.id),target.checked);
+  if (target.id==='voices') return player.option('voice',target.value);
+  const option = target.dataset.option;
+  if (option) {
+    state[option] = event.target.checked;
+    save();
+    applyOptions();
+  }
+});
+document.addEventListener('keydown', e => {
+  if (!current || dialog.open || e.altKey || e.metaKey || e.ctrlKey) return;
+  if (hasAudio(current)) {
+    if (e.key==='ArrowRight' || e.key==='ArrowLeft') {
+      const dir=e.key==='ArrowRight'?1:-1;
+      if (player.item && !player.scope.startsWith('y')) player.move(dir);
+      else stepLine(dir);
+    }
+    return;
+  }
+  if (e.key==='ArrowRight') setLine(indexOfLine()+1);
+  if (e.key==='ArrowLeft') setLine(indexOfLine()-1);
+});
+window.addEventListener('hashchange',render);
+if ('scrollRestoration' in history) history.scrollRestoration = 'manual';
+applyOptions();
+render();
+if ('serviceWorker' in navigator && /^https?:$/.test(location.protocol)) {
+  navigator.serviceWorker.register('./service-worker.js').catch(()=>toast('Kunde inte spara appen för offlinebruk.'));
 }

@@ -1,77 +1,20 @@
-# Finnish Words PWA — Plan
+# Tala YKI
 
-A personal, mobile-first Progressive Web App for studying 200 high-frequency Finnish
-words. Built with **vanilla HTML/CSS/JS** (no build step, no dependencies). Host-agnostic:
-runs from any static host or locally.
+Lyssna på svenska modellsvar för Berätta. Ämne 1–3 har ljud för alla 36 meningar. Ämne 4–10 finns som text. Frågorna kan fällas ut.
 
-## Data
+- **Lyssna** startar det valda ämnet. **Spela alla** går igenom alla valda meningar med ljud i ämnesordning.
+- Tryck på pilen vid en mening för att lyssna på just den. Under uppspelning kan du trycka på texten för att hoppa fram i kön. Välj **En mening i taget** för att följa med utan att bläddra.
+- Avmarkera meningar du redan kan. Rutan ovanför svaret ändrar alla i ämnet. **Göm kända** döljer avmarkerade rader. Dina val sparas i webbläsaren.
+- **Loopa** upprepar det du spelar. **Upprepa-paus** ger dig tid att säga efter. Hastighetsknappen växlar mellan 1× och 0,75×.
 
-Source: `Finnish_Frequency_200.xlsx` (sheet "Finnish 200").
-Columns: `Index, Finnish Word, English Meaning, Finnish Sentence, English Sentence`.
+## Lokal körning
 
-- 294 entries total: main indices `1`–`200` plus alternative forms (e.g. `5a`, `200a`).
-- Converted once to `words.json` (the app loads JSON, never the XLSX at runtime).
-- Each entry: `{ index, fi, en, fiSentence, enSentence }`.
+Öppna `index.html` direkt eller dubbelklicka på `Starta Tala.command` på Mac för att öppna appen på localhost. När appen körs via localhost eller HTTPS kan du välja **Inställningar → Spara ljud offline**. Sparade ämnen, val och läspositioner hör till den aktuella webbläsaren och adressen.
 
-To regenerate `words.json` after editing the XLSX, re-run the conversion script
-(openpyxl → JSON).
+## Nya inspelningar
 
----
+1. Lägg nya meningar som MP3 i `audio/fraser/` med samma id som i `fraser.json`. Berätta 1–10 använder y1180–y1292. Extra röster kan läggas i `audio/fraser-2/`.
+2. Kör `python3 scripts/export_tasks.py` från den här mappen. Det skapar `tasks.js` med de godkända uppgifterna och `clips.js` med deras befintliga inspelningar. Ändra APPROVED först om fler uppgifter godkänns. Appen laddar aldrig hela källfilen `fraser.json`.
+3. Höj versionsnumret i `service-worker.js` när appfilerna ändras. Håll fillistorna i service worker och startprogrammet uppdaterade.
 
-## Phase 1 — Word list (this phase)
-
-**Goal:** browse and select words. No audio yet.
-
-Features:
-- List of all entries. Each row shows the **Finnish word** + its **index number** +
-  a **checkbox**.
-- **Tap a row** to expand it, revealing the English meaning + Finnish sentence +
-  English sentence. Tap again to collapse.
-- The checkbox selects the word (tapping the checkbox does not expand the row).
-- **Search box** to filter by Finnish word, English meaning, or index.
-- **Selection bar**: shows how many words are selected, with "Select all (filtered)"
-  and "Clear" actions. In Phase 1 there is also a disabled **Play** button as a
-  placeholder for Phase 2.
-- Selections persist across reloads via `localStorage`.
-- Installable PWA: web app manifest + service worker for offline use.
-- Mobile-first, clean UI; works one-handed; respects light/dark via system theme.
-
-Files:
-- `index.html` — markup + meta (viewport, manifest, theme-color).
-- `styles.css` — mobile-first styling, light/dark.
-- `app.js` — load JSON, render list, search, selection, localStorage, expand/collapse.
-- `words.json` — generated data.
-- `manifest.webmanifest` — PWA metadata.
-- `service-worker.js` — offline caching.
-- `icons/` — app icons (192, 512).
-
----
-
-## Phase 2 — Audio playback (later, with ElevenLabs)
-
-**Goal:** listen to selected entries.
-
-- Generate audio with the ElevenLabs API for each entry's parts:
-  Finnish word → English meaning → Finnish sentence → English sentence.
-- Pre-generate audio files (one per entry, or per part) stored in `audio/` and
-  referenced from `words.json`. Keeps the API key off the device and works offline.
-- **Play button** (already in the UI) becomes active: plays the audio for every
-  selected entry in order, queuing the parts. Includes pause/stop and progress.
-- Optional: per-row play button, playback speed, and choice of which parts to read.
-
-API key handling: the ElevenLabs key is used **only at build/generation time** on the
-Mac, never shipped in the PWA.
-
----
-
-## Running it
-
-Static files — serve the folder with any static server, e.g.:
-
-```
-python3 -m http.server 8000
-```
-
-then open `http://localhost:8000` (or the Mac's LAN IP on the phone). For full PWA
-install + offline on a phone, deploy the folder to a free HTTPS host (GitHub Pages,
-Netlify, etc.) later.
+Äldre klipp i `audio/fraser/` används av övningssidorna i YKI-mappen.
