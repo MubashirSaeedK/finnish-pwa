@@ -3,7 +3,7 @@
 importScripts('clips.js');
 
 const PREFIX = 'tala-yki-' + self.registration.scope + '-';
-const CACHE = PREFIX + 'v2';
+const CACHE = PREFIX + 'v5';
 const AUDIO_CACHE = 'tala-audio-' + self.registration.scope;
 const ASSETS = ['./', 'index.html', 'fraser.html', 'app.js', 'tasks.js', 'styles.css',
   'art.js', 'topic-art.js', 'clips.js', 'player.js', 'manifest.webmanifest', 'icons/icon-192.png',

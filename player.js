@@ -6,9 +6,25 @@ class TalaPlayer {
     this.audio = audio;
     this.changed = changed;
     this.notify = notify;
-    this.tracks = tasks.flatMap(task => task.lines.map((line,index) => ({
-      ...line, index, task, sources:clips[line.id]
-    }))).filter(item=>item.sources?.length);
+    // A dialogue queues one natural exchange at a time. Optional replies and
+    // task prompts have their own play buttons, outside the default playlist.
+    this.tracks = tasks.flatMap(task => {
+      const entries=[];
+      let turn=-1;
+      function add(line,index,kind,position) {
+        const sources=clips[line.id];
+        if (sources?.length) entries.push({...line,index,kind,position,task,sources});
+      }
+      if (task.prompt) add(task.prompt,0,'prompt',0);
+      task.lines.forEach((line,position)=>{
+        if (line.speaker && line.speaker!=='Du') turn++;
+        const index=line.speaker ? turn : position;
+        add(line,index,'main',position);
+        for (const alt of line.alternatives || []) add(alt,index,'alternative',position);
+      });
+      return entries;
+    });
+    this.byClip = new Map(this.tracks.map(item=>[item.id,item]));
     this.voices = Math.max(1,...this.tracks.map(item=>item.sources.length));
     this.prefs = {rate:1,loop:false,gap:false,skip:{},hideKnown:false,voice:'1'};
     try { Object.assign(this.prefs, JSON.parse(localStorage.getItem('fraser-pwa'))); } catch {}
@@ -36,9 +52,10 @@ class TalaPlayer {
     this.mediaKeys();
   }
   get active() { return this.status==='playing' || this.status==='gap'; }
-  get selected() { return this.tracks.filter(item=>!this.prefs.skip[item.id]); }
+  get selected() { return this.tracks.filter(item=>item.kind==='main' && !this.prefs.skip[item.id]); }
   queue(scope=this.scope) {
-    if (scope.startsWith('y')) return this.tracks.filter(item=>item.id===scope);
+    if (this.byClip.has(scope)) return [this.byClip.get(scope)];
+    if (scope.startsWith('group:')) return this.selected.filter(item=>item.task.id[0]===scope.slice(6));
     return this.selected.filter(item=>scope==='all' || item.task.id===scope);
   }
   update(follow=false) {
@@ -58,7 +75,7 @@ class TalaPlayer {
       else this.prefs.skip[id]=true;
     }
     this.save();
-    if (this.item && this.prefs.skip[this.item.id] && !this.scope.startsWith('y')) {
+    if (this.item && this.prefs.skip[this.item.id] && !this.byClip.has(this.scope)) {
       const next=this.neighbor(1);
       if (next && this.active) this.play(next);
       else this.stop();
@@ -104,7 +121,7 @@ class TalaPlayer {
     this.attempt(serial);
     try {
       if ('mediaSession' in navigator) navigator.mediaSession.metadata=new MediaMetadata({
-        title:item.text,artist:item.task.title,album:'Tala YKI · Berätta',
+        title:item.text,artist:item.task.title,album:'Tala YKI',
         artwork:[{src:'icons/icon-512.png',sizes:'512x512',type:'image/png'}]
       });
     } catch {}

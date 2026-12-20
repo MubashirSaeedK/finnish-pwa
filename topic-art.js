@@ -233,6 +233,147 @@ const topicScenes = {
   `
 };
 
+// Samtal, Reagera and Åsikt share props and a small set of background palettes.
+{
+  const ink = '#193f54', teal = '#216c69', red = '#e96247', sun = '#ffcb61', cream = '#fff7df';
+  const path = (fill, d) => `<path fill="${fill}" d="${d}"/>`;
+  const dot = (fill, cx, cy, r) => `<circle fill="${fill}" cx="${cx}" cy="${cy}" r="${r}"/>`;
+  const box = (fill, x, y, width, height, rx = 0) =>
+    `<rect fill="${fill}" x="${x}" y="${y}" width="${width}" height="${height}" rx="${rx}"/>`;
+  const tilt = (angle, svg) => `<g transform="rotate(${angle} 46 36)">${svg}</g>`;
+  const bg = (wall, halo, floor) => box(wall, 0, 0, 92, 72) + dot(halo, 46, 33, 27)
+    + path(floor, 'M0 56Q33 49 92 55V72H0Z');
+  const mint = bg('#b8dfd2', '#e2efd6', '#82b9a9');
+  const sky = bg('#add8f0', '#d5edf0', '#7aadbe');
+  const lilac = bg('#cdcfee', '#efecf9', '#a4a8d0');
+  const apricot = bg('#ffe1bd', '#fff0ca', '#ecad7e');
+  const stars = path(sun, 'M13 12l2 6 6 2-6 2-2 6-2-6-6-2 6-2zM77 5l2 7 7 2-7 2-2 7-2-7-7-2 7-2z');
+  const clock = dot(ink, 69, 24, 15) + dot(cream, 69, 24, 12)
+    + path(red, 'M67 15h3v8l7 4-2 3-8-5z');
+  const heart = path(red, 'M46 51C10 28 37 14 46 27C55 14 82 28 46 51');
+  const leaves = path(teal, 'M38 63Q14 62 8 40Q28 43 38 63M54 63Q58 40 83 37Q74 59 54 63')
+    + path('#509784', 'M12 33Q11 17 26 13Q27 29 12 33M68 13Q81 15 81 31Q68 28 68 13');
+  const chat = (color, x, y) => box(color, x, y, 39, 26, 10)
+    + path(color, `M${x + 9} ${y + 23}v11l12-11z`)
+    + [12, 20, 28].map(dx => dot(cream, x + dx, y + 13, 2.3)).join('');
+  const car = path(red, 'M15 53V39L25 22Q27 18 32 18H60Q65 18 67 22L77 39V53Z')
+    + path(ink, 'M25 35l7-12h28l7 12z') + path('#88bed0', 'M30 33l5-8h9v8zm18 0v-8h10l5 8z')
+    + box('#c54a36', 15, 45, 62, 10, 3) + box(ink, 21, 51, 11, 10, 3) + box(ink, 60, 51, 11, 10, 3)
+    + dot(cream, 25, 44, 4) + dot(cream, 67, 44, 4) + box(ink, 36, 43, 20, 6, 3);
+  const house = path('#ae4738', 'M14 37L46 12L78 37V60H14Z')
+    + path(cream, 'M20 36L46 16L72 36V59H20Z') + path(ink, 'M8 36L46 6L84 36H73L46 15L19 36Z')
+    + box(teal, 39, 37, 14, 22, 2) + dot(sun, 49, 48, 1.5) + dot(sun, 46, 28, 5)
+    + path('#609fb0', 'M24 38h11v12H24zm33 0h11v12H57z');
+  const phone = box(ink, 28, 7, 36, 58, 7) + box('#8bd1de', 31, 13, 30, 42, 3) + dot(cream, 46, 60, 2);
+
+  Object.assign(topicScenes, {
+    // Two visits, a film, a lift home, a phone call and declining an invitation.
+    s01: topicScenes.b01.replaceAll('#ffe9ca', '#bee1f1').replaceAll('#f06548', teal)
+      .replaceAll('#cf4935', ink).replace('#ffac76', '#7ec4b4'),
+    s10: bg('#3f527d', '#596d98', '#2d405d') + stars + tilt(-6,
+      box(ink, 19, 26, 54, 33, 4) + box(cream, 19, 26, 54, 8)
+      + path(ink, 'M20 34l7-8h8l-7 8zm17 0 7-8h8l-7 8zm17 0 7-8h8l-7 8z')
+      + '<g transform="rotate(-14 19 26)">' + box(cream, 19, 17, 54, 9)
+      + path(ink, 'M19 17h8l7 9h-8zm17 0h8l7 9h-8zm17 0h8l7 9h-8z') + '</g>'
+      + path(sun, 'M41 39l13 8-13 7z')),
+    s16: sky + dot(sun, 16, 13, 8) + house + leaves,
+    s17: bg('#24405d', '#405f7b', '#142f47') + dot(cream, 73, 15, 10)
+      + dot('#24405d', 77, 12, 9) + path('#fae5a0', 'M25 44L0 62H92L67 44Z') + car,
+    s18: mint + tilt(-10, box(ink, 21, 8, 33, 56, 6) + box('#70b5af', 24, 13, 27, 43, 3)
+      + dot(cream, 37, 60, 2) + dot(cream, 37, 30, 6) + path(cream, 'M27 47q10-19 21 0z'))
+      + chat(red, 44, 12),
+    s21: lilac + chat(teal, 10, 13) + box(ink, 41, 31, 40, 25, 9)
+      + path(ink, 'M73 53v11L61 53z') + box(cream, 52, 42, 18, 4, 2),
+
+    a01: mint + dot(sun, 21, 13, 9) + car,
+    a02: topicScenes.b02.replaceAll('#237cc1', teal).replaceAll('#12528e', ink)
+      .replace('#afdcf3', '#ffdfca'),
+    a03: apricot + tilt(-8, box(ink, 25, 10, 27, 27, 12) + box(cream, 29, 14, 19, 20, 9)
+      + path(teal, 'M18 23h41l4 36H14z')) + tilt(7, box(ink, 49, 20, 20, 20, 9)
+      + box(cream, 52, 23, 14, 14, 7) + path(red, 'M42 31h34l3 28H39z') + dot(sun, 59, 45, 6)),
+    a04: sky + tilt(-10, phone) + dot(red, 66, 44, 14) + box(cream, 57, 42, 18, 4, 2),
+    a05: topicScenes.b03.replace('#ffd9b5', '#bce3f4') + box(ink, 12, 8, 2, 43)
+      + box('#fff', 14, 8, 32, 20) + path('#195182', 'M14 15h32v6H14zM23 8h6v20h-6z'),
+    a06: apricot + dot(sun, 70, 16, 9) + house.replaceAll(cream, red).replace('#609fb0', cream),
+    a07: lilac + tilt(8, phone + heart) + chat(teal, 6, 11),
+    a08: topicScenes.b07.replace('#c1dfd6', '#b4def2') + stars
+      + '<g transform="translate(42 -3) scale(.58)">' + heart + '</g>',
+    a09: topicScenes.b09.replace('#d9d8f4', '#bce1da').replace('#f5edfa', '#edf6cf')
+      .replaceAll('#aaaad6', '#88bcb3'),
+    a10: sky + box(ink, 44, 10, 4, 15) + dot(red, 46, 10, 5)
+      + box(teal, 11, 30, 70, 18, 6) + box(cream, 17, 20, 58, 39, 10)
+      + box(ink, 23, 27, 46, 19, 8) + dot(sun, 36, 36, 4) + dot(sun, 56, 36, 4)
+      + box(teal, 39, 50, 14, 3, 2),
+
+    // A candle, meeting an old friend, an invitation and a new job.
+    r01: bg('#49566e', '#657287', '#334153') + leaves
+      + dot('#8b887f', 46, 24, 16) + path(sun, 'M47 8C47 15 29 25 46 31Q60 26 47 8')
+      + path(cream, 'M46 19Q39 29 46 30Q53 29 46 19') + box(cream, 35, 32, 22, 26, 3)
+      + box('#e1d4bf', 50, 32, 7, 26, 2) + box('#cda46b', 30, 56, 32, 5, 2),
+    r02: apricot + path('#c88565', 'M0 55V31H11V18H20V55M72 55V30H86V21H92V55')
+      + chat(teal, 13, 12) + '<g transform="translate(92 0) scale(-1 1)">' + chat(red, 13, 30) + '</g>',
+    r03: lilac + tilt(-9, box('#cc773c', 16, 19, 60, 39, 4) + box(cream, 20, 11, 52, 39, 3)
+      + path('#7494aa', 'M27 19h38v3H27zm0 7h25v3H27z')
+      + path('#fcb450', 'M16 20l30 19 30-19v38H16z') + path('#ffcf78', 'M16 58l30-23 30 23z')
+      + dot(red, 46, 40, 6)),
+    r04: topicScenes.b07.replace('#c1dfd6', '#ffdfae') + stars,
+
+    // Service problems, a broken laptop and a bus route.
+    r05: topicScenes.b01.replace('#ffe9ca', '#e0d9f1').replace('#f06548', '#a773b1')
+      + path('#94533e', 'M52 64q3-4 15-3t11-5q14 0 13 6t-39 2') + dot('#94533e', 78, 69, 2),
+    r06: topicScenes.b10 + clock,
+    r07: topicScenes.b06.replace('#c8cbef', '#aeddd4') + box('#22394c', 24, 20, 41, 29)
+      + path('#fae6bf', 'M45 20l-8 10 8 4-6 15 12-16-8-5 6-8z'),
+    r08: topicScenes.b02.replace('#237cc1', '#f4a435').replace('#12528e', '#ac592f'),
+
+    // Illness, daycare, a road accident and a meeting.
+    r09: sky + tilt(33, box(ink, 37, 8, 18, 46, 9) + dot(ink, 46, 53, 12)
+      + box(cream, 40, 11, 12, 44, 6) + dot(cream, 46, 53, 9)
+      + box(red, 43, 23, 5, 30, 2) + dot(red, 46, 53, 6))
+      + path(teal, 'M17 12h5v6h6v5h-6v6h-5v-6h-6v-5h6z'),
+    r10: apricot + house + box(teal, 9, 46, 17, 17, 2) + dot(sun, 17, 54, 5)
+      + box('#f4b546', 26, 46, 17, 17, 2) + path(red, 'M17 46l9-16 9 16z') + dot('#65a5cd', 71, 54, 10),
+    r11: sky + path('#607585', 'M29 39h34l29 33H0z') + path(cream, 'M45 42h2l2 30h-6z')
+      + path(red, 'M43 10q3-5 6 0L79 57H13Z') + path(cream, 'M46 20l19 31H27z')
+      + box(ink, 43, 29, 6, 12, 2) + dot(ink, 46, 46, 3),
+    r12: mint + box(ink, 13, 17, 55, 44, 5) + box(cream, 13, 15, 55, 40, 4)
+      + box(red, 13, 15, 55, 13, 3) + box(ink, 22, 10, 5, 11, 2) + box(ink, 44, 10, 5, 11, 2)
+      + [21,32,43,54].map(x => box(teal, x, 32, 6, 6, 1) + box(x === 32 ? red : teal, x, 43, 6, 6, 1)).join('') + clock,
+
+    // A gym pass, a train ticket and loud music.
+    r13: apricot + tilt(-13, box(ink, 16, 17, 60, 40, 5) + box(teal, 16, 14, 60, 40, 5)
+      + box(cream, 22, 39, 47, 3) + box('#7ac0ae', 22, 45, 30, 3)
+      + path(sun, 'M30 25h32v5H30zm4-4h5v13h-5zm19 0h5v13h-5z')),
+    r14: lilac + tilt(-13, box(red, 13, 17, 66, 38, 4) + box(cream, 13, 17, 47, 38, 4)
+      + dot('#efeefa', 60, 17, 4) + dot('#eceaf3', 60, 55, 4)
+      + box(ink, 26, 21, 22, 24, 4) + box('#7dbfdf', 29, 25, 16, 10, 2)
+      + dot(sun, 31, 40, 2) + dot(sun, 43, 40, 2) + path(ink, 'M25 51l7-9h4l-6 9zm24 0-7-9h-4l6 9z')
+      + path(cream, 'M65 25h4v22h-4zm6 0h2v22h-2z')),
+    r15: lilac + path(ink, 'M21 45V34a25 25 0 0 1 50 0v11h-6V34a19 19 0 0 0-38 0v11z')
+      + box(red, 16, 34, 17, 24, 8) + box(red, 59, 34, 17, 24, 8)
+      + box(ink, 27, 32, 8, 28, 4) + box(ink, 57, 32, 8, 28, 4)
+      + path(teal, 'M45 30l11-3v6l-7 2v13h-4z') + dot(teal, 44, 47, 5),
+
+    // Support, a new baby, a broken car, a parcel and a bouquet.
+    r16: mint + leaves + heart + dot(cream, 17, 15, 5) + dot(sun, 17, 15, 2)
+      + dot(cream, 75, 18, 5) + dot(sun, 75, 18, 2),
+    r17: apricot + path(ink, 'M12 23h12l9 25h-5l-8-21h-8z')
+      + path(teal, 'M21 33h55Q72 53 48 53T21 33')
+      + path(red, 'M49 30Q50 12 62 8Q74 13 76 30Z')
+      + dot(ink, 34, 54, 9) + dot(ink, 63, 54, 9) + dot(cream, 34, 54, 4) + dot(cream, 63, 54, 4),
+    r18: sky + car + dot(cream, 72, 28, 6) + dot(cream, 78, 20, 8) + dot(cream, 70, 12, 7),
+    r19: lilac + path('#98522b', 'M15 28l13-13h36l13 13-31 25z')
+      + path('#dc9051', 'M15 28l31 7v29l-31-9z') + path('#b9693c', 'M46 35l31-7v27l-31 9z')
+      + path('#f8be73', 'M15 28l31 7-11 11-32-7zM46 35l31-7 12 11-31 7z')
+      + path(cream, 'M22 45l12 3v8l-12-3z') + box(sun, 42, 5, 8, 15, 3) + dot(sun, 46, 26, 4),
+    r20: mint + leaves + path(teal, 'M44 62L23 20l25 25 22-23-22 40z')
+      + path('#e7a063', 'M18 30l21 34h15l20-34z') + path('#ffd589', 'M18 30l35 17-14 17z')
+      + [[27,27,red],[64,27,red],[46,16,cream],[45,33,'#ed9453']].map(([x,y,c]) =>
+        dot(c,x-5,y,6) + dot(c,x+5,y,6) + dot(c,x,y-5,6) + dot(c,x,y+5,6) + dot(sun,x,y,4)).join('')
+      + box(teal, 34, 52, 24, 5, 2)
+  });
+}
+
 function topicArt(id) {
   const scene = topicScenes[id];
   return scene ? `<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false"

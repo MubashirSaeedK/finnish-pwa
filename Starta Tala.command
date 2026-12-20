@@ -26,6 +26,8 @@ ROUTES["/"] = ROUTES["/index.html"]
 def audio_route(path):
     # Recheck the allowlist after new recordings are generated.
     match = re.fullmatch(r"/audio/fraser(?:-[0-9]+)?/(y[0-9]+)\.mp3", path)
+    if not match:
+        match = re.fullmatch(r"/audio/yki/([abr][0-9]{2}_q|s[0-9]{2}_t[0-9]+(?:_a[123])?)\.mp3", path)
     manifest = ROOT / "clips.js"
     if not match or manifest.resolve() != manifest:
         return None

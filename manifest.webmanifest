@@ -1,7 +1,7 @@
 {
   "name": "Tala YKI – Öva svenska",
   "short_name": "Tala YKI",
-  "description": "Svenska modellsvar för Berätta på YKI:s mellannivå.",
+  "description": "Modellsvar på svenska för Berätta, Samtal, Reagera och Åsikt på YKI:s mellannivå.",
   "lang": "sv",
   "start_url": "./",
   "scope": "./",

@@ -1,0 +1,301 @@
+{
+  "b01": {
+    "title": "My everyday life",
+    "questions": [
+      "What is a typical day like for you?",
+      "What routines do you have? Do you like routines? Why or why not?",
+      "What is a bad day like?"
+    ]
+  },
+  "b02": {
+    "title": "Getting around",
+    "questions": [
+      "How do you get from home to work, school or the shop?",
+      "Do you use public transport? Why or why not?",
+      "Is there anything in traffic that scares you? What is it and why?"
+    ]
+  },
+  "b03": {
+    "title": "Where I live and the nature around me",
+    "questions": [
+      "What kind of place do you live in?",
+      "What opportunities are there to get out into nature?",
+      "What does nature mean to you?",
+      "What kind of natural surroundings do you like best?"
+    ]
+  },
+  "b04": {
+    "title": "My well-being",
+    "questions": [
+      "How do you stay healthy?",
+      "What is a good, healthy life like?",
+      "When were you last ill?",
+      "What do you do to avoid getting ill?"
+    ]
+  },
+  "b05": {
+    "title": "Healthy food",
+    "questions": [
+      "What kind of food is healthy? Why?",
+      "Would you like to change anything about your diet? What would you change?"
+    ]
+  },
+  "b06": {
+    "title": "My normal working day",
+    "questions": [
+      "What is a normal working day like for you?",
+      "What do you do at work? When do you take a break?",
+      "What do you like about your job? What do you dislike?"
+    ]
+  },
+  "b07": {
+    "title": "My first job",
+    "questions": [
+      "What was your first job?",
+      "What kind of work did you do? Did you like it? Why or why not?",
+      "How did you get the job?",
+      "What was the pay like?"
+    ]
+  },
+  "b08": {
+    "title": "A good holiday",
+    "questions": [
+      "What makes a good holiday? What do you do on holiday?",
+      "When did you last have a holiday? What did you do?",
+      "Is it better to spend a holiday at home or to go travelling? Why?"
+    ]
+  },
+  "b09": {
+    "title": "My hobby",
+    "questions": [
+      "Tell me about your hobby. What is it? How long have you been doing it?",
+      "What are the advantages and disadvantages?",
+      "What equipment do you need? How much does it cost?",
+      "Who would you recommend it to?"
+    ]
+  },
+  "b10": {
+    "title": "Restaurants",
+    "questions": [
+      "Do you often eat at restaurants?",
+      "What makes a restaurant good? What makes a restaurant bad?",
+      "How do restaurants in your home country differ from those in Finland?"
+    ]
+  },
+  "s01": {
+    "title": "A friend comes to visit",
+    "questions": [
+      "A friend comes to visit you at home."
+    ]
+  },
+  "s10": {
+    "title": "Planning the weekend with a friend",
+    "questions": [
+      "Your friend calls and wants to do something this weekend."
+    ]
+  },
+  "s16": {
+    "title": "A friend comes to visit",
+    "questions": [
+      "A friend comes to visit."
+    ]
+  },
+  "s17": {
+    "title": "A friend goes home",
+    "questions": [
+      "Your friend has been visiting you and is leaving now."
+    ]
+  },
+  "s18": {
+    "title": "Congratulating a friend on a new job",
+    "questions": [
+      "You’ve heard that your friend has a new job. Call and congratulate them."
+    ]
+  },
+  "r01": {
+    "title": "Your friend’s dad has died",
+    "questions": [
+      "Your friend tells you that their father has died. Your friend is very upset. What do you say?"
+    ]
+  },
+  "r02": {
+    "title": "An old friend in town",
+    "questions": [
+      "While you’re in town, you run into an old friend you haven’t seen for a long time. What do you say to them?"
+    ]
+  },
+  "r03": {
+    "title": "Declining an invitation",
+    "questions": [
+      "A colleague invites you to visit them. You don’t want to go. Politely decline and explain why."
+    ]
+  },
+  "r04": {
+    "title": "Your friend has a new job",
+    "questions": [
+      "Your friend has landed a really good new job. What do you say?"
+    ]
+  },
+  "r05": {
+    "title": "Dirty tables at the café",
+    "questions": [
+      "You go to a café, but all the tables are dirty. Complain to the waiter."
+    ]
+  },
+  "r06": {
+    "title": "Slow service at the restaurant",
+    "questions": [
+      "The service at the restaurant is very slow. Complain to the waiter."
+    ]
+  },
+  "r07": {
+    "title": "The computer is broken",
+    "questions": [
+      "There’s something wrong with your laptop. It’s still under warranty. Call the shop."
+    ]
+  },
+  "r08": {
+    "title": "On the bus",
+    "questions": [
+      "You’re on a bus but don’t know the route. Tell the driver where you want to get off and ask for help."
+    ]
+  },
+  "r09": {
+    "title": "You’re ill and can’t come",
+    "questions": [
+      "You’ve arranged to meet a friend, but you’re ill and can’t meet them."
+    ]
+  },
+  "r10": {
+    "title": "Picking up your child from daycare",
+    "questions": [
+      "You have a fever and need to pick up your child from daycare. Ask a friend for help."
+    ]
+  },
+  "r11": {
+    "title": "A car accident",
+    "questions": [
+      "You’ve seen a car accident. The police ask you what happened. Answer them."
+    ]
+  },
+  "r12": {
+    "title": "Booking a meeting room",
+    "questions": [
+      "You need to book a meeting room. Say when you need it and how big it needs to be."
+    ]
+  },
+  "r13": {
+    "title": "Your gym card doesn’t work",
+    "questions": [
+      "You tried to go to the gym early in the morning, but your card didn’t work. Report the problem to the gym."
+    ]
+  },
+  "r14": {
+    "title": "Someone is in your seat",
+    "questions": [
+      "You’re on a train. You have a ticket, but someone is sitting in your seat."
+    ]
+  },
+  "r15": {
+    "title": "Loud music on the bus",
+    "questions": [
+      "You’re on a bus. A young person sitting next to you is playing loud music. You have a headache. What do you say?"
+    ]
+  },
+  "r16": {
+    "title": "Your friend is seriously ill",
+    "questions": [
+      "Your friend has become seriously ill."
+    ]
+  },
+  "r17": {
+    "title": "Your friend is expecting a baby",
+    "questions": [
+      "Your friend tells you that she’s going to have a baby soon."
+    ]
+  },
+  "r18": {
+    "title": "Your car has broken down",
+    "questions": [
+      "Your car has broken down and you need a lift from a friend. Decide where and when."
+    ]
+  },
+  "r19": {
+    "title": "Parts are missing from the package",
+    "questions": [
+      "You’ve bought a piece of furniture (you choose what it is). You’ve tried to put it together, but some parts are missing from the package."
+    ]
+  },
+  "r20": {
+    "title": "Flowers as a gift",
+    "questions": [
+      "You go to a flower shop to buy flowers as a gift. Tell the shop assistant who the flowers are for and what the occasion is."
+    ]
+  },
+  "s21": {
+    "title": "Turning down someone you’ve just met",
+    "questions": [
+      "You meet someone new. They want to see you again, but you’re not interested."
+    ]
+  },
+  "a01": {
+    "title": "Bike or car?",
+    "questions": [
+      "Do you prefer cycling or driving? Why? In what situations? What are the advantages of a car or a bike? What are the disadvantages?"
+    ]
+  },
+  "a02": {
+    "title": "Public transport should be free.",
+    "questions": [
+      "What do you think of the cost of public transport in Finland, including trains, buses, the metro and trams? What would be the benefits of cheap public transport?"
+    ]
+  },
+  "a03": {
+    "title": "People buy too many things they don’t need.",
+    "questions": [
+      "What do we need and what can we do without? Do you own things you don’t need? What are they? Why do people buy things they don’t need?"
+    ]
+  },
+  "a04": {
+    "title": "Children don’t need a phone before they start school.",
+    "questions": [
+      "What do you think is the right age to start using a mobile phone? Why? What are the advantages and disadvantages of having a phone? Should you limit your child’s phone use? How?"
+    ]
+  },
+  "a05": {
+    "title": "Everyday life in Finland is easy.",
+    "questions": [
+      "What problems did you face in everyday life when you first came to Finland? How did you solve them? What is easy in Finland? What is difficult? How does everyday life in Finland compare with life in your home country?"
+    ]
+  },
+  "a06": {
+    "title": "The best type of home",
+    "questions": [
+      "Would you prefer to live in a detached house, a terraced house or a block of flats? Why? Is it better to own or rent your home? Why?"
+    ]
+  },
+  "a07": {
+    "title": "Social media ruins relationships.",
+    "questions": [
+      "How does social media change friendships and relationships? What are the advantages and disadvantages?"
+    ]
+  },
+  "a08": {
+    "title": "Work should be enjoyable.",
+    "questions": [
+      "Should you enjoy your job, or is it just a way to earn money? Why should or shouldn’t work be fun? What kind of work do you enjoy? What do you find boring?"
+    ]
+  },
+  "a09": {
+    "title": "Exercise is a necessity, not a choice.",
+    "questions": [
+      "Do you like exercising? Why or why not? What are the benefits of exercise? Can it be harmful? How can we encourage people to exercise?"
+    ]
+  },
+  "a10": {
+    "title": "In the future, robots will do people’s work.",
+    "questions": [
+      "Do you think robots will take over people’s jobs? Why or why not? What are the advantages and disadvantages of automation at work? How can artificial intelligence (AI) help us? What are the risks?"
+    ]
+  }
+}

@@ -371,3 +371,135 @@ button.compact {margin: 0; padding: 0}
 @media(forced-colors:active) {
   .selection input,.include input {appearance:auto}
 }
+
+/* Task types and conversations */
+.categories {margin: 26px auto 20px; display: flex; width: fit-content; gap: 4px; background: #e7ede9; border-radius: 18px; padding: 4px}
+.categories button {display:flex; justify-content:center; align-items:center; min-height:44px; gap:9px; padding: 0 26px; color:#48615e; font-weight:650; border-radius:14px}
+.categories span {display:inline-grid; place-items:center; background:#d9e3de; border-radius:8px; min-width:23px; padding:2px 6px; font-size:.77rem; font-variant-numeric:tabular-nums}
+.categories [aria-pressed=true] {background:white; color:var(--teal); box-shadow:0 2px 6px #17362c10}
+.categories [aria-pressed=true] span {background:var(--light)}
+.categories+.hero {margin-top:0}
+.section-title .count {margin-left:10px}
+.scenario {padding:0 20px 17px; line-height:1.5; font-size:var(--read)}
+.conversation, .turn {display:flex; flex-direction:column; gap:14px}
+.conversation {gap:24px}
+.turn {padding:4px 0}
+.bubble, .variants {padding:18px 22px; font-size:var(--read); font-weight:500; line-height:1.5; text-align:left; border-radius:19px; overflow-wrap:anywhere}
+.bubble {box-shadow:0 2px 4px #1a382805}
+.friend {max-width:86%; background:white; border:1px solid var(--line); align-self:flex-start; border-top-left-radius:5px}
+.response {max-width:90%; align-self:flex-end}
+.me {width:100%; background:#dff3eb; color:#113d39; border-top-right-radius:5px}
+.speaker {display:block; font-weight:750; font-size:.76rem; text-transform:uppercase; letter-spacing:1.2px; color:var(--teal); margin-bottom:6px}
+.friend .speaker {color:#476584}
+.cue {display:block; font-size:.86em; font-weight:500; color:#446860; padding-bottom:10px; border-bottom:1px solid #beded4; margin-bottom:10px}
+.variants {padding:0}
+.variants summary {font-size:.9rem; padding:10px 5px; min-height:44px; justify-content:flex-end; font-weight:650; gap:6px}
+.variants .down {margin-left:0; width:17px}
+.alternative {background:white; border:1px solid var(--line); padding:14px 18px; margin-top:5px; border-radius:16px}
+.alternative+.alternative {margin-top:9px}
+.extra-tag, .xtra::before {font-size:.7rem; display:inline-block; margin:0 8px 0 0; padding:1px 7px; vertical-align:.12em; font-weight:700; color:#755019; background:#fff0c9; border-radius:7px; white-space:nowrap}
+.xtra {display:block; margin-top:9px}
+.xtra::before {content:"+ extra"}
+.conversation:not(.one-turn) .friend[aria-current=true] {border-color:#589f91}
+@media(max-width:680px) {
+  .categories {padding:3px; margin:4px 0 14px; width:100%; gap:2px; border-radius:15px}
+  .categories button {flex:1; font-size:.86rem; min-height:42px; padding:0 4px; gap:5px; border-radius:12px}
+  .categories span {font-size:.69rem; min-width:18px; padding:1px 4px}
+  .conversation {gap:15px}
+  .turn {gap:10px}
+  .friend {max-width:91%}
+  .response {max-width:94%}
+  .bubble,.alternative {padding:13px 15px}
+  .scenario {padding:0 16px 15px}
+  .speaker {font-size:.7rem; margin-bottom:4px}
+  .cue {padding-bottom:8px; margin-bottom:8px}
+  .controls > * {white-space:normal; text-align:center; line-height:1.17}
+}
+@media(max-width:365px) {
+  .categories button {font-size:.79rem; gap:3px}
+  .categories span {font-size:.62rem}
+  .controls > * {font-size:.825rem}
+}
+
+/* English help stays inline. Its controls are separate from sentence playback. */
+.translate-one, .translate-all {display:inline-grid; place-items:center; min-height:44px; flex:none}
+.translate-one {width:40px}
+.translate-one > span, .translate-all > span {
+  display:inline-flex; align-items:center; justify-content:center; background:#f0f4f6; color:#415c71;
+  font-size:.69rem; letter-spacing:.04em; font-weight:700; border-radius:7px; min-width:29px; height:24px
+}
+.translate-all {padding:0 4px}
+.translate-all > span {gap:6px; padding:0 9px; height:32px; border-radius:11px; font-size:.8rem}
+.translate-all .icon {width:18px; height:18px}
+.translate-one[aria-expanded=true] > span, .translate-all[aria-pressed=true] > span {background:#325b78; color:white}
+.translation {
+  display:block; color:#41627b; font-size:.9em; line-height:1.45; font-weight:500;
+  margin-top:5px; text-align:left; overflow-wrap:anywhere
+}
+.single .translation, .bubble-text > .translation, .alternative > .translation {
+  border-top:1px solid #41627b29; padding-top:10px; margin-top:10px
+}
+.single .translation {font-size:.81em}
+.task-title .translation {font-size:1.04rem}
+.bubble, .alternative {position:relative}
+.bubble-text {text-align:left; width:100%; display:block; overflow-wrap:anywhere}
+.bubble .speaker, .alternative .speaker {margin-right:42px; line-height:24px}
+.bubble .translate-one, .alternative .translate-one {position:absolute; top:8px; right:13px}
+.prompt-line {display:flex; align-items:baseline; gap:6px}
+.prompt-line > span {flex:1; min-width:0}
+.prompt-line .translate-one {align-self:flex-start; margin:-7px -6px 0 0}
+.model .scenario {padding-top:3px}
+.line-row .sentence {min-width:0; flex:1}
+.line-row .translate-one {align-self:flex-start; margin-top:5px}
+.line-row:not(.voiced) .translate-one {margin-right:5px}
+.line-row.voiced .sound-clip {align-self:flex-start; margin-top:5px}
+.line-row.voiced .include {align-self:flex-start; margin-top:4px}
+@media(hover:hover) {
+  .translate-one[aria-expanded=false]:hover span, .translate-all[aria-pressed=false]:hover span {background:#dbe8ee}
+}
+@media(max-width:680px) {
+  .line-row .translate-one,.line-row.voiced .sound-clip,.line-row.voiced .include {margin-top:0}
+  .line-row .translate-one {width:36px}
+  .bubble .translate-one,.alternative .translate-one {top:3px; right:8px}
+  .single-buttons .eyebrow {font-size:.68rem; letter-spacing:.7px}
+  .reader-tools .translate-all > span {font-size:.75rem; padding:0 7px; gap:4px}
+  .inside .bar .eyebrow {position:static; transform:none}
+  .task-title .translation {font-size:.95rem}
+}
+@media(max-width:390px){
+  .inside .bar .plain span {display:none}
+  .inside .bar .plain {width:40px; justify-content:center; margin-left:-8px}
+  .inside .bar .eyebrow {margin-right:auto; margin-left:8px}
+  .single-buttons .include,.single-buttons .sound-clip {width:36px}
+}
+
+/* Recorded prompts and conversations */
+.listen-prompt {margin:0 18px 10px; padding:0 15px; border-radius:18px; color:var(--teal); background:var(--light); font-size:.92rem}
+.listen-prompt .icon {width:16px}
+.dialog-audio {display:flex; position:absolute; right:57px; top:8px; align-items:center}
+.dialog-audio .include {min-height:44px}
+.bubble .speaker,.alternative .speaker {margin-right:132px; min-width:50px}
+.alternative .speaker {margin-right:98px}
+.bubble.playing-row,.alternative.playing-row {outline:2px solid var(--teal);outline-offset:-2px}
+.conversation .excluded {color:var(--dim)}
+.conversation .excluded .bubble-text {opacity:.78}
+.turn:has(.me[hidden]) .variants {margin-top:-8px}
+@media(max-width:680px) {
+  .dialog-audio {right:48px;top:3px}
+  .dialog-audio .include,.dialog-audio .sound-clip {width:38px}
+  .categories button {font-size:.82rem; gap:4px}
+  .categories {gap:0}
+  .bubble .speaker {margin-right:112px}
+  .alternative .speaker {margin-right:78px}
+  .topic-queue button.plain {font-size:.83rem}
+}
+@media(max-width:449px) {
+  .categories span {display:none}
+  .categories button {padding:0 3px}
+  .topic-queue button.plain {font-size:.79rem}
+}
+@media(max-width:365px) {
+  .categories button {font-size:.76rem}
+  .topic-queue button.plain {font-size:.76rem}
+  .topic-queue button:last-child .icon {display:none}
+}
