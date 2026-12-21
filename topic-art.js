@@ -372,6 +372,78 @@ const topicScenes = {
         dot(c,x-5,y,6) + dot(c,x+5,y,6) + dot(c,x,y-5,6) + dot(c,x,y+5,6) + dot(sun,x,y,4)).join('')
       + box(teal, 34, 52, 24, 5, 2)
   });
+
+  // Related topics share a motif. Use source IDs so Samtal page order can change.
+  function illustrate(ids, scene) {
+    for (const id of ids.split(' ')) topicScenes[id] = scene;
+  }
+  illustrate('b13 b18 b19 s40 s47 r28 r77 r80 a26', sky + tilt(-7,
+    box(teal, 15, 14, 62, 45, 4) + path(cream, 'M18 10Q36 8 46 16Q56 8 74 10V51Q57 49 46 56Q34 49 18 51Z')
+    + box('#d0c6a7',45,16,2,39) + [22,29,36].map(y=>box('#8ba99c',23,y,17,2,1)
+    + box('#8ba99c',52,y,16,2,1)).join('') + path(red,'M57 10V29L62 25L67 29V9Z')));
+  illustrate('b14 r50 r58', apricot + leaves + path('#955434','M27 14Q8 17 12 44Q13 51 26 42M65 14Q84 17 80 44Q79 51 66 42')
+    + box('#d88b4c',23,12,46,50,20) + dot(ink,35,32,3) + dot(ink,57,32,3)
+    + dot(cream,39,49,11) + dot(cream,53,49,11) + box(ink,40,39,12,8,4));
+  illustrate('b17 b35 s06 s14 s19 s28 s41 r38 a15 a16 a17 a28', lilac + stars
+    + path(teal,'M34 12Q46 25 58 12L79 27L69 40L62 35V62H30V35L23 40L13 27Z')
+    + path(cream,'M31 13Q46 34 61 13L57 10Q46 22 35 10Z') + box(sun,49,33,10,9,2));
+  illustrate('b20 a27', apricot + stars + dot(ink,46,37,26) + dot(cream,46,37,22)
+    + box(teal,44,20,4,19,2) + tilt(122,box(red,44,23,4,15,2)) + dot(ink,46,37,3));
+  illustrate('b21 s32 s33 r51 r52 r53 r54 r91', sky + dot(sun,25,16,11) + path('#649883','M0 52Q30 29 92 47V72H0Z')
+    + [27,47,65].map((x,i)=>box(ink,x-2,36,4,25)+path(i===1?'#408566':teal,
+      `M${x} ${i===1?6:16}l-15 32h30z`)).join(''));
+  illustrate('b25 s02 s13 s35 r23 r61 r64 a24', mint + leaves + tilt(-9,
+    box(ink,31,10,30,18,5) + box(cream,36,15,20,10,2) + box(red,16,21,60,39,7)
+    + box(cream,43,29,6,23,1) + box(cream,35,37,22,6,1)));
+  illustrate('b30 b31 s09 r33 r40 r73 r79 a21 a35 a37', sky + chat(teal,10,10) + chat(red,43,28));
+  illustrate('s23 s48 r35 r41 r70 r85 a12', lilac + stars + box(teal,21,30,50,33,4)
+    + path(red,'M46 25C-4 18 36 -10 46 22C56 -10 96 18 46 25Z')
+    + box('#34897b',17,22,58,13,3) + box(sun,41,22,10,41));
+  illustrate('s31 r21 r45 r46 r47 r55 r89',topicScenes.r19.replace('#cdcfee','#ffe1bd'));
+  illustrate('s24 s03 s49 r44 r56', mint + house + stars);
+  illustrate('s45 r67 r96', apricot + tilt(-10,phone) + chat(teal,44,16));
+  illustrate('s34 r59 r63 r99', sky + tilt(10,phone) + dot(red,61,26,15)
+    + box(cream,59,16,4,12,2) + dot(cream,61,32,2));
+  illustrate('r48 r69 r76 r97 a38', mint + tilt(-11, box(teal,13,14,63,40,4) + box('#88c5a0',18,19,53,30,2)
+    + dot(teal,44,34,11)) + dot('#da8439',64,46,17) + dot(sun,64,45,14) + dot('#ea9c49',64,45,8));
+  illustrate('r82 r92 r93 r94 r98', lilac + tilt(-12,box(teal,25,9,42,55,4)
+    + box(cream,33,17,26,3,1) + dot(sun,46,38,12) + dot(teal,46,38,10)
+    + box(sun,35,37,22,2) + box(sun,45,27,2,22) + box(sun,39,55,14,2,1)));
+  illustrate('s15 s30', mint + tilt(9, path(cream,'M13 19L35 11L57 19L79 11V54L57 62L35 54L13 62Z')
+    + path('#94b8cc','M35 11L57 19V62L35 54Z') + path(red,'M46 51Q17 16 46 13Q75 16 46 51Z') + dot(cream,46,26,6)));
+  illustrate('s04', sky + dot(sun,68,14,10) + [24,68].map(x=>dot(ink,x,47,15)+dot(cream,x,47,12)).join('')
+    + '<path d="M24 47L36 28H61L46 47H24M46 47L32 19M26 19H37M68 47L58 15H68" stroke="#e96247" stroke-width="3" stroke-linejoin="round" fill="none"/>');
+  illustrate('b11 b22 s22 r39 a13 a18 a36', topicScenes.r16);
+  illustrate('b12 s20 r36 a19', topicScenes.s21);
+  illustrate('b15 r29 a32', topicScenes.a07);
+  illustrate('b16 s05 r32', topicScenes.s16);
+  illustrate('b23 s26', topicScenes.a06);
+  illustrate('b24 a20', topicScenes.a03);
+  illustrate('b26 s29 r81', topicScenes.b01);
+  illustrate('b27 s39 s43 r42 a31', topicScenes.b08);
+  illustrate('b28 r57', topicScenes.b03);
+  illustrate('b29 r31 r90 a30', topicScenes.a05);
+  illustrate('b32 b33 b34 s42 r65 r66 a14 a22', topicScenes.b04);
+  illustrate('s07 r49', topicScenes.b10);
+  illustrate('s25', topicScenes.r19);
+  illustrate('s46 s44 r86', topicScenes.r14);
+  illustrate('s11 s36 r62 a25', topicScenes.r09);
+  illustrate('s08 s38 r68', topicScenes.r12);
+  illustrate('s12 r27 r71 r75', topicScenes.b07);
+  illustrate('s37 r74', topicScenes.b06);
+  illustrate('s27 r84', topicScenes.r13);
+  illustrate('r22', topicScenes.r08);
+  illustrate('r24 r83 a23 a34', topicScenes.a09);
+  illustrate('r25 r72', topicScenes.a08);
+  illustrate('r26', topicScenes.r17);
+  illustrate('r30 r87', topicScenes.a01);
+  illustrate('r34', topicScenes.b05);
+  illustrate('r37 r78 a29', topicScenes.r10);
+  illustrate('r43', topicScenes.r18);
+  illustrate('r60', topicScenes.r11);
+  illustrate('r88', topicScenes.a04);
+  illustrate('r95 a11', topicScenes.s10);
+  illustrate('a33', topicScenes.r20);
 }
 
 function topicArt(id) {

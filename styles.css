@@ -55,7 +55,7 @@ nav .icon {width: 19px}
 .eyebrow {font-size: .73rem; text-transform: uppercase; font-weight: 700; letter-spacing: 1.35px; color: var(--teal); gap: 8px}
 .badge {border-radius: 10px; width: fit-content; background: #ffffffa8; padding: 6px 11px; font-size: .78rem}
 .badge .icon {width: 17px; height: 17px}
-h1,h2,h3 {font-weight: 700; text-wrap: balance; line-height: 1.2}
+h1,h2,h3 {font-weight: 700; text-wrap: balance; line-height: 1.2; overflow-wrap: anywhere; hyphens: auto}
 h1 {font-size: clamp(1.85rem, 4.5vw, 2.5rem); letter-spacing: -.045em}
 .hero h1 {font-size: clamp(2.8rem, 5.2vw, 3.75rem); line-height: 1.08; margin: 16px 0 12px; font-weight: 700}
 .hero h1.long {font-size: clamp(2rem, 3.6vw, 2.75rem)}
@@ -400,7 +400,8 @@ button.compact {margin: 0; padding: 0}
 .extra-tag, .xtra::before {font-size:.7rem; display:inline-block; margin:0 8px 0 0; padding:1px 7px; vertical-align:.12em; font-weight:700; color:#755019; background:#fff0c9; border-radius:7px; white-space:nowrap}
 .xtra {display:block; margin-top:9px}
 .xtra::before {content:"+ extra"}
-.conversation:not(.one-turn) .friend[aria-current=true] {border-color:#589f91}
+.conversation:not(.one-turn) .turn[aria-current=true] .friend {border-color:#589f91}
+.conversation:not(.one-turn) .turn[aria-current=true]:not(:has(.friend)) .me {outline:1px solid #589f91}
 @media(max-width:680px) {
   .categories {padding:3px; margin:4px 0 14px; width:100%; gap:2px; border-radius:15px}
   .categories button {flex:1; font-size:.86rem; min-height:42px; padding:0 4px; gap:5px; border-radius:12px}

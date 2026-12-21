@@ -1,4 +1,4 @@
-"""Export the six approved Samtal in page order, keeping the source line IDs."""
+"""Export all Samtal in page order, keeping the source line IDs."""
 import json
 import re
 from html import escape
@@ -7,7 +7,6 @@ from xml.etree import ElementTree as ET
 
 
 YKI = Path(__file__).resolve().parents[2] / 'YKI'
-APPROVED = ('s01', 's10', 's16', 's17', 's18', 's21')
 
 
 def _text(node):
@@ -57,7 +56,10 @@ def dialogues():
     transcript = json.loads((YKI / 'yki_audio/samtal.json').read_text(encoding='utf-8'))
     source = {line['f']: line for line in transcript['lines']}
     tasks = []
-    for number, key in enumerate(APPROVED, start=1):
+    order = re.findall(r'<article class="sit task dlg" id="(s\d+)"', page)
+    if len(order) != 49 or len(set(order)) != len(order):
+        raise ValueError("Expected 49 dialogues in page order")
+    for number, key in enumerate(order, start=1):
         match = re.search(rf'<article class="sit task dlg" id="{key}">.*?</article>', page, re.S)
         if not match:
             raise ValueError(f'Missing Samtal article {key}')

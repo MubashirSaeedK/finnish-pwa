@@ -58,11 +58,16 @@ const lineCount = t => `${t.lines.length} ${isDialog(t)?'repliker':'meningar'}`;
 const turns = t => {
   const pairs = [];
   for (const line of t.lines) {
-    if (line.speaker==='Du') pairs[pairs.length-1].reply=line;
-    else pairs.push({friend:line});
+    if (line.speaker!=='Du') pairs.push({friend:line});
+    else if (!pairs.length) pairs.push({reply:line});
+    else pairs[pairs.length-1].reply=line;
   }
   return pairs;
 };
+function firstLineOfTurn(t,index) {
+  const {friend,reply}=turns(t)[index];
+  return friend || reply;
+}
 function categories() {
   return `<div class="categories" role="group" aria-label="Uppgiftstyp">
     ${Object.entries(groupNames).map(([id,title])=>`<button data-do="category" data-group="${id}" aria-pressed="${activeGroup()===groups[id]}">${title}<span>${groups[id].length}</span></button>`).join('')}
@@ -151,15 +156,16 @@ function conversation(t) {
   return `<div class="conversation ${state.oneTurn?'one-turn':''}">
     ${pairs.map(({friend,reply},i)=>{
       if (state.oneTurn && i!==position) return '';
-      return `<section class="turn" aria-label="Del ${i+1} av ${pairs.length}">
+      return `<section class="turn" aria-label="Del ${i+1} av ${pairs.length}"
+        data-index="${i}" aria-current="${state.oneTurn || state.line[t.id]===i}">
         ${state.oneTurn?`<div class="eyebrow">Del ${i+1} av ${pairs.length}</div>`:''}
-        <div class="bubble friend" aria-current="${state.oneTurn || state.line[t.id]===i}" data-index="${i}" data-line="${friend.id}">
+        ${friend?`<div class="bubble friend" data-line="${friend.id}">
           <button class="bubble-text" data-do="line" data-index="${i}">
             <span class="speaker">${friend.speaker}</span>${friend.marked}${english(friend.id,friend.en)}
           </button>
           ${dialogAudio(friend)}
             ${revealButton(friend.id,'replik '+(i+1))}
-        </div>
+        </div>`:''}
         ${reply?`<div class="response">
           <div class="bubble me" data-line="${reply.id}">
             <button class="bubble-text" data-do="line" data-index="${i}">
@@ -333,7 +339,7 @@ function stepLine(dir) {
   if (isDialog(current)) {
     const n=indexOfLine()+dir;
     if (n>=0 && n<unitCount()) {
-      if (player.item) player.start(current.id,turns(current)[n].friend.id);
+      if (player.item) player.start(current.id,firstLineOfTurn(current,n).id);
       else {setLine(n);syncSound();}
     }
     return;
@@ -362,7 +368,7 @@ function operate(btn) {
       break;
     case 'toggle':
       if (player.item) player.toggle();
-      else player.start(current.id, isDialog(current)?turns(current)[indexOfLine()].friend.id:current.lines[indexOfLine()].id);
+      else player.start(current.id, isDialog(current)?firstLineOfTurn(current,indexOfLine()).id:current.lines[indexOfLine()].id);
       break;
     case 'stop': player.stop(); break;
     case 'previous':
@@ -508,7 +514,7 @@ function reader(t) {
     <details class="model">
       <summary>${icon('chat')}${groupOf(t)==='b'?`Frågor (${t.questions.length})`:groupOf(t)==='a'?'Uppgift':'Situation'}${icon('down')}</summary>
       ${t.prompt && CLIPS[t.prompt.id]?`<button class="plain listen-prompt" data-do="clip" data-clip="${t.prompt.id}">${icon('play')}Lyssna på uppgiften</button>`:''}
-      ${groupOf(t)==='b'?`<ol>${t.questions.map((q,i)=>`<li>${promptText(t,i)}</li>`).join('')}</ol>`:`<p class="scenario">${promptText(t,0)}</p>`}
+      ${t.questions.length>1?`<ol>${t.questions.map((q,i)=>`<li>${promptText(t,i)}</li>`).join('')}</ol>`:`<p class="scenario">${promptText(t,0)}</p>`}
     </details>
     <div class="mode" role="group" aria-label="Visning">
       <button data-do="full" aria-pressed="${!singleMode()}">${isDialog(t)?'Hela dialogen':'Hela svaret'}</button>
@@ -522,7 +528,7 @@ function reader(t) {
   </div>`;
 }
 function revealLine() {
-  const line = isDialog(current) ? ($('.playing-row') || $('.friend[aria-current=true]')) :
+  const line = isDialog(current) ? ($('.playing-row') || $('.turn[aria-current=true] .bubble')) :
     state.single ? $('.single p') : $('.sentence[aria-current=true]');
   if (line) {
     const rect = line.getBoundingClientRect();
@@ -543,7 +549,7 @@ function setLine(i) {
       $('.controls > :'+position+'-child').focus({preventScroll:true});
     }
   } else {
-    document.querySelectorAll('.sentence,.friend').forEach(el=>el.setAttribute('aria-current',String(+el.dataset.index===i)));
+    document.querySelectorAll('.sentence,.turn').forEach(el=>el.setAttribute('aria-current',String(+el.dataset.index===i)));
   }
   revealLine();
 }

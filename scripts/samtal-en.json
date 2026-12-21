@@ -521,5 +521,4057 @@
   "s21_t8": {
     "sv": "Tack, det är trevligt att höra.",
     "en": "Thanks, that’s nice to hear."
+  },
+  "s23_t0": {
+    "sv": "Hej! Det var länge sedan! Hur mår du?",
+    "en": "Hi! It’s been ages! How are you?"
+  },
+  "s23_t1_a1": {
+    "sv": "Hej! Bra, tack. Jag vill bjuda dig på min födelsedagsfest. Det var länge sedan vi sågs.",
+    "instruction": "Explain why you’re calling.",
+    "en": "Hi! I’m good, thanks. I’d like to invite you to my birthday party. It’s been a long time since we last saw each other.",
+    "extra": "It’s been a long time since we last saw each other."
+  },
+  "s23_t1_a2": {
+    "sv": "Bra, tack! Jag ska ha en fest, och jag vill bjuda in dig. Många gamla vänner kommer.",
+    "en": "I’m good, thanks! I’m having a party and I’d like to invite you. Lots of old friends are coming.",
+    "extra": "Lots of old friends are coming."
+  },
+  "s23_t1_a3": {
+    "sv": "Hej! Jag fyller trettio och har en fest. Du är bjuden! Jag hoppas att du kan komma.",
+    "en": "Hi! I’m turning thirty and I’m having a party. You’re invited! I hope you can make it.",
+    "extra": "I hope you can make it."
+  },
+  "s23_t2": {
+    "sv": "Wow, tack för inbjudan! Jag kommer om jag kan. Var och när är festen?",
+    "en": "Wow, thanks for the invitation! I’ll come if I can. Where and when is the party?"
+  },
+  "s23_t3_a1": {
+    "sv": "Hemma hos mig, på lördag klockan sju.",
+    "instruction": "Reply.",
+    "en": "At my place, on Saturday at seven."
+  },
+  "s23_t3_a2": {
+    "sv": "På en restaurang i centrum, på fredag kväll.",
+    "en": "At a restaurant in the city centre on Friday evening."
+  },
+  "s23_t3_a3": {
+    "sv": "Hos mig i Esbo, den tionde klockan sex.",
+    "en": "At my place in Espoo, on the tenth at six."
+  },
+  "s23_t4": {
+    "sv": "Jag kan inte komma på något hinder. När måste du veta om jag kommer?",
+    "en": "I can’t think of any reason why I couldn’t come. When do you need to know if I’m coming?"
+  },
+  "s23_t5_a1": {
+    "sv": "Säg till senast på onsdag.",
+    "instruction": "Answer the question.",
+    "en": "Let me know by Wednesday."
+  },
+  "s23_t5_a2": {
+    "sv": "Före fredag, tack.",
+    "en": "Before Friday, please."
+  },
+  "s23_t5_a3": {
+    "sv": "Så snart som möjligt.",
+    "en": "As soon as possible."
+  },
+  "s23_t6": {
+    "sv": "Okej. Har du några önskemål om presenter?",
+    "en": "OK. Is there anything you’d like as a present?"
+  },
+  "s23_t7_a1": {
+    "sv": "Nej, du behöver inte ta med något.",
+    "instruction": "Reply.",
+    "en": "No, you don’t need to bring anything."
+  },
+  "s23_t7_a2": {
+    "sv": "Kom bara, det är det viktigaste.",
+    "en": "Just come, that’s what matters most."
+  },
+  "s23_t7_a3": {
+    "sv": "Kanske en bra bok.",
+    "en": "Maybe a good book."
+  },
+  "s23_t8": {
+    "sv": "Haha, visst! Kan jag hjälpa dig med festen på något sätt?",
+    "en": "Haha, sure! Can I help you with the party in any way?"
+  },
+  "s23_t9_a1": {
+    "sv": "Tack, men det behövs inte. Vi ses på festen!",
+    "instruction": "Politely decline and end the call.",
+    "en": "Thanks, but there’s no need. See you at the party!"
+  },
+  "s23_t9_a2": {
+    "sv": "Snällt, men jag klarar det. Hej då!",
+    "en": "That’s kind of you, but I can manage. Bye!"
+  },
+  "s23_t9_a3": {
+    "sv": "Nej tack, allt är klart. Vi ses!",
+    "en": "No thanks, everything’s ready. See you!"
+  },
+  "s23_t10": {
+    "sv": "Tack igen för inbjudan. Vi ses snart!",
+    "en": "Thanks again for the invitation. See you soon!"
+  },
+  "s02_t0": {
+    "sv": "Hälsostationen, hej. Vad kan jag hjälpa dig med?",
+    "en": "Hello, you’ve reached the health centre. How can I help you?"
+  },
+  "s02_t1_a1": {
+    "sv": "Hej, jag heter Mubas. Jag vill boka en tid hos läkaren.",
+    "instruction": "Introduce yourself and explain why you’re calling.",
+    "en": "Hello, my name is Mubas. I’d like to make an appointment with a doctor."
+  },
+  "s02_t1_a2": {
+    "sv": "Hej, det är Mubas. Jag är sjuk och behöver en tid.",
+    "en": "Hi, it’s Mubas. I’m ill and need an appointment."
+  },
+  "s02_t1_a3": {
+    "sv": "Hej, jag heter Mubas. Jag mår inte bra och behöver en läkare.",
+    "en": "Hello, my name is Mubas. I’m not feeling well and need to see a doctor."
+  },
+  "s02_t2": {
+    "sv": "Vad har du för symtom?",
+    "en": "What symptoms do you have?"
+  },
+  "s02_t3_a1": {
+    "sv": "Jag har feber och ont i halsen. Jag kan inte sova, och jag är mycket trött.",
+    "instruction": "Describe your symptoms.",
+    "en": "I have a fever and a sore throat. I can’t sleep and I’m very tired.",
+    "extra": "I can’t sleep and I’m very tired."
+  },
+  "s02_t3_a2": {
+    "sv": "Jag har ont i huvudet och i halsen. Jag har också lite feber på kvällen.",
+    "en": "I have a headache and a sore throat. I also have a slight fever in the evenings.",
+    "extra": "I also have a slight fever in the evenings."
+  },
+  "s02_t3_a3": {
+    "sv": "Jag har ont i magen, och jag mår illa. Jag kan inte äta något.",
+    "en": "I have a stomach ache and I feel sick. I can’t eat anything.",
+    "extra": "I can’t eat anything."
+  },
+  "s02_t4": {
+    "sv": "Hur länge har du haft det?",
+    "en": "How long have you had these symptoms?"
+  },
+  "s02_t5_a1": {
+    "sv": "I tre dagar.",
+    "instruction": "Reply.",
+    "en": "For three days."
+  },
+  "s02_t5_a2": {
+    "sv": "Sedan i måndags.",
+    "en": "Since Monday."
+  },
+  "s02_t5_a3": {
+    "sv": "Ungefär en vecka.",
+    "en": "About a week."
+  },
+  "s02_t6": {
+    "sv": "Vi har en tid i morgon klockan tio. Passar det?",
+    "en": "We have an appointment tomorrow at ten. Does that suit you?"
+  },
+  "s02_t7_a1": {
+    "sv": "Tyvärr inte, då jobbar jag. Har ni något på eftermiddagen? Jag slutar jobbet klockan två.",
+    "instruction": "Say no and suggest another time.",
+    "en": "I’m afraid I’m working then. Do you have anything in the afternoon? I finish work at two.",
+    "extra": "I finish work at two."
+  },
+  "s02_t7_a2": {
+    "sv": "Nej, tyvärr. Går det efter klockan två i morgon? På förmiddagen har jag ett viktigt möte.",
+    "en": "Unfortunately, no. Would tomorrow after two be possible? I have an important meeting in the morning.",
+    "extra": "I have an important meeting in the morning."
+  },
+  "s02_t7_a3": {
+    "sv": "Tyvärr passar det inte. Kan jag komma senare samma dag? Klockan tio måste jag vara på jobbet.",
+    "en": "I’m afraid that doesn’t work for me. Could I come later the same day? I have to be at work at ten.",
+    "extra": "I have to be at work at ten."
+  },
+  "s02_t8": {
+    "sv": "Ja, klockan tre i morgon går bra.",
+    "en": "Yes, three o’clock tomorrow works."
+  },
+  "s02_t9_a1": {
+    "sv": "Bra, tack så mycket. Hej då!",
+    "instruction": "Thank them and end the call.",
+    "en": "Great, thank you very much. Goodbye!"
+  },
+  "s02_t9_a2": {
+    "sv": "Mycket bra. Tack för hjälpen!",
+    "en": "Very good. Thanks for your help!"
+  },
+  "s02_t9_a3": {
+    "sv": "Toppen, tack! Vi ses i morgon. Hej då!",
+    "en": "Great, thanks! See you tomorrow. Bye!"
+  },
+  "s02_t10": {
+    "sv": "Varsågod. Krya på dig!",
+    "en": "You’re welcome. Get well soon!"
+  },
+  "s14_t0": {
+    "sv": "Salong Klipp, hej!",
+    "en": "Hello, Klipp Salon!"
+  },
+  "s14_t1_a1": {
+    "sv": "Hej, jag heter Mubas. Jag vill boka en tid för att klippa håret.",
+    "instruction": "Introduce yourself and say what you’d like.",
+    "en": "Hello, my name is Mubas. I’d like to book a haircut."
+  },
+  "s14_t1_a2": {
+    "sv": "Hej, det är Mubas. Kan jag boka en tid?",
+    "en": "Hi, it’s Mubas. Can I make an appointment?"
+  },
+  "s14_t1_a3": {
+    "sv": "Hej, det är Mubas. Har ni någon tid den här veckan?",
+    "en": "Hi, it’s Mubas. Do you have any appointments this week?"
+  },
+  "s14_t2": {
+    "sv": "Ja. Vilken dag passar dig?",
+    "en": "Yes. Which day suits you?"
+  },
+  "s14_t3_a1": {
+    "sv": "På fredag efter klockan tolv, om det går.",
+    "instruction": "Reply.",
+    "en": "On Friday after twelve, if possible."
+  },
+  "s14_t3_a2": {
+    "sv": "Helst på fredag.",
+    "en": "Preferably on Friday."
+  },
+  "s14_t3_a3": {
+    "sv": "Kanske på fredag efter jobbet?",
+    "en": "Maybe on Friday after work?"
+  },
+  "s14_t4": {
+    "sv": "På fredag har vi en tid klockan fyra.",
+    "en": "We have an appointment on Friday at four."
+  },
+  "s14_t5_a1": {
+    "sv": "Det passar bra.",
+    "instruction": "Say yes.",
+    "en": "That suits me well."
+  },
+  "s14_t5_a2": {
+    "sv": "Bra, jag tar den.",
+    "en": "Great, I’ll take it."
+  },
+  "s14_t5_a3": {
+    "sv": "Ja, tack. Fyra är bra.",
+    "en": "Yes, please. Four is fine."
+  },
+  "s14_t6": {
+    "sv": "Vad vill du göra med håret?",
+    "en": "What would you like done with your hair?"
+  },
+  "s14_t7_a1": {
+    "sv": "Bara lite kortare, tack. Håret har blivit för långt.",
+    "instruction": "Explain what you’d like.",
+    "en": "Just a little shorter, please. My hair’s got too long.",
+    "extra": "My hair’s got too long."
+  },
+  "s14_t7_a2": {
+    "sv": "Kort på sidorna, tack. Samma som förra gången.",
+    "en": "Short on the sides, please. The same as last time.",
+    "extra": "The same as last time."
+  },
+  "s14_t7_a3": {
+    "sv": "Jag vill klippa håret kort, tack. På sommaren är det skönt med kort hår.",
+    "en": "I’d like my hair cut short, please. It’s nice to have short hair in summer.",
+    "extra": "It’s nice to have short hair in summer."
+  },
+  "s14_t8": {
+    "sv": "Okej. Det kostar fyrtio euro.",
+    "en": "OK. That’ll be forty euros."
+  },
+  "s14_t9_a1": {
+    "sv": "Tack! Vi ses på fredag.",
+    "instruction": "Thank them and end the call.",
+    "en": "Thanks! See you on Friday."
+  },
+  "s14_t9_a2": {
+    "sv": "Okej, tack så mycket. Hej då!",
+    "en": "OK, thank you very much. Goodbye!"
+  },
+  "s14_t9_a3": {
+    "sv": "Det går bra. Tack!",
+    "en": "That’s fine. Thanks!"
+  },
+  "s14_t10": {
+    "sv": "Välkommen. Hej då!",
+    "en": "We look forward to seeing you. Goodbye!"
+  },
+  "s25_t0": {
+    "sv": "Budfirma Jokinen, hur kan jag hjälpa dig?",
+    "en": "Jokinen Couriers, how can I help you?"
+  },
+  "s25_t1_a1": {
+    "sv": "Hej, jag heter Mubas. Mitt paket fick inte plats i brevlådan. Jag fick ett meddelande om det.",
+    "instruction": "Introduce yourself and explain your situation.",
+    "en": "Hello, my name is Mubas. My parcel didn’t fit in the letterbox. I got a message about it.",
+    "extra": "I got a message about it."
+  },
+  "s25_t1_a2": {
+    "sv": "Hej, det är Mubas. Paketet var för stort för min brevlåda. När kan ni komma igen?",
+    "en": "Hi, it’s Mubas. The parcel was too big for my letterbox. When can you come back?",
+    "extra": "When can you come back?"
+  },
+  "s25_t1_a3": {
+    "sv": "Hej, det är Mubas. Mitt paket var för stort för brevlådan. Kan vi bestämma en ny tid?",
+    "en": "Hi, it’s Mubas. My parcel was too big for the letterbox. Can we arrange another time?",
+    "extra": "Can we arrange another time?"
+  },
+  "s25_t2": {
+    "sv": "Jag förstår. Säg ditt namn och din adress, så tittar jag.",
+    "en": "I see. Tell me your name and address and I’ll take a look."
+  },
+  "s25_t3_a1": {
+    "sv": "Mubas Saeed, Storgatan fem i Esbo.",
+    "instruction": "Answer the question.",
+    "en": "Mubas Saeed, five Storgatan in Espoo."
+  },
+  "s25_t3_a2": {
+    "sv": "Jag heter Mubas Saeed. Jag bor på Storgatan fem.",
+    "en": "My name is Mubas Saeed. I live at five Storgatan."
+  },
+  "s25_t3_a3": {
+    "sv": "Mubas Saeed. Adressen är Storgatan fem.",
+    "en": "Mubas Saeed. The address is five Storgatan."
+  },
+  "s25_t4": {
+    "sv": "Ja, jag hittade det. Det är ett stort paket, så du måste vara hemma. När kan vi leverera?",
+    "en": "Yes, I’ve found it. It’s a large parcel, so you’ll need to be at home. When can we deliver it?"
+  },
+  "s25_t5_a1": {
+    "sv": "I morgon efter klockan fem.",
+    "instruction": "Answer the question.",
+    "en": "Tomorrow after five."
+  },
+  "s25_t5_a2": {
+    "sv": "På lördag förmiddag.",
+    "en": "On Saturday morning."
+  },
+  "s25_t5_a3": {
+    "sv": "På fredag, hela dagen.",
+    "en": "Any time on Friday."
+  },
+  "s25_t6": {
+    "sv": "Ja, det går bra. Kan vi nå dig på det här numret före leveransen?",
+    "en": "Yes, that’s fine. Can we reach you on this number before the delivery?"
+  },
+  "s25_t7_a1": {
+    "sv": "Ja, det är mitt nummer.",
+    "instruction": "Answer the question.",
+    "en": "Yes, that’s my number."
+  },
+  "s25_t7_a2": {
+    "sv": "Ja, ring mig gärna.",
+    "en": "Yes, please call me."
+  },
+  "s25_t7_a3": {
+    "sv": "Ja, det går bra.",
+    "en": "Yes, that’s fine."
+  },
+  "s25_t8": {
+    "sv": "Okej. Vi skickar paketet igen.",
+    "en": "OK. We’ll send the parcel again."
+  },
+  "s25_t9_a1": {
+    "sv": "Tack så mycket. Hej då!",
+    "instruction": "End the call politely.",
+    "en": "Thank you very much. Goodbye!"
+  },
+  "s25_t9_a2": {
+    "sv": "Bra, tack för hjälpen.",
+    "en": "Great, thanks for your help."
+  },
+  "s25_t9_a3": {
+    "sv": "Tack, ha en bra dag!",
+    "en": "Thanks, have a good day!"
+  },
+  "s46_t0": {
+    "sv": "Sari, stadsteaterns biljettkassa.",
+    "en": "City Theatre box office, Sari speaking."
+  },
+  "s46_t1_a1": {
+    "sv": "Hej, jag heter Mubas. Jag vill byta datum på mina biljetter. Jag kan tyvärr inte komma den dagen.",
+    "instruction": "Introduce yourself and explain why you’re calling.",
+    "en": "Hello, my name is Mubas. I’d like to change the date on my tickets. I’m afraid I can’t come that day.",
+    "extra": "I’m afraid I can’t come that day."
+  },
+  "s46_t1_a2": {
+    "sv": "Hej, det är Mubas. Jag kan inte gå på föreställningen. Kan jag byta dag? Jag måste jobba den kvällen.",
+    "en": "Hi, it’s Mubas. I can’t make it to the performance. Can I switch to another day? I have to work that evening.",
+    "extra": "I have to work that evening."
+  },
+  "s46_t1_a3": {
+    "sv": "Hej, jag heter Mubas. Jag har två biljetter och vill ändra datumet. Min mamma kommer på besök då.",
+    "en": "Hello, my name is Mubas. I have two tickets and I’d like to change the date. My mum’s coming to visit then.",
+    "extra": "My mum’s coming to visit then."
+  },
+  "s46_t2": {
+    "sv": "Vilket namn och vilket datum gäller biljetterna?",
+    "en": "What name are the tickets under and what date are they for?"
+  },
+  "s46_t3_a1": {
+    "sv": "Mubas Saeed, den tionde mars.",
+    "instruction": "Reply.",
+    "en": "Mubas Saeed, the tenth of March."
+  },
+  "s46_t3_a2": {
+    "sv": "På namnet Saeed, fredag den tionde.",
+    "en": "Under the name Saeed, Friday the tenth."
+  },
+  "s46_t3_a3": {
+    "sv": "Saeed, nästa lördag.",
+    "en": "Saeed, next Saturday."
+  },
+  "s46_t4": {
+    "sv": "Tack, jag hittade bokningen. Vilken dag vill du byta till?",
+    "en": "Thanks, I’ve found the booking. Which day would you like to switch to?"
+  },
+  "s46_t5_a1": {
+    "sv": "Till den sjuttonde, om det går.",
+    "instruction": "Reply.",
+    "en": "The seventeenth, if possible."
+  },
+  "s46_t5_a2": {
+    "sv": "Till nästa fredag, tack.",
+    "en": "Next Friday, please."
+  },
+  "s46_t5_a3": {
+    "sv": "Den tjugonde mars, tack.",
+    "en": "The twentieth of March, please."
+  },
+  "s46_t6": {
+    "sv": "Det finns två föreställningar den dagen, klockan tre och klockan sju. Vilken vill du ha?",
+    "en": "There are two performances that day, at three and seven. Which would you like?"
+  },
+  "s46_t7_a1": {
+    "sv": "Klockan sju på kvällen, tack.",
+    "instruction": "Reply.",
+    "en": "Seven in the evening, please."
+  },
+  "s46_t7_a2": {
+    "sv": "Den på eftermiddagen.",
+    "en": "The afternoon one."
+  },
+  "s46_t7_a3": {
+    "sv": "Klockan tre passar bäst.",
+    "en": "Three o’clock works best."
+  },
+  "s46_t8": {
+    "sv": "Okej. Du har dyrare biljetter på första raden, men det finns inga platser kvar där. De nya platserna är på rad tolv.",
+    "en": "OK. You have more expensive tickets in the front row, but there are no seats left there. The new seats are in row twelve."
+  },
+  "s46_t9_a1": {
+    "sv": "Men jag betalade mer för första raden. Kan jag få tillbaka lite pengar? Rad tolv är inte lika bra.",
+    "instruction": "You disagree. Ask for compensation for the more expensive tickets.",
+    "en": "But I paid more for the front row. Could I get some money back? Row twelve isn’t as good.",
+    "extra": "Row twelve isn’t as good."
+  },
+  "s46_t9_a2": {
+    "sv": "Det är inte bra. Jag vill ha ersättning för de dyrare biljetterna. Jag valde första raden, för jag ser dåligt.",
+    "en": "That’s not good. I’d like compensation for the more expensive tickets. I chose the front row because my eyesight is poor.",
+    "extra": "I chose the front row because my eyesight is poor."
+  },
+  "s46_t9_a3": {
+    "sv": "Jag håller inte med. Kan ni ge mig skillnaden tillbaka? De nya platserna är billigare.",
+    "en": "I disagree. Could you refund the difference? The new seats are cheaper.",
+    "extra": "The new seats are cheaper."
+  },
+  "s46_t10": {
+    "sv": "Tyvärr kan vi inte ge pengar tillbaka, men vi kan bjuda på kaffe och bulle i pausen. Hur låter det?",
+    "en": "Unfortunately we can’t give you a refund, but we can offer you coffee and a bun during the interval. How does that sound?"
+  },
+  "s46_t11_a1": {
+    "sv": "Okej, det låter bra. Tack!",
+    "instruction": "You’re happy with that. End the call.",
+    "en": "OK, that sounds good. Thanks!"
+  },
+  "s46_t11_a2": {
+    "sv": "Bra, tack så mycket. Hej då!",
+    "en": "Great, thank you very much. Goodbye!"
+  },
+  "s46_t11_a3": {
+    "sv": "Det är okej. Tack för hjälpen!",
+    "en": "That’s fine. Thanks for your help!"
+  },
+  "s06_t0": {
+    "sv": "Hej, kan jag hjälpa dig?",
+    "en": "Hello, can I help you?"
+  },
+  "s06_t1_a1": {
+    "sv": "Hej, jag köpte den här tröjan i går. Den är för liten.",
+    "instruction": "Explain why you’re here.",
+    "en": "Hi, I bought this jumper yesterday. It’s too small."
+  },
+  "s06_t1_a2": {
+    "sv": "Hej! Jag vill byta den här tröjan.",
+    "en": "Hi! I’d like to exchange this jumper."
+  },
+  "s06_t1_a3": {
+    "sv": "Hej, tröjan passar inte. Kan jag byta den?",
+    "en": "Hi, the jumper doesn’t fit. Can I exchange it?"
+  },
+  "s06_t2": {
+    "sv": "Har du kvittot?",
+    "en": "Do you have the receipt?"
+  },
+  "s06_t3_a1": {
+    "sv": "Ja, här är kvittot.",
+    "instruction": "Reply.",
+    "en": "Yes, here’s the receipt."
+  },
+  "s06_t3_a2": {
+    "sv": "Ja, varsågod.",
+    "en": "Yes, here you go."
+  },
+  "s06_t3_a3": {
+    "sv": "Ja, jag har det i telefonen.",
+    "en": "Yes, I have it on my phone."
+  },
+  "s06_t4": {
+    "sv": "Bra. Vilken storlek vill du ha?",
+    "en": "Good. What size would you like?"
+  },
+  "s06_t5_a1": {
+    "sv": "En större, tack.",
+    "instruction": "Reply.",
+    "en": "A bigger one, please."
+  },
+  "s06_t5_a2": {
+    "sv": "Jag behöver medium.",
+    "en": "I need a medium."
+  },
+  "s06_t5_a3": {
+    "sv": "En storlek större, tack.",
+    "en": "One size up, please."
+  },
+  "s06_t6": {
+    "sv": "Tyvärr har vi inte den storleken i blått.",
+    "en": "I’m afraid we don’t have that size in blue."
+  },
+  "s06_t7_a1": {
+    "sv": "Okej, vad synd. Finns den i svart? Svart passar till allt.",
+    "instruction": "React and ask about another option.",
+    "en": "OK, that’s a shame. Does it come in black? Black goes with everything.",
+    "extra": "Black goes with everything."
+  },
+  "s06_t7_a2": {
+    "sv": "Vad tråkigt. Har ni den i en annan färg? Jag gillar tröjan mycket.",
+    "en": "That’s a pity. Do you have it in another colour? I really like the jumper.",
+    "extra": "I really like the jumper."
+  },
+  "s06_t7_a3": {
+    "sv": "Okej. Finns det en annan färg i min storlek? Jag behöver den till helgen.",
+    "en": "OK. Is there another colour in my size? I need it for the weekend.",
+    "extra": "I need it for the weekend."
+  },
+  "s06_t8": {
+    "sv": "Ja, vi har den i svart.",
+    "en": "Yes, we have it in black."
+  },
+  "s06_t9_a1": {
+    "sv": "Bra, då tar jag den svarta. Tack!",
+    "instruction": "Reply and end the conversation.",
+    "en": "Great, I’ll take the black one then. Thanks!"
+  },
+  "s06_t9_a2": {
+    "sv": "Mycket bra. Tack för hjälpen.",
+    "en": "Very good. Thanks for your help."
+  },
+  "s06_t9_a3": {
+    "sv": "Okej, svart är bra. Tack så mycket.",
+    "en": "OK, black is fine. Thank you very much."
+  },
+  "s06_t10": {
+    "sv": "Varsågod. Ha en bra dag!",
+    "en": "You’re welcome. Have a good day!"
+  },
+  "s07_t0": {
+    "sv": "Hej och välkommen! Har ni bokat bord?",
+    "en": "Hello and welcome! Have you booked a table?"
+  },
+  "s07_t1_a1": {
+    "sv": "Nej, tyvärr inte. Har ni ett bord för två?",
+    "instruction": "Reply.",
+    "en": "No, I’m afraid we haven’t. Do you have a table for two?"
+  },
+  "s07_t1_a2": {
+    "sv": "Ja, på namnet Mubas.",
+    "en": "Yes, under the name Mubas."
+  },
+  "s07_t1_a3": {
+    "sv": "Nej. Finns det ett bord ledigt?",
+    "en": "No. Is there a table available?"
+  },
+  "s07_t2": {
+    "sv": "Ja, varsågoda. Här är menyn. Vad vill ni dricka?",
+    "en": "Yes, here you are. Here’s the menu. What would you like to drink?"
+  },
+  "s07_t3_a1": {
+    "sv": "Ett glas vatten, tack.",
+    "instruction": "Order something to drink.",
+    "en": "A glass of water, please."
+  },
+  "s07_t3_a2": {
+    "sv": "Jag tar en kopp kaffe, tack.",
+    "en": "I’ll have a cup of coffee, please."
+  },
+  "s07_t3_a3": {
+    "sv": "Två koppar te, tack.",
+    "en": "Two cups of tea, please."
+  },
+  "s07_t4": {
+    "sv": "Och vad vill ni äta?",
+    "en": "And what would you like to eat?"
+  },
+  "s07_t5_a1": {
+    "sv": "Jag tar fisken med potatis, tack. Jag äter inte kött.",
+    "instruction": "Order some food.",
+    "en": "I’ll have the fish with potatoes, please. I don’t eat meat.",
+    "extra": "I don’t eat meat."
+  },
+  "s07_t5_a2": {
+    "sv": "Jag vill ha kyckling, tack. Den ska inte vara för stark.",
+    "en": "I’d like the chicken, please. I don’t want it too spicy.",
+    "extra": "I don’t want it too spicy."
+  },
+  "s07_t5_a3": {
+    "sv": "Jag tar samma som min vän, tack. Det ser så gott ut.",
+    "en": "I’ll have the same as my friend, please. It looks so good.",
+    "extra": "It looks so good."
+  },
+  "s07_t6": {
+    "sv": "Hur smakade maten?",
+    "en": "How was the food?"
+  },
+  "s07_t7_a1": {
+    "sv": "Det var mycket gott, tack!",
+    "instruction": "Reply.",
+    "en": "It was delicious, thank you!"
+  },
+  "s07_t7_a2": {
+    "sv": "Mycket gott. Jag gillade maten.",
+    "en": "Very good. I enjoyed the food."
+  },
+  "s07_t7_a3": {
+    "sv": "Gott, men lite kallt.",
+    "en": "Tasty, but a bit cold."
+  },
+  "s07_t8": {
+    "sv": "Vill ni ha något mer? Kaffe eller efterrätt?",
+    "en": "Would you like anything else? Coffee or dessert?"
+  },
+  "s07_t9_a1": {
+    "sv": "Nej tack. Kan vi få notan?",
+    "instruction": "Say no and ask for the bill.",
+    "en": "No thanks. Could we have the bill?"
+  },
+  "s07_t9_a2": {
+    "sv": "Nej tack, vi är mätta. Notan, tack.",
+    "en": "No thanks, we’re full. The bill, please."
+  },
+  "s07_t9_a3": {
+    "sv": "Nej tack. Kan du komma med notan?",
+    "en": "No thanks. Could you bring us the bill?"
+  },
+  "s07_t10": {
+    "sv": "Självklart, jag kommer med den direkt.",
+    "en": "Of course, I’ll bring it right away."
+  },
+  "s29_t0": {
+    "sv": "Hej! Smakar kaffet bra?",
+    "en": "Hi! Does the coffee taste good?"
+  },
+  "s29_t1_a1": {
+    "sv": "Nej, tyvärr. Det är kallt.",
+    "instruction": "Say no and explain what’s wrong.",
+    "en": "No, I’m afraid not. It’s cold."
+  },
+  "s29_t1_a2": {
+    "sv": "Inte riktigt. Det smakar bränt.",
+    "en": "Not really. It tastes burnt."
+  },
+  "s29_t1_a3": {
+    "sv": "Nej, det är för starkt.",
+    "en": "No, it’s too strong."
+  },
+  "s29_t2": {
+    "sv": "Åh, jag är ledsen. Jag kan ge dig ett nytt kaffe i stället.",
+    "en": "Oh, I’m sorry. I can get you a fresh coffee instead."
+  },
+  "s29_t3_a1": {
+    "sv": "Nej tack, jag har redan druckit mycket kaffe i dag. Tre koppar är nog för mig.",
+    "instruction": "Say no and explain why you don’t want another cup.",
+    "en": "No thanks, I’ve already had a lot of coffee today. Three cups are enough for me.",
+    "extra": "Three cups are enough for me."
+  },
+  "s29_t3_a2": {
+    "sv": "Nej tack, jag blir orolig om jag dricker för mycket kaffe. Jag har redan druckit två koppar.",
+    "en": "No thanks, I get anxious if I drink too much coffee. I’ve already had two cups.",
+    "extra": "I’ve already had two cups."
+  },
+  "s29_t3_a3": {
+    "sv": "Nej tack, för jag kan inte sova, om jag dricker mer. Jag ska sova tidigt i kväll.",
+    "en": "No thanks, I won’t be able to sleep if I have any more. I’m going to bed early tonight.",
+    "extra": "I’m going to bed early tonight."
+  },
+  "s29_t4": {
+    "sv": "Det förstår jag. Vill du ha en annan dryck?",
+    "en": "I understand. Would you like a different drink?"
+  },
+  "s29_t5_a1": {
+    "sv": "Ja, gärna en kopp te.",
+    "instruction": "Reply and ask for another drink from the menu.",
+    "en": "Yes, I’d love a cup of tea."
+  },
+  "s29_t5_a2": {
+    "sv": "Ja tack, en varm choklad.",
+    "en": "Yes, a hot chocolate, please."
+  },
+  "s29_t5_a3": {
+    "sv": "Kan jag få ett glas vatten?",
+    "en": "Could I have a glass of water?"
+  },
+  "s29_t6": {
+    "sv": "Okej. Vi har färska bullar också. Får jag ge dig en gratis?",
+    "en": "OK. We also have fresh buns. Can I offer you one for free?"
+  },
+  "s29_t7_a1": {
+    "sv": "Ja tack! Den är mycket god.",
+    "instruction": "Say what you think of the bun.",
+    "en": "Yes, please! It’s delicious."
+  },
+  "s29_t7_a2": {
+    "sv": "Mm, den är så god.",
+    "en": "Mmm, it’s so good."
+  },
+  "s29_t7_a3": {
+    "sv": "Tack, den smakar fantastiskt.",
+    "en": "Thanks, it tastes fantastic."
+  },
+  "s29_t8": {
+    "sv": "Här är din dryck. Och jag ber om ursäkt för det som hände.",
+    "en": "Here’s your drink. And I’m sorry about what happened."
+  },
+  "s29_t9_a1": {
+    "sv": "Tack, ni har en mycket bra service.",
+    "instruction": "Thank them and compliment the staff.",
+    "en": "Thanks, the service here is very good."
+  },
+  "s29_t9_a2": {
+    "sv": "Tack så mycket, du är så snäll.",
+    "en": "Thank you so much, you’re very kind."
+  },
+  "s29_t9_a3": {
+    "sv": "Tack! Ni är så hjälpsamma här.",
+    "en": "Thanks! You’re all so helpful here."
+  },
+  "s29_t10": {
+    "sv": "Tack för att du sa det. Kundernas åsikter är viktiga för oss.",
+    "en": "Thank you for saying that. Our customers’ opinions are important to us."
+  },
+  "s29_t11_a1": {
+    "sv": "Ha en bra dag!",
+    "instruction": "End the conversation politely.",
+    "en": "Have a good day!"
+  },
+  "s29_t11_a2": {
+    "sv": "Tack, hej då!",
+    "en": "Thanks, goodbye!"
+  },
+  "s29_t11_a3": {
+    "sv": "Vi ses nästa gång!",
+    "en": "See you next time!"
+  },
+  "s31_t0": {
+    "sv": "Kan jag hjälpa dig med något?",
+    "en": "Can I help you with anything?"
+  },
+  "s31_t1_a1": {
+    "sv": "Ja, jag köpte en telefon här, men den fungerar inte. Jag köpte den för två veckor sedan.",
+    "instruction": "Reply and explain your situation.",
+    "en": "Yes, I bought a phone here, but it doesn’t work. I bought it two weeks ago.",
+    "extra": "I bought it two weeks ago."
+  },
+  "s31_t1_a2": {
+    "sv": "Ja, min nya lampa fungerar inte. Den slutade fungera efter en dag.",
+    "en": "Yes, my new lamp doesn’t work. It stopped working after a day.",
+    "extra": "It stopped working after a day."
+  },
+  "s31_t1_a3": {
+    "sv": "Ja, jag köpte en dator här, men den är trasig. Den startar inte alls.",
+    "en": "Yes, I bought a computer here, but it’s broken. It won’t start at all.",
+    "extra": "It won’t start at all."
+  },
+  "s31_t2": {
+    "sv": "Åh. Har du kvittot?",
+    "en": "Oh. Do you have the receipt?"
+  },
+  "s31_t3_a1": {
+    "sv": "Ja, här är det.",
+    "instruction": "Reply and hand over the receipt.",
+    "en": "Yes, here it is."
+  },
+  "s31_t3_a2": {
+    "sv": "Ja, här.",
+    "en": "Yes, here."
+  },
+  "s31_t3_a3": {
+    "sv": "Ja, här är kvittot.",
+    "en": "Yes, here’s the receipt."
+  },
+  "s31_t4": {
+    "sv": "Tack. Garantin gäller fortfarande. Jag kan ge dig en ny likadan.",
+    "en": "Thanks. It’s still under warranty. I can give you a new one just like it."
+  },
+  "s31_t5_a1": {
+    "sv": "Nej tack, jag vill inte ha samma modell, för den gick sönder så snabbt. Jag tror inte att den är bra.",
+    "instruction": "You don’t want the same product. Explain why.",
+    "en": "No thanks, I don’t want the same model because it broke so quickly. I don’t think it’s any good.",
+    "extra": "I don’t think it’s any good."
+  },
+  "s31_t5_a2": {
+    "sv": "Nej tack, den här modellen är dålig. Min vän hade samma problem.",
+    "en": "No thanks, this model isn’t very good. My friend had the same problem.",
+    "extra": "My friend had the same problem."
+  },
+  "s31_t5_a3": {
+    "sv": "Nej tack, jag vill ha en annan, eftersom min vän hade samma problem. Jag vill ha något som håller länge.",
+    "en": "No thanks, I’d like a different one because my friend had the same problem. I want something that will last a long time.",
+    "extra": "I want something that will last a long time."
+  },
+  "s31_t6": {
+    "sv": "Det kan man förstå. Jag kan inte ge pengarna tillbaka, men vill du ha något annat från samma märke?",
+    "en": "That’s understandable. I can’t give you a refund, but would you like something else from the same brand?"
+  },
+  "s31_t7_a1": {
+    "sv": "Ja, gärna den större modellen.",
+    "instruction": "Reply and say which product you’d like instead.",
+    "en": "Yes, I’d like the larger model, please."
+  },
+  "s31_t7_a2": {
+    "sv": "Ja, jag tar den nya modellen.",
+    "en": "Yes, I’ll take the new model."
+  },
+  "s31_t7_a3": {
+    "sv": "Kan jag få den som kostar lite mer?",
+    "en": "Could I have the one that costs a little more?"
+  },
+  "s31_t8": {
+    "sv": "Ja, så länge det är samma märke går det bra. Vi går och tittar.",
+    "en": "Yes, as long as it’s the same brand, that’s fine. Let’s go and take a look."
+  },
+  "s31_t9_a1": {
+    "sv": "Bra, tack så mycket!",
+    "instruction": "Reply and thank them.",
+    "en": "Great, thank you very much!"
+  },
+  "s31_t9_a2": {
+    "sv": "Tack för hjälpen.",
+    "en": "Thanks for your help."
+  },
+  "s31_t9_a3": {
+    "sv": "Toppen, tack!",
+    "en": "Brilliant, thanks!"
+  },
+  "s40_t0": {
+    "sv": "Kummila bibliotek, vad kan jag hjälpa dig med?",
+    "en": "Kummila Library, how can I help you?"
+  },
+  "s40_t1_a1": {
+    "sv": "Hej, jag heter Mubas Saeed. Jag har fått en påminnelse om en bok jag aldrig lånat. Kan ni hjälpa mig?",
+    "instruction": "Introduce yourself and explain why you’re calling.",
+    "en": "Hello, my name is Mubas Saeed. I’ve received a reminder about a book I’ve never borrowed. Can you help me?",
+    "extra": "Can you help me?"
+  },
+  "s40_t1_a2": {
+    "sv": "Hej, det är Mubas Saeed. Jag fick en påminnelse om en bok jag inte har lånat. Jag har inte lånat något på länge.",
+    "en": "Hi, it’s Mubas Saeed. I got a reminder about a book I haven’t borrowed. I haven’t borrowed anything in a long time.",
+    "extra": "I haven’t borrowed anything in a long time."
+  },
+  "s40_t1_a3": {
+    "sv": "Hej, jag heter Mubas Saeed. På mitt kort finns en bok jag inte har lånat. Kan ni hjälpa mig?",
+    "en": "Hello, my name is Mubas Saeed. There’s a book on my card that I haven’t borrowed. Can you help me?",
+    "extra": "Can you help me?"
+  },
+  "s40_t2": {
+    "sv": "Åh, det är ovanligt. Kan du säga ditt efternamn igen?",
+    "en": "Oh, that’s unusual. Could you say your surname again?"
+  },
+  "s40_t3_a1": {
+    "sv": "Saeed. S, A, E, E, D.",
+    "instruction": "Answer the question.",
+    "en": "Saeed. S, A, E, E, D."
+  },
+  "s40_t3_a2": {
+    "sv": "Mitt efternamn är Saeed.",
+    "en": "My surname is Saeed."
+  },
+  "s40_t3_a3": {
+    "sv": "Saeed, med två e.",
+    "en": "Saeed, with two e’s."
+  },
+  "s40_t4": {
+    "sv": "Tack, jag hittade det. En lärobok i finska lånades i ditt namn för två veckor sedan.",
+    "en": "Thanks, I’ve found it. A Finnish language textbook was borrowed in your name two weeks ago."
+  },
+  "s40_t5_a1": {
+    "sv": "Det är fel. För två veckor sedan var jag i Stockholm. Jag var där en vecka för jobbet.",
+    "instruction": "You haven’t been to the library in a long time. Say where you were two weeks ago.",
+    "en": "That’s wrong. Two weeks ago I was in Stockholm. I was there for a week for work.",
+    "extra": "I was there for a week for work."
+  },
+  "s40_t5_a2": {
+    "sv": "Jag var inte här då. Jag var hos min familj i mitt hemland. Jag kom tillbaka i lördags.",
+    "en": "I wasn’t here then. I was with my family in my home country. I came back on Saturday.",
+    "extra": "I came back on Saturday."
+  },
+  "s40_t5_a3": {
+    "sv": "För två veckor sedan var jag sjuk hemma, och jag har inte varit på biblioteket på flera månader. Jag läser oftast på nätet nu.",
+    "en": "Two weeks ago I was at home ill, and I haven’t been to the library for months. I usually read online now.",
+    "extra": "I usually read online now."
+  },
+  "s40_t6": {
+    "sv": "Verkligen? Då måste det vara ett misstag. Kan någon annan ha använt ditt bibliotekskort?",
+    "en": "Really? Then there must be a mistake. Could someone else have used your library card?"
+  },
+  "s40_t7_a1": {
+    "sv": "Nej, jag har kortet i min plånbok.",
+    "instruction": "Say no and explain why.",
+    "en": "No, I keep the card in my wallet."
+  },
+  "s40_t7_a2": {
+    "sv": "Nej, ingen annan har mitt kort.",
+    "en": "No, nobody else has my card."
+  },
+  "s40_t7_a3": {
+    "sv": "Nej, kortet är alltid hemma.",
+    "en": "No, the card is always at home."
+  },
+  "s40_t8": {
+    "sv": "Jag måste undersöka det här. Jag ringer tillbaka. Kan jag ringa det här numret?",
+    "en": "I’ll have to look into this. I’ll call you back. Can I call this number?"
+  },
+  "s40_t9_a1": {
+    "sv": "Ja, det går bra. Tack för hjälpen!",
+    "instruction": "Reply and end the call politely.",
+    "en": "Yes, that’s fine. Thanks for your help!"
+  },
+  "s40_t9_a2": {
+    "sv": "Ja, ring mig gärna. Hej då!",
+    "en": "Yes, please call me. Goodbye!"
+  },
+  "s40_t9_a3": {
+    "sv": "Ja, tack. Ha en bra dag!",
+    "en": "Yes, thank you. Have a good day!"
+  },
+  "s40_t10": {
+    "sv": "Tack för att du ringde. Jag hoppas att det löser sig.",
+    "en": "Thanks for calling. I hope it gets sorted out."
+  },
+  "s43_t0": {
+    "sv": "Receptionen på Hotell Må Bra. Hur kan jag hjälpa dig?",
+    "en": "Hotel Må Bra reception. How can I help you?"
+  },
+  "s43_t1_a1": {
+    "sv": "Hej, det är ett problem med mitt rum. Det är smutsigt. Det ser ut som att ingen har städat.",
+    "instruction": "Say hello and explain the problem.",
+    "en": "Hi, there’s a problem with my room. It’s dirty. It looks like nobody’s cleaned it.",
+    "extra": "It looks like nobody’s cleaned it."
+  },
+  "s43_t1_a2": {
+    "sv": "Hej! Duschen fungerar inte i mitt rum. Det kommer inget varmt vatten.",
+    "en": "Hi! The shower in my room isn’t working. There’s no hot water.",
+    "extra": "There’s no hot water."
+  },
+  "s43_t1_a3": {
+    "sv": "Hej, mitt rum är mycket kallt. Jag kan inte sova i ett så kallt rum.",
+    "en": "Hi, my room is very cold. I can’t sleep in such a cold room.",
+    "extra": "I can’t sleep in such a cold room."
+  },
+  "s43_t2": {
+    "sv": "Åh, jag är ledsen att höra det. Vilket rumsnummer har du?",
+    "en": "Oh, I’m sorry to hear that. What’s your room number?"
+  },
+  "s43_t3_a1": {
+    "sv": "Rum tvåhundrafem.",
+    "instruction": "Reply.",
+    "en": "Room two hundred and five."
+  },
+  "s43_t3_a2": {
+    "sv": "Det är rum fyrtiotvå.",
+    "en": "It’s room forty-two."
+  },
+  "s43_t3_a3": {
+    "sv": "Rum trehundra.",
+    "en": "Room three hundred."
+  },
+  "s43_t4": {
+    "sv": "Tack. Det är mycket tråkigt, men vi försöker lösa det direkt.",
+    "en": "Thank you. We’re very sorry about that, but we’ll try to sort it out straight away."
+  },
+  "s43_t5_a1": {
+    "sv": "Jag vill byta rum, tack.",
+    "instruction": "You’re not satisfied and you want to change rooms.",
+    "en": "I’d like to change rooms, please."
+  },
+  "s43_t5_a2": {
+    "sv": "Kan jag få ett annat rum?",
+    "en": "Could I have a different room?"
+  },
+  "s43_t5_a3": {
+    "sv": "Jag vill inte stanna här. Har ni ett annat rum?",
+    "en": "I don’t want to stay here. Do you have another room?"
+  },
+  "s43_t6": {
+    "sv": "Tyvärr är hotellet fullt. Kan vi bjuda på middag för två i restaurangen i stället?",
+    "en": "I’m afraid the hotel is full. Can we offer you dinner for two in the restaurant instead?"
+  },
+  "s43_t7_a1": {
+    "sv": "Tack, men jag vill också ha rabatt på rummet. Jag betalade mycket för det här rummet.",
+    "instruction": "You’re still not satisfied. You want something more.",
+    "en": "Thanks, but I’d also like a discount on the room. I paid a lot for this room.",
+    "extra": "I paid a lot for this room."
+  },
+  "s43_t7_a2": {
+    "sv": "Det är snällt, men jag vill få tillbaka lite pengar. Rummet är inte som på bilderna.",
+    "en": "That’s kind of you, but I’d like some money back. The room doesn’t look like the pictures.",
+    "extra": "The room doesn’t look like the pictures."
+  },
+  "s43_t7_a3": {
+    "sv": "Tack, men kan jag få rabatt på rummet också? Jag vill vila efter resan.",
+    "en": "Thanks, but could I also get a discount on the room? I’d like to rest after my journey.",
+    "extra": "I’d like to rest after my journey."
+  },
+  "s43_t8": {
+    "sv": "Jag förstår. Jag måste fråga min chef. Kan du komma till receptionen?",
+    "en": "I understand. I’ll have to ask my manager. Can you come to reception?"
+  },
+  "s43_t9_a1": {
+    "sv": "Ja, jag kommer nu. Hej!",
+    "instruction": "Say yes and hang up.",
+    "en": "Yes, I’m on my way. Bye!"
+  },
+  "s43_t9_a2": {
+    "sv": "Ja, jag är där om fem minuter.",
+    "en": "Yes, I’ll be there in five minutes."
+  },
+  "s43_t9_a3": {
+    "sv": "Okej, jag kommer ner.",
+    "en": "OK, I’ll come down."
+  },
+  "s04_t0": {
+    "sv": "Hej, det är Anna.",
+    "en": "Hello, it’s Anna."
+  },
+  "s04_t1_a1": {
+    "sv": "Hej, jag heter Mubas. Jag ringer om cykeln.",
+    "instruction": "Introduce yourself and explain why you’re calling.",
+    "en": "Hello, my name is Mubas. I’m calling about the bike."
+  },
+  "s04_t1_a2": {
+    "sv": "Hej, det är Mubas. Finns cykeln kvar?",
+    "en": "Hi, it’s Mubas. Is the bike still available?"
+  },
+  "s04_t1_a3": {
+    "sv": "Hej, det är Mubas. Jag ringer om cykeln i annonsen.",
+    "en": "Hi, it’s Mubas. I’m calling about the bike in the advert."
+  },
+  "s04_t2": {
+    "sv": "Ja, den finns kvar.",
+    "en": "Yes, it’s still available."
+  },
+  "s04_t3_a1": {
+    "sv": "Bra! Hur gammal är den? Jag behöver den för att cykla till jobbet.",
+    "instruction": "Ask about the bike.",
+    "en": "Great! How old is it? I need it to cycle to work.",
+    "extra": "I need it to cycle to work."
+  },
+  "s04_t3_a2": {
+    "sv": "Vad bra. Är den i bra skick? Jag vill inte laga den själv.",
+    "en": "That’s good. Is it in good condition? I don’t want to have to fix it myself.",
+    "extra": "I don’t want to have to fix it myself."
+  },
+  "s04_t3_a3": {
+    "sv": "Okej. Hur gammal är den, och fungerar allt? Jag vill använda den varje dag.",
+    "en": "OK. How old is it and does everything work? I want to use it every day.",
+    "extra": "I want to use it every day."
+  },
+  "s04_t4": {
+    "sv": "Den är tre år gammal och i bra skick.",
+    "en": "It’s three years old and in good condition."
+  },
+  "s04_t5_a1": {
+    "sv": "Vad kostar den?",
+    "instruction": "Ask about the price.",
+    "en": "How much does it cost?"
+  },
+  "s04_t5_a2": {
+    "sv": "Hur mycket vill du ha för den?",
+    "en": "How much do you want for it?"
+  },
+  "s04_t5_a3": {
+    "sv": "Vad är priset?",
+    "en": "What’s the price?"
+  },
+  "s04_t6": {
+    "sv": "Jag vill ha hundra euro.",
+    "en": "I’d like a hundred euros."
+  },
+  "s04_t7_a1": {
+    "sv": "Det är lite dyrt. Kan du ta åttio euro? Jag kan betala direkt.",
+    "instruction": "Haggle a little.",
+    "en": "That’s a bit expensive. Would you take eighty euros? I can pay right away.",
+    "extra": "I can pay right away."
+  },
+  "s04_t7_a2": {
+    "sv": "Går det att få den för nittio euro? Jag kan hämta den själv.",
+    "en": "Could I have it for ninety euros? I can pick it up myself.",
+    "extra": "I can pick it up myself."
+  },
+  "s04_t7_a3": {
+    "sv": "Hmm, det är mycket. Kan du sänka priset lite? Cykeln är ju tre år gammal.",
+    "en": "Hmm, that’s a lot. Could you lower the price a little? The bike is three years old, after all.",
+    "extra": "The bike is three years old, after all."
+  },
+  "s04_t8": {
+    "sv": "Okej, nittio euro. När kan du komma och titta?",
+    "en": "OK, ninety euros. When can you come and take a look?"
+  },
+  "s04_t9_a1": {
+    "sv": "Kan jag komma i kväll klockan sex?",
+    "instruction": "Reply.",
+    "en": "Can I come at six this evening?"
+  },
+  "s04_t9_a2": {
+    "sv": "I morgon efter jobbet, om det går bra.",
+    "en": "Tomorrow after work, if that’s OK."
+  },
+  "s04_t9_a3": {
+    "sv": "På lördag förmiddag passar mig bra.",
+    "en": "Saturday morning works well for me."
+  },
+  "s04_t10": {
+    "sv": "Det passar bra. Välkommen!",
+    "en": "That works well. See you then!"
+  },
+  "s05_t0": {
+    "sv": "Festlokalen Solsidan, hej. Hur kan jag hjälpa dig?",
+    "en": "Hello, Solsidan function hall. How can I help you?"
+  },
+  "s05_t1_a1": {
+    "sv": "Hej, jag heter Mubas. Jag vill hyra en lokal för en fest. Det är min födelsedag.",
+    "instruction": "Introduce yourself and say what you’d like.",
+    "en": "Hello, my name is Mubas. I’d like to hire a venue for a party. It’s my birthday.",
+    "extra": "It’s my birthday."
+  },
+  "s05_t1_a2": {
+    "sv": "Hej, det är Mubas. Jag ska fira min födelsedag och behöver en lokal. Min lägenhet är för liten.",
+    "en": "Hi, it’s Mubas. I’m going to celebrate my birthday and I need a venue. My flat is too small.",
+    "extra": "My flat is too small."
+  },
+  "s05_t1_a3": {
+    "sv": "Hej, jag heter Mubas. Har ni en lokal ledig för en fest? Vi är ganska många gäster.",
+    "en": "Hello, my name is Mubas. Do you have a venue available for a party? There’ll be quite a few of us.",
+    "extra": "There’ll be quite a few of us."
+  },
+  "s05_t2": {
+    "sv": "Vilken dag gäller det?",
+    "en": "Which day is it for?"
+  },
+  "s05_t3_a1": {
+    "sv": "Lördag den tjugonde november.",
+    "instruction": "Reply.",
+    "en": "Saturday the twentieth of November."
+  },
+  "s05_t3_a2": {
+    "sv": "Nästa fredag, om det går.",
+    "en": "Next Friday, if possible."
+  },
+  "s05_t3_a3": {
+    "sv": "Den femte december.",
+    "en": "The fifth of December."
+  },
+  "s05_t4": {
+    "sv": "Hur många gäster kommer?",
+    "en": "How many guests are coming?"
+  },
+  "s05_t5_a1": {
+    "sv": "Ungefär trettio personer.",
+    "instruction": "Reply.",
+    "en": "About thirty people."
+  },
+  "s05_t5_a2": {
+    "sv": "Vi blir tjugo personer.",
+    "en": "There’ll be twenty of us."
+  },
+  "s05_t5_a3": {
+    "sv": "Kanske fyrtio gäster.",
+    "en": "Maybe forty guests."
+  },
+  "s05_t6": {
+    "sv": "Det går bra. Vill ni ha mat också?",
+    "en": "That’s fine. Would you like food as well?"
+  },
+  "s05_t7_a1": {
+    "sv": "Ja, gärna. Kan ni laga varm mat? Några gäster äter inte kött.",
+    "instruction": "Reply and say what you’d like.",
+    "en": "Yes, please. Can you prepare hot food? Some guests don’t eat meat.",
+    "extra": "Some guests don’t eat meat."
+  },
+  "s05_t7_a2": {
+    "sv": "Nej tack, vi tar med egen mat. Min mamma lagar mat till alla.",
+    "en": "No thanks, we’ll bring our own food. My mum’s cooking for everyone.",
+    "extra": "My mum’s cooking for everyone."
+  },
+  "s05_t7_a3": {
+    "sv": "Ja, kaffe och kaka, tack. Vi äter middag hemma innan.",
+    "en": "Yes, coffee and cake, please. We’ll have dinner at home beforehand.",
+    "extra": "We’ll have dinner at home beforehand."
+  },
+  "s05_t8": {
+    "sv": "Lokalen kostar trehundra euro.",
+    "en": "The venue costs three hundred euros."
+  },
+  "s05_t9_a1": {
+    "sv": "Kan vi stanna till klockan elva?",
+    "instruction": "Ask about something else.",
+    "en": "Can we stay until eleven?"
+  },
+  "s05_t9_a2": {
+    "sv": "Hur länge kan vi vara där?",
+    "en": "How long can we stay there?"
+  },
+  "s05_t9_a3": {
+    "sv": "Kan vi komma dit innan och göra fint?",
+    "en": "Can we come early and decorate?"
+  },
+  "s05_t10": {
+    "sv": "Ja, det går bra. Ni kan vara där till midnatt.",
+    "en": "Yes, that’s fine. You can stay until midnight."
+  },
+  "s24_t0": {
+    "sv": "Remont-Alexi, Anna.",
+    "en": "Remont-Alexi, Anna speaking."
+  },
+  "s24_t1_a1": {
+    "sv": "Hej, jag heter Mubas. Jag vill renovera mitt kök.",
+    "instruction": "Say hello and explain why you’re calling.",
+    "en": "Hello, my name is Mubas. I’d like to renovate my kitchen."
+  },
+  "s24_t1_a2": {
+    "sv": "Hej! Jag ringer om en köksrenovering.",
+    "en": "Hi! I’m calling about a kitchen renovation."
+  },
+  "s24_t1_a3": {
+    "sv": "Hej, jag vill ha en offert för mitt kök.",
+    "en": "Hello, I’d like a quote for my kitchen."
+  },
+  "s24_t2": {
+    "sv": "Ja, vi gör köksrenoveringar. Vad har du tänkt dig?",
+    "en": "Yes, we do kitchen renovations. What did you have in mind?"
+  },
+  "s24_t3_a1": {
+    "sv": "Jag vill ha ett nytt golv och nya lampor i köket. Köket är mycket gammalt.",
+    "instruction": "Reply and say what you’d like to renovate.",
+    "en": "I’d like a new floor and new lights in the kitchen. The kitchen is very old.",
+    "extra": "The kitchen is very old."
+  },
+  "s24_t3_a2": {
+    "sv": "Jag vill byta allt i köket, för det är gammalt. Mycket fungerar dåligt.",
+    "en": "I’d like to replace everything in the kitchen because it’s old. A lot of things don’t work properly.",
+    "extra": "A lot of things don’t work properly."
+  },
+  "s24_t3_a3": {
+    "sv": "Hela köket är gammalt, så jag vill ha ett nytt kök. Jag lagar mycket mat.",
+    "en": "The whole kitchen is old, so I’d like a new kitchen. I do a lot of cooking.",
+    "extra": "I do a lot of cooking."
+  },
+  "s24_t4": {
+    "sv": "När ska renoveringen vara klar?",
+    "en": "When do you need the renovation finished?"
+  },
+  "s24_t5_a1": {
+    "sv": "Före sommaren, om möjligt.",
+    "instruction": "Reply.",
+    "en": "Before summer, if possible."
+  },
+  "s24_t5_a2": {
+    "sv": "I mars.",
+    "en": "In March."
+  },
+  "s24_t5_a3": {
+    "sv": "Så snart som möjligt.",
+    "en": "As soon as possible."
+  },
+  "s24_t6": {
+    "sv": "Vi kan komma och titta. Vad sägs om fredag morgon?",
+    "en": "We can come and take a look. How about Friday morning?"
+  },
+  "s24_t7_a1": {
+    "sv": "Tyvärr jobbar jag på fredag. Går det på lördag? Jag är hemma hela dagen då.",
+    "instruction": "Say no, explain why and suggest another time.",
+    "en": "I’m afraid I’m working on Friday. Would Saturday work? I’ll be at home all day then.",
+    "extra": "I’ll be at home all day then."
+  },
+  "s24_t7_a2": {
+    "sv": "Fredag passar inte, för jag är på en kurs. Kan ni komma på måndag? Efter klockan fyra är bäst.",
+    "en": "Friday doesn’t work for me because I’ll be on a course. Can you come on Monday? After four would be best.",
+    "extra": "After four would be best."
+  },
+  "s24_t7_a3": {
+    "sv": "Då är jag på jobbet. Kanske tisdag efter fyra? Jag slutar klockan tre.",
+    "en": "I’ll be at work then. Maybe Tuesday after four? I finish at three.",
+    "extra": "I finish at three."
+  },
+  "s24_t8": {
+    "sv": "Ja, det går också bra. Kan du säga din adress?",
+    "en": "Yes, that works too. Can you give me your address?"
+  },
+  "s24_t9_a1": {
+    "sv": "Storgatan fem i Esbo. Vad kostar det ungefär? Jag vill veta innan ni kommer.",
+    "instruction": "Reply and ask for a price.",
+    "en": "Five Storgatan in Espoo. Roughly how much will it cost? I’d like to know before you come.",
+    "extra": "I’d like to know before you come."
+  },
+  "s24_t9_a2": {
+    "sv": "Det är Storgatan fem. Hur mycket kostar en sådan renovering? Jag har inte så mycket pengar.",
+    "en": "It’s five Storgatan. How much does a renovation like that cost? I don’t have much money.",
+    "extra": "I don’t have much money."
+  },
+  "s24_t9_a3": {
+    "sv": "Storgatan fem. Kan du säga ett pris, ungefär? Jag frågar också andra.",
+    "en": "Five Storgatan. Could you give me a rough price? I’m asking other companies too.",
+    "extra": "I’m asking other companies too."
+  },
+  "s24_t10": {
+    "sv": "Det beror på din budget. Hur mycket tänker du betala?",
+    "en": "That depends on your budget. How much are you planning to spend?"
+  },
+  "s24_t11_a1": {
+    "sv": "Ungefär tiotusen euro.",
+    "instruction": "Reply.",
+    "en": "About ten thousand euros."
+  },
+  "s24_t11_a2": {
+    "sv": "Inte mer än åttatusen euro.",
+    "en": "No more than eight thousand euros."
+  },
+  "s24_t11_a3": {
+    "sv": "Jag tänkte cirka femtusen euro.",
+    "en": "I was thinking around five thousand euros."
+  },
+  "s24_t12": {
+    "sv": "Det är en bra början. Vi gör en plan när vi kommer.",
+    "en": "That’s a good start. We’ll make a plan when we come."
+  },
+  "s24_t13_a1": {
+    "sv": "Tack så mycket. Hej då!",
+    "instruction": "Thank them and end the call.",
+    "en": "Thank you very much. Goodbye!"
+  },
+  "s24_t13_a2": {
+    "sv": "Tack, vi ses då.",
+    "en": "Thanks, see you then."
+  },
+  "s24_t13_a3": {
+    "sv": "Bra, tack för hjälpen!",
+    "en": "Great, thanks for your help!"
+  },
+  "s24_t14": {
+    "sv": "Tack, hej då!",
+    "en": "Thanks, goodbye!"
+  },
+  "s28_t0": {
+    "sv": "Hej! Du har en tid hos mig. Sätt dig här. Är det första gången du är här?",
+    "en": "Hi! You have an appointment with me. Take a seat here. Is this your first time here?"
+  },
+  "s28_t1_a1": {
+    "sv": "Hej! Ja, det är första gången.",
+    "instruction": "Say hello and answer the question.",
+    "en": "Hi! Yes, it’s my first time."
+  },
+  "s28_t1_a2": {
+    "sv": "Hej! Nej, jag har varit här förut.",
+    "en": "Hi! No, I’ve been here before."
+  },
+  "s28_t1_a3": {
+    "sv": "Hej! Ja, en vän rekommenderade er.",
+    "en": "Hi! Yes, a friend recommended you."
+  },
+  "s28_t2": {
+    "sv": "Okej. Vad vill du att vi gör i dag?",
+    "en": "OK. What would you like us to do today?"
+  },
+  "s28_t3_a1": {
+    "sv": "Jag vill klippa håret kort och färga det mörkt. Jag har lite grått hår nu.",
+    "instruction": "Reply and describe the hairstyle you’d like.",
+    "en": "I’d like my hair cut short and dyed a dark colour. I’ve got a few grey hairs now.",
+    "extra": "I’ve got a few grey hairs now."
+  },
+  "s28_t3_a2": {
+    "sv": "Kort på sidorna, tack. Jag vill också färga håret brunt. Jag vill prova något nytt.",
+    "en": "Short on the sides, please. I’d also like my hair dyed brown. I want to try something new.",
+    "extra": "I want to try something new."
+  },
+  "s28_t3_a3": {
+    "sv": "Bara lite kortare, och jag vill färga det brunt. Jag vill se lite yngre ut.",
+    "en": "Just a bit shorter, and I’d like it dyed brown. I want to look a little younger.",
+    "extra": "I want to look a little younger."
+  },
+  "s28_t4": {
+    "sv": "Jag ska se. Här är ett exempel i tidningen. Blir det bra?",
+    "en": "Let me see. Here’s an example in this magazine. Would that work?"
+  },
+  "s28_t5_a1": {
+    "sv": "Nej, den är för kort för mig. På vintern blir jag kall om huvudet.",
+    "instruction": "Disagree and explain why the hairstyle wouldn’t suit you.",
+    "en": "No, that’s too short for me. My head gets cold in winter.",
+    "extra": "My head gets cold in winter."
+  },
+  "s28_t5_a2": {
+    "sv": "Nej, jag tycker inte om den, för den är för lång. Jag vill ha något enklare.",
+    "en": "No, I don’t like it because it’s too long. I want something simpler.",
+    "extra": "I want something simpler."
+  },
+  "s28_t5_a3": {
+    "sv": "Nej, den är för modern. Jag vill ha något enkelt. Jag jobbar på ett kontor.",
+    "en": "No, that’s too modern. I’d like something simple. I work in an office.",
+    "extra": "I work in an office."
+  },
+  "s28_t6": {
+    "sv": "Ah, nu förstår jag. Vill du ha något att dricka?",
+    "en": "Ah, now I understand. Would you like something to drink?"
+  },
+  "s28_t7_a1": {
+    "sv": "Ja tack, ett glas vatten.",
+    "instruction": "Reply.",
+    "en": "Yes, please. A glass of water."
+  },
+  "s28_t7_a2": {
+    "sv": "Gärna en kaffe.",
+    "en": "I’d love a coffee."
+  },
+  "s28_t7_a3": {
+    "sv": "Nej tack, det är bra.",
+    "en": "No, thanks. I’m fine."
+  },
+  "s28_t8": {
+    "sv": "På bordet finns tidningar, och vi har wifi om du vill surfa.",
+    "en": "There are magazines on the table, and we have Wi-Fi if you want to go online."
+  },
+  "s28_t9_a1": {
+    "sv": "Tack, jag läser en tidning.",
+    "instruction": "Reply and say what you’d like to do.",
+    "en": "Thanks, I’ll read a magazine."
+  },
+  "s28_t9_a2": {
+    "sv": "Bra, jag surfar lite.",
+    "en": "Great, I’ll go online for a bit."
+  },
+  "s28_t9_a3": {
+    "sv": "Tack, jag vill bara vila.",
+    "en": "Thanks, I’d just like to relax."
+  },
+  "s28_t10": {
+    "sv": "Bra. Jag hämtar mina saker, och sedan börjar vi.",
+    "en": "Good. I’ll get my things and then we’ll get started."
+  },
+  "s28_t11_a1": {
+    "sv": "Okej, tack.",
+    "instruction": "Reply.",
+    "en": "OK, thanks."
+  },
+  "s28_t11_a2": {
+    "sv": "Toppen.",
+    "en": "Great."
+  },
+  "s28_t11_a3": {
+    "sv": "Bra, jag väntar här.",
+    "en": "Good, I’ll wait here."
+  },
+  "s33_t0": {
+    "sv": "Skogsförvaltningen, hur kan jag hjälpa dig?",
+    "en": "Forestry office, how can I help you?"
+  },
+  "s33_t1_a1": {
+    "sv": "Hej! Jag vill fiska, men jag har inget fisketillstånd.",
+    "instruction": "Say hello and explain what you’d like.",
+    "en": "Hi! I want to go fishing, but I don’t have a fishing permit."
+  },
+  "s33_t1_a2": {
+    "sv": "Hej, jag har en fråga om fisketillstånd.",
+    "en": "Hi, I have a question about fishing permits."
+  },
+  "s33_t1_a3": {
+    "sv": "Hej! Hur får jag ett fisketillstånd?",
+    "en": "Hi! How do I get a fishing permit?"
+  },
+  "s33_t2": {
+    "sv": "Ja. Var ska du fiska?",
+    "en": "Right. Where will you be fishing?"
+  },
+  "s33_t3_a1": {
+    "sv": "I en sjö nära Esbo.",
+    "instruction": "Answer the question.",
+    "en": "In a lake near Espoo."
+  },
+  "s33_t3_a2": {
+    "sv": "Vid havet.",
+    "en": "By the sea."
+  },
+  "s33_t3_a3": {
+    "sv": "I havet nära Helsingfors.",
+    "en": "In the sea near Helsinki."
+  },
+  "s33_t4": {
+    "sv": "Priset beror på hur och var du fiskar.",
+    "en": "The price depends on how and where you fish."
+  },
+  "s33_t5_a1": {
+    "sv": "Vad kostar det ungefär?",
+    "instruction": "Ask about the price.",
+    "en": "Roughly how much does it cost?"
+  },
+  "s33_t5_a2": {
+    "sv": "Hur mycket kostar ett tillstånd?",
+    "en": "How much is a permit?"
+  },
+  "s33_t5_a3": {
+    "sv": "Kan du säga priset?",
+    "en": "Could you tell me the price?"
+  },
+  "s33_t6": {
+    "sv": "Ett tillstånd för fritidsfiske kostar cirka 63 euro per år. Men det är enklast att köpa tillståndet på nätet.",
+    "en": "A recreational fishing permit costs about 63 euros a year. But the easiest way to buy one is online."
+  },
+  "s33_t7_a1": {
+    "sv": "Vilken sida på nätet?",
+    "instruction": "Ask for the website address.",
+    "en": "Which website?"
+  },
+  "s33_t7_a2": {
+    "sv": "Var på nätet kan jag köpa det?",
+    "en": "Where can I buy it online?"
+  },
+  "s33_t7_a3": {
+    "sv": "Kan du säga adressen till sidan?",
+    "en": "Could you tell me the website address?"
+  },
+  "s33_t8": {
+    "sv": "Till exempel fisketillstand.net. Fiske på vintern kräver ingen licens.",
+    "en": "For example, fisketillstand.net. You don’t need a licence to fish in winter."
+  },
+  "s33_t9_a1": {
+    "sv": "Tack för hjälpen. Hej då!",
+    "instruction": "Thank the person and end the call.",
+    "en": "Thanks for your help. Goodbye!"
+  },
+  "s33_t9_a2": {
+    "sv": "Bra, tack så mycket.",
+    "en": "Great, thanks very much."
+  },
+  "s33_t9_a3": {
+    "sv": "Tack, ha en bra dag!",
+    "en": "Thanks, have a nice day!"
+  },
+  "s45_t0": {
+    "sv": "Hej, det är Saara från Gallup Finland. Vi gör en undersökning om hur invandrare använder internet. Har du tid att svara?",
+    "en": "Hi, it’s Saara from Gallup Finland. We’re doing a survey on how immigrants use the internet. Do you have time to answer a few questions?"
+  },
+  "s45_t1_a1": {
+    "sv": "Ja, det går bra.",
+    "instruction": "Say yes.",
+    "en": "Yes, that’s fine."
+  },
+  "s45_t1_a2": {
+    "sv": "Ja, några minuter.",
+    "en": "Yes, I’ve got a few minutes."
+  },
+  "s45_t1_a3": {
+    "sv": "Ja, gärna.",
+    "en": "Yes, I’d be happy to."
+  },
+  "s45_t2": {
+    "sv": "Använder du internet, och hur mycket?",
+    "en": "Do you use the internet, and how much?"
+  },
+  "s45_t3_a1": {
+    "sv": "Ja, varje dag, kanske tre timmar.",
+    "instruction": "Reply.",
+    "en": "Yes, every day, maybe three hours."
+  },
+  "s45_t3_a2": {
+    "sv": "Ja, mycket, för jobbet och hemma.",
+    "en": "Yes, a lot, for work and at home."
+  },
+  "s45_t3_a3": {
+    "sv": "Ja, ungefär två timmar om dagen.",
+    "en": "Yes, about two hours a day."
+  },
+  "s45_t4": {
+    "sv": "Och har du internet i telefonen?",
+    "en": "And do you have internet access on your phone?"
+  },
+  "s45_t5_a1": {
+    "sv": "Ja, det har jag.",
+    "instruction": "Reply.",
+    "en": "Yes, I do."
+  },
+  "s45_t5_a2": {
+    "sv": "Ja, alltid.",
+    "en": "Yes, always."
+  },
+  "s45_t5_a3": {
+    "sv": "Ja, jag använder det hela tiden.",
+    "en": "Yes, I use it all the time."
+  },
+  "s45_t6": {
+    "sv": "Vad gör du på internet?",
+    "en": "What do you do online?"
+  },
+  "s45_t7_a1": {
+    "sv": "Jag läser nyheter och pratar med min familj.",
+    "instruction": "Reply.",
+    "en": "I read the news and talk to my family."
+  },
+  "s45_t7_a2": {
+    "sv": "Jag tittar på filmer och lär mig svenska.",
+    "en": "I watch films and learn Swedish."
+  },
+  "s45_t7_a3": {
+    "sv": "Jag betalar räkningar och handlar.",
+    "en": "I pay bills and shop."
+  },
+  "s45_t8": {
+    "sv": "Använder du internet mer eller mindre nu än innan du flyttade till Finland?",
+    "en": "Do you use the internet more or less now than before you moved to Finland?"
+  },
+  "s45_t9_a1": {
+    "sv": "Mer nu. Förlåt, min buss kommer. Hej då!",
+    "instruction": "You see the bus coming. Reply and politely end the call.",
+    "en": "More now. Sorry, my bus is coming. Bye!"
+  },
+  "s45_t9_a2": {
+    "sv": "Mer, tror jag. Ursäkta, jag måste gå nu.",
+    "en": "More, I think. Excuse me, I have to go now."
+  },
+  "s45_t9_a3": {
+    "sv": "Ungefär lika mycket. Min buss är här, hej!",
+    "en": "About the same. My bus is here, bye!"
+  },
+  "s45_t10": {
+    "sv": "Tack så mycket. Ha en bra dag!",
+    "en": "Thank you very much. Have a nice day!"
+  },
+  "s47_t0": {
+    "sv": "Medborgarinstitutets kansli, hur kan jag hjälpa dig?",
+    "en": "Adult education centre office, how can I help you?"
+  },
+  "s47_t1_a1": {
+    "sv": "Hej, jag heter Mubas. Jag vill anmäla mig till kursen där man lagar mat. Jag vill lära mig att laga finsk mat.",
+    "instruction": "Introduce yourself and say which course you’d like to take.",
+    "en": "Hi, my name’s Mubas. I’d like to sign up for the cooking course. I want to learn how to cook Finnish food.",
+    "extra": "I want to learn how to cook Finnish food."
+  },
+  "s47_t1_a2": {
+    "sv": "Hej, det är Mubas. Jag vill gå en kurs i svenska. Finns det platser? Jag har ett viktigt prov i januari.",
+    "en": "Hi, it’s Mubas. I’d like to take a Swedish course. Are there any places left? I have an important exam in January.",
+    "extra": "I have an important exam in January."
+  },
+  "s47_t1_a3": {
+    "sv": "Hej, jag heter Mubas. Jag är intresserad av kursen i finska. Jag vill prata med mina kollegor.",
+    "en": "Hi, my name’s Mubas. I’m interested in the Finnish course. I want to talk to my colleagues.",
+    "extra": "I want to talk to my colleagues."
+  },
+  "s47_t2": {
+    "sv": "Det finns fortfarande platser. Vilket namn ska jag skriva?",
+    "en": "There are still places available. What name should I put down?"
+  },
+  "s47_t3_a1": {
+    "sv": "Mubas Saeed. Vad kostar kursen?",
+    "instruction": "Reply and ask about the price.",
+    "en": "Mubas Saeed. How much is the course?"
+  },
+  "s47_t3_a2": {
+    "sv": "Saeed. Hur mycket kostar det?",
+    "en": "Saeed. How much does it cost?"
+  },
+  "s47_t3_a3": {
+    "sv": "Mubas Saeed. Och vad är priset?",
+    "en": "Mubas Saeed. And what’s the price?"
+  },
+  "s47_t4": {
+    "sv": "Kursen kostar tjugofem euro per termin, eller fyrtio euro för hela året.",
+    "en": "The course costs twenty-five euros per term or forty euros for the whole year."
+  },
+  "s47_t5_a1": {
+    "sv": "Hur betalar jag?",
+    "instruction": "Ask how to pay.",
+    "en": "How do I pay?"
+  },
+  "s47_t5_a2": {
+    "sv": "Kan jag betala med kort?",
+    "en": "Can I pay by card?"
+  },
+  "s47_t5_a3": {
+    "sv": "Ska jag betala med kort eller kontant?",
+    "en": "Should I pay by card or in cash?"
+  },
+  "s47_t6": {
+    "sv": "Du kan betala kontant första gången. Har du gått kurs hos oss tidigare?",
+    "en": "You can pay in cash at the first class. Have you taken a course with us before?"
+  },
+  "s47_t7_a1": {
+    "sv": "Nej, det är första gången.",
+    "instruction": "Reply.",
+    "en": "No, it’s my first time."
+  },
+  "s47_t7_a2": {
+    "sv": "Ja, förra året.",
+    "en": "Yes, last year."
+  },
+  "s47_t7_a3": {
+    "sv": "Nej, aldrig.",
+    "en": "No, never."
+  },
+  "s47_t8": {
+    "sv": "Okej. Vi har ett nytt kontor på Ahtogatan fyra. Det finns gratis parkering på gården.",
+    "en": "OK. We have a new office at Ahtogatan 4. There’s free parking in the courtyard."
+  },
+  "s47_t9_a1": {
+    "sv": "Tack så mycket. Hej då!",
+    "instruction": "End the call.",
+    "en": "Thank you very much. Goodbye!"
+  },
+  "s47_t9_a2": {
+    "sv": "Bra, tack för informationen.",
+    "en": "Great, thanks for the information."
+  },
+  "s47_t9_a3": {
+    "sv": "Tack, vi ses!",
+    "en": "Thanks, see you!"
+  },
+  "s48_t0": {
+    "sv": "Hej, vad kan jag hjälpa dig med?",
+    "en": "Hello, how can I help you?"
+  },
+  "s48_t1_a1": {
+    "sv": "Hej! Vi ska gifta oss och vill boka en tid för det.",
+    "instruction": "Say hello and explain why you’re there.",
+    "en": "Hi! We’re getting married and we’d like to book a time for the ceremony."
+  },
+  "s48_t1_a2": {
+    "sv": "Hej! Jag och min partner vill gifta oss. Kan vi boka en tid?",
+    "en": "Hi! My partner and I would like to get married. Can we book a time?"
+  },
+  "s48_t1_a3": {
+    "sv": "Hej! Vi vill boka en tid här, för vi ska gifta oss.",
+    "en": "Hi! We’d like to book a time here because we’re getting married."
+  },
+  "s48_t2": {
+    "sv": "Okej. Är ni båda över arton år?",
+    "en": "OK. Are you both over eighteen?"
+  },
+  "s48_t3_a1": {
+    "sv": "Ja, det är vi.",
+    "instruction": "Say yes.",
+    "en": "Yes, we are."
+  },
+  "s48_t3_a2": {
+    "sv": "Ja, båda två.",
+    "en": "Yes, both of us."
+  },
+  "s48_t3_a3": {
+    "sv": "Ja, vi är trettio.",
+    "en": "Yes, we’re thirty."
+  },
+  "s48_t4": {
+    "sv": "Och ingen av er är redan gift eller släkt med den andra?",
+    "en": "And neither of you is already married or related to the other?"
+  },
+  "s48_t5_a1": {
+    "sv": "Nej, ingen av oss.",
+    "instruction": "Say no.",
+    "en": "No, neither of us."
+  },
+  "s48_t5_a2": {
+    "sv": "Nej, inte alls.",
+    "en": "No, not at all."
+  },
+  "s48_t5_a3": {
+    "sv": "Nej.",
+    "en": "No."
+  },
+  "s48_t6": {
+    "sv": "Då kan vi börja. Det finns en blankett på vår webbplats. Jag kan också skriva ut den.",
+    "en": "Then we can get started. There’s a form on our website. I can also print it out."
+  },
+  "s48_t7_a1": {
+    "sv": "Ja tack, skriv gärna ut den.",
+    "instruction": "Reply.",
+    "en": "Yes, please print it out."
+  },
+  "s48_t7_a2": {
+    "sv": "Jag tar den från webbplatsen.",
+    "en": "I’ll get it from the website."
+  },
+  "s48_t7_a3": {
+    "sv": "Tack, kan jag få den nu?",
+    "en": "Thanks, could I have it now?"
+  },
+  "s48_t8": {
+    "sv": "Kan du ge mig ditt personnummer?",
+    "en": "Could you give me your personal identity code?"
+  },
+  "s48_t9_a1": {
+    "sv": "Ja, här är det.",
+    "instruction": "Reply.",
+    "en": "Yes, here it is."
+  },
+  "s48_t9_a2": {
+    "sv": "Ja, det står här på kortet.",
+    "en": "Yes, it’s right here on the card."
+  },
+  "s48_t9_a3": {
+    "sv": "Ja, här.",
+    "en": "Yes, here."
+  },
+  "s48_t10": {
+    "sv": "Tack. När blanketten är klar tar du hit den, så bokar vi en tid.",
+    "en": "Thanks. Once you’ve filled in the form, bring it here and we’ll book a time."
+  },
+  "s48_t11_a1": {
+    "sv": "Vad kostar det?",
+    "instruction": "Ask about the price.",
+    "en": "How much does it cost?"
+  },
+  "s48_t11_a2": {
+    "sv": "Kostar det något?",
+    "en": "Is there a fee?"
+  },
+  "s48_t11_a3": {
+    "sv": "Hur mycket ska vi betala?",
+    "en": "How much do we have to pay?"
+  },
+  "s48_t12": {
+    "sv": "Det kostar ingenting här. Om ni vill göra det någon annanstans betalar ni resekostnaderna.",
+    "en": "It’s free here. If you want to hold the ceremony somewhere else, you’ll pay the travel expenses."
+  },
+  "s48_t13_a1": {
+    "sv": "Tack så mycket. Hej då!",
+    "instruction": "Thank the person and end the conversation.",
+    "en": "Thank you very much. Goodbye!"
+  },
+  "s48_t13_a2": {
+    "sv": "Bra, tack för hjälpen.",
+    "en": "Great, thanks for your help."
+  },
+  "s48_t13_a3": {
+    "sv": "Tack, vi kommer snart tillbaka.",
+    "en": "Thanks, we’ll be back soon."
+  },
+  "s09_t0": {
+    "sv": "Hej, jag bor under dig. Det var mycket ljud här i går kväll.",
+    "en": "Hi, I live downstairs. There was a lot of noise up here last night."
+  },
+  "s09_t1_a1": {
+    "sv": "Förlåt! Jag hade en fest, för det var min födelsedag. Vi pratade och skrattade för högt.",
+    "instruction": "Apologise and explain.",
+    "en": "I’m sorry! I had a party because it was my birthday. We were talking and laughing too loudly.",
+    "extra": "We were talking and laughing too loudly."
+  },
+  "s09_t1_a2": {
+    "sv": "Oj, förlåt. Vi hade gäster, och vi lyssnade på musik. Jag tänkte inte på att det var så sent.",
+    "en": "Oh, sorry. We had guests over and we were listening to music. I didn’t realise it was so late.",
+    "extra": "I didn’t realise it was so late."
+  },
+  "s09_t1_a3": {
+    "sv": "Jag är verkligen ledsen. Vi pratade för högt, när mina vänner var här. Det var inte meningen.",
+    "en": "I’m really sorry. We were talking too loudly when my friends were here. We didn’t mean to.",
+    "extra": "We didn’t mean to."
+  },
+  "s09_t2": {
+    "sv": "Jag kunde inte sova förrän klockan två.",
+    "en": "I couldn’t get to sleep until two o’clock."
+  },
+  "s09_t3_a1": {
+    "sv": "Det förstår jag. Det händer inte igen.",
+    "instruction": "React.",
+    "en": "I understand. It won’t happen again."
+  },
+  "s09_t3_a2": {
+    "sv": "Förlåt, det var inte bra.",
+    "en": "Sorry, that wasn’t right."
+  },
+  "s09_t3_a3": {
+    "sv": "Oj, det var sent. Jag är ledsen.",
+    "en": "Oh, that was late. I’m sorry."
+  },
+  "s09_t4": {
+    "sv": "Jag måste gå till jobbet tidigt.",
+    "en": "I have to go to work early."
+  },
+  "s09_t5_a1": {
+    "sv": "Nästa gång säger jag till innan.",
+    "instruction": "Make a promise.",
+    "en": "Next time I’ll let you know beforehand."
+  },
+  "s09_t5_a2": {
+    "sv": "Jag lovar att vara tystare.",
+    "en": "I promise to be quieter."
+  },
+  "s09_t5_a3": {
+    "sv": "Nästa gång slutar vi klockan tio.",
+    "en": "Next time we’ll finish at ten."
+  },
+  "s09_t6": {
+    "sv": "Okej. Tack för att du förstår.",
+    "en": "OK. Thanks for understanding."
+  },
+  "s09_t7_a1": {
+    "sv": "Vill du ha lite kaka? Vi har kvar.",
+    "instruction": "Offer your neighbour something.",
+    "en": "Would you like some cake? We’ve got some left."
+  },
+  "s09_t7_a2": {
+    "sv": "Kom in på en kopp kaffe någon dag.",
+    "en": "Come in for a cup of coffee one day."
+  },
+  "s09_t7_a3": {
+    "sv": "Här, ta lite kakor.",
+    "en": "Here, have some biscuits."
+  },
+  "s09_t8": {
+    "sv": "Åh, vad snällt av dig!",
+    "en": "Oh, that’s so kind of you!"
+  },
+  "s09_t9_a1": {
+    "sv": "Ha en bra dag!",
+    "instruction": "End the conversation.",
+    "en": "Have a nice day!"
+  },
+  "s09_t9_a2": {
+    "sv": "Hej då, och förlåt igen.",
+    "en": "Bye, and sorry again."
+  },
+  "s09_t9_a3": {
+    "sv": "Vi ses!",
+    "en": "See you!"
+  },
+  "s09_t10": {
+    "sv": "Hej då!",
+    "en": "Bye!"
+  },
+  "s03_t0": {
+    "sv": "Fastighetsservice, Jonas.",
+    "en": "Building maintenance, Jonas speaking."
+  },
+  "s03_t1_a1": {
+    "sv": "Hej, jag heter Mubas. Kranen i mitt kök läcker. Det kommer vatten på golvet.",
+    "instruction": "Introduce yourself and explain the problem.",
+    "en": "Hi, my name’s Mubas. The tap in my kitchen is leaking. Water is getting on the floor.",
+    "extra": "Water is getting on the floor."
+  },
+  "s03_t1_a2": {
+    "sv": "Hej, det är Mubas. Kranen i köket läcker. Det kommer vatten hela tiden.",
+    "en": "Hi, it’s Mubas. The kitchen tap is leaking. Water keeps coming out.",
+    "extra": "Water keeps coming out."
+  },
+  "s03_t1_a3": {
+    "sv": "Hej, jag heter Mubas och bor på Solvägen fem. Kranen i köket läcker. Jag kan inte använda köket.",
+    "en": "Hi, my name’s Mubas and I live at Solvägen 5. The kitchen tap is leaking. I can’t use the kitchen.",
+    "extra": "I can’t use the kitchen."
+  },
+  "s03_t2": {
+    "sv": "Okej. Sedan när har den läckt?",
+    "en": "OK. How long has it been leaking?"
+  },
+  "s03_t3_a1": {
+    "sv": "Sedan i går kväll.",
+    "instruction": "Reply.",
+    "en": "Since last night."
+  },
+  "s03_t3_a2": {
+    "sv": "I två dagar.",
+    "en": "For two days."
+  },
+  "s03_t3_a3": {
+    "sv": "Sedan i dag på morgonen.",
+    "en": "Since this morning."
+  },
+  "s03_t4": {
+    "sv": "Jag kan komma i morgon förmiddag. Är du hemma då?",
+    "en": "I can come tomorrow morning. Will you be home then?"
+  },
+  "s03_t5_a1": {
+    "sv": "Tyvärr inte. Jag är hemma efter klockan fyra. Jag jobbar till tre i morgon.",
+    "instruction": "Say no and explain when you’ll be home.",
+    "en": "Unfortunately not. I’ll be home after four. I’m working until three tomorrow.",
+    "extra": "I’m working until three tomorrow."
+  },
+  "s03_t5_a2": {
+    "sv": "Nej, då jobbar jag. Jag är hemma på eftermiddagen, efter fyra. Går det bra för dig?",
+    "en": "No, I’ll be at work then. I’ll be home in the afternoon, after four. Does that work for you?",
+    "extra": "Does that work for you?"
+  },
+  "s03_t5_a3": {
+    "sv": "Tyvärr inte, men jag är hemma från klockan fem. Jag har ett möte på förmiddagen.",
+    "en": "Unfortunately not, but I’ll be home from five onwards. I have a meeting in the morning.",
+    "extra": "I have a meeting in the morning."
+  },
+  "s03_t6": {
+    "sv": "Det går bra. Jag kommer klockan fem.",
+    "en": "That’s fine. I’ll come at five."
+  },
+  "s03_t7_a1": {
+    "sv": "Bra. Hur länge tar det?",
+    "instruction": "Ask a question.",
+    "en": "Great. How long will it take?"
+  },
+  "s03_t7_a2": {
+    "sv": "Okej. Kostar det något?",
+    "en": "OK. Will it cost anything?"
+  },
+  "s03_t7_a3": {
+    "sv": "Hur lång tid tar det och vad kostar det?",
+    "en": "How long will it take and how much will it cost?"
+  },
+  "s03_t8": {
+    "sv": "Det tar bara en halvtimme och det kostar inget.",
+    "en": "It’ll only take half an hour and it’s free."
+  },
+  "s03_t9_a1": {
+    "sv": "Vad bra! Tack så mycket.",
+    "instruction": "Say thank you and end the call.",
+    "en": "That’s great! Thanks very much."
+  },
+  "s03_t9_a2": {
+    "sv": "Mycket bra, tack för hjälpen. Hej då!",
+    "en": "Very good, thanks for your help. Goodbye!"
+  },
+  "s03_t9_a3": {
+    "sv": "Toppen, tack! Vi ses i morgon.",
+    "en": "Great, thanks! See you tomorrow."
+  },
+  "s03_t10": {
+    "sv": "Hej då!",
+    "en": "Goodbye!"
+  },
+  "s26_t0_a1": {
+    "sv": "Hallå, det är Mubas.",
+    "instruction": "Answer the phone.",
+    "en": "Hello, it’s Mubas."
+  },
+  "s26_t0_a2": {
+    "sv": "Hej, Mubas här.",
+    "en": "Hi, Mubas here."
+  },
+  "s26_t0_a3": {
+    "sv": "Hallå?",
+    "en": "Hello?"
+  },
+  "s26_t1": {
+    "sv": "Det är disponent Virtanen. En granne har klagat på oljud från din lägenhet. Hade ni en fest?",
+    "en": "This is Virtanen, the property manager. A neighbour has complained about noise from your flat. Did you have a party?"
+  },
+  "s26_t2_a1": {
+    "sv": "Ja, det var en fest för min födelsedag. Vi var ungefär tjugo personer.",
+    "instruction": "Reply and explain what kind of party you had.",
+    "en": "Yes, it was my birthday party. There were about twenty of us.",
+    "extra": "There were about twenty of us."
+  },
+  "s26_t2_a2": {
+    "sv": "Ja, vi hade en liten middag med vänner. Vi var bara sex personer.",
+    "en": "Yes, we had a small dinner with friends. There were only six of us.",
+    "extra": "There were only six of us."
+  },
+  "s26_t2_a3": {
+    "sv": "Ja, min bror tog examen, så vi firade. Hela familjen var här.",
+    "en": "Yes, my brother graduated, so we celebrated. The whole family was here.",
+    "extra": "The whole family was here."
+  },
+  "s26_t3": {
+    "sv": "Jag förstår. När åkte gästerna hem?",
+    "en": "I see. When did your guests go home?"
+  },
+  "s26_t4_a1": {
+    "sv": "Klockan elva.",
+    "instruction": "Answer the question.",
+    "en": "At eleven."
+  },
+  "s26_t4_a2": {
+    "sv": "Ungefär klockan tolv på natten.",
+    "en": "Around midnight."
+  },
+  "s26_t4_a3": {
+    "sv": "Före klockan tolv.",
+    "en": "Before midnight."
+  },
+  "s26_t5": {
+    "sv": "Enligt grannen pågick ljudet till klockan fem på morgonen. Vad säger du om det?",
+    "en": "According to your neighbour, the noise went on until five in the morning. What do you have to say about that?"
+  },
+  "s26_t6_a1": {
+    "sv": "Det stämmer inte. Vid tolv hade alla gått hem.",
+    "instruction": "Disagree.",
+    "en": "That’s not right. Everyone had gone home by midnight."
+  },
+  "s26_t6_a2": {
+    "sv": "Nej, det är inte sant. Det var tyst efter tolv.",
+    "en": "No, that’s not true. It was quiet after midnight."
+  },
+  "s26_t6_a3": {
+    "sv": "Jag håller inte med. Vi slutade tidigt.",
+    "en": "I disagree. We finished early."
+  },
+  "s26_t7": {
+    "sv": "Det är svårt för mig att veta vad som är sant. Har du haft problem med grannarna tidigare?",
+    "en": "It’s hard for me to tell what’s true. Have you had problems with your neighbours before?"
+  },
+  "s26_t8_a1": {
+    "sv": "Nej, aldrig.",
+    "instruction": "Answer the question.",
+    "en": "No, never."
+  },
+  "s26_t8_a2": {
+    "sv": "Nej, det är första gången.",
+    "en": "No, this is the first time."
+  },
+  "s26_t8_a3": {
+    "sv": "Nej, vi har det bra med grannarna.",
+    "en": "No, we get on well with our neighbours."
+  },
+  "s26_t9": {
+    "sv": "Och hyr du eller äger du bostaden?",
+    "en": "And do you rent or own your home?"
+  },
+  "s26_t10_a1": {
+    "sv": "Jag hyr den.",
+    "instruction": "Answer the question.",
+    "en": "I rent it."
+  },
+  "s26_t10_a2": {
+    "sv": "Jag äger den.",
+    "en": "I own it."
+  },
+  "s26_t10_a3": {
+    "sv": "Jag hyr lägenheten.",
+    "en": "I rent the flat."
+  },
+  "s26_t11": {
+    "sv": "Den här gången blir det bara en varning. Nästa gång kan du sätta upp en lapp i trappan före festen.",
+    "en": "This time you’ll just get a warning. Next time you can put up a note in the stairwell before the party."
+  },
+  "s26_t12_a1": {
+    "sv": "Okej, det gör jag. Tack.",
+    "instruction": "Reply.",
+    "en": "OK, I’ll do that. Thanks."
+  },
+  "s26_t12_a2": {
+    "sv": "Bra, det ska jag göra.",
+    "en": "Good, I’ll do that."
+  },
+  "s26_t12_a3": {
+    "sv": "Jag förstår. Förlåt för besväret.",
+    "en": "I understand. Sorry for the trouble."
+  },
+  "s26_t13": {
+    "sv": "Bra. Tack och ha en bra dag.",
+    "en": "Good. Thanks and have a nice day."
+  },
+  "s49_t0": {
+    "sv": "Försäkringsbolaget Trygg, hur kan jag hjälpa dig?",
+    "en": "Trygg Insurance, how can I help you?"
+  },
+  "s49_t1_a1": {
+    "sv": "Hej! Det har kommit mycket vatten i mitt kök. Jag vill använda min hemförsäkring. Golvet är trasigt.",
+    "instruction": "Say hello and explain why you’re calling.",
+    "en": "Hi! A lot of water has got into my kitchen. I’d like to make a claim on my home insurance. The floor is damaged.",
+    "extra": "The floor is damaged."
+  },
+  "s49_t1_a2": {
+    "sv": "Hej! Det kommer vatten från taket i mitt badrum. Jag vill använda min hemförsäkring. Jag tror att det kommer från grannen.",
+    "en": "Hi! Water is coming through my bathroom ceiling. I’d like to make a claim on my home insurance. I think it’s coming from my neighbour’s flat.",
+    "extra": "I think it’s coming from my neighbour’s flat."
+  },
+  "s49_t1_a3": {
+    "sv": "Hej! Det är vatten på golvet i mitt kök. Jag vill använda min hemförsäkring. Jag har aldrig haft ett sådant problem förut.",
+    "en": "Hi! There’s water on my kitchen floor. I’d like to make a claim on my home insurance. I’ve never had a problem like this before.",
+    "extra": "I’ve never had a problem like this before."
+  },
+  "s49_t2": {
+    "sv": "Oj, vad tråkigt. När och hur märkte du det?",
+    "en": "Oh, I’m sorry to hear that. When and how did you notice it?"
+  },
+  "s49_t3_a1": {
+    "sv": "I går kväll. Golvet var fullt av vatten.",
+    "instruction": "Reply.",
+    "en": "Last night. The floor was covered in water."
+  },
+  "s49_t3_a2": {
+    "sv": "Jag såg vatten på golvet i dag på morgonen.",
+    "en": "I saw water on the floor this morning."
+  },
+  "s49_t3_a3": {
+    "sv": "För två dagar sedan såg jag vatten på golvet.",
+    "en": "I saw water on the floor two days ago."
+  },
+  "s49_t4": {
+    "sv": "Kan du säga ditt namn och din adress, så letar jag fram din försäkring?",
+    "en": "Could you tell me your name and address so I can look up your policy?"
+  },
+  "s49_t5_a1": {
+    "sv": "Mubas Saeed, Storgatan fem i Esbo.",
+    "instruction": "Reply.",
+    "en": "Mubas Saeed, Storgatan 5 in Espoo."
+  },
+  "s49_t5_a2": {
+    "sv": "Jag heter Mubas Saeed och bor på Storgatan fem.",
+    "en": "My name’s Mubas Saeed and I live at Storgatan 5."
+  },
+  "s49_t5_a3": {
+    "sv": "Mubas Saeed. Storgatan fem.",
+    "en": "Mubas Saeed. Storgatan 5."
+  },
+  "s49_t6": {
+    "sv": "Tack. Tyvärr är den senaste räkningen inte betald, så försäkringen gäller inte just nu.",
+    "en": "Thanks. Unfortunately, the last bill hasn’t been paid, so your insurance isn’t valid at the moment."
+  },
+  "s49_t7_a1": {
+    "sv": "Men jag har inte fått någon räkning.",
+    "instruction": "Reply and say you haven’t received the bill.",
+    "en": "But I haven’t received a bill."
+  },
+  "s49_t7_a2": {
+    "sv": "Jag har inte fått den räkningen.",
+    "en": "I haven’t received that bill."
+  },
+  "s49_t7_a3": {
+    "sv": "Jag har aldrig fått den räkningen.",
+    "en": "I never got that bill."
+  },
+  "s49_t8": {
+    "sv": "Verkligen? Räkningen skickades för två månader sedan, och en påminnelse tre veckor senare.",
+    "en": "Really? We sent the bill two months ago and a reminder three weeks later."
+  },
+  "s49_t9_a1": {
+    "sv": "Jag har haft problem med posten.",
+    "instruction": "Reply and say you’ve had problems with the post.",
+    "en": "I’ve had problems with the post."
+  },
+  "s49_t9_a2": {
+    "sv": "Posten kommer inte alltid till mig.",
+    "en": "My post doesn’t always reach me."
+  },
+  "s49_t9_a3": {
+    "sv": "Många brev har försvunnit på sistone.",
+    "en": "A lot of letters have gone missing lately."
+  },
+  "s49_t10": {
+    "sv": "Ja, posten har varit dålig på sistone. Du har alltid betalat i tid, så vi försöker lösa det. Kan du komma till vårt kontor?",
+    "en": "Yes, the postal service has been poor lately. You’ve always paid on time, so we’ll try to sort it out. Can you come to our office?"
+  },
+  "s49_t11_a1": {
+    "sv": "Ja, i morgon klockan tio.",
+    "instruction": "Reply and say when you can come.",
+    "en": "Yes, tomorrow at ten."
+  },
+  "s49_t11_a2": {
+    "sv": "Ja, på fredag efter klockan tolv.",
+    "en": "Yes, on Friday after twelve."
+  },
+  "s49_t11_a3": {
+    "sv": "Ja, jag kan komma i dag efter fyra.",
+    "en": "Yes, I can come today after four."
+  },
+  "s49_t12": {
+    "sv": "Okej. Jag skriver in det i kalendern. Vi ses då.",
+    "en": "OK. I’ll put it in the calendar. See you then."
+  },
+  "s49_t13_a1": {
+    "sv": "Tack så mycket. Hej då!",
+    "instruction": "Say thank you and end the call.",
+    "en": "Thank you very much. Goodbye!"
+  },
+  "s49_t13_a2": {
+    "sv": "Tack för hjälpen!",
+    "en": "Thanks for your help!"
+  },
+  "s49_t13_a3": {
+    "sv": "Tack för hjälpen. Vi ses då!",
+    "en": "Thanks for your help. See you then!"
+  },
+  "s11_t0": {
+    "sv": "Hej, det är Maria.",
+    "en": "Hi, it’s Maria."
+  },
+  "s11_t1_a1": {
+    "sv": "Hej, det är Mubas. Jag är sjuk i dag.",
+    "instruction": "Introduce yourself and say why you’re calling.",
+    "en": "Hi, it’s Mubas. I’m ill today."
+  },
+  "s11_t1_a2": {
+    "sv": "Hej Maria, det är Mubas. Jag kan inte komma till jobbet i dag.",
+    "en": "Hi Maria, it’s Mubas. I can’t come to work today."
+  },
+  "s11_t1_a3": {
+    "sv": "Hej, det är Mubas. Tyvärr mår jag inte bra.",
+    "en": "Hi, it’s Mubas. Unfortunately, I’m not feeling well."
+  },
+  "s11_t2": {
+    "sv": "Åh nej. Vad är det?",
+    "en": "Oh no. What’s wrong?"
+  },
+  "s11_t3_a1": {
+    "sv": "Jag har feber och ont i huvudet.",
+    "instruction": "Explain.",
+    "en": "I’ve got a fever and a headache."
+  },
+  "s11_t3_a2": {
+    "sv": "Jag har hög feber.",
+    "en": "I’ve got a high fever."
+  },
+  "s11_t3_a3": {
+    "sv": "Jag har ont i magen.",
+    "en": "I’ve got a stomach ache."
+  },
+  "s11_t4": {
+    "sv": "Hur länge tror du att du är borta?",
+    "en": "How long do you think you’ll be off?"
+  },
+  "s11_t5_a1": {
+    "sv": "Kanske två dagar.",
+    "instruction": "Reply.",
+    "en": "Maybe two days."
+  },
+  "s11_t5_a2": {
+    "sv": "Jag hoppas att jag kommer tillbaka på torsdag.",
+    "en": "I hope to be back on Thursday."
+  },
+  "s11_t5_a3": {
+    "sv": "Jag vet inte än. Jag ringer i morgon.",
+    "en": "I don’t know yet. I’ll call tomorrow."
+  },
+  "s11_t6": {
+    "sv": "Okej. Kan någon ta hand om ditt möte i dag?",
+    "en": "OK. Can someone take care of your meeting today?"
+  },
+  "s11_t7_a1": {
+    "sv": "Kanske kan Anna ta det? Hon vet allt om projektet. Jag skickar mina papper till henne.",
+    "instruction": "Reply and make a suggestion.",
+    "en": "Maybe Anna could take it? She knows everything about the project. I’ll send her my documents.",
+    "extra": "I’ll send her my documents."
+  },
+  "s11_t7_a2": {
+    "sv": "Nej, ingen kan ta mötet. Kan vi flytta det till nästa vecka? Jag ringer kunden och säger det.",
+    "en": "No, no one can take the meeting. Can we move it to next week? I’ll call the client and let them know.",
+    "extra": "I’ll call the client and let them know."
+  },
+  "s11_t7_a3": {
+    "sv": "Jag tror inte det. Jag kan mejla kunden och flytta mötet. Det är inget stort problem.",
+    "en": "I don’t think so. I can email the client and reschedule the meeting. It’s not a big problem.",
+    "extra": "It’s not a big problem."
+  },
+  "s11_t8": {
+    "sv": "Bra. Krya på dig!",
+    "en": "Good. Get well soon!"
+  },
+  "s11_t9_a1": {
+    "sv": "Tack så mycket. Hej då!",
+    "instruction": "Say thank you and end the call.",
+    "en": "Thank you very much. Goodbye!"
+  },
+  "s11_t9_a2": {
+    "sv": "Tack. Jag ringer i morgon.",
+    "en": "Thanks. I’ll call tomorrow."
+  },
+  "s11_t9_a3": {
+    "sv": "Tack för att du förstår.",
+    "en": "Thanks for understanding."
+  },
+  "s11_t10": {
+    "sv": "Hej då!",
+    "en": "Bye!"
+  },
+  "s08_t0": {
+    "sv": "Hej! Har du tid för ett möte den här veckan?",
+    "en": "Hi! Do you have time for a meeting this week?"
+  },
+  "s08_t1_a1": {
+    "sv": "Ja, självklart. När passar det dig?",
+    "instruction": "Reply.",
+    "en": "Yes, of course. When would suit you?"
+  },
+  "s08_t1_a2": {
+    "sv": "Ja, gärna. Vilken dag?",
+    "en": "Yes, I’d be happy to. Which day?"
+  },
+  "s08_t1_a3": {
+    "sv": "Ja, men inte i dag.",
+    "en": "Yes, but not today."
+  },
+  "s08_t2": {
+    "sv": "Passar det på onsdag klockan nio?",
+    "en": "Would Wednesday at nine work for you?"
+  },
+  "s08_t3_a1": {
+    "sv": "Tyvärr inte. Kan vi ta torsdag klockan ett i stället? På onsdag har jag ett annat möte.",
+    "instruction": "Say no and suggest another time.",
+    "en": "Unfortunately not. Could we do Thursday at one instead? I’ve got another meeting on Wednesday.",
+    "extra": "I’ve got another meeting on Wednesday."
+  },
+  "s08_t3_a2": {
+    "sv": "Nej, då är jag hos läkaren. Går det på torsdag klockan ett? Då har jag tid hela eftermiddagen.",
+    "en": "No, I’ll be at the doctor’s then. Would Thursday at one work? I’m free all afternoon then.",
+    "extra": "I’m free all afternoon then."
+  },
+  "s08_t3_a3": {
+    "sv": "Tyvärr passar inte onsdag. Vad sägs om torsdag klockan ett? Jag är på en kurs på onsdag.",
+    "en": "Unfortunately, Wednesday doesn’t work for me. How about Thursday at one? I’m on a course on Wednesday.",
+    "extra": "I’m on a course on Wednesday."
+  },
+  "s08_t4": {
+    "sv": "Torsdag klockan ett går bra. Vad vill du prata om?",
+    "en": "Thursday at one is fine. What would you like to talk about?"
+  },
+  "s08_t5_a1": {
+    "sv": "Vi måste prata om det nya projektet. Kunden vill ha en plan till nästa vecka.",
+    "instruction": "Explain.",
+    "en": "We need to talk about the new project. The client wants a plan by next week.",
+    "extra": "The client wants a plan by next week."
+  },
+  "s08_t5_a2": {
+    "sv": "Jag vill planera nästa månad. Vi har mycket att göra i januari.",
+    "en": "I’d like to plan for next month. We have a lot to do in January.",
+    "extra": "We have a lot to do in January."
+  },
+  "s08_t5_a3": {
+    "sv": "Vi behöver prata om kunderna. Några kunder är inte nöjda.",
+    "en": "We need to talk about our customers. Some customers aren’t happy.",
+    "extra": "Some customers aren’t happy."
+  },
+  "s08_t6": {
+    "sv": "Okej. Ska jag boka ett rum?",
+    "en": "OK. Shall I book a room?"
+  },
+  "s08_t7_a1": {
+    "sv": "Ja, tack. Det är bra.",
+    "instruction": "Reply.",
+    "en": "Yes, please. That would be good."
+  },
+  "s08_t7_a2": {
+    "sv": "Nej, jag bokar rummet.",
+    "en": "No, I’ll book the room."
+  },
+  "s08_t7_a3": {
+    "sv": "Vi kan sitta i köket.",
+    "en": "We can sit in the kitchen."
+  },
+  "s08_t8": {
+    "sv": "Bra. Ska vi bjuda chefen också?",
+    "en": "Good. Shall we invite the boss too?"
+  },
+  "s08_t9_a1": {
+    "sv": "Ja, det är bra.",
+    "instruction": "Give your opinion.",
+    "en": "Yes, that’s a good idea."
+  },
+  "s08_t9_a2": {
+    "sv": "Nej, inte den här gången.",
+    "en": "No, not this time."
+  },
+  "s08_t9_a3": {
+    "sv": "Kanske. Jag frågar henne i dag.",
+    "en": "Maybe. I’ll ask her today."
+  },
+  "s08_t10": {
+    "sv": "Okej, vi ses på torsdag!",
+    "en": "OK, see you on Thursday!"
+  },
+  "s12_t0": {
+    "sv": "Välkommen! Kan du berätta lite om dig själv?",
+    "en": "Welcome! Could you tell us a little about yourself?"
+  },
+  "s12_t1_a1": {
+    "sv": "Jag heter Mubas. Jag bor i Esbo och jobbar på ett kontor. På fritiden tränar jag och lär mig svenska.",
+    "instruction": "Introduce yourself.",
+    "en": "My name’s Mubas. I live in Espoo and work in an office. In my free time, I work out and study Swedish.",
+    "extra": "In my free time, I work out and study Swedish."
+  },
+  "s12_t1_a2": {
+    "sv": "Jag heter Mubas. Jag har bott i Finland i flera år. Jag har jobbat med kunder i fem år.",
+    "en": "My name’s Mubas. I’ve lived in Finland for several years. I’ve worked with customers for five years.",
+    "extra": "I’ve worked with customers for five years."
+  },
+  "s12_t1_a3": {
+    "sv": "Jag heter Mubas. Jag är glad och gillar att lära mig nya saker. Jag kommer från en stor familj.",
+    "en": "My name’s Mubas. I’m cheerful and I like learning new things. I come from a big family.",
+    "extra": "I come from a big family."
+  },
+  "s12_t2": {
+    "sv": "Varför vill du ha det här jobbet?",
+    "en": "Why do you want this job?"
+  },
+  "s12_t3_a1": {
+    "sv": "Jobbet verkar intressant, och jag vill lära mig mer. Jag har läst mycket om ert företag.",
+    "instruction": "Reply.",
+    "en": "The job sounds interesting, and I’d like to learn more. I’ve read a lot about your company.",
+    "extra": "I’ve read a lot about your company."
+  },
+  "s12_t3_a2": {
+    "sv": "Jag vill lära mig nya saker. Jag har hört bra saker om er.",
+    "en": "I want to learn new things. I’ve heard good things about you.",
+    "extra": "I’ve heard good things about you."
+  },
+  "s12_t3_a3": {
+    "sv": "Jag gillar att jobba med människor. I det här jobbet träffar man många kunder.",
+    "en": "I like working with people. You meet a lot of customers in this job.",
+    "extra": "You meet a lot of customers in this job."
+  },
+  "s12_t4": {
+    "sv": "Vad är du bra på?",
+    "en": "What are you good at?"
+  },
+  "s12_t5_a1": {
+    "sv": "Jag är bra på datorer. Jag lär mig nya program snabbt.",
+    "instruction": "Explain.",
+    "en": "I’m good with computers. I learn to use new software quickly.",
+    "extra": "I learn to use new software quickly."
+  },
+  "s12_t5_a2": {
+    "sv": "Jag är alltid i tid och jobbar noga. Jag gör inte många fel.",
+    "en": "I’m always on time and I work carefully. I don’t make many mistakes.",
+    "extra": "I don’t make many mistakes."
+  },
+  "s12_t5_a3": {
+    "sv": "Jag är bra på att jobba med andra. Jag lyssnar och hjälper gärna till.",
+    "en": "I’m good at working with others. I listen and I’m happy to help.",
+    "extra": "I listen and I’m happy to help."
+  },
+  "s12_t6": {
+    "sv": "Kan du jobba på helger?",
+    "en": "Can you work at weekends?"
+  },
+  "s12_t7_a1": {
+    "sv": "Ja, det går bra.",
+    "instruction": "Reply.",
+    "en": "Yes, that’s fine."
+  },
+  "s12_t7_a2": {
+    "sv": "Ibland, men inte varje helg.",
+    "en": "Sometimes, but not every weekend."
+  },
+  "s12_t7_a3": {
+    "sv": "Helst inte, men det går om det behövs.",
+    "en": "I’d rather not, but I can if necessary."
+  },
+  "s12_t8": {
+    "sv": "Har du några frågor till oss?",
+    "en": "Do you have any questions for us?"
+  },
+  "s12_t9_a1": {
+    "sv": "Ja. När kan jag börja?",
+    "instruction": "Ask a question.",
+    "en": "Yes. When can I start?"
+  },
+  "s12_t9_a2": {
+    "sv": "Hur ser en vanlig arbetsdag ut?",
+    "en": "What’s a typical working day like?"
+  },
+  "s12_t9_a3": {
+    "sv": "Hur många kollegor får jag?",
+    "en": "How many colleagues will I have?"
+  },
+  "s12_t10": {
+    "sv": "Bra frågor. Vi hör av oss nästa vecka.",
+    "en": "Good questions. We’ll be in touch next week."
+  },
+  "s36_t0": {
+    "sv": "Nieminen.",
+    "en": "Nieminen speaking."
+  },
+  "s36_t1_a1": {
+    "sv": "Hej, det är Mubas. Jag är sjuk i dag.",
+    "instruction": "Introduce yourself and explain why you’re calling.",
+    "en": "Hi, it’s Mubas. I’m ill today."
+  },
+  "s36_t1_a2": {
+    "sv": "Hej, Mubas här. Jag är sjuk och kan inte jobba i dag.",
+    "en": "Hi, Mubas here. I’m ill and can’t work today."
+  },
+  "s36_t1_a3": {
+    "sv": "Hej, det är Mubas. Jag har feber.",
+    "en": "Hi, it’s Mubas. I’ve got a fever."
+  },
+  "s36_t2": {
+    "sv": "Ah, det går inte att hjälpa. Har du ringt företagshälsovården?",
+    "en": "Ah, it can’t be helped. Have you called occupational health?"
+  },
+  "s36_t3_a1": {
+    "sv": "Ja, jag har en tid klockan tio.",
+    "instruction": "Reply.",
+    "en": "Yes, I have an appointment at ten."
+  },
+  "s36_t3_a2": {
+    "sv": "Nej, inte än. Jag ringer dem nu.",
+    "en": "No, not yet. I’ll call them now."
+  },
+  "s36_t3_a3": {
+    "sv": "Ja, jag ringde tidigt i dag.",
+    "en": "Yes, I called early today."
+  },
+  "s36_t4": {
+    "sv": "Okej. Har du något viktigt arbete som behöver en ersättare?",
+    "en": "OK. Do you have any important work that someone needs to cover for you?"
+  },
+  "s36_t5_a1": {
+    "sv": "Ja, jag har ett möte klockan två. Kan någon ta det?",
+    "instruction": "Reply.",
+    "en": "Yes, I have a meeting at two. Can someone take it?"
+  },
+  "s36_t5_a2": {
+    "sv": "Nej, inget viktigt i dag.",
+    "en": "No, nothing important today."
+  },
+  "s36_t5_a3": {
+    "sv": "Ja, rapporten. Anna kan hjälpa till.",
+    "en": "Yes, the report. Anna can help."
+  },
+  "s36_t6": {
+    "sv": "Okej. Krya på dig. Säg till när du vet hur lång din sjukskrivning blir.",
+    "en": "OK. Get well soon. Let me know when you know how long you’ll be on sick leave."
+  },
+  "s36_t7_a1": {
+    "sv": "Tack, jag ringer i morgon.",
+    "instruction": "Reply.",
+    "en": "Thanks, I’ll call tomorrow."
+  },
+  "s36_t7_a2": {
+    "sv": "Okej, det gör jag. Tack.",
+    "en": "OK, I’ll do that. Thanks."
+  },
+  "s36_t7_a3": {
+    "sv": "Tack, jag hör av mig.",
+    "en": "Thanks, I’ll be in touch."
+  },
+  "s37_t0": {
+    "sv": "Vilken bra presentation den andra var i dag! Gillade du den?",
+    "en": "The second presentation today was so good! Did you like it?"
+  },
+  "s37_t1_a1": {
+    "sv": "Ja, den var mycket intressant.",
+    "instruction": "Reply and say what you thought of the presentation.",
+    "en": "Yes, it was very interesting."
+  },
+  "s37_t1_a2": {
+    "sv": "Ja, jag gillade den. Hon pratade tydligt.",
+    "en": "Yes, I liked it. She spoke clearly."
+  },
+  "s37_t1_a3": {
+    "sv": "Ja, den var bra, men lite lång.",
+    "en": "Yes, it was good, but a bit long."
+  },
+  "s37_t2": {
+    "sv": "Jag kommer inte ihåg vad hon heter. Minns du vilken tid hennes presentation var?",
+    "en": "I can’t remember her name. Do you remember what time her presentation was?"
+  },
+  "s37_t3_a1": {
+    "sv": "Den var klockan tio.",
+    "instruction": "Reply.",
+    "en": "It was at ten."
+  },
+  "s37_t3_a2": {
+    "sv": "Efter klockan tolv, tror jag.",
+    "en": "After twelve, I think."
+  },
+  "s37_t3_a3": {
+    "sv": "Jag tror att den var klockan elva.",
+    "en": "I think it was at eleven."
+  },
+  "s37_t4": {
+    "sv": "Ja, här! Helena Roihu. Jag blev inspirerad när jag lyssnade. Hur var det för dig?",
+    "en": "Yes, here it is! Helena Roihu. I felt inspired listening to her. How about you?"
+  },
+  "s37_t5_a1": {
+    "sv": "Jag också. Jag lärde mig mycket.",
+    "instruction": "Reply.",
+    "en": "Me too. I learnt a lot."
+  },
+  "s37_t5_a2": {
+    "sv": "Ja, jag fick mycket att tänka på.",
+    "en": "Yes, it gave me a lot to think about."
+  },
+  "s37_t5_a3": {
+    "sv": "Jag tyckte att den var bra.",
+    "en": "I thought it was good."
+  },
+  "s37_t6": {
+    "sv": "Den tredje talaren var också bra, men ämnet var inte så intressant.",
+    "en": "The third speaker was good too, but the topic wasn’t that interesting."
+  },
+  "s37_t7_a1": {
+    "sv": "Jag håller med. När och var är nästa presentation? Jag vill inte komma för sent.",
+    "instruction": "Comment and ask when and where the next presentation is.",
+    "en": "I agree. When and where is the next presentation? I don’t want to be late.",
+    "extra": "I don’t want to be late."
+  },
+  "s37_t7_a2": {
+    "sv": "Ja, det var lite tråkigt. Var och när börjar nästa? Jag hoppas att den är bättre.",
+    "en": "Yes, it was a bit boring. Where and when does the next one start? I hope it’s better.",
+    "extra": "I hope it’s better."
+  },
+  "s37_t7_a3": {
+    "sv": "Kanske. Vet du var och när nästa presentation är? Jag har inte programmet.",
+    "en": "Maybe. Do you know where and when the next presentation is? I don’t have the programme.",
+    "extra": "I don’t have the programme."
+  },
+  "s37_t8": {
+    "sv": "Den är där borta i rum tre. Den börjar om fem minuter. Ska vi ta lite kaffe med oss?",
+    "en": "It’s over there in room three. It starts in five minutes. Shall we take some coffee with us?"
+  },
+  "s37_t9_a1": {
+    "sv": "Ja, gärna!",
+    "instruction": "Reply.",
+    "en": "Yes, I’d love to!"
+  },
+  "s37_t9_a2": {
+    "sv": "Ja, vi går.",
+    "en": "Yes, let’s go."
+  },
+  "s37_t9_a3": {
+    "sv": "Ja, jag behöver kaffe.",
+    "en": "Yes, I need coffee."
+  },
+  "s38_t0": {
+    "sv": "Vi måste träffas och prata om projektet. När har du tid?",
+    "en": "We need to meet to talk about the project. When are you free?"
+  },
+  "s38_t1_a1": {
+    "sv": "Passar måndag nästa vecka klockan tio?",
+    "en": "Would next Monday at ten work for you?",
+    "instruction": "Reply and suggest a time next week."
+  },
+  "s38_t1_a2": {
+    "sv": "Jag har tid på tisdag nästa vecka efter tolv.",
+    "en": "I’m free after twelve next Tuesday."
+  },
+  "s38_t1_a3": {
+    "sv": "Vad sägs om onsdag morgon nästa vecka?",
+    "en": "How about Wednesday morning next week?"
+  },
+  "s38_t2": {
+    "sv": "Låt mig kolla. Hmm, det passar inte. Vad sägs om fredag morgon?",
+    "en": "Let me check. Hmm, that won’t work. How about Friday morning?"
+  },
+  "s38_t3_a1": {
+    "sv": "Tyvärr, på fredag är jag ledig.",
+    "en": "Sorry, I’m off on Friday.",
+    "instruction": "Say no and explain why."
+  },
+  "s38_t3_a2": {
+    "sv": "Nej, jag har ett annat möte då.",
+    "en": "No, I have another meeting then."
+  },
+  "s38_t3_a3": {
+    "sv": "Det går inte. Jag är på en kurs.",
+    "en": "I can’t. I’m on a course."
+  },
+  "s38_t4": {
+    "sv": "Då måste vi vänta några veckor. Vad sägs om tisdag den tjugofemte?",
+    "en": "Then we’ll have to wait a few weeks. How about Tuesday the twenty-fifth?"
+  },
+  "s38_t5_a1": {
+    "sv": "Ja, det går bra. Klockan nio?",
+    "en": "Yes, that works. How about nine?",
+    "instruction": "Say yes and suggest a time."
+  },
+  "s38_t5_a2": {
+    "sv": "Ja, gärna. På eftermiddagen?",
+    "en": "Yes, I’d love to. In the afternoon?"
+  },
+  "s38_t5_a3": {
+    "sv": "Ja, tisdag klockan två passar.",
+    "en": "Yes, Tuesday at two works for me."
+  },
+  "s38_t6": {
+    "sv": "Ja, det går bra. Det är svårt att hitta en tid som passar oss båda.",
+    "en": "Yes, that’s fine. It’s hard to find a time that works for both of us."
+  },
+  "s38_t7_a1": {
+    "sv": "Ja, jag har många möten den här veckan. Jag jobbar ofta till klockan sex.",
+    "en": "Yes, I have a lot of meetings this week. I often work until six.",
+    "instruction": "Reply and explain why you’re busy.",
+    "extra": "I often work until six."
+  },
+  "s38_t7_a2": {
+    "sv": "Ja, vi har många nya kunder. Alla vill ha hjälp på en gång.",
+    "en": "Yes, we have a lot of new clients. They all want help at once.",
+    "extra": "They all want help at once."
+  },
+  "s38_t7_a3": {
+    "sv": "Ja, jag har tre projekt på en gång. Det är lite för mycket för mig.",
+    "en": "Yes, I’m working on three projects at once. It’s a bit too much for me.",
+    "extra": "It’s a bit too much for me."
+  },
+  "s38_t8": {
+    "sv": "Så är det. Men bra att vi har en tid nu. Jag skickar ett meddelande om var vi träffas.",
+    "en": "It is. But I’m glad we’ve found a time now. I’ll send you a message about where we’re meeting."
+  },
+  "s38_t9_a1": {
+    "sv": "Bra, tack. Vi ses då.",
+    "en": "Great, thanks. See you then.",
+    "instruction": "Reply."
+  },
+  "s38_t9_a2": {
+    "sv": "Okej, jag väntar på ditt meddelande.",
+    "en": "OK, I’ll wait for your message."
+  },
+  "s38_t9_a3": {
+    "sv": "Toppen, tack!",
+    "en": "Great, thanks!"
+  },
+  "s39_t0": {
+    "sv": "Det var länge sedan vi sågs. Var har du varit?",
+    "en": "It’s been a while since we last saw each other. Where have you been?"
+  },
+  "s39_t1_a1": {
+    "sv": "Jag var på en affärsresa i Stockholm.",
+    "en": "I was on a business trip to Stockholm.",
+    "instruction": "Reply and say where you went on your business trip."
+  },
+  "s39_t1_a2": {
+    "sv": "Jag har varit i Berlin i en vecka.",
+    "en": "I’ve been in Berlin for a week."
+  },
+  "s39_t1_a3": {
+    "sv": "Jag var på en kurs i London.",
+    "en": "I was on a course in London."
+  },
+  "s39_t2": {
+    "sv": "Jaha. Hur var resan?",
+    "en": "Oh, I see. How was the trip?"
+  },
+  "s39_t3_a1": {
+    "sv": "Bra! Jag träffade nya kunder. Vi åt middag med dem varje kväll.",
+    "en": "Good! I met some new clients. We had dinner with them every evening.",
+    "instruction": "Reply and explain what you did.",
+    "extra": "We had dinner with them every evening."
+  },
+  "s39_t3_a2": {
+    "sv": "Den var intressant. Jag var på en stor kurs. Jag lärde mig mycket nytt.",
+    "en": "It was interesting. I attended a big training course. I learned lots of new things.",
+    "extra": "I learned lots of new things."
+  },
+  "s39_t3_a3": {
+    "sv": "Bra, men jobbig. Vi hade många möten. Jag hade ingen tid att se staden.",
+    "en": "Good, but tiring. We had a lot of meetings. I didn’t have time to see the city.",
+    "extra": "I didn’t have time to see the city."
+  },
+  "s39_t4": {
+    "sv": "Var allt bra ordnat? Hotell och sådant?",
+    "en": "Was everything well organised? The hotel and so on?"
+  },
+  "s39_t5_a1": {
+    "sv": "Ja, hotellet var mycket bra.",
+    "en": "Yes, the hotel was very good.",
+    "instruction": "Reply."
+  },
+  "s39_t5_a2": {
+    "sv": "Ja, allt fungerade bra.",
+    "en": "Yes, everything went well."
+  },
+  "s39_t5_a3": {
+    "sv": "Hotellet var okej, men lite dyrt.",
+    "en": "The hotel was OK, but a bit expensive."
+  },
+  "s39_t6": {
+    "sv": "Det låter bra! Hur var frukosten på hotellet?",
+    "en": "That sounds good! How was breakfast at the hotel?"
+  },
+  "s39_t7_a1": {
+    "sv": "Den var mycket god.",
+    "en": "It was delicious.",
+    "instruction": "Reply."
+  },
+  "s39_t7_a2": {
+    "sv": "Den var okej.",
+    "en": "It was OK."
+  },
+  "s39_t7_a3": {
+    "sv": "Det fanns mycket att välja på.",
+    "en": "There was plenty to choose from."
+  },
+  "s39_t8": {
+    "sv": "Det är trevligt att resa ibland, men affärsresor är jobbiga. Hur känner du dig nu?",
+    "en": "It’s nice to travel sometimes, but business trips are tiring. How do you feel now?"
+  },
+  "s39_t9_a1": {
+    "sv": "Jag är lite trött.",
+    "en": "I’m a bit tired.",
+    "instruction": "Reply."
+  },
+  "s39_t9_a2": {
+    "sv": "Jag mår bra, men jag behöver sova.",
+    "en": "I’m fine, but I need some sleep."
+  },
+  "s39_t9_a3": {
+    "sv": "Bra, det är skönt att vara hemma.",
+    "en": "Good, it’s nice to be home."
+  },
+  "s39_t10": {
+    "sv": "Men nu måste jag tillbaka till jobbet. Trevligt att se dig igen.",
+    "en": "Well, I need to get back to work now. It was nice to see you again."
+  },
+  "s15_t0": {
+    "sv": "Ursäkta, talar du svenska?",
+    "en": "Excuse me, do you speak Swedish?"
+  },
+  "s15_t1_a1": {
+    "sv": "Ja, lite. Kan jag hjälpa dig?",
+    "en": "Yes, a little. Can I help you?",
+    "instruction": "Reply."
+  },
+  "s15_t1_a2": {
+    "sv": "Ja, jag talar lite svenska.",
+    "en": "Yes, I speak a little Swedish."
+  },
+  "s15_t1_a3": {
+    "sv": "Ja. Vad behöver du?",
+    "en": "Yes. What do you need?"
+  },
+  "s15_t2": {
+    "sv": "Jag letar efter tågstationen. Är den långt härifrån?",
+    "en": "I’m looking for the train station. Is it far from here?"
+  },
+  "s15_t3_a1": {
+    "sv": "Nej, den är ganska nära.",
+    "en": "No, it’s quite close.",
+    "instruction": "Reply."
+  },
+  "s15_t3_a2": {
+    "sv": "Det tar ungefär tio minuter till fots.",
+    "en": "It’s about a ten-minute walk."
+  },
+  "s15_t3_a3": {
+    "sv": "Nej, bara fem minuter härifrån.",
+    "en": "No, it’s only five minutes from here."
+  },
+  "s15_t4": {
+    "sv": "Hur går jag dit?",
+    "en": "How do I get there on foot?"
+  },
+  "s15_t5_a1": {
+    "sv": "Gå rakt fram och sväng sedan vänster. Då ser du stationen på höger sida.",
+    "en": "Go straight ahead and then turn left. You’ll see the station on your right.",
+    "instruction": "Give directions.",
+    "extra": "You’ll see the station on your right."
+  },
+  "s15_t5_a2": {
+    "sv": "Gå till höger vid banken. Där ser du den. Det är ett stort grått hus.",
+    "en": "Turn right at the bank. You’ll see it there. It’s a big grey building.",
+    "extra": "It’s a big grey building."
+  },
+  "s15_t5_a3": {
+    "sv": "Gå på den här gatan. Sedan ligger den till höger. Den är mycket stor.",
+    "en": "Walk down this street. It’ll be on your right. It’s very big.",
+    "extra": "It’s very big."
+  },
+  "s15_t6": {
+    "sv": "Finns det en buss också?",
+    "en": "Is there a bus too?"
+  },
+  "s15_t7_a1": {
+    "sv": "Ja, buss nummer två går dit.",
+    "en": "Yes, the number two bus goes there.",
+    "instruction": "Reply."
+  },
+  "s15_t7_a2": {
+    "sv": "Ja, men det går fortare att gå.",
+    "en": "Yes, but it’s quicker to walk."
+  },
+  "s15_t7_a3": {
+    "sv": "Jag tror det. Bussen går från gatan där borta.",
+    "en": "I think so. The bus leaves from that street over there."
+  },
+  "s15_t8": {
+    "sv": "Tack så mycket för hjälpen!",
+    "en": "Thanks so much for your help!"
+  },
+  "s15_t9_a1": {
+    "sv": "Ingen orsak. Trevlig resa!",
+    "en": "You’re welcome. Have a good trip!",
+    "instruction": "Reply and end the conversation."
+  },
+  "s15_t9_a2": {
+    "sv": "Inga problem! Ha en bra dag.",
+    "en": "No problem! Have a nice day."
+  },
+  "s15_t9_a3": {
+    "sv": "Det var så lite. Lycka till!",
+    "en": "It was nothing. Good luck!"
+  },
+  "s15_t10": {
+    "sv": "Tack, hej då!",
+    "en": "Thanks, bye!"
+  },
+  "s13_t0": {
+    "sv": "Hej, hur kan jag hjälpa dig?",
+    "en": "Hi, how can I help you?"
+  },
+  "s13_t1_a1": {
+    "sv": "Hej, jag är förkyld. Har ni något som hjälper?",
+    "en": "Hi, I have a cold. Do you have anything that would help?",
+    "instruction": "Say what you need."
+  },
+  "s13_t1_a2": {
+    "sv": "Hej! Jag behöver något mot ont i huvudet.",
+    "en": "Hi! I need something for a headache."
+  },
+  "s13_t1_a3": {
+    "sv": "Hej, jag har ont i halsen. Vad kan jag ta?",
+    "en": "Hi, I have a sore throat. What can I take?"
+  },
+  "s13_t2": {
+    "sv": "Har du feber också?",
+    "en": "Do you have a fever too?"
+  },
+  "s13_t3_a1": {
+    "sv": "Nej, ingen feber.",
+    "en": "No, no fever.",
+    "instruction": "Reply."
+  },
+  "s13_t3_a2": {
+    "sv": "Ja, lite feber.",
+    "en": "Yes, a slight fever."
+  },
+  "s13_t3_a3": {
+    "sv": "Jag tror inte det.",
+    "en": "I don’t think so."
+  },
+  "s13_t4": {
+    "sv": "Då rekommenderar jag de här tabletterna.",
+    "en": "In that case, I recommend these tablets."
+  },
+  "s13_t5_a1": {
+    "sv": "Hur många ska jag ta?",
+    "en": "How many should I take?",
+    "instruction": "Ask how to take them."
+  },
+  "s13_t5_a2": {
+    "sv": "Hur ofta kan jag ta dem?",
+    "en": "How often can I take them?"
+  },
+  "s13_t5_a3": {
+    "sv": "Hur många ska jag ta och hur ofta?",
+    "en": "How many should I take and how often?"
+  },
+  "s13_t6": {
+    "sv": "Två tabletter tre gånger om dagen.",
+    "en": "Two tablets three times a day."
+  },
+  "s13_t7_a1": {
+    "sv": "Okej. Vad kostar de?",
+    "en": "OK. How much do they cost?",
+    "instruction": "Ask about the price."
+  },
+  "s13_t7_a2": {
+    "sv": "Tack. Hur mycket blir det?",
+    "en": "Thanks. How much will that be?"
+  },
+  "s13_t7_a3": {
+    "sv": "Bra. Vad blir det?",
+    "en": "Good. How much is that?"
+  },
+  "s13_t8": {
+    "sv": "Det blir åtta euro.",
+    "en": "That’ll be eight euros."
+  },
+  "s13_t9_a1": {
+    "sv": "Jag betalar med kort. Tack, hej då!",
+    "en": "I’ll pay by card. Thanks, bye!",
+    "instruction": "Pay and end the conversation."
+  },
+  "s13_t9_a2": {
+    "sv": "Här är kortet. Tack!",
+    "en": "Here’s my card. Thanks!"
+  },
+  "s13_t9_a3": {
+    "sv": "Här är åtta euro. Tack för hjälpen!",
+    "en": "Here’s eight euros. Thanks for your help!"
+  },
+  "s13_t10": {
+    "sv": "Krya på dig!",
+    "en": "Get well soon!"
+  },
+  "s19_t0": {
+    "sv": "Hej! Hjälp! På inbjudan till företagsfesten står det mörk kostym. Vad ska du ha på dig?",
+    "en": "Hi! Help! The invitation to the company party says “dark suit”. What are you going to wear?"
+  },
+  "s19_t1_a1": {
+    "sv": "Jag ska ha min svarta kostym.",
+    "en": "I’m going to wear my black suit.",
+    "instruction": "Reply."
+  },
+  "s19_t1_a2": {
+    "sv": "Jag har en blå kostym och en vit skjorta.",
+    "en": "I have a blue suit and a white shirt."
+  },
+  "s19_t1_a3": {
+    "sv": "Jag vet inte än. Kanske min mörka kostym.",
+    "en": "I don’t know yet. Maybe my dark suit."
+  },
+  "s19_t2": {
+    "sv": "Åh nej! För kvinnor betyder det en lång klänning, och jag har ingen. Kan jag ha den korta klänningen?",
+    "en": "Oh no! For women that means a long dress, and I don’t have one. Can I wear my short dress?"
+  },
+  "s19_t3_a1": {
+    "sv": "Jag tycker att en lång klänning är bättre. Alla andra kommer att ha långa klänningar.",
+    "en": "I think a long dress would be better. Everyone else will be wearing long dresses.",
+    "instruction": "Give your opinion.",
+    "extra": "Everyone else will be wearing long dresses."
+  },
+  "s19_t3_a2": {
+    "sv": "Jag tror att den korta är för enkel för den här festen. Det är en fin fest.",
+    "en": "I think the short one is too plain for this party. It’s a formal event.",
+    "extra": "It’s a formal event."
+  },
+  "s19_t3_a3": {
+    "sv": "Hmm, det är en fin fest, så jag skulle köpa en lång. Du kan använda den igen.",
+    "en": "Hmm, it’s a formal event, so I’d buy a long one. You can wear it again.",
+    "extra": "You can wear it again."
+  },
+  "s19_t4": {
+    "sv": "Ja, det stämmer. Jag måste nog gå och handla. Men jag känner inte staden. Var kan jag köpa en sådan klänning?",
+    "en": "Yes, that’s true. I suppose I’ll have to go shopping. But I don’t know the city. Where can I buy a dress like that?"
+  },
+  "s19_t5_a1": {
+    "sv": "Det finns bra affärer i centrum.",
+    "en": "There are some good shops in the city centre.",
+    "instruction": "Reply."
+  },
+  "s19_t5_a2": {
+    "sv": "Prova de stora affärerna i centrum.",
+    "en": "Try the big shops in the city centre."
+  },
+  "s19_t5_a3": {
+    "sv": "Du kan titta i affärerna nära bussen.",
+    "en": "You could look in the shops near the bus stop."
+  },
+  "s19_t6": {
+    "sv": "Det låter bra! Vill du följa med mig och säga om jag ser hemsk ut?",
+    "en": "That sounds good! Will you come with me and tell me if I look awful?"
+  },
+  "s19_t7_a1": {
+    "sv": "Ja, gärna! Vi kan gå på lördag.",
+    "en": "Yes, I’d love to! We can go on Saturday.",
+    "instruction": "Reply."
+  },
+  "s19_t7_a2": {
+    "sv": "Visst, jag följer med.",
+    "en": "Sure, I’ll come with you."
+  },
+  "s19_t7_a3": {
+    "sv": "Tyvärr har jag inte tid, men skicka en bild!",
+    "en": "Sorry, I don’t have time, but send me a photo!"
+  },
+  "s19_t8": {
+    "sv": "Okej, tack! Nu måste jag gå.",
+    "en": "OK, thanks! I have to go now."
+  },
+  "s27_t0": {
+    "sv": "Ilona Idrottscentrum, hur kan jag hjälpa till?",
+    "en": "Ilona Sports Centre, how can I help?"
+  },
+  "s27_t1_a1": {
+    "sv": "Hej, jag heter Mubas. Jag glömde min jacka hos er. Det var efter träningen.",
+    "en": "Hi, my name is Mubas. I left my jacket at your gym. It was after my workout.",
+    "instruction": "Introduce yourself and explain why you’re calling.",
+    "extra": "It was after my workout."
+  },
+  "s27_t1_a2": {
+    "sv": "Hej, det är Mubas. Jag tror att jag glömde min mössa på gymmet. Den är ny, så jag vill gärna ha den.",
+    "en": "Hi, it’s Mubas. I think I left my hat at the gym. It’s new, so I’d really like to get it back.",
+    "extra": "It’s new, so I’d really like to get it back."
+  },
+  "s27_t1_a3": {
+    "sv": "Hej, jag heter Mubas. Jag har glömt min väska hos er. Mina nycklar är i väskan.",
+    "en": "Hi, my name is Mubas. I’ve left my bag at your gym. My keys are in the bag.",
+    "extra": "My keys are in the bag."
+  },
+  "s27_t2": {
+    "sv": "Vad synd! Kan du säga hur den ser ut?",
+    "en": "Oh, that’s a shame! Can you tell me what it looks like?"
+  },
+  "s27_t3_a1": {
+    "sv": "Den är svart och ganska stor. Jag köpte den förra veckan.",
+    "en": "It’s black and quite big. I bought it last week.",
+    "instruction": "Reply and give at least two details about the item.",
+    "extra": "I bought it last week."
+  },
+  "s27_t3_a2": {
+    "sv": "Den är röd och ganska liten. Min mamma har gjort den.",
+    "en": "It’s red and quite small. My mum made it.",
+    "extra": "My mum made it."
+  },
+  "s27_t3_a3": {
+    "sv": "Den är blå och har ett rött märke. Mitt namn står på den.",
+    "en": "It’s blue with a red logo. My name is on it.",
+    "extra": "My name is on it."
+  },
+  "s27_t4": {
+    "sv": "Hmm. Vi har inte fått in något sådant. När tappade du den?",
+    "en": "Hmm. No one’s handed in anything like that. When did you lose it?"
+  },
+  "s27_t5_a1": {
+    "sv": "I går kväll, ungefär klockan sju.",
+    "en": "Yesterday evening, around seven.",
+    "instruction": "Answer the question."
+  },
+  "s27_t5_a2": {
+    "sv": "I måndags efter jobbet.",
+    "en": "On Monday after work."
+  },
+  "s27_t5_a3": {
+    "sv": "I dag på morgonen, klockan åtta.",
+    "en": "This morning at eight."
+  },
+  "s27_t6": {
+    "sv": "Den kanske finns kvar. Jag kan sätta upp en lapp. Vem kontaktar vi?",
+    "en": "It might still be here. I can put up a notice. Who should we contact?"
+  },
+  "s27_t7_a1": {
+    "sv": "Ja, tack. Ring mig på 040 123 4567.",
+    "en": "Yes, please. Call me on 040 123 4567.",
+    "instruction": "Say yes and give your contact details."
+  },
+  "s27_t7_a2": {
+    "sv": "Ja gärna. Mitt namn är Mubas, och numret är 040 123 4567.",
+    "en": "Yes, please. My name is Mubas and my number is 040 123 4567."
+  },
+  "s27_t7_a3": {
+    "sv": "Ja tack. Mitt nummer är 040 123 4567.",
+    "en": "Yes, thanks. My number is 040 123 4567."
+  },
+  "s27_t8": {
+    "sv": "Okej. Jag sätter upp en lapp och hoppas att den dyker upp.",
+    "en": "OK. I’ll put up a notice and hope it turns up."
+  },
+  "s27_t9_a1": {
+    "sv": "Tack så mycket. Hej då!",
+    "en": "Thank you very much. Goodbye!",
+    "instruction": "End the call politely."
+  },
+  "s27_t9_a2": {
+    "sv": "Tack för hjälpen!",
+    "en": "Thanks for your help!"
+  },
+  "s27_t9_a3": {
+    "sv": "Bra, tack. Ha en bra dag!",
+    "en": "Great, thanks. Have a nice day!"
+  },
+  "s30_t0_a1": {
+    "sv": "Ursäkta, kan du hjälpa mig?",
+    "en": "Excuse me, can you help me?",
+    "instruction": "Ask the person walking towards you for help."
+  },
+  "s30_t0_a2": {
+    "sv": "Ursäkta, jag har gått vilse. Kan du hjälpa mig?",
+    "en": "Excuse me, I’m lost. Can you help me?"
+  },
+  "s30_t0_a3": {
+    "sv": "Hej, har du tid att hjälpa mig?",
+    "en": "Hi, do you have time to help me?"
+  },
+  "s30_t1": {
+    "sv": "Ja, självklart. Vart är du på väg?",
+    "en": "Yes, of course. Where are you heading?"
+  },
+  "s30_t2_a1": {
+    "sv": "Jag ska till stationen.",
+    "en": "I’m going to the station.",
+    "instruction": "Reply."
+  },
+  "s30_t2_a2": {
+    "sv": "Jag letar efter museet.",
+    "en": "I’m looking for the museum."
+  },
+  "s30_t2_a3": {
+    "sv": "Jag ska till Hotell Plaza.",
+    "en": "I’m going to the Plaza Hotel."
+  },
+  "s30_t3": {
+    "sv": "Tur att du är i närheten. Ser du den stora byggnaden där borta?",
+    "en": "Luckily, you’re close by. Can you see that big building over there?"
+  },
+  "s30_t4_a1": {
+    "sv": "Den gula?",
+    "en": "The yellow one?",
+    "instruction": "Say what colour the building is."
+  },
+  "s30_t4_a2": {
+    "sv": "Menar du den röda byggnaden?",
+    "en": "Do you mean the red building?"
+  },
+  "s30_t4_a3": {
+    "sv": "Ja, den vita?",
+    "en": "Yes, the white one?"
+  },
+  "s30_t5": {
+    "sv": "Ja, det är den. Gå rakt fram till byggnaden. Sväng sedan till vänster och gå två kvarter rakt fram.",
+    "en": "Yes, that’s the one. Go straight ahead to the building. Then turn left and walk straight ahead for two blocks."
+  },
+  "s30_t6_a1": {
+    "sv": "Okej, rakt fram, sedan vänster och två kvarter.",
+    "en": "OK, straight ahead, then left and two blocks.",
+    "instruction": "Reply and repeat the directions."
+  },
+  "s30_t6_a2": {
+    "sv": "Så rakt fram, till vänster och sedan två kvarter?",
+    "en": "So straight ahead, left and then two blocks?"
+  },
+  "s30_t6_a3": {
+    "sv": "Jag går rakt fram, svänger vänster och går två kvarter.",
+    "en": "I go straight ahead, turn left and walk two blocks."
+  },
+  "s30_t7": {
+    "sv": "Precis. Det är inte långt, ungefär en halv kilometer.",
+    "en": "Exactly. It’s not far, about half a kilometre."
+  },
+  "s30_t8_a1": {
+    "sv": "Tack så mycket för hjälpen!",
+    "en": "Thanks so much for your help!",
+    "instruction": "Reply and thank the person."
+  },
+  "s30_t8_a2": {
+    "sv": "Vad snällt, tack!",
+    "en": "That’s very kind of you, thanks!"
+  },
+  "s30_t8_a3": {
+    "sv": "Tack, ha en bra dag!",
+    "en": "Thanks, have a nice day!"
+  },
+  "s30_t9": {
+    "sv": "Det var så lite!",
+    "en": "You’re welcome!"
+  },
+  "s32_t0": {
+    "sv": "Hej! Hur mår du?",
+    "en": "Hi! How are you?"
+  },
+  "s32_t1_a1": {
+    "sv": "Hej! Inte bra. Jag har gått vilse i skogen.",
+    "en": "Hi! Not good. I’m lost in the woods.",
+    "instruction": "Say hello and explain what’s wrong."
+  },
+  "s32_t1_a2": {
+    "sv": "Hej, jag behöver hjälp. Jag hittar inte hem från skogen.",
+    "en": "Hi, I need help. I can’t find my way home from the woods."
+  },
+  "s32_t1_a3": {
+    "sv": "Hej! Jag är i skogen och vet inte var jag är.",
+    "en": "Hi! I’m in the woods and I don’t know where I am."
+  },
+  "s32_t2": {
+    "sv": "Nej! Var i skogen är du?",
+    "en": "Oh no! Where in the woods are you?"
+  },
+  "s32_t3_a1": {
+    "sv": "Nära en stor sjö.",
+    "en": "Near a big lake.",
+    "instruction": "Answer the question."
+  },
+  "s32_t3_a2": {
+    "sv": "Jag vet inte. Jag ser bara träd.",
+    "en": "I don’t know. All I can see is trees."
+  },
+  "s32_t3_a3": {
+    "sv": "Kanske två kilometer från parkeringen.",
+    "en": "Maybe two kilometres from the car park."
+  },
+  "s32_t4": {
+    "sv": "Okej, men hur kom du dit?",
+    "en": "OK, but how did you get there?"
+  },
+  "s32_t5_a1": {
+    "sv": "Jag ville se en sjö och gick för långt.",
+    "en": "I wanted to see a lake and walked too far.",
+    "instruction": "Answer the question."
+  },
+  "s32_t5_a2": {
+    "sv": "Jag gick på en promenad.",
+    "en": "I went for a walk."
+  },
+  "s32_t5_a3": {
+    "sv": "Jag gick på en liten väg, men sedan tog den slut.",
+    "en": "I was walking along a small road, but then it came to an end."
+  },
+  "s32_t6": {
+    "sv": "Som tur är har du mobilen. Jag ringer nödnumret. Är du varmt klädd?",
+    "en": "Luckily, you’ve got your phone. I’ll call the emergency services. Are you dressed warmly?"
+  },
+  "s32_t7_a1": {
+    "sv": "Nej, jag har bara en tunn jacka.",
+    "en": "No, I’ve only got a thin jacket.",
+    "instruction": "Say no and describe what you’re wearing."
+  },
+  "s32_t7_a2": {
+    "sv": "Nej, jag har bara byxor och en tröja.",
+    "en": "No, I’m just wearing trousers and a jumper."
+  },
+  "s32_t7_a3": {
+    "sv": "Nej, jag har ingen mössa och bara en tunn jacka.",
+    "en": "No, I haven’t got a hat and I’ve only got a thin jacket."
+  },
+  "s32_t8": {
+    "sv": "Åh nej! Då har vi bråttom. Håll dig varm och oroa dig inte. Någon kommer snart.",
+    "en": "Oh no! Then we need to hurry. Stay warm and don’t worry. Someone will be there soon."
+  },
+  "s32_t9_a1": {
+    "sv": "Tack så mycket. Hej!",
+    "en": "Thanks so much. Bye!",
+    "instruction": "Say thank you and hang up."
+  },
+  "s32_t9_a2": {
+    "sv": "Tack, jag väntar här.",
+    "en": "Thanks, I’ll wait here."
+  },
+  "s32_t9_a3": {
+    "sv": "Tack, du är en bra vän.",
+    "en": "Thanks, you’re a good friend."
+  },
+  "s34_t0": {
+    "sv": "Hundratolv, vad har hänt?",
+    "en": "112, what’s happened?"
+  },
+  "s34_t1_a1": {
+    "sv": "Hej, jag heter Mubas. En kvinna ligger på gatan och svarar inte. Adressen är Storgatan fem i Esbo. Jag är här hos henne.",
+    "en": "Hi, my name is Mubas. A woman is lying in the street and she’s not responding. The address is Storgatan 5 in Espoo. I’m here with her.",
+    "instruction": "Introduce yourself and explain why you’re calling.",
+    "extra": "I’m here with her."
+  },
+  "s34_t1_a2": {
+    "sv": "Hej, det är Mubas. Jag är på Storgatan fem i Esbo. En kvinna här svarar inte. Jag är rädd att hon är skadad.",
+    "en": "Hi, it’s Mubas. I’m at Storgatan 5 in Espoo. There’s a woman here who’s not responding. I’m afraid she’s hurt.",
+    "extra": "I’m afraid she’s hurt."
+  },
+  "s34_t1_a3": {
+    "sv": "Hej, jag heter Mubas. En kvinna på Storgatan fem i Esbo svarar inte. Jag behöver en ambulans.",
+    "en": "Hi, my name is Mubas. There’s a woman at Storgatan 5 in Espoo who’s not responding. I need an ambulance.",
+    "extra": "I need an ambulance."
+  },
+  "s34_t2": {
+    "sv": "Andas personen?",
+    "en": "Is the person breathing?"
+  },
+  "s34_t3_a1": {
+    "sv": "Ja, hon andas.",
+    "en": "Yes, she’s breathing.",
+    "instruction": "Reply."
+  },
+  "s34_t3_a2": {
+    "sv": "Ja, men långsamt.",
+    "en": "Yes, but slowly."
+  },
+  "s34_t3_a3": {
+    "sv": "Jag tror det.",
+    "en": "I think so."
+  },
+  "s34_t4": {
+    "sv": "Blöder hon?",
+    "en": "Is she bleeding?"
+  },
+  "s34_t5_a1": {
+    "sv": "Nej, jag ser inget blod och inga skador.",
+    "en": "No, I can’t see any blood or injuries.",
+    "instruction": "Reply and say whether the woman has any injuries."
+  },
+  "s34_t5_a2": {
+    "sv": "Ja, lite från huvudet.",
+    "en": "Yes, a little from her head."
+  },
+  "s34_t5_a3": {
+    "sv": "Ja, hon blöder från ett sår på armen.",
+    "en": "Yes, she’s bleeding from a cut on her arm."
+  },
+  "s34_t6": {
+    "sv": "Vet du vad som hände?",
+    "en": "Do you know what happened?"
+  },
+  "s34_t7_a1": {
+    "sv": "Nej, jag såg henne bara ligga där.",
+    "en": "No, I just saw her lying there.",
+    "instruction": "Reply."
+  },
+  "s34_t7_a2": {
+    "sv": "Jag tror att hon föll.",
+    "en": "I think she fell."
+  },
+  "s34_t7_a3": {
+    "sv": "Nej, jag kom precis hit.",
+    "en": "No, I just got here."
+  },
+  "s34_t8": {
+    "sv": "Vi skickar hjälp. Kan du ge oss adressen igen?",
+    "en": "We’re sending help. Can you give us the address again?"
+  },
+  "s34_t9_a1": {
+    "sv": "Storgatan fem i Esbo.",
+    "en": "Storgatan 5 in Espoo.",
+    "instruction": "Reply."
+  },
+  "s34_t9_a2": {
+    "sv": "Storgatan fem i Esbo, nära busshållplatsen.",
+    "en": "Storgatan 5 in Espoo, near the bus stop."
+  },
+  "s34_t9_a3": {
+    "sv": "Storgatan fem, nära affären.",
+    "en": "Storgatan 5, near the shop."
+  },
+  "s34_t10": {
+    "sv": "Tack för att du ringde. Vänta och lägg inte på. Hjälpen är på väg.",
+    "en": "Thank you for calling. Please stay on the line and don’t hang up. Help is on the way."
+  },
+  "s41_t0_a1": {
+    "sv": "Hej! Jag hittar inte min garderobslapp.",
+    "en": "Hi! I can’t find my cloakroom ticket.",
+    "instruction": "Greet the bouncer and explain the situation."
+  },
+  "s41_t0_a2": {
+    "sv": "Hej! Jag har tappat lappen till garderoben.",
+    "en": "Hi! I’ve lost my cloakroom ticket."
+  },
+  "s41_t0_a3": {
+    "sv": "Hej, jag har ett problem. Min lapp är borta.",
+    "en": "Hi, I have a problem. My ticket’s gone."
+  },
+  "s41_t1": {
+    "sv": "Japp, en välkänd historia. Har du kollat alla fickor?",
+    "en": "Yep, I’ve heard that one before. Have you checked all your pockets?"
+  },
+  "s41_t2_a1": {
+    "sv": "Ja, jag har kollat överallt.",
+    "en": "Yes, I’ve looked everywhere.",
+    "instruction": "Reply."
+  },
+  "s41_t2_a2": {
+    "sv": "Ja, flera gånger.",
+    "en": "Yes, several times."
+  },
+  "s41_t2_a3": {
+    "sv": "Ja, den är inte där.",
+    "en": "Yes, it’s not there."
+  },
+  "s41_t3": {
+    "sv": "Vem kom du med, och när?",
+    "en": "Who did you come with and when?"
+  },
+  "s41_t4_a1": {
+    "sv": "Jag kom med två vänner klockan nio.",
+    "en": "I came with two friends at nine.",
+    "instruction": "Answer the question."
+  },
+  "s41_t4_a2": {
+    "sv": "Med min kollega, ungefär klockan tio.",
+    "en": "With my colleague, around ten."
+  },
+  "s41_t4_a3": {
+    "sv": "Jag kom ensam klockan åtta.",
+    "en": "I came on my own at eight."
+  },
+  "s41_t5": {
+    "sv": "Nu måste du berätta exakt hur din jacka ser ut.",
+    "en": "Now you’ll have to tell me exactly what your jacket looks like."
+  },
+  "s41_t6_a1": {
+    "sv": "Det är en svart och varm jacka.",
+    "en": "It’s a warm black jacket.",
+    "instruction": "Describe your jacket."
+  },
+  "s41_t6_a2": {
+    "sv": "En blå jacka, ganska kort.",
+    "en": "A blue jacket, quite short."
+  },
+  "s41_t6_a3": {
+    "sv": "En lång grå jacka.",
+    "en": "A long grey jacket."
+  },
+  "s41_t7": {
+    "sv": "Vänta lite... är det den här?",
+    "en": "Hang on a moment... is it this one?"
+  },
+  "s41_t8_a1": {
+    "sv": "Ja, det är min!",
+    "en": "Yes, that’s mine!",
+    "instruction": "Say yes."
+  },
+  "s41_t8_a2": {
+    "sv": "Ja, precis den.",
+    "en": "Yes, that’s the one."
+  },
+  "s41_t8_a3": {
+    "sv": "Ja, tack!",
+    "en": "Yes, thank you!"
+  },
+  "s41_t9": {
+    "sv": "Nästa gång ska du vara noga med lappen.",
+    "en": "Take better care of your ticket next time."
+  },
+  "s41_t10_a1": {
+    "sv": "Tack så mycket! Hej då!",
+    "en": "Thanks very much! Bye!",
+    "instruction": "Say thank you and end the conversation."
+  },
+  "s41_t10_a2": {
+    "sv": "Jag lovar. Tack!",
+    "en": "I promise I will. Thanks!"
+  },
+  "s41_t10_a3": {
+    "sv": "Tack, ha en bra kväll!",
+    "en": "Thanks, have a nice evening!"
+  },
+  "s44_t0": {
+    "sv": "Hej, vad kan jag hjälpa dig med?",
+    "en": "Hi, what can I help you with?"
+  },
+  "s44_t1_a1": {
+    "sv": "Hej! Jag ska till Tammerfors klockan tio. Var går tåget? Jag hittar det inte på tavlan.",
+    "en": "Hi! I’m going to Tampere at ten. Where does the train leave from? I can’t find it on the board.",
+    "instruction": "Ask for advice. Say where you’re going and when.",
+    "extra": "I can’t find it on the board."
+  },
+  "s44_t1_a2": {
+    "sv": "Hej, jag ska till Åbo klockan nio, men jag hittar inte mitt tåg. Kan du hjälpa mig? Jag har biljetten här.",
+    "en": "Hi, I’m going to Turku at nine, but I can’t find my train. Can you help me? I have my ticket here.",
+    "extra": "I have my ticket here."
+  },
+  "s44_t1_a3": {
+    "sv": "Hej! Mitt tåg till Tammerfors klockan tio syns inte på tavlan. Var går det? Jag har inte så mycket tid.",
+    "en": "Hi! My ten o’clock train to Tampere isn’t on the board. Where does it leave from? I don’t have much time.",
+    "extra": "I don’t have much time."
+  },
+  "s44_t2": {
+    "sv": "Det tåget är tyvärr inställt. Nästa tåg går om några timmar, och din biljett gäller.",
+    "en": "I’m afraid that train has been cancelled. The next train leaves in a few hours and your ticket is valid on it."
+  },
+  "s44_t3_a1": {
+    "sv": "Varför är det inställt?",
+    "en": "Why has it been cancelled?",
+    "instruction": "Think it over. Ask why."
+  },
+  "s44_t3_a2": {
+    "sv": "Vad har hänt?",
+    "en": "What happened?"
+  },
+  "s44_t3_a3": {
+    "sv": "Varför då?",
+    "en": "Why’s that?"
+  },
+  "s44_t4": {
+    "sv": "Tåget hade ett fel på bromsarna, och vi hade inget annat tåg.",
+    "en": "There was a problem with the brakes and we didn’t have another train."
+  },
+  "s44_t5_a1": {
+    "sv": "Det är inte bra. Jag har ett viktigt möte klockan tolv. Jag kan inte vänta i flera timmar.",
+    "en": "That’s no good. I have an important meeting at twelve. I can’t wait for hours.",
+    "instruction": "You’re unhappy about this. You have an important meeting. Complain.",
+    "extra": "I can’t wait for hours."
+  },
+  "s44_t5_a2": {
+    "sv": "Jag kan inte vänta. Jag har ett viktigt möte klockan tolv. Jag ska träffa en kund.",
+    "en": "I can’t wait. I have an important meeting at twelve. I’m meeting a client.",
+    "extra": "I’m meeting a client."
+  },
+  "s44_t5_a3": {
+    "sv": "Det är ett stort problem för mig, eftersom jag har ett viktigt möte. Tåget borde gå i tid.",
+    "en": "That’s a big problem for me because I have an important meeting. The train should run on time.",
+    "extra": "The train should run on time."
+  },
+  "s44_t6": {
+    "sv": "Jag är verkligen ledsen, men vi kan inte göra något. Du kan ta bussen.",
+    "en": "I’m really sorry, but there’s nothing we can do. You can take the bus."
+  },
+  "s44_t7_a1": {
+    "sv": "Kan jag få pengarna tillbaka?",
+    "en": "Can I get my money back?",
+    "instruction": "Ask for compensation."
+  },
+  "s44_t7_a2": {
+    "sv": "Jag vill ha ersättning för biljetten.",
+    "en": "I’d like to be reimbursed for my ticket."
+  },
+  "s44_t7_a3": {
+    "sv": "Kan ni betala för bussen?",
+    "en": "Can you pay for the bus?"
+  },
+  "s44_t8": {
+    "sv": "Tyvärr ger vi ingen ersättning i sådana fall. Du kan skriva ett klagomål till kundtjänsten.",
+    "en": "Unfortunately, we don’t offer compensation in cases like this. You can send a written complaint to customer service."
+  },
+  "s44_t9_a1": {
+    "sv": "Vilken mejladress har kundtjänsten?",
+    "en": "What’s the email address for customer service?",
+    "instruction": "Ask for the customer service email address."
+  },
+  "s44_t9_a2": {
+    "sv": "Kan jag få mejladressen till kundtjänsten?",
+    "en": "Could I have the email address for customer service?"
+  },
+  "s44_t9_a3": {
+    "sv": "Vart kan jag skicka ett mejl?",
+    "en": "Where can I send an email?"
+  },
+  "s44_t10": {
+    "sv": "Du hittar adressen på vår webbplats.",
+    "en": "You’ll find the address on our website."
+  },
+  "s44_t11_a1": {
+    "sv": "Tack. Hej då.",
+    "en": "Thank you. Goodbye.",
+    "instruction": "Say thank you and end the conversation."
+  },
+  "s44_t11_a2": {
+    "sv": "Okej, tack för hjälpen.",
+    "en": "OK, thanks for your help."
+  },
+  "s44_t11_a3": {
+    "sv": "Tack, jag skriver i dag.",
+    "en": "Thanks, I’ll write to them today."
+  },
+  "s20_t0": {
+    "sv": "God morgon.",
+    "en": "Good morning."
+  },
+  "s20_t1_a1": {
+    "sv": "God morgon! Du ser trött ut.",
+    "en": "Good morning! You look tired.",
+    "instruction": "Tell your friend how they look."
+  },
+  "s20_t1_a2": {
+    "sv": "Hej! Är allt okej? Du ser lite trött ut.",
+    "en": "Hi! Is everything OK? You look a bit tired."
+  },
+  "s20_t1_a3": {
+    "sv": "God morgon. Du ser inte så pigg ut i dag.",
+    "en": "Good morning. You don’t look very lively today."
+  },
+  "s20_t2": {
+    "sv": "Ja, jag har sovit väldigt dåligt på sistone. Kanske är det stress från jobbet. Jag vet inte vad som hjälper.",
+    "en": "Yes, I’ve been sleeping really badly lately. Maybe it’s stress from work. I don’t know what would help."
+  },
+  "s20_t3_a1": {
+    "sv": "Du borde inte dricka kaffe på kvällen. Te är bättre efter klockan sex.",
+    "en": "You shouldn’t drink coffee in the evening. Tea is better after six.",
+    "instruction": "Give your friend advice on how to sleep better.",
+    "extra": "Tea is better after six."
+  },
+  "s20_t3_a2": {
+    "sv": "Prova att promenera innan du sover. Frisk luft hjälper mig mycket.",
+    "en": "Try going for a walk before bed. Fresh air really helps me.",
+    "extra": "Fresh air really helps me."
+  },
+  "s20_t3_a3": {
+    "sv": "Du kan stänga av telefonen en timme innan du sover. Då blir huvudet lugnt.",
+    "en": "You could turn your phone off an hour before bed. That helps your mind settle down.",
+    "extra": "That helps your mind settle down."
+  },
+  "s20_t4": {
+    "sv": "Tack, jag ska försöka. Du ser alltid så pigg ut. Har du aldrig svårt att sova?",
+    "en": "Thanks, I’ll try. You always look so full of energy. Don’t you ever have trouble sleeping?"
+  },
+  "s20_t5_a1": {
+    "sv": "Ibland, men jag går och lägger mig tidigt.",
+    "en": "Sometimes, but I go to bed early.",
+    "instruction": "Reply."
+  },
+  "s20_t5_a2": {
+    "sv": "Nej, inte ofta. Jag tränar mycket.",
+    "en": "No, not often. I exercise a lot."
+  },
+  "s20_t5_a3": {
+    "sv": "Ja, ibland. Då läser jag en bok.",
+    "en": "Yes, sometimes. When that happens, I read a book."
+  },
+  "s20_t6": {
+    "sv": "Du har rätt. Jag måste börja sova mer.",
+    "en": "You’re right. I need to start getting more sleep."
+  },
+  "s20_t7_a1": {
+    "sv": "Vill du promenera med mig i kväll? Det är bra för sömnen.",
+    "en": "Would you like to go for a walk with me this evening? It helps you sleep.",
+    "instruction": "Offer to help your friend.",
+    "extra": "It helps you sleep."
+  },
+  "s20_t7_a2": {
+    "sv": "Jag kan hjälpa dig med jobbet, om du vill. Då får du mindre stress.",
+    "en": "I can help you with work if you like. Then you’ll feel less stressed.",
+    "extra": "Then you’ll feel less stressed."
+  },
+  "s20_t7_a3": {
+    "sv": "Vi kan träna tillsammans på lördag. Efter träning sover man bättre.",
+    "en": "We could work out together on Saturday. You sleep better after exercise.",
+    "extra": "You sleep better after exercise."
+  },
+  "s20_t8": {
+    "sv": "Tack så mycket. Det vore bra. Tack och lov finns det vänner som du.",
+    "en": "Thanks so much. That would be good. Thank goodness for friends like you."
+  },
+  "s22_t0": {
+    "sv": "Nu har det hänt. I helgen packade Markku sina väskor och åkte.",
+    "en": "It’s finally happened. Markku packed his bags and left over the weekend."
+  },
+  "s22_t1_a1": {
+    "sv": "Nej, vad tråkigt!",
+    "en": "Oh no, I’m so sorry!",
+    "instruction": "Respond appropriately."
+  },
+  "s22_t1_a2": {
+    "sv": "Oj, det är jag ledsen att höra.",
+    "en": "Oh, I’m sorry to hear that."
+  },
+  "s22_t1_a3": {
+    "sv": "Vad hemskt. Stackars dig.",
+    "en": "That’s awful. You poor thing."
+  },
+  "s22_t2": {
+    "sv": "Det är ingen överraskning. Men det är fortfarande en chock.",
+    "en": "It’s no surprise. But it’s still a shock."
+  },
+  "s22_t3_a1": {
+    "sv": "Hur mår du nu?",
+    "en": "How are you doing now?",
+    "instruction": "Ask your friend how they’re doing."
+  },
+  "s22_t3_a2": {
+    "sv": "Hur känner du dig?",
+    "en": "How do you feel?"
+  },
+  "s22_t3_a3": {
+    "sv": "Mår du okej?",
+    "en": "Are you OK?"
+  },
+  "s22_t4": {
+    "sv": "Ärligt talat känns det inte bra. Jag sov dåligt i natt, och jag gråter hela tiden.",
+    "en": "Honestly, I’m not doing well. I slept badly last night and I keep crying."
+  },
+  "s22_t5_a1": {
+    "sv": "Vill du att jag kommer över i kväll? Vi kan laga mat och prata.",
+    "en": "Would you like me to come over this evening? We can cook and talk.",
+    "instruction": "Offer to help your friend.",
+    "extra": "We can cook and talk."
+  },
+  "s22_t5_a2": {
+    "sv": "Jag kan hjälpa dig med barnen, om du vill. Jag kan hämta dem från skolan.",
+    "en": "I can help you with the kids if you like. I can pick them up from school.",
+    "extra": "I can pick them up from school."
+  },
+  "s22_t5_a3": {
+    "sv": "Jag kan komma till dig i helgen och hjälpa till. Ring mig när du vill prata.",
+    "en": "I can come over this weekend and help out. Call me whenever you want to talk.",
+    "extra": "Call me whenever you want to talk."
+  },
+  "s22_t6": {
+    "sv": "Tack, det vore trevligt. Jag måste orka för barnens skull.",
+    "en": "Thanks, that would be nice. I have to keep going for the kids’ sake."
+  },
+  "s22_t7_a1": {
+    "sv": "Jag förstår. Var ska barnen bo nu?",
+    "en": "I understand. Where will the kids live now?",
+    "instruction": "Respond and ask something about the children."
+  },
+  "s22_t7_a2": {
+    "sv": "Det låter jobbigt. Var ska barnen bo?",
+    "en": "That sounds hard. Where will the kids live?"
+  },
+  "s22_t7_a3": {
+    "sv": "Jag förstår. Ska barnen bo hos er båda?",
+    "en": "I understand. Will the kids live with both of you?"
+  },
+  "s22_t8": {
+    "sv": "Jag tror att de bor en vecka hos mig och en vecka hos sin pappa.",
+    "en": "I think they’ll spend one week with me and one week with their dad."
+  },
+  "s22_t9_a1": {
+    "sv": "Förlåt, jag måste gå nu. Jag ringer i kväll.",
+    "en": "Sorry, I have to go now. I’ll call this evening.",
+    "instruction": "You’re in a hurry. End the conversation politely."
+  },
+  "s22_t9_a2": {
+    "sv": "Jag har tyvärr bråttom. Vi hörs snart!",
+    "en": "I’m afraid I’m in a hurry. Talk to you soon!"
+  },
+  "s22_t9_a3": {
+    "sv": "Jag måste gå, men jag finns här för dig.",
+    "en": "I have to go, but I’m here for you."
+  },
+  "s22_t10": {
+    "sv": "Inga problem. Tack för att du lyssnade.",
+    "en": "No problem. Thanks for listening."
+  },
+  "s35_t0": {
+    "sv": "Maija.",
+    "en": "Maija speaking."
+  },
+  "s35_t1_a1": {
+    "sv": "Hej Maija, det är Mubas. Jag hörde om olyckan. Var det du? Jag blev så orolig.",
+    "en": "Hi Maija, it’s Mubas. I heard about the accident. Was it you? I was so worried.",
+    "instruction": "Introduce yourself and explain why you’re calling.",
+    "extra": "I was so worried."
+  },
+  "s35_t1_a2": {
+    "sv": "Hej, det är Mubas. Jag hörde om olyckan. Var det du som blev skadad? Jag ville höra hur du mår.",
+    "en": "Hi, it’s Mubas. I heard about the accident. Were you the one who got hurt? I wanted to see how you’re doing.",
+    "extra": "I wanted to see how you’re doing."
+  },
+  "s35_t1_a3": {
+    "sv": "Hej Maija, det är Mubas. Var det du som var med om olyckan? Jag tänker på dig.",
+    "en": "Hi Maija, it’s Mubas. Were you the one in the accident? I’m thinking of you.",
+    "extra": "I’m thinking of you."
+  },
+  "s35_t2": {
+    "sv": "Ja, det var jag. Jag cyklade till jobbet, och en bil körde på mig på övergångsstället.",
+    "en": "Yes, it was me. I was cycling to work and a car hit me at the pedestrian crossing."
+  },
+  "s35_t3_a1": {
+    "sv": "Nej, vad hemskt! Är du skadad?",
+    "en": "Oh no, that’s awful! Are you hurt?",
+    "instruction": "Respond and ask a follow-up question."
+  },
+  "s35_t3_a2": {
+    "sv": "Stackars dig! Gör det ont?",
+    "en": "You poor thing! Does it hurt?"
+  },
+  "s35_t3_a3": {
+    "sv": "Vad hemskt! Var har du ont?",
+    "en": "That’s terrible! Where does it hurt?"
+  },
+  "s35_t4": {
+    "sv": "Min arm är bruten och ryggen gör ont. De ska röntga mig i dag. Som tur var hade jag hjälm.",
+    "en": "My arm is broken and my back hurts. They’re going to X-ray me today. Luckily, I was wearing a helmet."
+  },
+  "s35_t5_a1": {
+    "sv": "Kan jag hjälpa dig med något?",
+    "en": "Is there anything I can help you with?",
+    "instruction": "Offer to help your friend."
+  },
+  "s35_t5_a2": {
+    "sv": "Vill du att jag handlar mat åt dig?",
+    "en": "Would you like me to do your grocery shopping?"
+  },
+  "s35_t5_a3": {
+    "sv": "Jag kan komma och hälsa på.",
+    "en": "I could come and visit."
+  },
+  "s35_t6": {
+    "sv": "Ja tack, det vore bra. Du är en riktigt bra vän. När kan du komma?",
+    "en": "Yes, please, that would be great. You’re a really good friend. When can you come?"
+  },
+  "s35_t7_a1": {
+    "sv": "I morgon efter jobbet. Vilken avdelning är du på?",
+    "en": "Tomorrow after work. Which ward are you on?",
+    "instruction": "Reply and ask where she is."
+  },
+  "s35_t7_a2": {
+    "sv": "På lördag. Vilket sjukhus är du på?",
+    "en": "On Saturday. Which hospital are you in?"
+  },
+  "s35_t7_a3": {
+    "sv": "I kväll. Var ligger du?",
+    "en": "This evening. Where are you?"
+  },
+  "s35_t8": {
+    "sv": "Jag är på universitetssjukhuset, avdelning tio. Tack, vi ses snart.",
+    "en": "I’m at the university hospital, on ward ten. Thanks, see you soon."
+  },
+  "s42_t0": {
+    "sv": "Det är Jonna, hej! Hur är läget?",
+    "en": "Hi, it’s Jonna! How’s it going?"
+  },
+  "s42_t1_a1": {
+    "sv": "Hej Jonna! Bra, tack. Och du?",
+    "en": "Hi Jonna! Good, thanks. And you?",
+    "instruction": "Greet your friend and answer the question."
+  },
+  "s42_t1_a2": {
+    "sv": "Hej! Det är bra. Hur mår du?",
+    "en": "Hi! I’m fine. How are you?"
+  },
+  "s42_t1_a3": {
+    "sv": "Hej! Allt bra här.",
+    "en": "Hi! All good here."
+  },
+  "s42_t2": {
+    "sv": "Jag har gått upp mycket i vikt. Jag jobbar för mycket och har ingen tid att träna. Vad ska jag göra?",
+    "en": "I’ve put on a lot of weight. I work too much and don’t have time to exercise. What should I do?"
+  },
+  "s42_t3_a1": {
+    "sv": "Du kan promenera varje dag, till exempel till jobbet. Det tar bara trettio minuter.",
+    "en": "You could walk every day, for example to work. It only takes thirty minutes.",
+    "instruction": "Give your friend some advice.",
+    "extra": "It only takes thirty minutes."
+  },
+  "s42_t3_a2": {
+    "sv": "Ät mer grönsaker och mindre socker. Drick också mycket vatten.",
+    "en": "Eat more vegetables and less sugar. Drink plenty of water too.",
+    "extra": "Drink plenty of water too."
+  },
+  "s42_t3_a3": {
+    "sv": "Prova att cykla till jobbet. Då behöver du inte gå till gymmet.",
+    "en": "Try cycling to work. Then you won’t need to go to the gym.",
+    "extra": "Then you won’t need to go to the gym."
+  },
+  "s42_t4": {
+    "sv": "Ja, men det är så svårt. Jag behöver hjälp. Kan du hjälpa mig?",
+    "en": "Yes, but it’s so hard. I need help. Can you help me?"
+  },
+  "s42_t5_a1": {
+    "sv": "Ja, vi kan träna tillsammans.",
+    "en": "Yes, we could work out together.",
+    "instruction": "Say yes and suggest how you could help."
+  },
+  "s42_t5_a2": {
+    "sv": "Ja, vi kan promenera två gånger i veckan.",
+    "en": "Yes, we could go for a walk twice a week."
+  },
+  "s42_t5_a3": {
+    "sv": "Ja, jag kan laga nyttig mat med dig.",
+    "en": "Yes, I could cook healthy meals with you."
+  },
+  "s42_t6": {
+    "sv": "Tack så mycket! Jag visste att jag kunde lita på dig. När kan vi träffas?",
+    "en": "Thank you so much! I knew I could count on you. When can we meet?"
+  },
+  "s42_t7_a1": {
+    "sv": "På lördag klockan tio i parken.",
+    "en": "On Saturday at ten in the park.",
+    "instruction": "Reply and suggest a time and place."
+  },
+  "s42_t7_a2": {
+    "sv": "I morgon efter jobbet vid gymmet.",
+    "en": "Tomorrow after work by the gym."
+  },
+  "s42_t7_a3": {
+    "sv": "På söndag klockan två vid stranden.",
+    "en": "On Sunday at two at the beach."
+  },
+  "s42_t8": {
+    "sv": "Det är riktigt bra. Vi ses då, och tack igen.",
+    "en": "That’s great. See you then, and thanks again."
+  },
+  "s42_t9_a1": {
+    "sv": "Vi ses! Hej då!",
+    "en": "See you! Bye!",
+    "instruction": "End the call."
+  },
+  "s42_t9_a2": {
+    "sv": "Ingen orsak. Hej!",
+    "en": "You’re welcome. Bye!"
+  },
+  "s42_t9_a3": {
+    "sv": "Det ska bli kul. Hej då!",
+    "en": "It’ll be fun. Bye!"
   }
 }

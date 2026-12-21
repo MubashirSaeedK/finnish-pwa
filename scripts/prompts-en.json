@@ -297,5 +297,1165 @@
     "questions": [
       "Do you think robots will take over people’s jobs? Why or why not? What are the advantages and disadvantages of automation at work? How can artificial intelligence (AI) help us? What are the risks?"
     ]
+  },
+  "b11": {
+    "title": "A person I will never forget",
+    "questions": [
+      "Tell us about someone you will never forget.",
+      "Why can’t you forget them?",
+      "Where did you meet? What happened?"
+    ]
+  },
+  "b12": {
+    "title": "My Nordic friends",
+    "questions": [
+      "Do you have any Finnish friends? What are they like?",
+      "How did you get to know them?",
+      "People say that Nordic people are shy and quiet. What do you think?",
+      "What’s a good way to meet new people?"
+    ]
+  },
+  "b13": {
+    "title": "Me at school",
+    "questions": [
+      "What kind of pupil were you at school?",
+      "What’s your best memory of school?",
+      "What did you hate about school? What did you like?",
+      "Who was your favourite teacher? Why?"
+    ]
+  },
+  "b14": {
+    "title": "Pets",
+    "questions": [
+      "Do you have a pet? What kind? Tell us about it.",
+      "Why do people have pets?",
+      "Why are pets often important to people?",
+      "What can a pet teach a child?"
+    ]
+  },
+  "b15": {
+    "title": "Me and social media",
+    "questions": [
+      "Which social media platforms do you use and how much do you use them?",
+      "What are the advantages and disadvantages of social media?",
+      "Why do you like or dislike social media?"
+    ]
+  },
+  "b16": {
+    "title": "It’s nice at the cottage",
+    "questions": [
+      "Do you, your family or a friend have a cottage? Where is it? What kind of cottage is it?",
+      "How often do you go to the cottage? Why?",
+      "What’s nice about the cottage? What’s awful about it?"
+    ]
+  },
+  "b17": {
+    "title": "Me and my clothes",
+    "questions": [
+      "How do you dress? Do you have your own style?",
+      "Do you follow fashion? Why or why not?",
+      "What matters to you when you buy clothes?"
+    ]
+  },
+  "b18": {
+    "title": "School in my home country",
+    "questions": [
+      "Describe the school system in your home country, including its strengths and weaknesses.",
+      "How does the school system in your home country differ from Finland’s?"
+    ]
+  },
+  "b19": {
+    "title": "A book that is important to me",
+    "questions": [
+      "Choose a work that is important to you, such as a book, play, film or poem.",
+      "Which work is it? Who wrote it?",
+      "What kind of work is it?",
+      "Why is it important to you?"
+    ]
+  },
+  "b20": {
+    "title": "How do you manage your time?",
+    "questions": [
+      "Are you usually on time or late?",
+      "Do you like schedules?",
+      "How do you organise your time?",
+      "Where does your time go?"
+    ]
+  },
+  "b21": {
+    "title": "Protecting nature – are you eco-friendly?",
+    "questions": [
+      "What do you think about protecting nature?",
+      "How can we protect nature?",
+      "Are you environmentally friendly yourself? In what ways?"
+    ]
+  },
+  "b22": {
+    "title": "A relative's life",
+    "questions": [
+      "Where and when were they born?",
+      "What was their childhood like?",
+      "What did they do when they were young or as an adult?",
+      "Where are they now?",
+      "Why did you want to tell us about them?"
+    ]
+  },
+  "b23": {
+    "title": "My home",
+    "questions": [
+      "What is your home like?",
+      "Do you rent or own your home?",
+      "What’s good about the flat?",
+      "What could be better?"
+    ]
+  },
+  "b24": {
+    "title": "Me as a consumer",
+    "questions": [
+      "Where do you buy food, clothes and other things? How often?",
+      "What do you spend your money on?",
+      "Are you careful with money or do you spend too much?",
+      "Is money important to you?"
+    ]
+  },
+  "b25": {
+    "title": "An accident or illness",
+    "questions": [
+      "Have you or someone close to you had an accident? What happened?",
+      "How can an accident or illness change your life?",
+      "Are you afraid of accidents or illnesses? Why or why not?"
+    ]
+  },
+  "b26": {
+    "title": "Bars and cafés",
+    "questions": [
+      "Do you ever go to a bar? Why or why not?",
+      "Which age group is bar culture best suited to? Why?",
+      "What’s good and bad about people going to bars?"
+    ]
+  },
+  "b27": {
+    "title": "Spending money when travelling",
+    "questions": [
+      "What do you spend your money on when you travel?",
+      "Who decides how to spend the money?",
+      "Is it important to take a lot of money with you when you travel?",
+      "Do you like shopping or adventure? Why?"
+    ]
+  },
+  "b28": {
+    "title": "My landscape",
+    "questions": [
+      "Describe a landscape that is important to you.",
+      "Why is it important to you?"
+    ]
+  },
+  "b29": {
+    "title": "Where I come from",
+    "questions": [
+      "Where I come from matters to me.",
+      "What does citizenship mean to you?",
+      "Which country do you consider your country of origin? Why do you think so?"
+    ]
+  },
+  "b30": {
+    "title": "A quarrel clears the air",
+    "questions": [
+      "How do you argue? Who do you argue with? What about?",
+      "Do you think arguing is good or bad? Why?",
+      "How do you know when you’re angry?",
+      "What do you get angry about? Why?"
+    ]
+  },
+  "b31": {
+    "title": "What kind of debater are you?",
+    "questions": [
+      "How often do you have arguments?",
+      "What do you get angry about? What makes you angry?",
+      "What could you never forgive?",
+      "How do you argue? How do you behave?",
+      "Name a few things you can easily get into an argument about."
+    ]
+  },
+  "b32": {
+    "title": "My body is my temple",
+    "questions": [
+      "Do you take care of your body? How?",
+      "Is your body important to you? Why or why not?",
+      "How has your body changed over the course of your life?"
+    ]
+  },
+  "b33": {
+    "title": "The most important sense for me",
+    "questions": [
+      "Which sense is most important to you, sight, smell, taste, touch or hearing? Why?",
+      "What things do you enjoy through your senses?",
+      "If you had to give up one sense, which would it be and why?"
+    ]
+  },
+  "b34": {
+    "title": "The brain needs maintenance",
+    "questions": [
+      "How do you look after your brain?",
+      "When does your brain work well? When does it work less well?",
+      "What’s important for a healthy brain?"
+    ]
+  },
+  "b35": {
+    "title": "Appearance – beautiful or ugly?",
+    "questions": [
+      "How important are looks to you?",
+      "How do you take care of yourself?",
+      "Why is your appearance important to you?",
+      "Do people think too much about their appearance? Why or why not?"
+    ]
+  },
+  "a11": {
+    "title": "Swedish parties are boring.",
+    "questions": [
+      "What do you think of Swedish or Finnish parties?",
+      "What do people do at Swedish or Finnish parties?",
+      "Why are they boring or interesting?"
+    ]
+  },
+  "a12": {
+    "title": "You mustn't forget birthdays.",
+    "questions": [
+      "Do you think birthdays are important? Why or why not?",
+      "Whose birthday would you definitely never forget?",
+      "What kind of present do you buy for your loved ones?"
+    ]
+  },
+  "a13": {
+    "title": "A good relationship takes work.",
+    "questions": [
+      "What makes a good relationship? How can you look after your relationship?",
+      "What is the ideal partner like?",
+      "What do you love, wish for or want in a partner?"
+    ]
+  },
+  "a14": {
+    "title": "Happiness is a personal choice.",
+    "questions": [
+      "How much control does a person have over their happiness?",
+      "What things can’t a person change?",
+      "Can positive thinking change a person? How?"
+    ]
+  },
+  "a15": {
+    "title": "Function is more important than fashion.",
+    "questions": [
+      "What matters more to you, style or comfort? Why?",
+      "What matters to you when buying new clothes?",
+      "Can you look good in winter? How?"
+    ]
+  },
+  "a16": {
+    "title": "Finns don't know how to dress.",
+    "questions": [
+      "How do you think people in Finland dress?",
+      "How do Finns dress compared with people in other countries?",
+      "Which country do you think has the most stylish dressers? Why?"
+    ]
+  },
+  "a17": {
+    "title": "People stress about how they look.",
+    "questions": [
+      "Does it matter what you wear or how you look? Why or why not?",
+      "What problems can arise if you think too much about your appearance?"
+    ]
+  },
+  "a18": {
+    "title": "Relatives are more important than friends.",
+    "questions": [
+      "There’s a Finnish saying that blood is thicker than water. It means relatives are more important than friends. What do you think?"
+    ]
+  },
+  "a19": {
+    "title": "Divorce – good or bad?",
+    "questions": [
+      "In Finland, nearly 50 per cent of marriages end in divorce. Why?",
+      "What should be done? Should anything be done at all?",
+      "What is it like for a child to grow up with two homes?"
+    ]
+  },
+  "a20": {
+    "title": "Pros and cons of chain stores",
+    "questions": [
+      "What are the advantages and disadvantages of chain stores and restaurants?",
+      "Do you prefer buying from a chain or an independent business owner? Why?",
+      "Are there risks associated with global chains? What are they?"
+    ]
+  },
+  "a21": {
+    "title": "Haggling is fun.",
+    "questions": [
+      "Do you like to haggle over prices or do you prefer fixed prices? Why?",
+      "How does it feel to haggle?",
+      "What do you think about haggling in Finland? What can you negotiate over?"
+    ]
+  },
+  "a22": {
+    "title": "Physical health matters for mental health.",
+    "questions": [
+      "Do you think physical and mental health are equally important? Why?",
+      "How do you take care of your physical and mental health?",
+      "Why do you think so many people in Finland have depression?"
+    ]
+  },
+  "a23": {
+    "title": "Sport and doping",
+    "questions": [
+      "What do you think of doping?",
+      "Can a top athlete succeed without doping? Why or why not?"
+    ]
+  },
+  "a24": {
+    "title": "Healthcare in Finland",
+    "questions": [
+      "What do you think of healthcare in Finland?",
+      "What are the strengths and weaknesses of Finnish healthcare?",
+      "What’s different in your home country?"
+    ]
+  },
+  "a25": {
+    "title": "Drugs and alcohol in Finland",
+    "questions": [
+      "What do you think about substance abuse in Finland, including alcohol, tobacco and drugs?",
+      "What problems can substance abuse cause?",
+      "What do you think about minors using drugs?"
+    ]
+  },
+  "a26": {
+    "title": "It's always worth studying.",
+    "questions": [
+      "Why is it important to study?",
+      "What subjects are worth studying?",
+      "The world is changing. Will schools change too?"
+    ]
+  },
+  "a27": {
+    "title": "Nowadays everyone is always in a hurry.",
+    "questions": [
+      "Has the way people spend their time changed? How?",
+      "Why does everyone seem to be in a hurry?",
+      "What’s the downside and the upside of being busy?"
+    ]
+  },
+  "a28": {
+    "title": "School uniforms are good.",
+    "questions": [
+      "Do you have school uniforms in your home country?",
+      "What are the disadvantages and advantages?",
+      "What kind of clothing is suitable for school?"
+    ]
+  },
+  "a29": {
+    "title": "Raising children in the Nordic countries",
+    "questions": [
+      "Are there differences in how children are brought up in the country where you live now and the one where you used to live?",
+      "What are the advantages and disadvantages of each approach?"
+    ]
+  },
+  "a30": {
+    "title": "Finland needs more workers from abroad.",
+    "questions": [
+      "How can Finland attract more people to work here?",
+      "What kinds of jobs does Finland need more people for?",
+      "What problems come with hiring people directly from abroad?"
+    ]
+  },
+  "a31": {
+    "title": "The Nordic countries are good destinations.",
+    "questions": [
+      "What is there for tourists to see in the Nordic countries?",
+      "Who would you recommend the Nordic countries to? Why?",
+      "Are there enough tourists here? Why or why not?"
+    ]
+  },
+  "a32": {
+    "title": "Parents must control children's internet use.",
+    "questions": [
+      "What can children do online?",
+      "Can the internet be dangerous for children? In what ways?",
+      "What are the advantages and disadvantages of the internet for children?"
+    ]
+  },
+  "a33": {
+    "title": "Art in my new country",
+    "questions": [
+      "What kind of art do you like? Why?",
+      "Do you actively follow the art world?",
+      "How does Finnish art differ from art in your home country?"
+    ]
+  },
+  "a34": {
+    "title": "Children should decide what they do.",
+    "questions": [
+      "Do you think your child can do whatever they want? Why or why not?",
+      "What do you think is a good hobby for a child? Why?",
+      "Can a hobby be harmful?"
+    ]
+  },
+  "a35": {
+    "title": "My current home country isn't equal.",
+    "questions": [
+      "How do equality and inequality show up in Finland?",
+      "Who is treated equally?",
+      "In what ways is there gender inequality in the country?"
+    ]
+  },
+  "a36": {
+    "title": "People don't care about each other nowadays.",
+    "questions": [
+      "Do people help each other today? Why or why not?",
+      "Was it different in the past?"
+    ]
+  },
+  "a37": {
+    "title": "Too few immigrants in politics",
+    "questions": [
+      "What political issues can immigrants help with?",
+      "Why should immigrants take a more active part in politics?"
+    ]
+  },
+  "a38": {
+    "title": "Taxes are too high.",
+    "questions": [
+      "What do you think of taxes in Finland?",
+      "How do taxes in Finland compare with those in your former home country?"
+    ]
+  },
+  "r21": {
+    "title": "Calling about a used washing machine",
+    "questions": [
+      "You’ve seen an advert for a second-hand washing machine. Call the seller and ask for more information."
+    ]
+  },
+  "r22": {
+    "title": "Giving directions",
+    "questions": [
+      "Tell your friend how to get to your home by bus."
+    ]
+  },
+  "r23": {
+    "title": "Asking for help from the pharmacy",
+    "questions": [
+      "You need something from the pharmacy. Ask a friend for help."
+    ]
+  },
+  "r24": {
+    "title": "Asking for a training programme",
+    "questions": [
+      "You go to the gym and want a meal plan and a workout programme."
+    ]
+  },
+  "r25": {
+    "title": "Helping a new colleague",
+    "questions": [
+      "A new employee has joined your workplace. They don’t know what to do. Help them."
+    ]
+  },
+  "r26": {
+    "title": "A colleague goes on maternity leave",
+    "questions": [
+      "Your colleague is going on maternity leave. What do you say?"
+    ]
+  },
+  "r27": {
+    "title": "A friend has been fired",
+    "questions": [
+      "Your friend has been fired. What do you say?"
+    ]
+  },
+  "r28": {
+    "title": "Returning a damaged library book",
+    "questions": [
+      "You want to return a book to the library, but it’s damaged. Explain what happened."
+    ]
+  },
+  "r29": {
+    "title": "A friend is always on the phone",
+    "questions": [
+      "You’re with a friend who keeps looking at their phone and isn’t talking to you. What do you say?"
+    ]
+  },
+  "r30": {
+    "title": "Booking a taxi to the airport",
+    "questions": [
+      "You want to book a taxi to the airport. Ask for help at reception. Say when and where your flight leaves."
+    ]
+  },
+  "r31": {
+    "title": "Tell what you will show a visitor",
+    "questions": [
+      "A friend or relative who lives far away is visiting for the first time. Tell your neighbour what you plan to show them in your home town."
+    ]
+  },
+  "r32": {
+    "title": "Describe a visitor",
+    "questions": [
+      "Someone came to your neighbour’s home while they were out. Tell your neighbour what the visitor looked like."
+    ]
+  },
+  "r33": {
+    "title": "Stop bullying",
+    "questions": [
+      "You see two boys teasing a schoolmate in the street. Step in and explain to the boys why it’s wrong to bully others."
+    ]
+  },
+  "r34": {
+    "title": "Politely say no to food",
+    "questions": [
+      "You’re visiting a friend in a village. They offer you something to eat or drink that you can’t have. Decide why and politely decline."
+    ]
+  },
+  "r35": {
+    "title": "React to a big gift",
+    "questions": [
+      "A friend comes to visit and brings you a very big, expensive present. What do you say?"
+    ]
+  },
+  "r36": {
+    "title": "Voicemail to make up",
+    "questions": [
+      "You and a friend argued about something minor yesterday. You call your friend to make up. Leave them a voicemail."
+    ]
+  },
+  "r37": {
+    "title": "Help a crying child",
+    "questions": [
+      "A small child is crying alone in a shop car park. You can’t see their parents. What do you say to the child?"
+    ]
+  },
+  "r38": {
+    "title": "Give a compliment",
+    "questions": [
+      "Your friend looks great today and is dressed very nicely. Give them a compliment."
+    ]
+  },
+  "r39": {
+    "title": "Tell someone they matter",
+    "questions": [
+      "You want to tell someone how important they are to you. Tell them why, too."
+    ]
+  },
+  "r40": {
+    "title": "Someone talked behind your back",
+    "questions": [
+      "You’ve heard your friend saying bad things about you behind your back. What do you say to them?"
+    ]
+  },
+  "r41": {
+    "title": "Forgot the wedding gift",
+    "questions": [
+      "You’re going to a wedding but you forgot to buy a wedding present. What do you say to the couple?"
+    ]
+  },
+  "r42": {
+    "title": "Ask a colleague for advice",
+    "questions": [
+      "A friend has invited you to their cottage for Midsummer weekend. You don’t know what to pack. Ask a colleague for advice."
+    ]
+  },
+  "r43": {
+    "title": "The tank is empty",
+    "questions": [
+      "A friend borrowed your car, used up all the petrol and didn’t refill the tank. Tell them what you think of their behaviour."
+    ]
+  },
+  "r44": {
+    "title": "Why I want a cleaner",
+    "questions": [
+      "You want to hire a cleaner for your home. Tell your friend why you no longer want to clean the house yourself."
+    ]
+  },
+  "r45": {
+    "title": "Complain to Ikea",
+    "questions": [
+      "A lamp you bought from IKEA has fallen from the ceiling. It could have been dangerous if it had landed on someone’s head. Complain to IKEA and demand compensation."
+    ]
+  },
+  "r46": {
+    "title": "No price, someone in the bed",
+    "questions": [
+      "You’re at IKEA and want to try out a bed. Someone is sleeping in it, so you can’t try it. You can’t see the price either. What do you say?"
+    ]
+  },
+  "r47": {
+    "title": "Get the last chair",
+    "questions": [
+      "You want to buy two identical chairs. There are only two left and another customer has one of them. What do you say to get the chair?"
+    ]
+  },
+  "r48": {
+    "title": "Haggle over the price",
+    "questions": [
+      "You’re about to buy something expensive. Decide what it is. You want to negotiate the price. What do you say and what reasons do you give?"
+    ]
+  },
+  "r49": {
+    "title": "Noisy children at a restaurant",
+    "questions": [
+      "You’re in a restaurant. A family at the next table has children who are misbehaving. What do you say to the parents?"
+    ]
+  },
+  "r50": {
+    "title": "A dog in a hot car",
+    "questions": [
+      "There’s a dog in a hot car in a shop car park. Tell the dog’s owner what you think."
+    ]
+  },
+  "r51": {
+    "title": "Report rubbish in the forest",
+    "questions": [
+      "You find a sofa, a fridge and lots of rubbish bags in the forest. Call the waste disposal centre and report the situation."
+    ]
+  },
+  "r52": {
+    "title": "Grandma feeds the ducks",
+    "questions": [
+      "You’re by a lake where there are ducks. Your grandmother is feeding the ducks chocolate. What do you say to her?"
+    ]
+  },
+  "r53": {
+    "title": "Ask for help in a shoe shop",
+    "questions": [
+      "You’re in a shop looking for good shoes for a walk in the forest. Ask the shop assistant for help."
+    ]
+  },
+  "r54": {
+    "title": "Someone dumps a fridge",
+    "questions": [
+      "You’re out for a walk and see someone dumping an old fridge in the forest. What do you say?"
+    ]
+  },
+  "r55": {
+    "title": "Offer your old things",
+    "questions": [
+      "You’re moving to a new home. You want to give a friend some of your old things. Decide what to give them. What do you say?"
+    ]
+  },
+  "r56": {
+    "title": "What matters in a new home",
+    "questions": [
+      "You’re looking for a new home. The estate agent asks what’s important to you about the area you live in. What do you say?"
+    ]
+  },
+  "r57": {
+    "title": "Describe Finnish nature",
+    "questions": [
+      "A friend living abroad asks you what nature is like in Finland. What do you say?"
+    ]
+  },
+  "r58": {
+    "title": "Someone kicks a dog",
+    "questions": [
+      "You see a man kicking an animal in the street. What kind of animal is it? What do you say?"
+    ]
+  },
+  "r59": {
+    "title": "A woman lying in the street",
+    "questions": [
+      "You’re jogging and see a young woman lying in the street. What do you say to her?"
+    ]
+  },
+  "r60": {
+    "title": "A car almost hit you",
+    "questions": [
+      "You’re on a pedestrian crossing and a car nearly hits you. What do you say to the driver?"
+    ]
+  },
+  "r61": {
+    "title": "Afraid of needles",
+    "questions": [
+      "You go to the lab, but you’re afraid of injections."
+    ]
+  },
+  "r62": {
+    "title": "A young girl smoking",
+    "questions": [
+      "You see a girl of about ten smoking a cigarette in the yard. What do you say to her?"
+    ]
+  },
+  "r63": {
+    "title": "Call the police about a drunk driver",
+    "questions": [
+      "A drunk driver pulls into the car park by your home. You recognise the person. Call the police."
+    ]
+  },
+  "r64": {
+    "title": "Your friend has cancer",
+    "questions": [
+      "You find out that your friend has breast cancer. What do you say to her?"
+    ]
+  },
+  "r65": {
+    "title": "Ask the nurse about memory",
+    "questions": [
+      "You’re worried that you have memory problems. You often forget things. Ask your nurse for more information."
+    ]
+  },
+  "r66": {
+    "title": "You've gained 10 kg",
+    "questions": [
+      "You step on the scales and notice that you’ve gained 10 kg."
+    ]
+  },
+  "r67": {
+    "title": "Voice message to a colleague",
+    "questions": [
+      "You need to speak to a colleague and go to see them, but they’re away from their desk. Send them a WhatsApp voice message explaining what’s on your mind."
+    ]
+  },
+  "r68": {
+    "title": "Questions after the interview",
+    "questions": [
+      "You’ve had a job interview. You call the interviewer because you still have a few questions. Come up with the questions yourself."
+    ]
+  },
+  "r69": {
+    "title": "A mistake in your salary",
+    "questions": [
+      "There’s a mistake in your pay. Decide what the mistake is and call the payroll administrator."
+    ]
+  },
+  "r70": {
+    "title": "Plan a colleague's 50th",
+    "questions": [
+      "Your colleague is about to turn 50. You want to organise some activities. Suggest to your colleague how you could celebrate."
+    ]
+  },
+  "r71": {
+    "title": "Tell the boss you are leaving",
+    "questions": [
+      "You’ve got a new job and need to resign. Explain the situation to your manager."
+    ]
+  },
+  "r72": {
+    "title": "Recommend a co-worker",
+    "questions": [
+      "You know someone who would be a great addition to your project. Recommend them to your manager."
+    ]
+  },
+  "r73": {
+    "title": "A colleague didn't do their part",
+    "questions": [
+      "Your colleague hasn’t done what you agreed on. Decide what it was. You’re angry with them. Explain how you feel about them failing to do what they agreed to."
+    ]
+  },
+  "r74": {
+    "title": "Suggest how to lighten your workload",
+    "questions": [
+      "You have too much to do and you’re really tired. Suggest ways to lighten your workload to your manager."
+    ]
+  },
+  "r75": {
+    "title": "Layoffs at work",
+    "questions": [
+      "Your manager announces a major change in the organisation and says that 20 per cent of staff will be laid off. Tell your colleague what you think."
+    ]
+  },
+  "r76": {
+    "title": "Ask for a pay rise",
+    "questions": [
+      "You think your pay is too low. Explain to your manager why you need a pay rise."
+    ]
+  },
+  "r77": {
+    "title": "Ask to join a training course",
+    "questions": [
+      "You want to take a training course. Decide which one. Tell your manager how the training will benefit you."
+    ]
+  },
+  "r78": {
+    "title": "Tell the teacher what happened",
+    "questions": [
+      "Your child comes home crying. Something awful has happened at school. Decide what happened and explain it to the teacher."
+    ]
+  },
+  "r79": {
+    "title": "Report bullying to the head teacher",
+    "questions": [
+      "You saw a child bullying another child in the school playground. Call the headteacher and tell them about it."
+    ]
+  },
+  "r80": {
+    "title": "Loud phone call in the library",
+    "questions": [
+      "You’re reading a book in the library when someone starts talking loudly on the phone. Point it out to them."
+    ]
+  },
+  "r81": {
+    "title": "Someone was served before you",
+    "questions": [
+      "You’ve been waiting a long time to be served at the bar. A man comes up beside you and is served immediately. What do you say to the bartender?"
+    ]
+  },
+  "r82": {
+    "title": "The doorman won't let you in",
+    "questions": [
+      "The doorman won’t let you in because you look underage. What do you say?"
+    ]
+  },
+  "r83": {
+    "title": "Suggest a sport to a friend",
+    "questions": [
+      "Your friend wants to take up a new sport. Suggest a sport that would suit them."
+    ]
+  },
+  "r84": {
+    "title": "You left something at the gym",
+    "questions": [
+      "You left something at the gym. Say what you left behind and when."
+    ]
+  },
+  "r85": {
+    "title": "Give a birthday gift",
+    "questions": [
+      "Your friend is turning 50. You give them a work of art as a present. Decide what it is. What do you say as you give them the gift?"
+    ]
+  },
+  "r86": {
+    "title": "Loud popcorn at the cinema",
+    "questions": [
+      "You’re at the cinema and the person next to you is eating popcorn loudly."
+    ]
+  },
+  "r87": {
+    "title": "Ask the neighbour for a lift",
+    "questions": [
+      "Your car breaks down and you know your neighbour is going to the same place as you. Ask for a lift."
+    ]
+  },
+  "r88": {
+    "title": "A child watching an unsuitable show",
+    "questions": [
+      "You see a young schoolchild in the cafeteria watching a programme on a tablet that isn’t suitable for children. Explain what’s wrong with the programme and why they shouldn’t watch it."
+    ]
+  },
+  "r89": {
+    "title": "Return a faulty product",
+    "questions": [
+      "You bought something from a sports shop. Decide what it was. Something is wrong with it. Take it back to the shop and explain why you want to return it."
+    ]
+  },
+  "r90": {
+    "title": "A journalist asks about your town",
+    "questions": [
+      "You’re walking through town when a journalist asks what you think of your home town. What do you say?"
+    ]
+  },
+  "r91": {
+    "title": "Teenagers littering in the park",
+    "questions": [
+      "You see a group of young people in your local park. They go there every day after school, drop litter and make a lot of noise. Suggest some things they could do besides hanging out in the park."
+    ]
+  },
+  "r92": {
+    "title": "Call Migri about your permit",
+    "questions": [
+      "You have a problem with your residence permit. Decide what the problem is and call the immigration authorities."
+    ]
+  },
+  "r93": {
+    "title": "Ask about citizenship",
+    "questions": [
+      "You’ve received your YKI test results. You want to apply for citizenship but have some questions. Call the immigration authorities."
+    ]
+  },
+  "r94": {
+    "title": "Ask about your passport",
+    "questions": [
+      "You’ve been waiting 16 months for a new passport. You have some more questions. Call the immigration authorities."
+    ]
+  },
+  "r95": {
+    "title": "An invitation to Independence Day",
+    "questions": [
+      "The President’s Office calls to invite you to the Independence Day celebrations on 6 December because you’ve been very diligent in your Finnish studies. Your teacher recommended you. What do you say?"
+    ]
+  },
+  "r96": {
+    "title": "Ask if insurance covers your phone",
+    "questions": [
+      "Your mobile phone has broken. Decide how it happened. Ask whether your home insurance covers it."
+    ]
+  },
+  "r97": {
+    "title": "Call the tax office",
+    "questions": [
+      "Your work situation has changed and you need to change your tax rate. Decide what changed and call the tax office."
+    ]
+  },
+  "r98": {
+    "title": "Call Kela (FPA)",
+    "questions": [
+      "You have a problem with the social security system. Decide what the problem is and call Kela."
+    ]
+  },
+  "r99": {
+    "title": "Report a crime to the police",
+    "questions": [
+      "You’ve been the victim of a crime. Decide what happened and report it to the police."
+    ]
+  },
+  "s23": {
+    "title": "Invite a friend to a party",
+    "questions": [
+      "You’re throwing a party. Call a friend and invite them."
+    ]
+  },
+  "s02": {
+    "title": "Make a doctor’s appointment",
+    "questions": [
+      "You’re ill and you call the health centre."
+    ]
+  },
+  "s14": {
+    "title": "Book a hair appointment",
+    "questions": [
+      "You call a hair salon to make an appointment."
+    ]
+  },
+  "s25": {
+    "title": "Collect a parcel",
+    "questions": [
+      "You’ve received a message saying that a parcel for you won’t fit in your letterbox. Call and arrange a time."
+    ]
+  },
+  "s46": {
+    "title": "Change the date on your theatre tickets",
+    "questions": [
+      "You’ve bought theatre tickets, but you can’t go. Call the theatre and try to change the date."
+    ]
+  },
+  "s06": {
+    "title": "Exchange a jumper",
+    "questions": [
+      "You’ve bought a jumper, but it’s too small. You go back to the shop."
+    ]
+  },
+  "s07": {
+    "title": "At the restaurant",
+    "questions": [
+      "You’re at a restaurant with a friend."
+    ]
+  },
+  "s29": {
+    "title": "A problem with the coffee",
+    "questions": [
+      "You’re at a café. There’s something wrong with the coffee."
+    ]
+  },
+  "s31": {
+    "title": "Return an appliance",
+    "questions": [
+      "You’ve bought an appliance for your home. It’s broken and you’re taking it back to the shop."
+    ]
+  },
+  "s40": {
+    "title": "A library loan mix-up",
+    "questions": [
+      "You’ve received a reminder about a book you haven’t borrowed. Call the library and explain."
+    ]
+  },
+  "s43": {
+    "title": "A problem with your hotel room",
+    "questions": [
+      "You’ve just arrived at your hotel. There’s something wrong with the room. Call reception and complain."
+    ]
+  },
+  "s04": {
+    "title": "An advert for a bike",
+    "questions": [
+      "You’ve seen an advert for a second-hand bike. You call the seller."
+    ]
+  },
+  "s05": {
+    "title": "Hire a party venue",
+    "questions": [
+      "You’re having a party. You call to hire a venue."
+    ]
+  },
+  "s24": {
+    "title": "Renovate the kitchen",
+    "questions": [
+      "You want to renovate your kitchen. You call a company and ask for a quote."
+    ]
+  },
+  "s28": {
+    "title": "At the hairdresser’s",
+    "questions": [
+      "You’re at the hairdresser’s. You’d like a haircut and a colour."
+    ]
+  },
+  "s33": {
+    "title": "A fishing permit",
+    "questions": [
+      "You want to go fishing, but you don’t have a fishing permit. You call to ask about it."
+    ]
+  },
+  "s45": {
+    "title": "A phone survey",
+    "questions": [
+      "You’re waiting for the bus when your phone rings. The caller is conducting a survey."
+    ]
+  },
+  "s47": {
+    "title": "Signing up for a course",
+    "questions": [
+      "You’d like to take a course at the adult education centre. Call and ask for more information."
+    ]
+  },
+  "s48": {
+    "title": "Booking a wedding ceremony",
+    "questions": [
+      "You and your partner want to get married. Go to the registry office and book a time."
+    ]
+  },
+  "s09": {
+    "title": "A neighbour complains",
+    "questions": [
+      "You had guests over last night. Your neighbour knocks on your door."
+    ]
+  },
+  "s03": {
+    "title": "A leaking tap",
+    "questions": [
+      "The tap in your kitchen is leaking. You call the building caretaker."
+    ]
+  },
+  "s26": {
+    "title": "The property manager calls about noise",
+    "questions": [
+      "A neighbour has complained about noise from your flat. The property manager calls you. Start by answering the phone."
+    ]
+  },
+  "s49": {
+    "title": "Home insurance",
+    "questions": [
+      "Something has gone wrong at home. You want to make a claim on your home insurance."
+    ]
+  },
+  "s11": {
+    "title": "Calling your boss when you’re ill",
+    "questions": [
+      "You’re ill and can’t come to work. You call your boss."
+    ]
+  },
+  "s08": {
+    "title": "Planning a meeting",
+    "questions": [
+      "Your colleague wants to plan a meeting with you."
+    ]
+  },
+  "s12": {
+    "title": "A job interview",
+    "questions": [
+      "You’re at a job interview."
+    ]
+  },
+  "s36": {
+    "title": "Calling your boss when you’re ill",
+    "questions": [
+      "You’re ill. Tell your boss."
+    ]
+  },
+  "s37": {
+    "title": "At the seminar",
+    "questions": [
+      "You’re at a seminar with a colleague. During the break, you talk about the presentations."
+    ]
+  },
+  "s38": {
+    "title": "Arrange a meeting with a colleague",
+    "questions": [
+      "Your colleague wants to schedule a meeting."
+    ]
+  },
+  "s39": {
+    "title": "After a business trip",
+    "questions": [
+      "You’ve been away on business. You’re talking to your colleagues in the break room."
+    ]
+  },
+  "s15": {
+    "title": "A tourist asks for directions",
+    "questions": [
+      "A tourist stops you in the street."
+    ]
+  },
+  "s13": {
+    "title": "At the pharmacy",
+    "questions": [
+      "You have a cold and go to the pharmacy."
+    ]
+  },
+  "s19": {
+    "title": "What should you wear?",
+    "questions": [
+      "You’ve been invited to a big party. Your colleague calls to ask what to wear."
+    ]
+  },
+  "s27": {
+    "title": "Something left at the gym",
+    "questions": [
+      "You’ve left something at the gym. Call and ask about it."
+    ]
+  },
+  "s30": {
+    "title": "Lost in an unfamiliar city",
+    "questions": [
+      "You’ve got lost in an unfamiliar city. You ask someone in the street for help."
+    ]
+  },
+  "s32": {
+    "title": "Lost in the woods",
+    "questions": [
+      "You’ve got lost in the woods. You call a friend."
+    ]
+  },
+  "s34": {
+    "title": "Calling the emergency services",
+    "questions": [
+      "You see a young woman lying in the street. She doesn’t respond. You call the emergency services."
+    ]
+  },
+  "s41": {
+    "title": "A lost cloakroom ticket",
+    "questions": [
+      "You’re about to leave the bar to go home, but you can’t find your cloakroom ticket."
+    ]
+  },
+  "s44": {
+    "title": "The train has been cancelled",
+    "questions": [
+      "You’re at the train station. You don’t know where your train leaves from. Ask the staff for help."
+    ]
+  },
+  "s20": {
+    "title": "Your friend looks tired",
+    "questions": [
+      "Your friend looks tired. You’re worried about them."
+    ]
+  },
+  "s22": {
+    "title": "Your friend has got divorced",
+    "questions": [
+      "Your friend has got divorced. They’re sad and upset."
+    ]
+  },
+  "s35": {
+    "title": "Your friend is in hospital",
+    "questions": [
+      "Your friend has had an accident and is in hospital. You call them."
+    ]
+  },
+  "s42": {
+    "title": "Your friend wants to lose weight",
+    "questions": [
+      "Your friend calls to ask for advice on how to lose weight."
+    ]
   }
 }

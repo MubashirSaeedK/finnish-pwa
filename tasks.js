@@ -909,6 +909,2257 @@ const TASKS = [
     }
   },
   {
+    "id": "b11",
+    "title": "En person jag aldrig kommer att glömma",
+    "questions": [
+      "Berätta om en person som du aldrig kommer att glömma.",
+      "Varför kan du inte glömma honom eller henne?",
+      "Var träffades ni? Vad hände?"
+    ],
+    "lines": [
+      {
+        "id": "y1498",
+        "text": "Jag vill berätta om min gamla lärare i matematik, som jag aldrig kommer att glömma.",
+        "marked": "Ja<s class=\"sil\">g</s> vill berätta om min gamla lärare i matematik, som ja<s class=\"sil\">g</s> aldri<s class=\"sil\">g</s> kommer att glömma.",
+        "en": "I want to tell you about my old maths teacher, whom I will never forget."
+      },
+      {
+        "id": "y1499",
+        "text": "Vi träffades i skolan i mitt hemland, när jag var tolv år.",
+        "marked": "Vi träffades i skolan i mitt hemland, när ja<s class=\"sil\">g</s> var tolv år.",
+        "en": "We met at school in my home country, when I was twelve."
+      },
+      {
+        "id": "y1500",
+        "text": "Matematik var mycket svårt för mig, och jag förstod nästan ingenting.",
+        "marked": "Matematik var mycket svårt för mi<s class=\"sil\">g</s>, o<s class=\"sil\">ch</s> ja<s class=\"sil\">g</s> förstod nästan ingenting.",
+        "en": "Maths was very hard for me, and I understood almost nothing."
+      },
+      {
+        "id": "y1501",
+        "text": "Men han var snäll och lugn, och han blev aldrig arg på mig.",
+        "marked": "Men han var snäll o<s class=\"sil\">ch</s> lugn, o<s class=\"sil\">ch</s> han blev aldri<s class=\"sil\">g</s> arg på mi<s class=\"sil\">g</s>.",
+        "en": "But he was kind and calm, and he never got angry with me."
+      },
+      {
+        "id": "y1502",
+        "text": "Till exempel förklarade han allt två gånger, när jag inte förstod.",
+        "marked": "Till exempel förklarade han allt två gånger, när ja<s class=\"sil\">g</s> inte förstod.",
+        "en": "For example, he explained everything twice when I didn’t understand."
+      },
+      {
+        "id": "y1503",
+        "text": "Ibland stannade han kvar efter skolan och hjälpte mig.",
+        "marked": "Ibland stannade han kvar efter skolan o<s class=\"sil\">ch</s> <s class=\"sil\">h</s>jälpte mi<s class=\"sil\">g</s>.",
+        "en": "Sometimes he stayed after school and helped me.",
+        "opt": true
+      },
+      {
+        "id": "y1504",
+        "text": "Efter ett år blev matematik lätt, och jag började tycka om det.",
+        "marked": "Efter ett år blev matematik lätt, o<s class=\"sil\">ch</s> ja<s class=\"sil\">g</s> började tycka om de<s class=\"sil\">t</s>.",
+        "en": "After a year maths became easy, and I started to like it."
+      },
+      {
+        "id": "y1505",
+        "text": "Jag kan inte glömma honom, eftersom han trodde på mig.",
+        "marked": "Ja<s class=\"sil\">g</s> kan inte glömma honom, eftersom han trodde på mi<s class=\"sil\">g</s>.",
+        "en": "I can’t forget him, because he believed in me."
+      },
+      {
+        "id": "y1506",
+        "text": "Han lärde mig att man kan lära sig allt, om man inte slutar försöka.",
+        "marked": "Han lärde mi<s class=\"sil\">g</s> att man kan lära si<s class=\"sil\">g</s> allt, om man inte slutar försöka.",
+        "en": "He taught me that you can learn anything if you don’t stop trying."
+      },
+      {
+        "id": "y1507",
+        "text": "Därför tänker jag ofta på honom nu, när jag lär mig svenska.",
+        "marked": "Därför tänker ja<s class=\"sil\">g</s> ofta på honom nu, när ja<s class=\"sil\">g</s> lär mi<s class=\"sil\">g</s> svenska.",
+        "en": "That’s why I often think of him now, when I’m learning Swedish."
+      },
+      {
+        "id": "y1508",
+        "text": "Jag vill gärna träffa honom igen och säga tack.",
+        "marked": "Ja<s class=\"sil\">g</s> vill gärna träffa honom igen o<s class=\"sil\">ch</s> säga tack.",
+        "en": "I would like to meet him again and say thank you.",
+        "opt": true
+      }
+    ],
+    "titleEn": "A person I will never forget",
+    "questionsEn": [
+      "Tell us about someone you will never forget.",
+      "Why can’t you forget them?",
+      "Where did you meet? What happened?"
+    ]
+  },
+  {
+    "id": "b12",
+    "title": "Mina nordiska vänner",
+    "questions": [
+      "Har du några finska vänner? Hurdana är de?",
+      "Hur har du lärt känna dem?",
+      "Det sägs att nordiska människor är blyga och tysta. Vad tycker du?",
+      "Vad är ett bra sätt att träffa nya människor?"
+    ],
+    "lines": [
+      {
+        "id": "y1509",
+        "text": "Ja, jag har några finska vänner, och de är lugna och snälla.",
+        "marked": "Ja, ja<s class=\"sil\">g</s> har nå<s class=\"sil\">g</s>ra finska vänner, o<s class=\"sil\">ch</s> de är lugna o<s class=\"sil\">ch</s> snälla.",
+        "en": "Yes, I have some Finnish friends, and they are calm and kind."
+      },
+      {
+        "id": "y1510",
+        "text": "Jag har lärt känna dem på jobbet och på gymmet.",
+        "marked": "Ja<s class=\"sil\">g</s> har lärt känna dem på jobbet o<s class=\"sil\">ch</s> på gymmet.",
+        "en": "I got to know them at work and at the gym."
+      },
+      {
+        "id": "y1511",
+        "text": "Till exempel träffade jag min vän Mikko på gymmet för två år sedan.",
+        "marked": "Till exempel träffade ja<s class=\"sil\">g</s> min vän Mikko på gymmet för två år se<s class=\"sil\">da</s>n.",
+        "en": "For example, I met my friend Mikko at the gym two years ago."
+      },
+      {
+        "id": "y1512",
+        "text": "Vi tränade på samma tid varje vecka, och en dag började vi prata.",
+        "marked": "Vi tränade på samma tid varje vecka, o<s class=\"sil\">ch</s> en da<s class=\"sil\">g</s> började vi prata.",
+        "en": "We trained at the same time every week, and one day we started talking."
+      },
+      {
+        "id": "y1513",
+        "text": "Det sägs att nordiska människor är blyga och tysta.",
+        "marked": "De<s class=\"sil\">t</s> sägs att nordiska människor är blyga o<s class=\"sil\">ch</s> tysta.",
+        "en": "It is said that Nordic people are shy and quiet."
+      },
+      {
+        "id": "y1514",
+        "text": "Jag håller delvis med, för i början pratar de inte så mycket.",
+        "marked": "Ja<s class=\"sil\">g</s> håller delvis me<s class=\"sil\">d</s>, för i början pratar de inte så mycket.",
+        "en": "I partly agree, because at first they don’t talk so much."
+      },
+      {
+        "id": "y1515",
+        "text": "Men när man känner dem, är de varma och mycket roliga.",
+        "marked": "Men när man känner dem, är de varma o<s class=\"sil\">ch</s> mycket roliga.",
+        "en": "But when you know them, they are warm and very funny."
+      },
+      {
+        "id": "y1516",
+        "text": "De är också ärliga, och de gör det som de säger.",
+        "marked": "De är också ärliga, o<s class=\"sil\">ch</s> de gör de<s class=\"sil\">t</s> som de säger.",
+        "en": "They are also honest, and they do what they say.",
+        "opt": true
+      },
+      {
+        "id": "y1517",
+        "text": "Ett bra sätt att träffa nya människor är en hobby, eftersom man gör något tillsammans.",
+        "marked": "Ett bra sätt att träffa nya människor är en hobby, eftersom man gör nå<s class=\"sil\">go</s>t tillsammans.",
+        "en": "A good way to meet new people is a hobby, because you do something together."
+      },
+      {
+        "id": "y1518",
+        "text": "Därför rekommenderar jag en kurs eller ett gym.",
+        "marked": "Därför rekommenderar ja<s class=\"sil\">g</s> en kurs eller ett gym.",
+        "en": "That’s why I recommend a course or a gym."
+      },
+      {
+        "id": "y1519",
+        "text": "Det är lättare att prata, när man gillar samma saker.",
+        "marked": "De<s class=\"sil\">t</s> är lättare att prata, när man gillar samma saker.",
+        "en": "It’s easier to talk when you like the same things.",
+        "opt": true
+      }
+    ],
+    "titleEn": "My Nordic friends",
+    "questionsEn": [
+      "Do you have any Finnish friends? What are they like?",
+      "How did you get to know them?",
+      "People say that Nordic people are shy and quiet. What do you think?",
+      "What’s a good way to meet new people?"
+    ]
+  },
+  {
+    "id": "b13",
+    "title": "Jag i skolan",
+    "questions": [
+      "Vilken typ av skolelev var du?",
+      "Vilket är ditt bästa skolminne?",
+      "Vad hatade du med skolan? Vad gillade du?",
+      "Vem var din favoritlärare? Varför?"
+    ],
+    "lines": [
+      {
+        "id": "y1520",
+        "text": "Jag vill berätta om min tid i skolan i mitt hemland.",
+        "marked": "Ja<s class=\"sil\">g</s> vill berätta om min tid i skolan i mitt hemland.",
+        "en": "I want to tell you about my time at school in my home country."
+      },
+      {
+        "id": "y1521",
+        "text": "Jag var en lugn elev, och jag gjorde oftast mina läxor.",
+        "marked": "Ja<s class=\"sil\">g</s> var en lugn elev, o<s class=\"sil\">ch</s> ja<s class=\"sil\">g</s> <s class=\"sil\">g</s>jorde oftast mina läxor.",
+        "en": "I was a calm pupil, and I usually did my homework."
+      },
+      {
+        "id": "y1522",
+        "text": "Jag gillade sport och matematik, eftersom jag hade bra lärare.",
+        "marked": "Ja<s class=\"sil\">g</s> gillade sport o<s class=\"sil\">ch</s> matematik, eftersom ja<s class=\"sil\">g</s> hade bra lärare.",
+        "en": "I liked sport and maths, because I had good teachers."
+      },
+      {
+        "id": "y1523",
+        "text": "Det jag inte gillade var att vi hade så många prov.",
+        "marked": "De<s class=\"sil\">t</s> ja<s class=\"sil\">g</s> inte gillade var att vi hade så många prov.",
+        "en": "What I didn’t like was that we had so many tests."
+      },
+      {
+        "id": "y1524",
+        "text": "Jag hatade också att gå upp tidigt varje morgon.",
+        "marked": "Ja<s class=\"sil\">g</s> hatade också att gå upp tidi<s class=\"sil\">g</s>t varje morgon.",
+        "en": "I also hated getting up early every morning."
+      },
+      {
+        "id": "y1525",
+        "text": "Mitt bästa skolminne är en resa med skolan till havet.",
+        "marked": "Mitt bästa skolminne är en resa me<s class=\"sil\">d</s> skolan till havet.",
+        "en": "My best school memory is a school trip to the sea."
+      },
+      {
+        "id": "y1526",
+        "text": "Till exempel badade vi i havet och sov i små hus.",
+        "marked": "Till exempel badade vi i havet o<s class=\"sil\">ch</s> sov i små hus.",
+        "en": "For example, we swam in the sea and slept in small houses."
+      },
+      {
+        "id": "y1527",
+        "text": "På kvällen spelade vi spel och skrattade tillsammans.",
+        "marked": "På kvällen spelade vi spel o<s class=\"sil\">ch</s> skrattade tillsammans.",
+        "en": "In the evening we played games and laughed together."
+      },
+      {
+        "id": "y1528",
+        "text": "Min favoritlärare var min lärare i matematik.",
+        "marked": "Min favoritlärare var min lärare i matematik.",
+        "en": "My favourite teacher was my maths teacher."
+      },
+      {
+        "id": "y1529",
+        "text": "Han var snäll och lugn, och han hjälpte mig mycket.",
+        "marked": "Han var snäll o<s class=\"sil\">ch</s> lugn, o<s class=\"sil\">ch</s> han <s class=\"sil\">h</s>jälpte mi<s class=\"sil\">g</s> mycket.",
+        "en": "He was kind and calm, and he helped me a lot."
+      },
+      {
+        "id": "y1530",
+        "text": "Därför har jag fina minnen från skolan.",
+        "marked": "Därför har ja<s class=\"sil\">g</s> fina minnen från skolan.",
+        "en": "That’s why I have nice memories from school."
+      },
+      {
+        "id": "y1531",
+        "text": "Skolan var stor, och vi var fyrtio elever i klassen.",
+        "marked": "Skolan var stor, o<s class=\"sil\">ch</s> vi var fyrti<s class=\"sil\">o</s> elever i klassen.",
+        "en": "The school was big, and we were forty pupils in the class.",
+        "opt": true
+      }
+    ],
+    "titleEn": "Me at school",
+    "questionsEn": [
+      "What kind of pupil were you at school?",
+      "What’s your best memory of school?",
+      "What did you hate about school? What did you like?",
+      "Who was your favourite teacher? Why?"
+    ]
+  },
+  {
+    "id": "b14",
+    "title": "Husdjur",
+    "questions": [
+      "Har du ett husdjur? Hurdan? Berätta om den.",
+      "Varför har människor husdjur?",
+      "Varför är ett husdjur ofta viktigt?",
+      "Vad kan ett husdjur lära ett barn?"
+    ],
+    "lines": [
+      {
+        "id": "y1532",
+        "text": "Jag har inget husdjur nu, men när jag var liten hade vi en katt.",
+        "marked": "Ja<s class=\"sil\">g</s> har inget husdjur nu, men när ja<s class=\"sil\">g</s> var liten hade vi en katt.",
+        "en": "I don’t have a pet now, but when I was little we had a cat."
+      },
+      {
+        "id": "y1533",
+        "text": "Den var vit och mycket söt, och den sov alltid i min säng.",
+        "marked": "Den var vit o<s class=\"sil\">ch</s> mycket söt, o<s class=\"sil\">ch</s> den sov alltid i min säng.",
+        "en": "It was white and very sweet, and it always slept in my bed."
+      },
+      {
+        "id": "y1534",
+        "text": "Människor har husdjur, eftersom ett djur är en bra vän.",
+        "marked": "Människor har husdjur, eftersom ett djur är en bra vän.",
+        "en": "People have pets because an animal is a good friend."
+      },
+      {
+        "id": "y1535",
+        "text": "Ett husdjur är viktigt, för då är man inte ensam.",
+        "marked": "Ett husdjur är vikti<s class=\"sil\">g</s>t, för då är man inte ensam.",
+        "en": "A pet is important, because then you are not alone."
+      },
+      {
+        "id": "y1536",
+        "text": "Till exempel blev jag alltid glad, när katten kom till mig efter skolan.",
+        "marked": "Till exempel blev ja<s class=\"sil\">g</s> alltid glad, när katten kom till mi<s class=\"sil\">g</s> efter skolan.",
+        "en": "For example, I was always happy when the cat came to me after school."
+      },
+      {
+        "id": "y1537",
+        "text": "Ett husdjur kan också lära ett barn mycket.",
+        "marked": "Ett husdjur kan också lära ett barn mycket.",
+        "en": "A pet can also teach a child a lot."
+      },
+      {
+        "id": "y1538",
+        "text": "Barnet lär sig ansvar, eftersom det måste ge djuret mat varje dag.",
+        "marked": "Barnet lär si<s class=\"sil\">g</s> ansvar, eftersom de<s class=\"sil\">t</s> måste ge <s class=\"sil\">d</s>juret mat varje da<s class=\"sil\">g</s>.",
+        "en": "The child learns responsibility, because it has to feed the animal every day."
+      },
+      {
+        "id": "y1539",
+        "text": "Barnet lär sig också att vara snällt mot djur.",
+        "marked": "Barnet lär si<s class=\"sil\">g</s> också att vara snällt mot djur.",
+        "en": "The child also learns to be kind to animals.",
+        "opt": true
+      },
+      {
+        "id": "y1540",
+        "text": "Jag vill gärna ha en hund i framtiden.",
+        "marked": "Ja<s class=\"sil\">g</s> vill gärna ha en hund i framtiden.",
+        "en": "I would like to have a dog in the future."
+      },
+      {
+        "id": "y1541",
+        "text": "Men en hund tar mycket tid, och jag jobbar hela dagen.",
+        "marked": "Men en hund tar mycket tid, o<s class=\"sil\">ch</s> ja<s class=\"sil\">g</s> jobbar hela dagen.",
+        "en": "But a dog takes a lot of time, and I work all day."
+      },
+      {
+        "id": "y1542",
+        "text": "Därför väntar jag tills jag har mer tid.",
+        "marked": "Därför väntar ja<s class=\"sil\">g</s> tills ja<s class=\"sil\">g</s> har mer tid.",
+        "en": "That’s why I’m waiting until I have more time."
+      }
+    ],
+    "titleEn": "Pets",
+    "questionsEn": [
+      "Do you have a pet? What kind? Tell us about it.",
+      "Why do people have pets?",
+      "Why are pets often important to people?",
+      "What can a pet teach a child?"
+    ]
+  },
+  {
+    "id": "b15",
+    "title": "Jag och sociala medier",
+    "questions": [
+      "Vilka sociala medier använder du och hur mycket?",
+      "Vilka är för- och nackdelarna med sociala medier?",
+      "Varför tycker du om eller ogillar sociala medier?"
+    ],
+    "lines": [
+      {
+        "id": "y1543",
+        "text": "Jag använder Instagram och WhatsApp varje dag, kanske två timmar om dagen.",
+        "marked": "Ja<s class=\"sil\">g</s> använder Instagram o<s class=\"sil\">ch</s> WhatsApp varje da<s class=\"sil\">g</s>, kanske två timmar om dagen.",
+        "en": "I use Instagram and WhatsApp every day, maybe two hours a day."
+      },
+      {
+        "id": "y1544",
+        "text": "Jag använder WhatsApp mest, eftersom jag kan prata med min familj gratis.",
+        "marked": "Ja<s class=\"sil\">g</s> använder WhatsApp mest, eftersom ja<s class=\"sil\">g</s> kan prata me<s class=\"sil\">d</s> min familj gratis.",
+        "en": "I use WhatsApp most, because I can talk with my family for free."
+      },
+      {
+        "id": "y1545",
+        "text": "Min familj bor långt borta, i mitt hemland.",
+        "marked": "Min familj bor långt borta, i mitt hemland.",
+        "en": "My family lives far away, in my home country."
+      },
+      {
+        "id": "y1546",
+        "text": "Fördelen med sociala medier är att vi kan ses och höras varje dag.",
+        "marked": "Fördelen me<s class=\"sil\">d</s> sociala medier är att vi kan ses o<s class=\"sil\">ch</s> höras varje da<s class=\"sil\">g</s>.",
+        "en": "The advantage of social media is that we can see and hear each other every day."
+      },
+      {
+        "id": "y1547",
+        "text": "Jag kan också lära mig nya saker, till exempel svenska ord.",
+        "marked": "Ja<s class=\"sil\">g</s> kan också lära mi<s class=\"sil\">g</s> nya saker, till exempel svenska ord.",
+        "en": "I can also learn new things, for example Swedish words."
+      },
+      {
+        "id": "y1548",
+        "text": "Nackdelen är att sociala medier tar mycket tid.",
+        "marked": "Nackdelen är att sociala medier tar mycket tid.",
+        "en": "The disadvantage is that social media takes a lot of time."
+      },
+      {
+        "id": "y1549",
+        "text": "Till exempel tittar jag ibland på filmer i telefonen för länge på kvällen.",
+        "marked": "Till exempel tittar ja<s class=\"sil\">g</s> ibland på filmer i telefonen för länge på kvällen.",
+        "en": "For example, I sometimes watch videos for too long in the evening."
+      },
+      {
+        "id": "y1550",
+        "text": "Då somnar jag för sent, och jag är trött på jobbet.",
+        "marked": "Då somnar ja<s class=\"sil\">g</s> för sent, o<s class=\"sil\">ch</s> ja<s class=\"sil\">g</s> är trött på jobbet.",
+        "en": "Then I fall asleep too late, and I’m tired at work."
+      },
+      {
+        "id": "y1551",
+        "text": "Jag tycker om sociala medier, men jag vill inte använda dem för mycket.",
+        "marked": "Ja<s class=\"sil\">g</s> tycker om sociala medier, men ja<s class=\"sil\">g</s> vill inte använda dem för mycket.",
+        "en": "I like social media, but I don’t want to use it too much."
+      },
+      {
+        "id": "y1552",
+        "text": "Därför lägger jag bort telefonen en timme innan jag sover.",
+        "marked": "Därför lägger ja<s class=\"sil\">g</s> bort telefonen en timme innan ja<s class=\"sil\">g</s> sover.",
+        "en": "That’s why I put my phone away an hour before I sleep."
+      },
+      {
+        "id": "y1553",
+        "text": "Folk visar bara de bra sakerna, och det är inte alltid sant.",
+        "marked": "Folk visar bara de bra sakerna, o<s class=\"sil\">ch</s> de<s class=\"sil\">t</s> är inte alltid sant.",
+        "en": "People only show the good things, and that isn’t always true.",
+        "opt": true
+      }
+    ],
+    "titleEn": "Me and social media",
+    "questionsEn": [
+      "Which social media platforms do you use and how much do you use them?",
+      "What are the advantages and disadvantages of social media?",
+      "Why do you like or dislike social media?"
+    ]
+  },
+  {
+    "id": "b16",
+    "title": "Det är trevligt i stugan",
+    "questions": [
+      "Har du/din familj/en vän en stuga? Var? Vilken typ?",
+      "Hur ofta åker du till stugan? Varför?",
+      "Vad är trevligt med stugan? Vad är hemskt?"
+    ],
+    "lines": [
+      {
+        "id": "y1554",
+        "text": "Jag har ingen stuga, men min vän har en stuga vid en sjö.",
+        "marked": "Ja<s class=\"sil\">g</s> har ingen stuga, men min vän har en stuga vid en sjö.",
+        "en": "I don’t have a cottage, but my friend has a cottage by a lake."
+      },
+      {
+        "id": "y1555",
+        "text": "Den ligger två timmar från Helsingfors, mitt i skogen.",
+        "marked": "Den ligger två timmar från Helsingfors, mitt i skogen.",
+        "en": "It is two hours from Helsinki, in the middle of the forest."
+      },
+      {
+        "id": "y1556",
+        "text": "Det är en liten röd stuga med bastu.",
+        "marked": "De<s class=\"sil\">t</s> är en liten röd stuga me<s class=\"sil\">d</s> bastu.",
+        "en": "It’s a small red cottage with a sauna."
+      },
+      {
+        "id": "y1557",
+        "text": "Jag åker dit två eller tre gånger varje sommar.",
+        "marked": "Ja<s class=\"sil\">g</s> åker dit två eller tre gånger varje sommar.",
+        "en": "I go there two or three times every summer."
+      },
+      {
+        "id": "y1558",
+        "text": "Jag åker dit, eftersom det är lugnt och tyst där.",
+        "marked": "Ja<s class=\"sil\">g</s> åker dit, eftersom de<s class=\"sil\">t</s> är lugnt o<s class=\"sil\">ch</s> tyst där.",
+        "en": "I go there because it’s calm and quiet there."
+      },
+      {
+        "id": "y1559",
+        "text": "Till exempel simmar vi i sjön, och på kvällen grillar vi korv.",
+        "marked": "Till exempel simmar vi i sjön, o<s class=\"sil\">ch</s> på kvällen grillar vi korv.",
+        "en": "For example, we swim in the lake, and in the evening we grill sausages."
+      },
+      {
+        "id": "y1560",
+        "text": "Det trevliga med stugan är naturen.",
+        "marked": "De<s class=\"sil\">t</s> trevliga me<s class=\"sil\">d</s> stugan är naturen.",
+        "en": "The nice thing about the cottage is the nature."
+      },
+      {
+        "id": "y1561",
+        "text": "Där glömmer jag jobbet och stressen.",
+        "marked": "Där glömmer ja<s class=\"sil\">g</s> jobbet o<s class=\"sil\">ch</s> stressen.",
+        "en": "There I forget work and stress.",
+        "opt": true
+      },
+      {
+        "id": "y1562",
+        "text": "Det hemska med stugan är att det inte finns någon dusch.",
+        "marked": "De<s class=\"sil\">t</s> hemska me<s class=\"sil\">d</s> stugan är att de<s class=\"sil\">t</s> inte finns nå<s class=\"sil\">go</s>n dusch.",
+        "en": "The terrible thing about the cottage is that there is no shower."
+      },
+      {
+        "id": "y1563",
+        "text": "Därför simmar vi i sjön i stället, och vattnet är ganska kallt.",
+        "marked": "Därför simmar vi i sjön i stället, o<s class=\"sil\">ch</s> vattnet är ganska kallt.",
+        "en": "That’s why we swim in the lake instead, and the water is quite cold."
+      },
+      {
+        "id": "y1564",
+        "text": "Men jag tycker att stugan är det bästa med den finska sommaren.",
+        "marked": "Men ja<s class=\"sil\">g</s> tycker att stugan är de<s class=\"sil\">t</s> bästa me<s class=\"sil\">d</s> den finska sommaren.",
+        "en": "But I think the cottage is the best thing about the Finnish summer."
+      },
+      {
+        "id": "y1565",
+        "text": "I mitt hemland har vi inga stugor, så det var nytt för mig.",
+        "marked": "I mitt hemland har vi inga stugor, så de<s class=\"sil\">t</s> var nytt för mi<s class=\"sil\">g</s>.",
+        "en": "In my home country we don’t have cottages, so it was new for me.",
+        "opt": true
+      }
+    ],
+    "titleEn": "It’s nice at the cottage",
+    "questionsEn": [
+      "Do you, your family or a friend have a cottage? Where is it? What kind of cottage is it?",
+      "How often do you go to the cottage? Why?",
+      "What’s nice about the cottage? What’s awful about it?"
+    ]
+  },
+  {
+    "id": "b17",
+    "title": "Jag och mina kläder",
+    "questions": [
+      "Hur klär du dig? Har du en egen stil?",
+      "Följer du mode? Varför/varför inte?",
+      "Vad är viktigt för dig när du köper kläder?"
+    ],
+    "lines": [
+      {
+        "id": "y1566",
+        "text": "Jag vill berätta om mina kläder och min stil.",
+        "marked": "Ja<s class=\"sil\">g</s> vill berätta om mina kläder o<s class=\"sil\">ch</s> min stil.",
+        "en": "I want to tell you about my clothes and my style."
+      },
+      {
+        "id": "y1567",
+        "text": "Jag gillar enkla kläder, och oftast har jag byxor och en tröja.",
+        "marked": "Ja<s class=\"sil\">g</s> gillar enkla kläder, o<s class=\"sil\">ch</s> oftast har ja<s class=\"sil\">g</s> byxor o<s class=\"sil\">ch</s> en tröja.",
+        "en": "I like simple clothes, and I usually wear trousers and a jumper."
+      },
+      {
+        "id": "y1568",
+        "text": "På jobbet har jag en skjorta, eftersom jag jobbar på ett kontor.",
+        "marked": "På jobbet har ja<s class=\"sil\">g</s> en skjorta, eftersom ja<s class=\"sil\">g</s> jobbar på ett kontor.",
+        "en": "At work I wear a shirt, because I work in an office."
+      },
+      {
+        "id": "y1569",
+        "text": "Jag har ingen egen stil, och jag följer inte mode så mycket.",
+        "marked": "Ja<s class=\"sil\">g</s> har ingen egen stil, o<s class=\"sil\">ch</s> ja<s class=\"sil\">g</s> följer inte mode så mycket.",
+        "en": "I don’t have my own style, and I don’t follow fashion much."
+      },
+      {
+        "id": "y1570",
+        "text": "Jag tycker att det är dyrt att köpa nya kläder hela tiden.",
+        "marked": "Ja<s class=\"sil\">g</s> tycker att de<s class=\"sil\">t</s> är dyrt att köpa nya kläder hela tiden.",
+        "en": "I think it’s expensive to buy new clothes all the time."
+      },
+      {
+        "id": "y1571",
+        "text": "Det är inte heller bra för miljön.",
+        "marked": "De<s class=\"sil\">t</s> är inte heller bra för miljön.",
+        "en": "It isn’t good for the environment either.",
+        "opt": true
+      },
+      {
+        "id": "y1572",
+        "text": "När jag köper kläder, är det viktigt att de är sköna och håller länge.",
+        "marked": "När ja<s class=\"sil\">g</s> köper kläder, är de<s class=\"sil\">t</s> vikti<s class=\"sil\">g</s>t att de är sköna o<s class=\"sil\">ch</s> håller länge.",
+        "en": "When I buy clothes, it’s important that they are comfortable and last long."
+      },
+      {
+        "id": "y1573",
+        "text": "Till exempel köpte jag en tjock jacka för tre år sedan, och den är fortfarande fin.",
+        "marked": "Till exempel köpte ja<s class=\"sil\">g</s> en tjock jacka för tre år se<s class=\"sil\">da</s>n, o<s class=\"sil\">ch</s> den är fortfarande fin.",
+        "en": "For example, I bought a thick jacket three years ago, and it’s still nice."
+      },
+      {
+        "id": "y1574",
+        "text": "På vintern klär jag mig varmt, eftersom det är kallt i Finland.",
+        "marked": "På vintern klär ja<s class=\"sil\">g</s> mi<s class=\"sil\">g</s> varmt, eftersom de<s class=\"sil\">t</s> är kallt i Finland.",
+        "en": "In winter I dress warmly, because it’s cold in Finland."
+      },
+      {
+        "id": "y1575",
+        "text": "Därför är bra skor och en varm jacka viktiga för mig.",
+        "marked": "Därför är bra skor o<s class=\"sil\">ch</s> en varm jacka vikti<s class=\"sil\">g</s>a för mi<s class=\"sil\">g</s>.",
+        "en": "That’s why good shoes and a warm jacket are important to me."
+      },
+      {
+        "id": "y1576",
+        "text": "Ibland köper jag kläder som någon annan har använt, för de är billiga.",
+        "marked": "Ibland köper ja<s class=\"sil\">g</s> kläder som nå<s class=\"sil\">go</s>n annan har använt, för de är billi<s class=\"sil\">g</s>a.",
+        "en": "Sometimes I buy clothes that someone else has used, because they are cheap.",
+        "opt": true
+      }
+    ],
+    "titleEn": "Me and my clothes",
+    "questionsEn": [
+      "How do you dress? Do you have your own style?",
+      "Do you follow fashion? Why or why not?",
+      "What matters to you when you buy clothes?"
+    ]
+  },
+  {
+    "id": "b18",
+    "title": "Skolan i mitt hemland",
+    "questions": [
+      "Beskriv skolsystemet i ditt hemland, dess fördelar och nackdelar.",
+      "Vilka är skillnaderna mellan skolsystemet i ditt hemland och i Finland?"
+    ],
+    "lines": [
+      {
+        "id": "y1577",
+        "text": "Jag vill berätta om skolan i mitt hemland och i Finland.",
+        "marked": "Ja<s class=\"sil\">g</s> vill berätta om skolan i mitt hemland o<s class=\"sil\">ch</s> i Finland.",
+        "en": "I want to tell you about school in my home country and in Finland."
+      },
+      {
+        "id": "y1578",
+        "text": "I mitt hemland börjar barnen skolan när de är fem eller sex år.",
+        "marked": "I mitt hemland börjar barnen skolan när de är fem eller sex år.",
+        "en": "In my home country children start school when they are five or six."
+      },
+      {
+        "id": "y1579",
+        "text": "Många skolor kostar pengar, så föräldrarna måste betala mycket.",
+        "marked": "Många skolor kostar pengar, så föräldrarna måste betala mycket.",
+        "en": "Many schools cost money, so the parents have to pay a lot."
+      },
+      {
+        "id": "y1580",
+        "text": "Klasserna är stora, och ofta finns det fyrtio elever i en klass.",
+        "marked": "Klasserna är stora, o<s class=\"sil\">ch</s> ofta finns de<s class=\"sil\">t</s> fyrti<s class=\"sil\">o</s> elever i en klass.",
+        "en": "The classes are big, and there are often forty pupils in a class."
+      },
+      {
+        "id": "y1581",
+        "text": "Lärarna är stränga, och barnen har många läxor.",
+        "marked": "Lärarna är stränga, o<s class=\"sil\">ch</s> barnen har många läxor.",
+        "en": "The teachers are strict, and the children have a lot of homework.",
+        "opt": true
+      },
+      {
+        "id": "y1582",
+        "text": "Fördelen är att barnen lär sig mycket och jobbar hårt.",
+        "marked": "Fördelen är att barnen lär si<s class=\"sil\">g</s> mycket o<s class=\"sil\">ch</s> jobbar hårt.",
+        "en": "The advantage is that the children learn a lot and work hard."
+      },
+      {
+        "id": "y1583",
+        "text": "Nackdelen är att det blir mycket stress, och familjer med lite pengar har det svårt.",
+        "marked": "Nackdelen är att de<s class=\"sil\">t</s> blir mycket stress, o<s class=\"sil\">ch</s> familjer me<s class=\"sil\">d</s> lite pengar har de<s class=\"sil\">t</s> svårt.",
+        "en": "The disadvantage is that there is a lot of stress, and families with little money have a hard time."
+      },
+      {
+        "id": "y1584",
+        "text": "I Finland är skolan gratis för alla barn.",
+        "marked": "I Finland är skolan gratis för alla barn.",
+        "en": "In Finland school is free for all children."
+      },
+      {
+        "id": "y1585",
+        "text": "Till exempel får barnen också gratis mat i skolan varje dag.",
+        "marked": "Till exempel får barnen också gratis mat i skolan varje da<s class=\"sil\">g</s>.",
+        "en": "For example, the children also get free food at school every day."
+      },
+      {
+        "id": "y1586",
+        "text": "Klasserna är mindre, och lärarna har mer tid för varje elev.",
+        "marked": "Klasserna är mindre, o<s class=\"sil\">ch</s> lärarna har mer tid för varje elev.",
+        "en": "The classes are smaller, and the teachers have more time for each pupil."
+      },
+      {
+        "id": "y1587",
+        "text": "Därför tycker jag att skolan i Finland är bättre.",
+        "marked": "Därför tycker ja<s class=\"sil\">g</s> att skolan i Finland är bättre.",
+        "en": "That’s why I think school in Finland is better."
+      },
+      {
+        "id": "y1588",
+        "text": "Men jag tycker att finska barn kunde ha lite mer läxor.",
+        "marked": "Men ja<s class=\"sil\">g</s> tycker att finska barn kunde ha lite mer läxor.",
+        "en": "But I think Finnish children could have a little more homework.",
+        "opt": true
+      }
+    ],
+    "titleEn": "School in my home country",
+    "questionsEn": [
+      "Describe the school system in your home country, including its strengths and weaknesses.",
+      "How does the school system in your home country differ from Finland’s?"
+    ]
+  },
+  {
+    "id": "b19",
+    "title": "En bok som är viktig för mig",
+    "questions": [
+      "Välj ett verk (bok, pjäs, film, dikt …) som är viktigt för dig.",
+      "Vilket verk är det? Vem har skrivit den?",
+      "Vilken typ av verk är det?",
+      "Varför är det viktigt för dig?"
+    ],
+    "lines": [
+      {
+        "id": "y1589",
+        "text": "Jag vill berätta om en bok som är viktig för mig.",
+        "marked": "Ja<s class=\"sil\">g</s> vill berätta om en bok som är vikti<s class=\"sil\">g</s> för mi<s class=\"sil\">g</s>.",
+        "en": "I want to tell you about a book that is important to me."
+      },
+      {
+        "id": "y1590",
+        "text": "Boken heter Harry Potter och de vises sten, och författaren heter Rowling.",
+        "marked": "Boken heter Harry Potter o<s class=\"sil\">ch</s> de vises sten, o<s class=\"sil\">ch</s> författaren heter Rowling.",
+        "en": "The book is called Harry Potter and the Philosopher’s Stone, and the author is Rowling."
+      },
+      {
+        "id": "y1591",
+        "text": "Det är en spännande bok om en pojke och hans två bästa vänner.",
+        "marked": "De<s class=\"sil\">t</s> är en spännande bok om en pojke o<s class=\"sil\">ch</s> hans två bästa vänner.",
+        "en": "It’s an exciting book about a boy and his two best friends."
+      },
+      {
+        "id": "y1592",
+        "text": "Jag såg filmen först, när jag var ung.",
+        "marked": "Ja<s class=\"sil\">g</s> såg filmen först, när ja<s class=\"sil\">g</s> var ung.",
+        "en": "I saw the film first, when I was young."
+      },
+      {
+        "id": "y1593",
+        "text": "Nu läser jag boken på lätt svenska, eftersom jag vill lära mig språket.",
+        "marked": "Nu läser ja<s class=\"sil\">g</s> boken på lätt svenska, eftersom ja<s class=\"sil\">g</s> vill lära mi<s class=\"sil\">g</s> språket.",
+        "en": "Now I’m reading the book in easy Swedish, because I want to learn the language."
+      },
+      {
+        "id": "y1594",
+        "text": "Till exempel läser jag lite varje kväll innan jag sover.",
+        "marked": "Till exempel läser ja<s class=\"sil\">g</s> lite varje kväll innan ja<s class=\"sil\">g</s> sover.",
+        "en": "For example, I read a little every evening before I sleep."
+      },
+      {
+        "id": "y1595",
+        "text": "Det är svårt ibland, men det är roligt, för jag känner redan historien.",
+        "marked": "De<s class=\"sil\">t</s> är svårt ibland, men de<s class=\"sil\">t</s> är roli<s class=\"sil\">g</s>t, för ja<s class=\"sil\">g</s> känner redan historien.",
+        "en": "It’s hard sometimes, but it’s fun, because I already know the story."
+      },
+      {
+        "id": "y1596",
+        "text": "Jag lär mig nya ord varje dag, och jag sparar de svåra orden.",
+        "marked": "Ja<s class=\"sil\">g</s> lär mi<s class=\"sil\">g</s> nya ord varje da<s class=\"sil\">g</s>, o<s class=\"sil\">ch</s> ja<s class=\"sil\">g</s> sparar de svåra orden.",
+        "en": "I learn new words every day, and I save the difficult words.",
+        "opt": true
+      },
+      {
+        "id": "y1597",
+        "text": "Boken är viktig för mig, eftersom den hjälper mig med svenskan.",
+        "marked": "Boken är vikti<s class=\"sil\">g</s> för mi<s class=\"sil\">g</s>, eftersom den <s class=\"sil\">h</s>jälper mi<s class=\"sil\">g</s> me<s class=\"sil\">d</s> svenskan.",
+        "en": "The book is important to me, because it helps me with Swedish."
+      },
+      {
+        "id": "y1598",
+        "text": "Därför rekommenderar jag den till alla som lär sig ett nytt språk.",
+        "marked": "Därför rekommenderar ja<s class=\"sil\">g</s> den till alla som lär si<s class=\"sil\">g</s> ett nytt språk.",
+        "en": "That’s why I recommend it to everyone who is learning a new language."
+      },
+      {
+        "id": "y1599",
+        "text": "Boken handlar också om vänskap, och det tycker jag om.",
+        "marked": "Boken handlar också om vänskap, o<s class=\"sil\">ch</s> de<s class=\"sil\">t</s> tycker ja<s class=\"sil\">g</s> om.",
+        "en": "The book is also about friendship, and I like that.",
+        "opt": true
+      }
+    ],
+    "titleEn": "A book that is important to me",
+    "questionsEn": [
+      "Choose a work that is important to you, such as a book, play, film or poem.",
+      "Which work is it? Who wrote it?",
+      "What kind of work is it?",
+      "Why is it important to you?"
+    ]
+  },
+  {
+    "id": "b20",
+    "title": "Vilken typ av tidshanterare är du?",
+    "questions": [
+      "Är du oftast i tid eller sen?",
+      "Gillar du scheman?",
+      "Hur organiserar du din tid?",
+      "Vart tar din tid vägen?"
+    ],
+    "lines": [
+      {
+        "id": "y1600",
+        "text": "Jag vill berätta om hur jag använder min tid.",
+        "marked": "Ja<s class=\"sil\">g</s> vill berätta om hur ja<s class=\"sil\">g</s> använder min tid.",
+        "en": "I want to tell you how I use my time."
+      },
+      {
+        "id": "y1601",
+        "text": "Jag är oftast i tid, eftersom jag inte tycker om att vara sen.",
+        "marked": "Ja<s class=\"sil\">g</s> är oftast i tid, eftersom ja<s class=\"sil\">g</s> inte tycker om att vara sen.",
+        "en": "I’m usually on time, because I don’t like being late."
+      },
+      {
+        "id": "y1602",
+        "text": "Jag gillar scheman, för de hjälper mig att planera dagen.",
+        "marked": "Ja<s class=\"sil\">g</s> gillar scheman, för de <s class=\"sil\">h</s>jälper mi<s class=\"sil\">g</s> att planera dagen.",
+        "en": "I like schedules, because they help me plan the day."
+      },
+      {
+        "id": "y1603",
+        "text": "Till exempel skriver jag alla möten i kalendern i telefonen.",
+        "marked": "Till exempel skriver ja<s class=\"sil\">g</s> alla möten i kalendern i telefonen.",
+        "en": "For example, I write all meetings in the calendar on my phone."
+      },
+      {
+        "id": "y1604",
+        "text": "På morgonen tittar jag i kalendern, och då vet jag vad jag ska göra.",
+        "marked": "På morgonen tittar ja<s class=\"sil\">g</s> i kalendern, o<s class=\"sil\">ch</s> då vet ja<s class=\"sil\">g</s> va<s class=\"sil\">d</s> ja<s class=\"sil\">g</s> ska göra.",
+        "en": "In the morning I look at the calendar, and then I know what to do."
+      },
+      {
+        "id": "y1605",
+        "text": "På jobbet gör jag de viktigaste sakerna först.",
+        "marked": "På jobbet gör ja<s class=\"sil\">g</s> de viktigaste sakerna först.",
+        "en": "At work I do the most important things first."
+      },
+      {
+        "id": "y1606",
+        "text": "Men ibland försvinner min tid i telefonen.",
+        "marked": "Men ibland försvinner min tid i telefonen.",
+        "en": "But sometimes my time disappears into my phone."
+      },
+      {
+        "id": "y1607",
+        "text": "På kvällen tittar jag på filmer i telefonen, och plötsligt har en timme gått.",
+        "marked": "På kvällen tittar ja<s class=\"sil\">g</s> på filmer i telefonen, o<s class=\"sil\">ch</s> plötsligt har en timme gått.",
+        "en": "In the evening I watch videos, and suddenly an hour has gone."
+      },
+      {
+        "id": "y1608",
+        "text": "Det är inte bra, eftersom jag har mindre tid för svenskan.",
+        "marked": "De<s class=\"sil\">t</s> är inte bra, eftersom ja<s class=\"sil\">g</s> har mindre tid för svenskan.",
+        "en": "That isn’t good, because I have less time for Swedish."
+      },
+      {
+        "id": "y1609",
+        "text": "Därför försöker jag använda telefonen mindre, särskilt nu före provet.",
+        "marked": "Därför försöker ja<s class=\"sil\">g</s> använda telefonen mindre, särskilt nu före provet.",
+        "en": "That’s why I try to use my phone less, especially now before the test."
+      },
+      {
+        "id": "y1610",
+        "text": "Ibland är jag sen, när bussen inte kommer i tid.",
+        "marked": "Ibland är ja<s class=\"sil\">g</s> sen, när bussen inte kommer i tid.",
+        "en": "Sometimes I’m late, when the bus doesn’t come on time.",
+        "opt": true
+      }
+    ],
+    "titleEn": "How do you manage your time?",
+    "questionsEn": [
+      "Are you usually on time or late?",
+      "Do you like schedules?",
+      "How do you organise your time?",
+      "Where does your time go?"
+    ]
+  },
+  {
+    "id": "b21",
+    "title": "Naturskydd – är du miljövänlig?",
+    "questions": [
+      "Vad tycker du om att skydda naturen?",
+      "Hur kan vi skydda naturen?",
+      "Är du själv miljövänlig? Hur och på vilket sätt?"
+    ],
+    "lines": [
+      {
+        "id": "y1611",
+        "text": "Jag tycker att det är mycket viktigt att skydda naturen.",
+        "marked": "Ja<s class=\"sil\">g</s> tycker att de<s class=\"sil\">t</s> är mycket vikti<s class=\"sil\">g</s>t att skydda naturen.",
+        "en": "I think it’s very important to protect nature."
+      },
+      {
+        "id": "y1612",
+        "text": "Naturen ger oss rent vatten och ren luft, och vi behöver den.",
+        "marked": "Naturen ger oss rent vatten o<s class=\"sil\">ch</s> ren luft, o<s class=\"sil\">ch</s> vi behöver den.",
+        "en": "Nature gives us clean water and clean air, and we need it."
+      },
+      {
+        "id": "y1613",
+        "text": "Vi kan skydda naturen, till exempel om vi kör mindre bil och åker mer buss.",
+        "marked": "Vi kan skydda naturen, till exempel om vi kör mindre bil o<s class=\"sil\">ch</s> åker mer buss.",
+        "en": "We can protect nature, for example if we drive less and take the bus more."
+      },
+      {
+        "id": "y1614",
+        "text": "Vi kan också köpa färre saker och laga det som går sönder.",
+        "marked": "Vi kan också köpa färre saker o<s class=\"sil\">ch</s> laga de<s class=\"sil\">t</s> som går sönder.",
+        "en": "We can also buy fewer things and repair what breaks."
+      },
+      {
+        "id": "y1615",
+        "text": "Jag försöker vara miljövänlig i min vardag.",
+        "marked": "Ja<s class=\"sil\">g</s> försöker vara miljövänlig i min vardag.",
+        "en": "I try to be environmentally friendly in my everyday life."
+      },
+      {
+        "id": "y1616",
+        "text": "Till exempel sorterar jag plast, papper och glas hemma.",
+        "marked": "Till exempel sorterar ja<s class=\"sil\">g</s> plast, papper o<s class=\"sil\">ch</s> glas hemma.",
+        "en": "For example, I sort plastic, paper and glass at home."
+      },
+      {
+        "id": "y1617",
+        "text": "Jag har ingen bil, så jag åker buss och tåg till jobbet.",
+        "marked": "Ja<s class=\"sil\">g</s> har ingen bil, så ja<s class=\"sil\">g</s> åker buss o<s class=\"sil\">ch</s> tåg till jobbet.",
+        "en": "I don’t have a car, so I take the bus and train to work."
+      },
+      {
+        "id": "y1618",
+        "text": "Ibland köper jag kläder som någon annan har använt, eftersom det är bra för miljön och billigt.",
+        "marked": "Ibland köper ja<s class=\"sil\">g</s> kläder som nå<s class=\"sil\">go</s>n annan har använt, eftersom de<s class=\"sil\">t</s> är bra för miljön o<s class=\"sil\">ch</s> billi<s class=\"sil\">g</s>t.",
+        "en": "Sometimes I buy clothes that someone else has used, because it’s good for the environment and cheap."
+      },
+      {
+        "id": "y1619",
+        "text": "Men jag gör inte allt rätt, för jag flyger ibland till mitt hemland.",
+        "marked": "Men ja<s class=\"sil\">g</s> gör inte allt rätt, för ja<s class=\"sil\">g</s> flyger ibland till mitt hemland.",
+        "en": "But I don’t do everything right, because I sometimes fly to my home country."
+      },
+      {
+        "id": "y1620",
+        "text": "Därför försöker jag göra små saker varje dag.",
+        "marked": "Därför försöker ja<s class=\"sil\">g</s> göra små saker varje da<s class=\"sil\">g</s>.",
+        "en": "That’s why I try to do small things every day."
+      },
+      {
+        "id": "y1621",
+        "text": "Om alla gör lite, blir det en stor skillnad.",
+        "marked": "Om alla gör lite, blir de<s class=\"sil\">t</s> en stor skillnad.",
+        "en": "If everyone does a little, it makes a big difference.",
+        "opt": true
+      }
+    ],
+    "titleEn": "Protecting nature – are you eco-friendly?",
+    "questionsEn": [
+      "What do you think about protecting nature?",
+      "How can we protect nature?",
+      "Are you environmentally friendly yourself? In what ways?"
+    ]
+  },
+  {
+    "id": "b22",
+    "title": "En släktings liv",
+    "questions": [
+      "Var och när föddes hen?",
+      "Hur såg hens barndom ut?",
+      "Vad gjorde hen som ung eller vuxen?",
+      "Var är hen nu?",
+      "Varför ville du berätta om honom/henne?"
+    ],
+    "lines": [
+      {
+        "id": "y1622",
+        "text": "Jag vill berätta om min mormor, som är mycket viktig för mig.",
+        "marked": "Ja<s class=\"sil\">g</s> vill berätta om min mormor, som är mycket vikti<s class=\"sil\">g</s> för mi<s class=\"sil\">g</s>.",
+        "en": "I want to tell you about my grandmother, who is very important to me."
+      },
+      {
+        "id": "y1623",
+        "text": "Hon föddes för åttio år sedan i en liten by i mitt hemland.",
+        "marked": "Hon föddes för åtti<s class=\"sil\">o</s> år se<s class=\"sil\">da</s>n i en liten by i mitt hemland.",
+        "en": "She was born eighty years ago in a small village in my home country."
+      },
+      {
+        "id": "y1624",
+        "text": "Hennes barndom var svår, eftersom familjen hade lite pengar.",
+        "marked": "Hennes barndom var svår, eftersom familjen hade lite pengar.",
+        "en": "Her childhood was hard, because the family had little money."
+      },
+      {
+        "id": "y1625",
+        "text": "Hon hade sju syskon, och alla barnen måste hjälpa till hemma.",
+        "marked": "Hon hade sju syskon, o<s class=\"sil\">ch</s> alla barnen måste <s class=\"sil\">h</s>jälpa till hemma.",
+        "en": "She had seven brothers and sisters, and all the children had to help at home."
+      },
+      {
+        "id": "y1626",
+        "text": "Till exempel hämtade hon vatten och lagade mat redan när hon var liten.",
+        "marked": "Till exempel hämtade hon vatten o<s class=\"sil\">ch</s> lagade mat redan när hon var liten.",
+        "en": "For example, she fetched water and cooked already when she was little."
+      },
+      {
+        "id": "y1627",
+        "text": "Som ung jobbade hon mycket, och sedan gifte hon sig.",
+        "marked": "Som ung jobbade hon mycket, o<s class=\"sil\">ch</s> se<s class=\"sil\">da</s>n gifte hon si<s class=\"sil\">g</s>.",
+        "en": "As a young woman she worked a lot, and then she got married."
+      },
+      {
+        "id": "y1628",
+        "text": "Hon fick fem barn, och ett av dem är min mamma.",
+        "marked": "Hon fick fem barn, o<s class=\"sil\">ch</s> ett a<s class=\"sil\">v</s> dem är min mamma.",
+        "en": "She had five children, and one of them is my mother."
+      },
+      {
+        "id": "y1629",
+        "text": "Nu bor hon i staden hos min familj.",
+        "marked": "Nu bor hon i staden hos min familj.",
+        "en": "Now she lives in the city with my family."
+      },
+      {
+        "id": "y1630",
+        "text": "Hon är gammal, men hon är fortfarande glad och rolig.",
+        "marked": "Hon är gammal, men hon är fortfarande glad o<s class=\"sil\">ch</s> rolig.",
+        "en": "She is old, but she is still happy and funny.",
+        "opt": true
+      },
+      {
+        "id": "y1631",
+        "text": "Jag ville berätta om henne, eftersom hon är så stark.",
+        "marked": "Ja<s class=\"sil\">g</s> ville berätta om henne, eftersom hon är så stark.",
+        "en": "I wanted to tell you about her, because she is so strong."
+      },
+      {
+        "id": "y1632",
+        "text": "Hon har lärt mig att man inte ska ge upp.",
+        "marked": "Hon har lärt mi<s class=\"sil\">g</s> att man inte ska ge upp.",
+        "en": "She has taught me that you shouldn’t give up."
+      },
+      {
+        "id": "y1633",
+        "text": "Jag ringer henne varje söndag, och hon frågar alltid om Finland.",
+        "marked": "Ja<s class=\"sil\">g</s> ringer henne varje söndag, o<s class=\"sil\">ch</s> hon frågar alltid om Finland.",
+        "en": "I call her every Sunday, and she always asks about Finland.",
+        "opt": true
+      }
+    ],
+    "titleEn": "A relative's life",
+    "questionsEn": [
+      "Where and when were they born?",
+      "What was their childhood like?",
+      "What did they do when they were young or as an adult?",
+      "Where are they now?",
+      "Why did you want to tell us about them?"
+    ]
+  },
+  {
+    "id": "b23",
+    "title": "Mitt hem",
+    "questions": [
+      "Hur ser ditt hem ut?",
+      "Hyr du eller äger du bostaden?",
+      "Vad är bra i lägenheten?",
+      "Vad kunde vara bättre?"
+    ],
+    "lines": [
+      {
+        "id": "y1634",
+        "text": "Jag vill berätta om mitt hem i Esbo.",
+        "marked": "Ja<s class=\"sil\">g</s> vill berätta om mitt hem i Esbo.",
+        "en": "I want to tell you about my home in Espoo."
+      },
+      {
+        "id": "y1635",
+        "text": "Jag bor i en lägenhet i ett höghus, och den är sextio kvadratmeter.",
+        "marked": "Ja<s class=\"sil\">g</s> bor i en lägenhet i ett höghus, o<s class=\"sil\">ch</s> den är sextio kvadratmeter.",
+        "en": "I live in a flat in a block of flats, and it is sixty square metres."
+      },
+      {
+        "id": "y1636",
+        "text": "Lägenheten har två rum, ett kök och ett litet badrum.",
+        "marked": "Lägenheten har två rum, ett kök o<s class=\"sil\">ch</s> ett litet badrum.",
+        "en": "The flat has two rooms, a kitchen and a small bathroom."
+      },
+      {
+        "id": "y1637",
+        "text": "Jag hyr lägenheten, eftersom det är för dyrt att köpa en egen just nu.",
+        "marked": "Ja<s class=\"sil\">g</s> hyr lägenheten, eftersom de<s class=\"sil\">t</s> är för dyrt att köpa en egen just nu.",
+        "en": "I rent the flat, because it’s too expensive to buy one of my own right now."
+      },
+      {
+        "id": "y1638",
+        "text": "Det bästa med lägenheten är att den är ljus och lugn.",
+        "marked": "De<s class=\"sil\">t</s> bästa me<s class=\"sil\">d</s> lägenheten är att den är <s class=\"sil\">l</s>jus o<s class=\"sil\">ch</s> lugn.",
+        "en": "The best thing about the flat is that it’s bright and quiet."
+      },
+      {
+        "id": "y1639",
+        "text": "Till exempel kommer solen in i det stora rummet på morgonen.",
+        "marked": "Till exempel kommer solen in i de<s class=\"sil\">t</s> stora rummet på morgonen.",
+        "en": "For example, the sun comes into the big room in the morning."
+      },
+      {
+        "id": "y1640",
+        "text": "Den har också en balkong, och där dricker jag kaffe på sommaren.",
+        "marked": "Den har också en balkong, o<s class=\"sil\">ch</s> där dricker ja<s class=\"sil\">g</s> kaffe på sommaren.",
+        "en": "It also has a balcony, and I drink coffee there in summer.",
+        "opt": true
+      },
+      {
+        "id": "y1641",
+        "text": "Det är också nära till affären och bussen.",
+        "marked": "De<s class=\"sil\">t</s> är också nära till affären o<s class=\"sil\">ch</s> bussen.",
+        "en": "It’s also close to the shop and the bus."
+      },
+      {
+        "id": "y1642",
+        "text": "Men köket kunde vara bättre, för det är lite litet.",
+        "marked": "Men köket kunde vara bättre, för de<s class=\"sil\">t</s> är lite litet.",
+        "en": "But the kitchen could be better, because it’s a bit small."
+      },
+      {
+        "id": "y1643",
+        "text": "Jag lagar mycket mat, så jag vill ha ett stort kök.",
+        "marked": "Ja<s class=\"sil\">g</s> lagar mycket mat, så ja<s class=\"sil\">g</s> vill ha ett stort kök.",
+        "en": "I cook a lot, so I want a big kitchen."
+      },
+      {
+        "id": "y1644",
+        "text": "Därför vill jag köpa en större lägenhet i framtiden.",
+        "marked": "Därför vill ja<s class=\"sil\">g</s> köpa en större lägenhet i framtiden.",
+        "en": "That’s why I want to buy a bigger flat in the future."
+      },
+      {
+        "id": "y1645",
+        "text": "Grannarna är tysta och snälla, och det tycker jag om.",
+        "marked": "Grannarna är tysta o<s class=\"sil\">ch</s> snälla, o<s class=\"sil\">ch</s> de<s class=\"sil\">t</s> tycker ja<s class=\"sil\">g</s> om.",
+        "en": "The neighbours are quiet and kind, and I like that.",
+        "opt": true
+      }
+    ],
+    "titleEn": "My home",
+    "questionsEn": [
+      "What is your home like?",
+      "Do you rent or own your home?",
+      "What’s good about the flat?",
+      "What could be better?"
+    ]
+  },
+  {
+    "id": "b24",
+    "title": "Jag som konsument",
+    "questions": [
+      "Var köper du mat, kläder och andra saker? Hur ofta?",
+      "Vad går dina pengar till?",
+      "Är du sparsam eller slösaktig?",
+      "Är pengar viktiga för dig?"
+    ],
+    "lines": [
+      {
+        "id": "y1646",
+        "text": "Jag vill berätta om mig som konsument.",
+        "marked": "Ja<s class=\"sil\">g</s> vill berätta om mi<s class=\"sil\">g</s> som konsument.",
+        "en": "I want to tell you about myself as a consumer."
+      },
+      {
+        "id": "y1647",
+        "text": "Jag köper mat i en stor affär nära mitt hem, en gång i veckan.",
+        "marked": "Ja<s class=\"sil\">g</s> köper mat i en stor affär nära mitt hem, en gång i veckan.",
+        "en": "I buy food in a big shop near my home, once a week."
+      },
+      {
+        "id": "y1648",
+        "text": "Kläder köper jag ofta på nätet, eftersom det är enkelt och snabbt.",
+        "marked": "Kläder köper ja<s class=\"sil\">g</s> ofta på nätet, eftersom de<s class=\"sil\">t</s> är enkelt o<s class=\"sil\">ch</s> snabbt.",
+        "en": "I often buy clothes online, because it’s easy and fast."
+      },
+      {
+        "id": "y2163",
+        "text": "Andra saker köper jag i centrum, kanske en gång i månaden.",
+        "marked": "Andra saker köper ja<s class=\"sil\">g</s> i centrum, kanske en gång i månaden.",
+        "en": "Other things I buy in the centre, maybe once a month."
+      },
+      {
+        "id": "y1649",
+        "text": "De flesta av mina pengar går till hyra och mat.",
+        "marked": "De flesta a<s class=\"sil\">v</s> mina pengar går till hyra o<s class=\"sil\">ch</s> mat.",
+        "en": "Most of my money goes to rent and food."
+      },
+      {
+        "id": "y1650",
+        "text": "Till exempel betalar jag nästan tusen euro för hyran varje månad.",
+        "marked": "Till exempel betalar ja<s class=\"sil\">g</s> nästan tusen euro för hyran varje månad.",
+        "en": "For example, I pay almost a thousand euros in rent every month."
+      },
+      {
+        "id": "y1651",
+        "text": "Jag sparar också pengar till en resa till mitt hemland.",
+        "marked": "Ja<s class=\"sil\">g</s> sparar också pengar till en resa till mitt hemland.",
+        "en": "I also save money for a trip to my home country."
+      },
+      {
+        "id": "y1652",
+        "text": "Jag tror att jag är ganska sparsam.",
+        "marked": "Ja<s class=\"sil\">g</s> tror att ja<s class=\"sil\">g</s> är ganska sparsam.",
+        "en": "I think I’m quite thrifty."
+      },
+      {
+        "id": "y1653",
+        "text": "Jag köper inte saker som jag inte behöver, och jag jämför priser.",
+        "marked": "Ja<s class=\"sil\">g</s> köper inte saker som ja<s class=\"sil\">g</s> inte behöver, o<s class=\"sil\">ch</s> ja<s class=\"sil\">g</s> jämför priser.",
+        "en": "I don’t buy things that I don’t need, and I compare prices."
+      },
+      {
+        "id": "y1654",
+        "text": "Men ibland köper jag för mycket kaffe och godis.",
+        "marked": "Men ibland köper ja<s class=\"sil\">g</s> för mycket kaffe o<s class=\"sil\">ch</s> godis.",
+        "en": "But sometimes I buy too much coffee and sweets.",
+        "opt": true
+      },
+      {
+        "id": "y1655",
+        "text": "Pengar är viktiga för mig, eftersom jag vill ha ett tryggt liv.",
+        "marked": "Pengar är vikti<s class=\"sil\">g</s>a för mi<s class=\"sil\">g</s>, eftersom ja<s class=\"sil\">g</s> vill ha ett tryggt liv.",
+        "en": "Money is important to me, because I want a secure life."
+      },
+      {
+        "id": "y1656",
+        "text": "Men pengar är inte allt, för familj och hälsa är viktigare.",
+        "marked": "Men pengar är inte allt, för familj o<s class=\"sil\">ch</s> hälsa är viktigare.",
+        "en": "But money isn’t everything, because family and health are more important."
+      },
+      {
+        "id": "y1657",
+        "text": "Jag vill spara lite mer pengar varje månad.",
+        "marked": "Ja<s class=\"sil\">g</s> vill spara lite mer pengar varje månad.",
+        "en": "I want to save a little more money every month.",
+        "opt": true
+      }
+    ],
+    "titleEn": "Me as a consumer",
+    "questionsEn": [
+      "Where do you buy food, clothes and other things? How often?",
+      "What do you spend your money on?",
+      "Are you careful with money or do you spend too much?",
+      "Is money important to you?"
+    ]
+  },
+  {
+    "id": "b25",
+    "title": "En olycka eller sjukdom",
+    "questions": [
+      "Har du eller en närstående haft en olycka? Vad hände?",
+      "Hur kan en olycka eller sjukdom förändra ditt liv?",
+      "Är du rädd för olyckor eller sjukdomar? Varför/varför inte?"
+    ],
+    "lines": [
+      {
+        "id": "y1658",
+        "text": "Jag vill berätta om en olycka som jag hade för två år sedan.",
+        "marked": "Ja<s class=\"sil\">g</s> vill berätta om en olycka som ja<s class=\"sil\">g</s> hade för två år se<s class=\"sil\">da</s>n.",
+        "en": "I want to tell you about an accident I had two years ago."
+      },
+      {
+        "id": "y1659",
+        "text": "Jag cyklade till jobbet en morgon i november.",
+        "marked": "Ja<s class=\"sil\">g</s> cyklade till jobbet en morgon i november.",
+        "en": "I was cycling to work one morning in November."
+      },
+      {
+        "id": "y1660",
+        "text": "Det var halt på vägen, och jag föll och bröt armen.",
+        "marked": "De<s class=\"sil\">t</s> var halt på vägen, o<s class=\"sil\">ch</s> ja<s class=\"sil\">g</s> föll o<s class=\"sil\">ch</s> bröt armen.",
+        "en": "It was slippery on the road, and I fell and broke my arm."
+      },
+      {
+        "id": "y1661",
+        "text": "Jag åkte till sjukhuset, och läkaren var mycket snäll.",
+        "marked": "Ja<s class=\"sil\">g</s> åkte till sjukhuset, o<s class=\"sil\">ch</s> läkaren var mycket snäll.",
+        "en": "I went to the hospital, and the doctor was very kind."
+      },
+      {
+        "id": "y1662",
+        "text": "Jag kunde inte arbeta i en månad, och det var en svår tid.",
+        "marked": "Ja<s class=\"sil\">g</s> kunde inte arbeta i en månad, o<s class=\"sil\">ch</s> de<s class=\"sil\">t</s> var en svår tid.",
+        "en": "I couldn’t work for a month, and it was a hard time."
+      },
+      {
+        "id": "y1663",
+        "text": "En olycka kan förändra livet mycket.",
+        "marked": "En olycka kan förändra livet mycket.",
+        "en": "An accident can change your life a lot."
+      },
+      {
+        "id": "y1664",
+        "text": "Till exempel kunde jag inte laga mat eller träna själv.",
+        "marked": "Till exempel kunde ja<s class=\"sil\">g</s> inte laga mat eller träna själv.",
+        "en": "For example, I couldn’t cook or exercise on my own."
+      },
+      {
+        "id": "y1665",
+        "text": "Mina vänner hjälpte mig, och jag förstod hur viktiga de är.",
+        "marked": "Mina vänner <s class=\"sil\">h</s>jälpte mi<s class=\"sil\">g</s>, o<s class=\"sil\">ch</s> ja<s class=\"sil\">g</s> förstod hur vikti<s class=\"sil\">g</s>a de är.",
+        "en": "My friends helped me, and I understood how important they are.",
+        "opt": true
+      },
+      {
+        "id": "y1666",
+        "text": "Jag är inte så rädd för olyckor, men nu är jag mer försiktig.",
+        "marked": "Ja<s class=\"sil\">g</s> är inte så rädd för olyckor, men nu är ja<s class=\"sil\">g</s> mer försikti<s class=\"sil\">g</s>.",
+        "en": "I’m not so afraid of accidents, but now I’m more careful."
+      },
+      {
+        "id": "y1667",
+        "text": "Jag är mer rädd för sjukdomar, eftersom min familj bor långt borta.",
+        "marked": "Ja<s class=\"sil\">g</s> är mer rädd för sjukdomar, eftersom min familj bor långt borta.",
+        "en": "I’m more afraid of illness, because my family lives far away."
+      },
+      {
+        "id": "y1668",
+        "text": "Därför tar jag hand om min hälsa.",
+        "marked": "Därför tar ja<s class=\"sil\">g</s> hand om min hälsa.",
+        "en": "That’s why I take care of my health."
+      },
+      {
+        "id": "y1669",
+        "text": "På vintern cyklar jag inte längre, utan jag tar bussen.",
+        "marked": "På vintern cyklar ja<s class=\"sil\">g</s> inte längre, utan ja<s class=\"sil\">g</s> tar bussen.",
+        "en": "In winter I don’t cycle any more, I take the bus instead.",
+        "opt": true
+      }
+    ],
+    "titleEn": "An accident or illness",
+    "questionsEn": [
+      "Have you or someone close to you had an accident? What happened?",
+      "How can an accident or illness change your life?",
+      "Are you afraid of accidents or illnesses? Why or why not?"
+    ]
+  },
+  {
+    "id": "b26",
+    "title": "Barer och kaféer",
+    "questions": [
+      "Går du någonsin till en bar? Varför/varför inte?",
+      "Vilken åldersgrupp passar barkulturen för? Varför?",
+      "Vad är bra och dåligt med att människor går på barer?"
+    ],
+    "lines": [
+      {
+        "id": "y1670",
+        "text": "Jag vill berätta om barer och kaféer.",
+        "marked": "Ja<s class=\"sil\">g</s> vill berätta om barer o<s class=\"sil\">ch</s> kaféer.",
+        "en": "I want to tell you about bars and cafés."
+      },
+      {
+        "id": "y1671",
+        "text": "Jag går sällan till en bar, eftersom jag inte dricker så mycket alkohol.",
+        "marked": "Ja<s class=\"sil\">g</s> går sällan till en bar, eftersom ja<s class=\"sil\">g</s> inte dricker så mycket alkohol.",
+        "en": "I rarely go to a bar, because I don’t drink much alcohol."
+      },
+      {
+        "id": "y1672",
+        "text": "Jag gillar kaféer mer, för där kan man prata i lugn och ro.",
+        "marked": "Ja<s class=\"sil\">g</s> gillar kaféer mer, för där kan man prata i lugn o<s class=\"sil\">ch</s> ro.",
+        "en": "I like cafés more, because there you can talk in peace and quiet."
+      },
+      {
+        "id": "y1673",
+        "text": "Till exempel träffar jag mina vänner på ett kafé i Helsingfors på helgen.",
+        "marked": "Till exempel träffar ja<s class=\"sil\">g</s> mina vänner på ett kafé i Helsingfors på helgen.",
+        "en": "For example, I meet my friends at a café in Helsinki at the weekend."
+      },
+      {
+        "id": "y1674",
+        "text": "Vi dricker kaffe, äter kakor och pratar i flera timmar.",
+        "marked": "Vi dricker kaffe, äter kakor o<s class=\"sil\">ch</s> pratar i flera timmar.",
+        "en": "We drink coffee, eat cakes and talk for hours.",
+        "opt": true
+      },
+      {
+        "id": "y1675",
+        "text": "Jag tycker att barkulturen passar mest för unga människor.",
+        "marked": "Ja<s class=\"sil\">g</s> tycker att barkulturen passar mest för unga människor.",
+        "en": "I think bar culture suits young people most."
+      },
+      {
+        "id": "y1676",
+        "text": "De vill träffa nya människor och dansa på kvällen.",
+        "marked": "De vill träffa nya människor o<s class=\"sil\">ch</s> dansa på kvällen.",
+        "en": "They want to meet new people and dance in the evening."
+      },
+      {
+        "id": "y1677",
+        "text": "Det bra med barer är att man kan träffa nya vänner.",
+        "marked": "De<s class=\"sil\">t</s> bra me<s class=\"sil\">d</s> barer är att man kan träffa nya vänner.",
+        "en": "The good thing about bars is that you can meet new friends."
+      },
+      {
+        "id": "y1678",
+        "text": "Det dåliga är att det är dyrt, och en del dricker för mycket.",
+        "marked": "De<s class=\"sil\">t</s> dåliga är att de<s class=\"sil\">t</s> är dyrt, o<s class=\"sil\">ch</s> en del dricker för mycket.",
+        "en": "The bad thing is that it’s expensive, and some people drink too much."
+      },
+      {
+        "id": "y1679",
+        "text": "Då kan folk bli arga på gatan sent på natten.",
+        "marked": "Då kan folk bli arga på gatan sent på natten.",
+        "en": "Then people can get angry on the street late at night."
+      },
+      {
+        "id": "y1680",
+        "text": "Därför väljer jag ett kafé, när jag vill träffa någon.",
+        "marked": "Därför väljer ja<s class=\"sil\">g</s> ett kafé, när ja<s class=\"sil\">g</s> vill träffa nå<s class=\"sil\">go</s>n.",
+        "en": "That’s why I choose a café when I want to meet someone."
+      },
+      {
+        "id": "y1681",
+        "text": "Kaféer är också öppna på dagen, och det passar mig bättre.",
+        "marked": "Kaféer är också öppna på dagen, o<s class=\"sil\">ch</s> de<s class=\"sil\">t</s> passar mi<s class=\"sil\">g</s> bättre.",
+        "en": "Cafés are also open during the day, and that suits me better.",
+        "opt": true
+      }
+    ],
+    "titleEn": "Bars and cafés",
+    "questionsEn": [
+      "Do you ever go to a bar? Why or why not?",
+      "Which age group is bar culture best suited to? Why?",
+      "What’s good and bad about people going to bars?"
+    ]
+  },
+  {
+    "id": "b27",
+    "title": "Att spendera pengar på resor",
+    "questions": [
+      "Vad spenderar du dina pengar på när du reser?",
+      "Vem bestämmer vad pengarna ska användas till?",
+      "Är det viktigt att ha mycket pengar med sig på resan?",
+      "Gillar du shopping eller äventyr? Varför?"
+    ],
+    "lines": [
+      {
+        "id": "y1682",
+        "text": "Jag vill berätta om pengar och resor.",
+        "marked": "Ja<s class=\"sil\">g</s> vill berätta om pengar o<s class=\"sil\">ch</s> resor.",
+        "en": "I want to tell you about money and travel."
+      },
+      {
+        "id": "y1683",
+        "text": "När jag reser, spenderar jag mest pengar på mat.",
+        "marked": "När ja<s class=\"sil\">g</s> reser, spenderar ja<s class=\"sil\">g</s> mest pengar på mat.",
+        "en": "When I travel, I spend most money on food."
+      },
+      {
+        "id": "y1684",
+        "text": "Jag gillar att äta på restauranger, eftersom jag vill smaka ny mat.",
+        "marked": "Ja<s class=\"sil\">g</s> gillar att äta på restauranger, eftersom ja<s class=\"sil\">g</s> vill smaka ny mat.",
+        "en": "I like eating in restaurants, because I want to taste new food."
+      },
+      {
+        "id": "y1685",
+        "text": "Men jag bor på billiga hotell, för jag är bara där och sover.",
+        "marked": "Men ja<s class=\"sil\">g</s> bor på billi<s class=\"sil\">g</s>a hotell, för ja<s class=\"sil\">g</s> är bara där o<s class=\"sil\">ch</s> sover.",
+        "en": "But I stay in cheap hotels, because I only sleep there."
+      },
+      {
+        "id": "y1686",
+        "text": "Jag och min familj bestämmer tillsammans vad vi gör med pengarna.",
+        "marked": "Ja<s class=\"sil\">g</s> o<s class=\"sil\">ch</s> min familj bestämmer tillsammans va<s class=\"sil\">d</s> vi gör me<s class=\"sil\">d</s> pengarna.",
+        "en": "My family and I decide together what we do with the money."
+      },
+      {
+        "id": "y1687",
+        "text": "Jag tycker inte att man behöver mycket pengar med sig på en resa.",
+        "marked": "Ja<s class=\"sil\">g</s> tycker inte att man behöver mycket pengar me<s class=\"sil\">d</s> si<s class=\"sil\">g</s> på en resa.",
+        "en": "I don’t think you need to take a lot of money on a trip."
+      },
+      {
+        "id": "y1688",
+        "text": "Det är bättre att betala med kort, för det är säkrare.",
+        "marked": "De<s class=\"sil\">t</s> är bättre att betala me<s class=\"sil\">d</s> kort, för de<s class=\"sil\">t</s> är säkrare.",
+        "en": "It’s better to pay by card, because it’s safer.",
+        "opt": true
+      },
+      {
+        "id": "y1689",
+        "text": "Jag gillar inte att handla, eftersom jag tycker att det är tråkigt.",
+        "marked": "Ja<s class=\"sil\">g</s> gillar inte att handla, eftersom ja<s class=\"sil\">g</s> tycker att de<s class=\"sil\">t</s> är tråki<s class=\"sil\">g</s>t.",
+        "en": "I don’t like shopping, because I think it’s boring."
+      },
+      {
+        "id": "y1690",
+        "text": "Jag gillar äventyr mer, till exempel att gå långt i naturen.",
+        "marked": "Ja<s class=\"sil\">g</s> gillar äventyr mer, till exempel att gå långt i naturen.",
+        "en": "I like adventure more, for example hiking far in nature."
+      },
+      {
+        "id": "y1691",
+        "text": "Till exempel gick jag i naturen i mitt hemland förra sommaren.",
+        "marked": "Till exempel gick ja<s class=\"sil\">g</s> i naturen i mitt hemland förra sommaren.",
+        "en": "For example, I hiked in nature in my home country last summer."
+      },
+      {
+        "id": "y1692",
+        "text": "Det var billigt, och jag kommer aldrig att glömma den resan.",
+        "marked": "De<s class=\"sil\">t</s> var billi<s class=\"sil\">g</s>t, o<s class=\"sil\">ch</s> ja<s class=\"sil\">g</s> kommer aldri<s class=\"sil\">g</s> att glömma den resan.",
+        "en": "It was cheap, and I will never forget that trip."
+      },
+      {
+        "id": "y1693",
+        "text": "Äventyr ger fina minnen, men saker blir gamla.",
+        "marked": "Äventyr ger fina minnen, men saker blir gamla.",
+        "en": "Adventures give nice memories, but things get old.",
+        "opt": true
+      }
+    ],
+    "titleEn": "Spending money when travelling",
+    "questionsEn": [
+      "What do you spend your money on when you travel?",
+      "Who decides how to spend the money?",
+      "Is it important to take a lot of money with you when you travel?",
+      "Do you like shopping or adventure? Why?"
+    ]
+  },
+  {
+    "id": "b28",
+    "title": "Mitt landskap",
+    "questions": [
+      "Beskriv ett landskap som är viktigt för dig.",
+      "Varför är det viktigt för dig?"
+    ],
+    "lines": [
+      {
+        "id": "y1694",
+        "text": "Jag vill berätta om ett landskap som är viktigt för mig.",
+        "marked": "Ja<s class=\"sil\">g</s> vill berätta om ett landskap som är vikti<s class=\"sil\">g</s>t för mi<s class=\"sil\">g</s>.",
+        "en": "I want to tell you about a landscape that is important to me."
+      },
+      {
+        "id": "y1695",
+        "text": "Det är en liten sjö i skogen, nära mitt hem i Esbo.",
+        "marked": "De<s class=\"sil\">t</s> är en liten sjö i skogen, nära mitt hem i Esbo.",
+        "en": "It’s a small lake in the forest, near my home in Espoo."
+      },
+      {
+        "id": "y1696",
+        "text": "Vattnet är lugnt och klart, och runt sjön finns det höga träd.",
+        "marked": "Vattnet är lugnt o<s class=\"sil\">ch</s> klart, o<s class=\"sil\">ch</s> runt sjön finns de<s class=\"sil\">t</s> höga träd.",
+        "en": "The water is calm and clear, and around the lake there are tall trees."
+      },
+      {
+        "id": "y1697",
+        "text": "På sommaren simmar jag där, och på hösten är träden röda och gula.",
+        "marked": "På sommaren simmar ja<s class=\"sil\">g</s> där, o<s class=\"sil\">ch</s> på hösten är träden röda o<s class=\"sil\">ch</s> gula.",
+        "en": "In summer I swim there, and in autumn the trees are red and yellow."
+      },
+      {
+        "id": "y1698",
+        "text": "På vintern är allt vitt och tyst.",
+        "marked": "På vintern är allt vitt o<s class=\"sil\">ch</s> tyst.",
+        "en": "In winter everything is white and quiet.",
+        "opt": true
+      },
+      {
+        "id": "y1699",
+        "text": "Landskapet är viktigt för mig, eftersom det gör mig lugn.",
+        "marked": "Landskapet är vikti<s class=\"sil\">g</s>t för mi<s class=\"sil\">g</s>, eftersom de<s class=\"sil\">t</s> gör mi<s class=\"sil\">g</s> lugn.",
+        "en": "The landscape is important to me, because it makes me calm."
+      },
+      {
+        "id": "y1700",
+        "text": "Till exempel går jag dit när jag är stressad efter jobbet.",
+        "marked": "Till exempel går ja<s class=\"sil\">g</s> dit när ja<s class=\"sil\">g</s> är stressad efter jobbet.",
+        "en": "For example, I go there when I’m stressed after work."
+      },
+      {
+        "id": "y1701",
+        "text": "Jag sitter vid vattnet och lyssnar på naturen.",
+        "marked": "Ja<s class=\"sil\">g</s> sitter vid vattnet o<s class=\"sil\">ch</s> lyssnar på naturen.",
+        "en": "I sit by the water and listen to nature."
+      },
+      {
+        "id": "y1702",
+        "text": "Efter en stund mår jag mycket bättre.",
+        "marked": "Efter en stund mår ja<s class=\"sil\">g</s> mycket bättre.",
+        "en": "After a while I feel much better."
+      },
+      {
+        "id": "y1703",
+        "text": "I mitt hemland bodde jag i en stor stad med lite natur.",
+        "marked": "I mitt hemland bodde ja<s class=\"sil\">g</s> i en stor stad me<s class=\"sil\">d</s> lite natur.",
+        "en": "In my home country I lived in a big city with little nature."
+      },
+      {
+        "id": "y1704",
+        "text": "Därför är den här sjön så viktig för mig.",
+        "marked": "Därför är den här sjön så vikti<s class=\"sil\">g</s> för mi<s class=\"sil\">g</s>.",
+        "en": "That’s why this lake is so important to me."
+      },
+      {
+        "id": "y1705",
+        "text": "Jag tar ofta bilder av sjön och skickar dem till min familj.",
+        "marked": "Ja<s class=\"sil\">g</s> tar ofta bilder a<s class=\"sil\">v</s> sjön o<s class=\"sil\">ch</s> skickar dem till min familj.",
+        "en": "I often take pictures of the lake and send them to my family.",
+        "opt": true
+      }
+    ],
+    "titleEn": "My landscape",
+    "questionsEn": [
+      "Describe a landscape that is important to you.",
+      "Why is it important to you?"
+    ]
+  },
+  {
+    "id": "b29",
+    "title": "Var jag kommer ifrån",
+    "questions": [
+      "Det är viktigt för mig var jag kommer ifrån.",
+      "Vad betyder medborgarskap för dig?",
+      "Vilket är ditt ursprungsland? Varför tänker du så?"
+    ],
+    "lines": [
+      {
+        "id": "y1706",
+        "text": "Jag tycker att det är viktigt var man kommer ifrån.",
+        "marked": "Ja<s class=\"sil\">g</s> tycker att de<s class=\"sil\">t</s> är vikti<s class=\"sil\">g</s>t var man kommer ifrån.",
+        "en": "I think it’s important where you come from."
+      },
+      {
+        "id": "y1707",
+        "text": "Jag föddes i Pakistan, men nu bor jag i Finland.",
+        "marked": "Ja<s class=\"sil\">g</s> föddes i Pakistan, men nu bor ja<s class=\"sil\">g</s> i Finland.",
+        "en": "I was born in Pakistan, but now I live in Finland."
+      },
+      {
+        "id": "y1708",
+        "text": "Mitt ursprungsland är Pakistan, och det är viktigt för mig, eftersom min familj bor där.",
+        "marked": "Mitt ursprungsland är Pakistan, o<s class=\"sil\">ch</s> de<s class=\"sil\">t</s> är vikti<s class=\"sil\">g</s>t för mi<s class=\"sil\">g</s>, eftersom min familj bor där.",
+        "en": "My country of origin is Pakistan, and it’s important to me, because my family lives there."
+      },
+      {
+        "id": "y1709",
+        "text": "Till exempel pratar jag med dem varje vecka, och jag tänker ofta på dem.",
+        "marked": "Till exempel pratar ja<s class=\"sil\">g</s> me<s class=\"sil\">d</s> dem varje vecka, o<s class=\"sil\">ch</s> ja<s class=\"sil\">g</s> tänker ofta på dem.",
+        "en": "For example, I talk with them every week, and I often think of them."
+      },
+      {
+        "id": "y1710",
+        "text": "Mitt språk, min mat och mina minnen kommer från mitt hemland.",
+        "marked": "Mitt språk, min mat o<s class=\"sil\">ch</s> mina minnen kommer från mitt hemland.",
+        "en": "My language, my food and my memories come from my home country."
+      },
+      {
+        "id": "y1711",
+        "text": "Men Finland är också mitt hem nu.",
+        "marked": "Men Finland är också mitt hem nu.",
+        "en": "But Finland is also my home now."
+      },
+      {
+        "id": "y1712",
+        "text": "Här har jag mitt jobb, mina vänner och mitt liv.",
+        "marked": "Här har ja<s class=\"sil\">g</s> mitt jobb, mina vänner o<s class=\"sil\">ch</s> mitt liv.",
+        "en": "Here I have my job, my friends and my life."
+      },
+      {
+        "id": "y1713",
+        "text": "Jag vill bli finsk medborgare, och därför lär jag mig svenska.",
+        "marked": "Ja<s class=\"sil\">g</s> vill bli finsk medborgare, o<s class=\"sil\">ch</s> därför lär ja<s class=\"sil\">g</s> mi<s class=\"sil\">g</s> svenska.",
+        "en": "I want to become a Finnish citizen, and that’s why I’m learning Swedish."
+      },
+      {
+        "id": "y1714",
+        "text": "Medborgarskap betyder trygghet för mig.",
+        "marked": "Medborgarskap betyder trygghet för mi<s class=\"sil\">g</s>.",
+        "en": "Citizenship means security to me."
+      },
+      {
+        "id": "y1715",
+        "text": "Det betyder också att jag kan rösta och vara en del av samhället.",
+        "marked": "De<s class=\"sil\">t</s> betyder också att ja<s class=\"sil\">g</s> kan rösta o<s class=\"sil\">ch</s> vara en del a<s class=\"sil\">v</s> samhället.",
+        "en": "It also means that I can vote and be part of society."
+      },
+      {
+        "id": "y1716",
+        "text": "Därför känner jag mig hemma i båda länderna.",
+        "marked": "Därför känner ja<s class=\"sil\">g</s> mi<s class=\"sil\">g</s> hemma i båda länderna.",
+        "en": "That’s why I feel at home in both countries."
+      },
+      {
+        "id": "y1717",
+        "text": "Jag hoppas att min familj kan besöka mig här en dag.",
+        "marked": "Ja<s class=\"sil\">g</s> hoppas att min familj kan besöka mi<s class=\"sil\">g</s> här en da<s class=\"sil\">g</s>.",
+        "en": "I hope my family can visit me here one day.",
+        "opt": true
+      }
+    ],
+    "titleEn": "Where I come from",
+    "questionsEn": [
+      "Where I come from matters to me.",
+      "What does citizenship mean to you?",
+      "Which country do you consider your country of origin? Why do you think so?"
+    ]
+  },
+  {
+    "id": "b30",
+    "title": "Ett gräl rensar luften",
+    "questions": [
+      "Hur argumenterar du? Vem argumenterar du med? Om vad?",
+      "Tycker du att det är bra eller dåligt att argumentera? Varför?",
+      "Hur vet du om du är arg?",
+      "Vad blir du arg över? Varför?"
+    ],
+    "lines": [
+      {
+        "id": "y1718",
+        "text": "Jag vill berätta om hur jag bråkar.",
+        "marked": "Ja<s class=\"sil\">g</s> vill berätta om hur ja<s class=\"sil\">g</s> bråkar.",
+        "en": "I want to tell you about how I argue."
+      },
+      {
+        "id": "y1719",
+        "text": "Jag bråkar inte så ofta, men ibland bråkar jag med min bror.",
+        "marked": "Ja<s class=\"sil\">g</s> bråkar inte så ofta, men ibland bråkar ja<s class=\"sil\">g</s> me<s class=\"sil\">d</s> min bror.",
+        "en": "I don’t argue very often, but sometimes I argue with my brother."
+      },
+      {
+        "id": "y1720",
+        "text": "Vi bråkar oftast om små saker, till exempel pengar eller vem som ska städa.",
+        "marked": "Vi bråkar oftast om små saker, till exempel pengar eller vem som ska städa.",
+        "en": "We usually argue about small things, for example money or who should clean."
+      },
+      {
+        "id": "y1721",
+        "text": "När jag är arg, pratar jag högt och jag blir röd.",
+        "marked": "När ja<s class=\"sil\">g</s> är arg, pratar ja<s class=\"sil\">g</s> högt o<s class=\"sil\">ch</s> ja<s class=\"sil\">g</s> blir röd.",
+        "en": "When I’m angry, I talk loudly and I go red."
+      },
+      {
+        "id": "y1722",
+        "text": "Då vet jag att jag är arg, och jag försöker vara lugn.",
+        "marked": "Då vet ja<s class=\"sil\">g</s> att ja<s class=\"sil\">g</s> är arg, o<s class=\"sil\">ch</s> ja<s class=\"sil\">g</s> försöker vara lugn.",
+        "en": "Then I know that I’m angry, and I try to be calm.",
+        "opt": true
+      },
+      {
+        "id": "y1723",
+        "text": "Jag blir arg när någon ljuger, eftersom det är viktigt för mig att vara ärlig.",
+        "marked": "Ja<s class=\"sil\">g</s> blir arg när nå<s class=\"sil\">go</s>n ljuger, eftersom de<s class=\"sil\">t</s> är vikti<s class=\"sil\">g</s>t för mi<s class=\"sil\">g</s> att vara ärlig.",
+        "en": "I get angry when someone lies, because honesty is important to me."
+      },
+      {
+        "id": "y1724",
+        "text": "Jag tycker att det kan vara bra att argumentera ibland.",
+        "marked": "Ja<s class=\"sil\">g</s> tycker att de<s class=\"sil\">t</s> kan vara bra att argumentera ibland.",
+        "en": "I think it can be good to argue sometimes."
+      },
+      {
+        "id": "y1725",
+        "text": "Till exempel bråkade jag med min bror förra året om en resa.",
+        "marked": "Till exempel bråkade ja<s class=\"sil\">g</s> me<s class=\"sil\">d</s> min bror förra året om en resa.",
+        "en": "For example, I argued with my brother last year about a trip."
+      },
+      {
+        "id": "y1726",
+        "text": "Sedan pratade vi lugnt, och vi förstod varandra bättre.",
+        "marked": "Se<s class=\"sil\">da</s>n pratade vi lugnt, o<s class=\"sil\">ch</s> vi förstod varandra bättre.",
+        "en": "Afterwards we talked calmly, and we understood each other better."
+      },
+      {
+        "id": "y1727",
+        "text": "Därför tror jag att ett gräl kan rensa luften.",
+        "marked": "Därför tror ja<s class=\"sil\">g</s> att ett gräl kan rensa luften.",
+        "en": "That’s why I think an argument can clear the air."
+      },
+      {
+        "id": "y1728",
+        "text": "Men man ska prata lugnt och inte skrika.",
+        "marked": "Men man ska prata lugnt o<s class=\"sil\">ch</s> inte skrika.",
+        "en": "But you should talk calmly and not shout."
+      },
+      {
+        "id": "y1729",
+        "text": "Det viktigaste är att man säger förlåt till varandra.",
+        "marked": "De<s class=\"sil\">t</s> viktigaste är att man säger förlåt till varandra.",
+        "en": "The most important thing is to say sorry to each other.",
+        "opt": true
+      }
+    ],
+    "titleEn": "A quarrel clears the air",
+    "questionsEn": [
+      "How do you argue? Who do you argue with? What about?",
+      "Do you think arguing is good or bad? Why?",
+      "How do you know when you’re angry?",
+      "What do you get angry about? Why?"
+    ]
+  },
+  {
+    "id": "b31",
+    "title": "Vilken typ av debattör är du?",
+    "questions": [
+      "Hur ofta bråkar du?",
+      "Vad blir du arg över? Vad gör dig arg?",
+      "Vad kan du aldrig förlåta?",
+      "Hur bråkar du? Hur beter du dig?",
+      "Nämn några saker som du lätt kan argumentera om."
+    ],
+    "lines": [
+      {
+        "id": "y1730",
+        "text": "Jag vill berätta om vilken typ av debattör jag är.",
+        "marked": "Ja<s class=\"sil\">g</s> vill berätta om vilken typ a<s class=\"sil\">v</s> debattör ja<s class=\"sil\">g</s> är.",
+        "en": "I want to tell you what type of debater I am."
+      },
+      {
+        "id": "y1731",
+        "text": "Jag är en lugn person, och jag bråkar nästan aldrig.",
+        "marked": "Ja<s class=\"sil\">g</s> är en lugn person, o<s class=\"sil\">ch</s> ja<s class=\"sil\">g</s> bråkar nästan aldri<s class=\"sil\">g</s>.",
+        "en": "I’m a calm person, and I almost never quarrel."
+      },
+      {
+        "id": "y1732",
+        "text": "Jag blir arg när folk inte är snälla, eftersom alla ska vara snälla mot varandra.",
+        "marked": "Ja<s class=\"sil\">g</s> blir arg när folk inte är snälla, eftersom alla ska vara snälla mot varandra.",
+        "en": "I get angry when people are unkind, because everyone should be kind to each other."
+      },
+      {
+        "id": "y1733",
+        "text": "Jag kan aldrig förlåta en lögn, för det är viktigt för mig att vara ärlig.",
+        "marked": "Ja<s class=\"sil\">g</s> kan aldri<s class=\"sil\">g</s> förlåta en lögn, för de<s class=\"sil\">t</s> är vikti<s class=\"sil\">g</s>t för mi<s class=\"sil\">g</s> att vara ärlig.",
+        "en": "I can never forgive a lie, because honesty is important to me."
+      },
+      {
+        "id": "y1734",
+        "text": "När jag bråkar, försöker jag vara lugn.",
+        "marked": "När ja<s class=\"sil\">g</s> bråkar, försöker ja<s class=\"sil\">g</s> vara lugn.",
+        "en": "When I quarrel, I try to stay calm."
+      },
+      {
+        "id": "y1735",
+        "text": "Jag lyssnar först, och sedan säger jag vad jag tycker.",
+        "marked": "Ja<s class=\"sil\">g</s> lyssnar först, o<s class=\"sil\">ch</s> se<s class=\"sil\">da</s>n säger ja<s class=\"sil\">g</s> va<s class=\"sil\">d</s> ja<s class=\"sil\">g</s> tycker.",
+        "en": "I listen first, and then I say what I think."
+      },
+      {
+        "id": "y1736",
+        "text": "Till exempel diskuterade jag med en kollega om att jobba hemma.",
+        "marked": "Till exempel diskuterade ja<s class=\"sil\">g</s> me<s class=\"sil\">d</s> en kollega om att jobba hemma.",
+        "en": "For example, I discussed working from home with a colleague."
+      },
+      {
+        "id": "y1737",
+        "text": "Vi tyckte olika, men vi lyssnade på varandra.",
+        "marked": "Vi tyckte olika, men vi lyssnade på varandra.",
+        "en": "We had different opinions, but we listened to each other.",
+        "opt": true
+      },
+      {
+        "id": "y1738",
+        "text": "Jag kan lätt argumentera om fotboll, mat och priser i Finland.",
+        "marked": "Ja<s class=\"sil\">g</s> kan lätt argumentera om fotboll, mat o<s class=\"sil\">ch</s> priser i Finland.",
+        "en": "I can easily argue about football, food and prices in Finland."
+      },
+      {
+        "id": "y1739",
+        "text": "Men jag gillar inte att diskutera politik, eftersom folk lätt blir arga.",
+        "marked": "Men ja<s class=\"sil\">g</s> gillar inte att diskutera politik, eftersom folk lätt blir arga.",
+        "en": "But I don’t like discussing politics, because people easily get angry."
+      },
+      {
+        "id": "y1740",
+        "text": "Därför tycker jag att en bra diskussion är lugn och ärlig.",
+        "marked": "Därför tycker ja<s class=\"sil\">g</s> att en bra diskussion är lugn o<s class=\"sil\">ch</s> ärlig.",
+        "en": "That’s why I think a good discussion is calm and honest."
+      },
+      {
+        "id": "y1741",
+        "text": "Efter en diskussion är vi fortfarande vänner.",
+        "marked": "Efter en diskussion är vi fortfarande vänner.",
+        "en": "After a discussion we are still friends.",
+        "opt": true
+      }
+    ],
+    "titleEn": "What kind of debater are you?",
+    "questionsEn": [
+      "How often do you have arguments?",
+      "What do you get angry about? What makes you angry?",
+      "What could you never forgive?",
+      "How do you argue? How do you behave?",
+      "Name a few things you can easily get into an argument about."
+    ]
+  },
+  {
+    "id": "b32",
+    "title": "Min kropp är mitt tempel",
+    "questions": [
+      "Tar du hand om din kropp? Hur?",
+      "Är din kropp viktig för dig? Varför/varför inte?",
+      "Hur har din kropp förändrats under ditt liv?"
+    ],
+    "lines": [
+      {
+        "id": "y1742",
+        "text": "Jag vill berätta om min kropp och hur jag tar hand om den.",
+        "marked": "Ja<s class=\"sil\">g</s> vill berätta om min kropp o<s class=\"sil\">ch</s> hur ja<s class=\"sil\">g</s> tar hand om den.",
+        "en": "I want to tell you about my body and how I take care of it."
+      },
+      {
+        "id": "y1743",
+        "text": "Min kropp är viktig för mig, eftersom jag behöver energi varje dag.",
+        "marked": "Min kropp är vikti<s class=\"sil\">g</s> för mi<s class=\"sil\">g</s>, eftersom ja<s class=\"sil\">g</s> behöver energi varje da<s class=\"sil\">g</s>.",
+        "en": "My body is important to me, because I need energy every day."
+      },
+      {
+        "id": "y1744",
+        "text": "Jag tränar på gymmet tre gånger i veckan.",
+        "marked": "Ja<s class=\"sil\">g</s> tränar på gymmet tre gånger i veckan.",
+        "en": "I train at the gym three times a week."
+      },
+      {
+        "id": "y1745",
+        "text": "Jag äter mycket grönsaker och fisk, och jag dricker mycket vatten.",
+        "marked": "Ja<s class=\"sil\">g</s> äter mycket grönsaker o<s class=\"sil\">ch</s> fisk, o<s class=\"sil\">ch</s> ja<s class=\"sil\">g</s> dricker mycket vatten.",
+        "en": "I eat a lot of vegetables and fish, and I drink a lot of water."
+      },
+      {
+        "id": "y1746",
+        "text": "Jag sover sju timmar varje natt, för sömn är viktigt.",
+        "marked": "Ja<s class=\"sil\">g</s> sover sju timmar varje natt, för sömn är vikti<s class=\"sil\">g</s>t.",
+        "en": "I sleep seven hours every night, because sleep is important.",
+        "opt": true
+      },
+      {
+        "id": "y1747",
+        "text": "Min kropp har förändrats under mitt liv.",
+        "marked": "Min kropp har förändrats under mitt liv.",
+        "en": "My body has changed during my life."
+      },
+      {
+        "id": "y1748",
+        "text": "När jag var yngre, var jag smalare och kunde äta vad jag ville.",
+        "marked": "När ja<s class=\"sil\">g</s> var yngre, var ja<s class=\"sil\">g</s> smalare o<s class=\"sil\">ch</s> kunde äta va<s class=\"sil\">d</s> ja<s class=\"sil\">g</s> ville.",
+        "en": "When I was younger, I was thinner and could eat what I wanted."
+      },
+      {
+        "id": "y1749",
+        "text": "Till exempel åt jag mycket godis, och det var inga problem.",
+        "marked": "Till exempel åt ja<s class=\"sil\">g</s> mycket godis, o<s class=\"sil\">ch</s> de<s class=\"sil\">t</s> var inga problem.",
+        "en": "For example, I ate a lot of sweets, and it was no problem."
+      },
+      {
+        "id": "y1750",
+        "text": "Nu har jag gått upp lite i vikt, eftersom jag sitter mycket på jobbet.",
+        "marked": "Nu har ja<s class=\"sil\">g</s> gått upp lite i vikt, eftersom ja<s class=\"sil\">g</s> sitter mycket på jobbet.",
+        "en": "Now I have put on a little weight, because I sit a lot at work."
+      },
+      {
+        "id": "y1751",
+        "text": "Därför vill jag träna mer och äta mindre socker.",
+        "marked": "Därför vill ja<s class=\"sil\">g</s> träna mer o<s class=\"sil\">ch</s> äta mindre socker.",
+        "en": "That’s why I want to exercise more and eat less sugar."
+      },
+      {
+        "id": "y1752",
+        "text": "En frisk kropp gör mig glad och stark.",
+        "marked": "En frisk kropp gör mi<s class=\"sil\">g</s> glad o<s class=\"sil\">ch</s> stark.",
+        "en": "A healthy body makes me happy and strong."
+      },
+      {
+        "id": "y1753",
+        "text": "Jag går också till jobbet från bussen, i stället för att vänta på nästa buss.",
+        "marked": "Ja<s class=\"sil\">g</s> går också till jobbet från bussen, i stället för att vänta på nästa buss.",
+        "en": "I also walk to work from the bus instead of waiting for the next bus.",
+        "opt": true
+      }
+    ],
+    "titleEn": "My body is my temple",
+    "questionsEn": [
+      "Do you take care of your body? How?",
+      "Is your body important to you? Why or why not?",
+      "How has your body changed over the course of your life?"
+    ]
+  },
+  {
+    "id": "b33",
+    "title": "Det viktigaste sinnet för mig",
+    "questions": [
+      "Vilket sinne (syn, lukt, smak, känsel, hörsel) är viktigast för dig? Varför?",
+      "Vilka saker njuter du av med hjälp av dina sinnen?",
+      "Om du var tvungen att avstå från ett sinne, vad skulle det vara och varför?"
+    ],
+    "lines": [
+      {
+        "id": "y1754",
+        "text": "Jag vill berätta om mitt viktigaste sinne.",
+        "marked": "Ja<s class=\"sil\">g</s> vill berätta om mitt viktigaste sinne.",
+        "en": "I want to tell you about my most important sense."
+      },
+      {
+        "id": "y1755",
+        "text": "För mig är synen viktigast, eftersom jag använder den hela dagen.",
+        "marked": "För mi<s class=\"sil\">g</s> är synen viktigast, eftersom ja<s class=\"sil\">g</s> använder den hela dagen.",
+        "en": "For me sight is the most important, because I use it all day."
+      },
+      {
+        "id": "y1756",
+        "text": "Jag behöver synen när jag läser, jobbar vid datorn och går ute.",
+        "marked": "Ja<s class=\"sil\">g</s> behöver synen när ja<s class=\"sil\">g</s> läser, jobbar vid datorn o<s class=\"sil\">ch</s> går ute.",
+        "en": "I need my sight when I read, work at the computer and walk outside."
+      },
+      {
+        "id": "y1757",
+        "text": "Till exempel älskar jag att se naturen och sjön nära mitt hem.",
+        "marked": "Till exempel älskar ja<s class=\"sil\">g</s> att se naturen o<s class=\"sil\">ch</s> sjön nära mitt hem.",
+        "en": "For example, I love seeing nature and the lake near my home."
+      },
+      {
+        "id": "y1758",
+        "text": "Jag njuter också av god mat, så smaken är viktig för mig.",
+        "marked": "Ja<s class=\"sil\">g</s> njuter också a<s class=\"sil\">v</s> go<s class=\"sil\">d</s> mat, så smaken är vikti<s class=\"sil\">g</s> för mi<s class=\"sil\">g</s>.",
+        "en": "I also enjoy good food, so taste is important to me."
+      },
+      {
+        "id": "y1759",
+        "text": "Jag gillar lukten av kaffe på morgonen.",
+        "marked": "Ja<s class=\"sil\">g</s> gillar lukten a<s class=\"sil\">v</s> kaffe på morgonen.",
+        "en": "I like the smell of coffee in the morning.",
+        "opt": true
+      },
+      {
+        "id": "y1760",
+        "text": "Hörseln är också viktig, när jag lyssnar på svenska och på min familj.",
+        "marked": "Hörseln är också vikti<s class=\"sil\">g</s>, när ja<s class=\"sil\">g</s> lyssnar på svenska o<s class=\"sil\">ch</s> på min familj.",
+        "en": "Hearing is also important, when I listen to Swedish and to my family."
+      },
+      {
+        "id": "y1761",
+        "text": "Om jag måste avstå från ett sinne, väljer jag lukten.",
+        "marked": "Om ja<s class=\"sil\">g</s> måste avstå från ett sinne, väljer ja<s class=\"sil\">g</s> lukten.",
+        "en": "If I had to give up a sense, I would choose smell."
+      },
+      {
+        "id": "y1762",
+        "text": "Jag tror att lukten är minst viktig i min vardag.",
+        "marked": "Ja<s class=\"sil\">g</s> tror att lukten är minst vikti<s class=\"sil\">g</s> i min vardag.",
+        "en": "I think smell is the least important in my everyday life."
+      },
+      {
+        "id": "y1763",
+        "text": "Men det skulle vara tråkigt, för då kan jag inte känna lukten av mat.",
+        "marked": "Men de<s class=\"sil\">t</s> skulle vara tråki<s class=\"sil\">g</s>t, för då kan ja<s class=\"sil\">g</s> inte känna lukten a<s class=\"sil\">v</s> mat.",
+        "en": "But it would be sad, because then I couldn’t smell food."
+      },
+      {
+        "id": "y1764",
+        "text": "Därför tar jag hand om alla mina sinnen.",
+        "marked": "Därför tar ja<s class=\"sil\">g</s> hand om alla mina sinnen.",
+        "en": "That’s why I take care of all my senses."
+      },
+      {
+        "id": "y1765",
+        "text": "Jag tar en kort paus från datorn varje timme.",
+        "marked": "Ja<s class=\"sil\">g</s> tar en kort paus från datorn varje timme.",
+        "en": "I take a short break from the computer every hour.",
+        "opt": true
+      }
+    ],
+    "titleEn": "The most important sense for me",
+    "questionsEn": [
+      "Which sense is most important to you, sight, smell, taste, touch or hearing? Why?",
+      "What things do you enjoy through your senses?",
+      "If you had to give up one sense, which would it be and why?"
+    ]
+  },
+  {
+    "id": "b34",
+    "title": "Hjärnan behöver underhåll",
+    "questions": [
+      "Hur tar du hand om din hjärna?",
+      "När fungerar din hjärna bra? Och när fungerar den inte bra?",
+      "Vad är viktigt för hjärnans välbefinnande?"
+    ],
+    "lines": [
+      {
+        "id": "y1766",
+        "text": "Jag vill berätta om hur jag tar hand om min hjärna.",
+        "marked": "Ja<s class=\"sil\">g</s> vill berätta om hur ja<s class=\"sil\">g</s> tar hand om min hjärna.",
+        "en": "I want to tell you how I take care of my brain."
+      },
+      {
+        "id": "y1767",
+        "text": "Jag sover mycket och dricker vatten, eftersom hjärnan behöver vila.",
+        "marked": "Ja<s class=\"sil\">g</s> sover mycket o<s class=\"sil\">ch</s> dricker vatten, eftersom hjärnan behöver vila.",
+        "en": "I sleep a lot and drink water, because the brain needs rest."
+      },
+      {
+        "id": "y1768",
+        "text": "Jag lär mig också svenska varje dag, och det är bra träning för hjärnan.",
+        "marked": "Ja<s class=\"sil\">g</s> lär mi<s class=\"sil\">g</s> också svenska varje da<s class=\"sil\">g</s>, o<s class=\"sil\">ch</s> de<s class=\"sil\">t</s> är bra träning för hjärnan.",
+        "en": "I also learn Swedish every day, and that’s good training for the brain."
+      },
+      {
+        "id": "y1769",
+        "text": "Min hjärna fungerar bäst på morgonen, efter en kopp kaffe.",
+        "marked": "Min hjärna fungerar bäst på morgonen, efter en kopp kaffe.",
+        "en": "My brain works best in the morning, after a cup of coffee."
+      },
+      {
+        "id": "y1770",
+        "text": "Till exempel lär jag mig nya ord lätt klockan sju på morgonen.",
+        "marked": "Till exempel lär ja<s class=\"sil\">g</s> mi<s class=\"sil\">g</s> nya ord lätt klockan sju på morgonen.",
+        "en": "For example, I learn new words easily at seven in the morning."
+      },
+      {
+        "id": "y1771",
+        "text": "Den fungerar inte bra när jag är trött eller stressad.",
+        "marked": "Den fungerar inte bra när ja<s class=\"sil\">g</s> är trött eller stressad.",
+        "en": "It doesn’t work well when I’m tired or stressed."
+      },
+      {
+        "id": "y1772",
+        "text": "Då glömmer jag saker, och jag kan inte tänka klart.",
+        "marked": "Då glömmer ja<s class=\"sil\">g</s> saker, o<s class=\"sil\">ch</s> ja<s class=\"sil\">g</s> kan inte tänka klart.",
+        "en": "Then I forget things, and I can’t think clearly."
+      },
+      {
+        "id": "y1773",
+        "text": "Jag tycker att sömn, bra mat och motion är viktigt för hjärnan.",
+        "marked": "Ja<s class=\"sil\">g</s> tycker att sömn, bra mat o<s class=\"sil\">ch</s> motion är vikti<s class=\"sil\">g</s>t för hjärnan.",
+        "en": "I think sleep, good food and exercise are important for the brain."
+      },
+      {
+        "id": "y1774",
+        "text": "Det är också viktigt att träffa vänner och skratta.",
+        "marked": "De<s class=\"sil\">t</s> är också vikti<s class=\"sil\">g</s>t att träffa vänner o<s class=\"sil\">ch</s> skratta.",
+        "en": "It’s also important to meet friends and laugh.",
+        "opt": true
+      },
+      {
+        "id": "y1775",
+        "text": "Men för mycket tid med telefonen är inte bra, eftersom hjärnan aldrig får vila.",
+        "marked": "Men för mycket tid me<s class=\"sil\">d</s> telefonen är inte bra, eftersom hjärnan aldri<s class=\"sil\">g</s> får vila.",
+        "en": "But too much time with the phone isn’t good, because the brain never gets to rest."
+      },
+      {
+        "id": "y1776",
+        "text": "Därför går jag på en promenad utan telefon varje dag.",
+        "marked": "Därför går ja<s class=\"sil\">g</s> på en promenad utan telefon varje da<s class=\"sil\">g</s>.",
+        "en": "That’s why I go for a walk without my phone every day."
+      },
+      {
+        "id": "y1777",
+        "text": "Jag läser också en bok innan jag sover.",
+        "marked": "Ja<s class=\"sil\">g</s> läser också en bok innan ja<s class=\"sil\">g</s> sover.",
+        "en": "I also read a book before I sleep.",
+        "opt": true
+      }
+    ],
+    "titleEn": "The brain needs maintenance",
+    "questionsEn": [
+      "How do you look after your brain?",
+      "When does your brain work well? When does it work less well?",
+      "What’s important for a healthy brain?"
+    ]
+  },
+  {
+    "id": "b35",
+    "title": "Utseende – vacker eller ful?",
+    "questions": [
+      "Vad betyder utseende för dig?",
+      "Hur tar du hand om dig själv?",
+      "Varför är utseendet viktigt för dig?",
+      "Tänker människor för mycket på utseendet? Varför/varför inte?"
+    ],
+    "lines": [
+      {
+        "id": "y1778",
+        "text": "Jag vill berätta om vad utseende betyder för mig.",
+        "marked": "Ja<s class=\"sil\">g</s> vill berätta om va<s class=\"sil\">d</s> utseende betyder för mi<s class=\"sil\">g</s>.",
+        "en": "I want to tell you what appearance means to me."
+      },
+      {
+        "id": "y1779",
+        "text": "Utseende är lite viktigt för mig, men det är inte det viktigaste.",
+        "marked": "Utseende är lite vikti<s class=\"sil\">g</s>t för mi<s class=\"sil\">g</s>, men de<s class=\"sil\">t</s> är inte de<s class=\"sil\">t</s> viktigaste.",
+        "en": "Appearance is a little important to me, but it isn’t the most important thing."
+      },
+      {
+        "id": "y1780",
+        "text": "Jag vill se ren och fin ut, eftersom jag träffar många människor på jobbet.",
+        "marked": "Ja<s class=\"sil\">g</s> vill se ren o<s class=\"sil\">ch</s> fin ut, eftersom ja<s class=\"sil\">g</s> träffar många människor på jobbet.",
+        "en": "I want to look clean and nice, because I meet many people at work."
+      },
+      {
+        "id": "y1781",
+        "text": "Jag tar hand om mig själv, och jag duschar varje dag.",
+        "marked": "Ja<s class=\"sil\">g</s> tar hand om mi<s class=\"sil\">g</s> själv, o<s class=\"sil\">ch</s> ja<s class=\"sil\">g</s> duschar varje da<s class=\"sil\">g</s>.",
+        "en": "I take care of myself, and I shower every day."
+      },
+      {
+        "id": "y1782",
+        "text": "Till exempel klipper jag håret en gång i månaden, och jag har alltid rena kläder.",
+        "marked": "Till exempel klipper ja<s class=\"sil\">g</s> håret en gång i månaden, o<s class=\"sil\">ch</s> ja<s class=\"sil\">g</s> har alltid rena kläder.",
+        "en": "For example, I cut my hair once a month, and I always wear clean clothes."
+      },
+      {
+        "id": "y1783",
+        "text": "Men jag använder inte mycket tid eller pengar på utseendet.",
+        "marked": "Men ja<s class=\"sil\">g</s> använder inte mycket tid eller pengar på utseendet.",
+        "en": "But I don’t spend much time or money on my appearance.",
+        "opt": true
+      },
+      {
+        "id": "y1784",
+        "text": "Jag tycker att människor tänker för mycket på utseendet.",
+        "marked": "Ja<s class=\"sil\">g</s> tycker att människor tänker för mycket på utseendet.",
+        "en": "I think people think too much about appearance."
+      },
+      {
+        "id": "y1785",
+        "text": "Det är på grund av sociala medier, där alla vill se så fina ut.",
+        "marked": "De<s class=\"sil\">t</s> är på grund a<s class=\"sil\">v</s> sociala medier, där alla vill se så fina ut.",
+        "en": "It’s because of social media, where everyone wants to look so good."
+      },
+      {
+        "id": "y1786",
+        "text": "Många unga människor blir ledsna, eftersom de inte ser ut som på bilderna.",
+        "marked": "Många unga människor blir ledsna, eftersom de inte ser ut som på bilderna.",
+        "en": "Many young people become sad, because they don’t look like the pictures."
+      },
+      {
+        "id": "y1787",
+        "text": "Därför tycker jag att det viktigaste är att vara snäll och glad.",
+        "marked": "Därför tycker ja<s class=\"sil\">g</s> att de<s class=\"sil\">t</s> viktigaste är att vara snäll o<s class=\"sil\">ch</s> glad.",
+        "en": "That’s why I think the most important thing is to be kind and happy."
+      },
+      {
+        "id": "y1788",
+        "text": "En snäll person är vacker, tycker jag.",
+        "marked": "En snäll person är vacker, tycker ja<s class=\"sil\">g</s>.",
+        "en": "A kind person is beautiful, I think."
+      },
+      {
+        "id": "y1789",
+        "text": "Jag tränar för hälsan, inte för utseendet.",
+        "marked": "Ja<s class=\"sil\">g</s> tränar för hälsan, inte för utseendet.",
+        "en": "I exercise for my health, not for my looks.",
+        "opt": true
+      }
+    ],
+    "titleEn": "Appearance – beautiful or ugly?",
+    "questionsEn": [
+      "How important are looks to you?",
+      "How do you take care of yourself?",
+      "Why is your appearance important to you?",
+      "Do people think too much about their appearance? Why or why not?"
+    ]
+  },
+  {
     "id": "s01",
     "number": 1,
     "title": "En vän kommer på besök",
@@ -1895,6 +4146,7638 @@ const TASKS = [
     ]
   },
   {
+    "id": "s23",
+    "number": 7,
+    "title": "Bjud in till en fest",
+    "questions": [
+      "Du ordnar en fest. Ring en vän och bjud in hen."
+    ],
+    "lines": [
+      {
+        "speaker": "Vän",
+        "id": "s23_t0",
+        "text": "Hej! Det var länge sedan! Hur mår du?",
+        "marked": "Hej! De<s class=\"sil\">t</s> var länge se<s class=\"sil\">da</s>n! Hur mår du?",
+        "en": "Hi! It’s been ages! How are you?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Berätta varför du ringer.",
+        "alternatives": [
+          {
+            "id": "s23_t1_a2",
+            "text": "Bra, tack! Jag ska ha en fest, och jag vill bjuda in dig. Många gamla vänner kommer.",
+            "marked": "Bra, tack! Ja<s class=\"sil\">g</s> ska ha en fest, o<s class=\"sil\">ch</s> ja<s class=\"sil\">g</s> vill bjuda in di<s class=\"sil\">g</s>. <span class=\"xtra\">Många gamla vänner kommer.</span>",
+            "en": "I’m good, thanks! I’m having a party and I’d like to invite you. Lots of old friends are coming.",
+            "extraEn": "Lots of old friends are coming."
+          },
+          {
+            "id": "s23_t1_a3",
+            "text": "Hej! Jag fyller trettio och har en fest. Du är bjuden! Jag hoppas att du kan komma.",
+            "marked": "Hej! Ja<s class=\"sil\">g</s> fyller tretti<s class=\"sil\">o</s> o<s class=\"sil\">ch</s> har en fest. Du är bjuden! <span class=\"xtra\">Ja<s class=\"sil\">g</s> hoppas att du kan komma.</span>",
+            "en": "Hi! I’m turning thirty and I’m having a party. You’re invited! I hope you can make it.",
+            "extraEn": "I hope you can make it."
+          }
+        ],
+        "id": "s23_t1_a1",
+        "text": "Hej! Bra, tack. Jag vill bjuda dig på min födelsedagsfest. Det var länge sedan vi sågs.",
+        "marked": "Hej! Bra, tack. Ja<s class=\"sil\">g</s> vill bjuda di<s class=\"sil\">g</s> på min födelsedagsfest. <span class=\"xtra\">De<s class=\"sil\">t</s> var länge se<s class=\"sil\">da</s>n vi sågs.</span>",
+        "en": "Hi! I’m good, thanks. I’d like to invite you to my birthday party. It’s been a long time since we last saw each other.",
+        "extraEn": "It’s been a long time since we last saw each other.",
+        "instructionEn": "Explain why you’re calling."
+      },
+      {
+        "speaker": "Vän",
+        "id": "s23_t2",
+        "text": "Wow, tack för inbjudan! Jag kommer om jag kan. Var och när är festen?",
+        "marked": "Wow, tack för inbjudan! Ja<s class=\"sil\">g</s> kommer om ja<s class=\"sil\">g</s> kan. Var o<s class=\"sil\">ch</s> när är festen?",
+        "en": "Wow, thanks for the invitation! I’ll come if I can. Where and when is the party?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara.",
+        "alternatives": [
+          {
+            "id": "s23_t3_a2",
+            "text": "På en restaurang i centrum, på fredag kväll.",
+            "marked": "På en restaurang i centrum, på fredag kväll.",
+            "en": "At a restaurant in the city centre on Friday evening."
+          },
+          {
+            "id": "s23_t3_a3",
+            "text": "Hos mig i Esbo, den tionde klockan sex.",
+            "marked": "Hos mi<s class=\"sil\">g</s> i Esbo, den tionde klockan sex.",
+            "en": "At my place in Espoo, on the tenth at six."
+          }
+        ],
+        "id": "s23_t3_a1",
+        "text": "Hemma hos mig, på lördag klockan sju.",
+        "marked": "Hemma hos mi<s class=\"sil\">g</s>, på lördag klockan sju.",
+        "en": "At my place, on Saturday at seven.",
+        "instructionEn": "Reply."
+      },
+      {
+        "speaker": "Vän",
+        "id": "s23_t4",
+        "text": "Jag kan inte komma på något hinder. När måste du veta om jag kommer?",
+        "marked": "Ja<s class=\"sil\">g</s> kan inte komma på nå<s class=\"sil\">go</s>t hinder. När måste du veta om ja<s class=\"sil\">g</s> kommer?",
+        "en": "I can’t think of any reason why I couldn’t come. When do you need to know if I’m coming?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara på frågan.",
+        "alternatives": [
+          {
+            "id": "s23_t5_a2",
+            "text": "Före fredag, tack.",
+            "marked": "Före fredag, tack.",
+            "en": "Before Friday, please."
+          },
+          {
+            "id": "s23_t5_a3",
+            "text": "Så snart som möjligt.",
+            "marked": "Så snart som möjligt.",
+            "en": "As soon as possible."
+          }
+        ],
+        "id": "s23_t5_a1",
+        "text": "Säg till senast på onsdag.",
+        "marked": "Säg till senast på onsdag.",
+        "en": "Let me know by Wednesday.",
+        "instructionEn": "Answer the question."
+      },
+      {
+        "speaker": "Vän",
+        "id": "s23_t6",
+        "text": "Okej. Har du några önskemål om presenter?",
+        "marked": "Okej. Har du nå<s class=\"sil\">g</s>ra önskemål om presenter?",
+        "en": "OK. Is there anything you’d like as a present?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara.",
+        "alternatives": [
+          {
+            "id": "s23_t7_a2",
+            "text": "Kom bara, det är det viktigaste.",
+            "marked": "Kom bara, de<s class=\"sil\">t</s> är de<s class=\"sil\">t</s> viktigaste.",
+            "en": "Just come, that’s what matters most."
+          },
+          {
+            "id": "s23_t7_a3",
+            "text": "Kanske en bra bok.",
+            "marked": "Kanske en bra bok.",
+            "en": "Maybe a good book."
+          }
+        ],
+        "id": "s23_t7_a1",
+        "text": "Nej, du behöver inte ta med något.",
+        "marked": "Nej, du behöver inte ta me<s class=\"sil\">d</s> nå<s class=\"sil\">go</s>t.",
+        "en": "No, you don’t need to bring anything.",
+        "instructionEn": "Reply."
+      },
+      {
+        "speaker": "Vän",
+        "id": "s23_t8",
+        "text": "Haha, visst! Kan jag hjälpa dig med festen på något sätt?",
+        "marked": "Haha, visst! Kan ja<s class=\"sil\">g</s> <s class=\"sil\">h</s>jälpa di<s class=\"sil\">g</s> me<s class=\"sil\">d</s> festen på nå<s class=\"sil\">go</s>t sätt?",
+        "en": "Haha, sure! Can I help you with the party in any way?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Tacka artigt nej och avsluta samtalet.",
+        "alternatives": [
+          {
+            "id": "s23_t9_a2",
+            "text": "Snällt, men jag klarar det. Hej då!",
+            "marked": "Snällt, men ja<s class=\"sil\">g</s> klarar de<s class=\"sil\">t</s>. Hej då!",
+            "en": "That’s kind of you, but I can manage. Bye!"
+          },
+          {
+            "id": "s23_t9_a3",
+            "text": "Nej tack, allt är klart. Vi ses!",
+            "marked": "Nej tack, allt är klart. Vi ses!",
+            "en": "No thanks, everything’s ready. See you!"
+          }
+        ],
+        "id": "s23_t9_a1",
+        "text": "Tack, men det behövs inte. Vi ses på festen!",
+        "marked": "Tack, men de<s class=\"sil\">t</s> behövs inte. Vi ses på festen!",
+        "en": "Thanks, but there’s no need. See you at the party!",
+        "instructionEn": "Politely decline and end the call."
+      },
+      {
+        "speaker": "Vän",
+        "id": "s23_t10",
+        "text": "Tack igen för inbjudan. Vi ses snart!",
+        "marked": "Tack igen för inbjudan. Vi ses snart!",
+        "en": "Thanks again for the invitation. See you soon!"
+      }
+    ],
+    "titleEn": "Invite a friend to a party",
+    "questionsEn": [
+      "You’re throwing a party. Call a friend and invite them."
+    ]
+  },
+  {
+    "id": "s02",
+    "number": 8,
+    "title": "Boka tid hos läkaren",
+    "questions": [
+      "Du är sjuk och ringer till hälsostationen."
+    ],
+    "lines": [
+      {
+        "speaker": "Hälsostationen",
+        "id": "s02_t0",
+        "text": "Hälsostationen, hej. Vad kan jag hjälpa dig med?",
+        "marked": "Hälsostationen, hej. Va<s class=\"sil\">d</s> kan ja<s class=\"sil\">g</s> <s class=\"sil\">h</s>jälpa di<s class=\"sil\">g</s> me<s class=\"sil\">d</s>?",
+        "en": "Hello, you’ve reached the health centre. How can I help you?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Presentera dig och säg varför du ringer.",
+        "alternatives": [
+          {
+            "id": "s02_t1_a2",
+            "text": "Hej, det är Mubas. Jag är sjuk och behöver en tid.",
+            "marked": "Hej, de<s class=\"sil\">t</s> är Mubas. Ja<s class=\"sil\">g</s> är sjuk o<s class=\"sil\">ch</s> behöver en tid.",
+            "en": "Hi, it’s Mubas. I’m ill and need an appointment."
+          },
+          {
+            "id": "s02_t1_a3",
+            "text": "Hej, jag heter Mubas. Jag mår inte bra och behöver en läkare.",
+            "marked": "Hej, ja<s class=\"sil\">g</s> heter Mubas. Ja<s class=\"sil\">g</s> mår inte bra o<s class=\"sil\">ch</s> behöver en läkare.",
+            "en": "Hello, my name is Mubas. I’m not feeling well and need to see a doctor."
+          }
+        ],
+        "id": "s02_t1_a1",
+        "text": "Hej, jag heter Mubas. Jag vill boka en tid hos läkaren.",
+        "marked": "Hej, ja<s class=\"sil\">g</s> heter Mubas. Ja<s class=\"sil\">g</s> vill boka en tid hos läkaren.",
+        "en": "Hello, my name is Mubas. I’d like to make an appointment with a doctor.",
+        "instructionEn": "Introduce yourself and explain why you’re calling."
+      },
+      {
+        "speaker": "Hälsostationen",
+        "id": "s02_t2",
+        "text": "Vad har du för symtom?",
+        "marked": "Va<s class=\"sil\">d</s> har du för symtom?",
+        "en": "What symptoms do you have?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Berätta.",
+        "alternatives": [
+          {
+            "id": "s02_t3_a2",
+            "text": "Jag har ont i huvudet och i halsen. Jag har också lite feber på kvällen.",
+            "marked": "Ja<s class=\"sil\">g</s> har ont i huvudet o<s class=\"sil\">ch</s> i halsen. <span class=\"xtra\">Ja<s class=\"sil\">g</s> har också lite feber på kvällen.</span>",
+            "en": "I have a headache and a sore throat. I also have a slight fever in the evenings.",
+            "extraEn": "I also have a slight fever in the evenings."
+          },
+          {
+            "id": "s02_t3_a3",
+            "text": "Jag har ont i magen, och jag mår illa. Jag kan inte äta något.",
+            "marked": "Ja<s class=\"sil\">g</s> har ont i magen, o<s class=\"sil\">ch</s> ja<s class=\"sil\">g</s> mår illa. <span class=\"xtra\">Ja<s class=\"sil\">g</s> kan inte äta nå<s class=\"sil\">go</s>t.</span>",
+            "en": "I have a stomach ache and I feel sick. I can’t eat anything.",
+            "extraEn": "I can’t eat anything."
+          }
+        ],
+        "id": "s02_t3_a1",
+        "text": "Jag har feber och ont i halsen. Jag kan inte sova, och jag är mycket trött.",
+        "marked": "Ja<s class=\"sil\">g</s> har feber o<s class=\"sil\">ch</s> ont i halsen. <span class=\"xtra\">Ja<s class=\"sil\">g</s> kan inte sova, o<s class=\"sil\">ch</s> ja<s class=\"sil\">g</s> är mycket trött.</span>",
+        "en": "I have a fever and a sore throat. I can’t sleep and I’m very tired.",
+        "extraEn": "I can’t sleep and I’m very tired.",
+        "instructionEn": "Describe your symptoms."
+      },
+      {
+        "speaker": "Hälsostationen",
+        "id": "s02_t4",
+        "text": "Hur länge har du haft det?",
+        "marked": "Hur länge har du haft de<s class=\"sil\">t</s>?",
+        "en": "How long have you had these symptoms?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara.",
+        "alternatives": [
+          {
+            "id": "s02_t5_a2",
+            "text": "Sedan i måndags.",
+            "marked": "Se<s class=\"sil\">da</s>n i måndags.",
+            "en": "Since Monday."
+          },
+          {
+            "id": "s02_t5_a3",
+            "text": "Ungefär en vecka.",
+            "marked": "Ungefär en vecka.",
+            "en": "About a week."
+          }
+        ],
+        "id": "s02_t5_a1",
+        "text": "I tre dagar.",
+        "marked": "I tre dagar.",
+        "en": "For three days.",
+        "instructionEn": "Reply."
+      },
+      {
+        "speaker": "Hälsostationen",
+        "id": "s02_t6",
+        "text": "Vi har en tid i morgon klockan tio. Passar det?",
+        "marked": "Vi har en tid i morgon klockan tio. Passar de<s class=\"sil\">t</s>?",
+        "en": "We have an appointment tomorrow at ten. Does that suit you?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara nekande och föreslå en annan tid.",
+        "alternatives": [
+          {
+            "id": "s02_t7_a2",
+            "text": "Nej, tyvärr. Går det efter klockan två i morgon? På förmiddagen har jag ett viktigt möte.",
+            "marked": "Nej, tyvärr. Går de<s class=\"sil\">t</s> efter klockan två i morgon? <span class=\"xtra\">På förmiddagen har ja<s class=\"sil\">g</s> ett vikti<s class=\"sil\">g</s>t möte.</span>",
+            "en": "Unfortunately, no. Would tomorrow after two be possible? I have an important meeting in the morning.",
+            "extraEn": "I have an important meeting in the morning."
+          },
+          {
+            "id": "s02_t7_a3",
+            "text": "Tyvärr passar det inte. Kan jag komma senare samma dag? Klockan tio måste jag vara på jobbet.",
+            "marked": "Tyvärr passar de<s class=\"sil\">t</s> inte. Kan ja<s class=\"sil\">g</s> komma senare samma da<s class=\"sil\">g</s>? <span class=\"xtra\">Klockan tio måste ja<s class=\"sil\">g</s> vara på jobbet.</span>",
+            "en": "I’m afraid that doesn’t work for me. Could I come later the same day? I have to be at work at ten.",
+            "extraEn": "I have to be at work at ten."
+          }
+        ],
+        "id": "s02_t7_a1",
+        "text": "Tyvärr inte, då jobbar jag. Har ni något på eftermiddagen? Jag slutar jobbet klockan två.",
+        "marked": "Tyvärr inte, då jobbar ja<s class=\"sil\">g</s>. Har ni nå<s class=\"sil\">go</s>t på eftermiddagen? <span class=\"xtra\">Ja<s class=\"sil\">g</s> slutar jobbet klockan två.</span>",
+        "en": "I’m afraid I’m working then. Do you have anything in the afternoon? I finish work at two.",
+        "extraEn": "I finish work at two.",
+        "instructionEn": "Say no and suggest another time."
+      },
+      {
+        "speaker": "Hälsostationen",
+        "id": "s02_t8",
+        "text": "Ja, klockan tre i morgon går bra.",
+        "marked": "Ja, klockan tre i morgon går bra.",
+        "en": "Yes, three o’clock tomorrow works."
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Tacka och avsluta.",
+        "alternatives": [
+          {
+            "id": "s02_t9_a2",
+            "text": "Mycket bra. Tack för hjälpen!",
+            "marked": "Mycket bra. Tack för <s class=\"sil\">h</s>jälpen!",
+            "en": "Very good. Thanks for your help!"
+          },
+          {
+            "id": "s02_t9_a3",
+            "text": "Toppen, tack! Vi ses i morgon. Hej då!",
+            "marked": "Toppen, tack! Vi ses i morgon. Hej då!",
+            "en": "Great, thanks! See you tomorrow. Bye!"
+          }
+        ],
+        "id": "s02_t9_a1",
+        "text": "Bra, tack så mycket. Hej då!",
+        "marked": "Bra, tack så mycket. Hej då!",
+        "en": "Great, thank you very much. Goodbye!",
+        "instructionEn": "Thank them and end the call."
+      },
+      {
+        "speaker": "Hälsostationen",
+        "id": "s02_t10",
+        "text": "Varsågod. Krya på dig!",
+        "marked": "Varsågo<s class=\"sil\">d</s>. Krya på di<s class=\"sil\">g</s>!",
+        "en": "You’re welcome. Get well soon!"
+      }
+    ],
+    "titleEn": "Make a doctor’s appointment",
+    "questionsEn": [
+      "You’re ill and you call the health centre."
+    ]
+  },
+  {
+    "id": "s14",
+    "number": 9,
+    "title": "Boka tid hos frisören",
+    "questions": [
+      "Du ringer till en frisörsalong för att boka en tid."
+    ],
+    "lines": [
+      {
+        "speaker": "Frisören",
+        "id": "s14_t0",
+        "text": "Salong Klipp, hej!",
+        "marked": "Salong Klipp, hej!",
+        "en": "Hello, Klipp Salon!"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Presentera dig och säg vad du vill.",
+        "alternatives": [
+          {
+            "id": "s14_t1_a2",
+            "text": "Hej, det är Mubas. Kan jag boka en tid?",
+            "marked": "Hej, de<s class=\"sil\">t</s> är Mubas. Kan ja<s class=\"sil\">g</s> boka en tid?",
+            "en": "Hi, it’s Mubas. Can I make an appointment?"
+          },
+          {
+            "id": "s14_t1_a3",
+            "text": "Hej, det är Mubas. Har ni någon tid den här veckan?",
+            "marked": "Hej, de<s class=\"sil\">t</s> är Mubas. Har ni nå<s class=\"sil\">go</s>n tid den här veckan?",
+            "en": "Hi, it’s Mubas. Do you have any appointments this week?"
+          }
+        ],
+        "id": "s14_t1_a1",
+        "text": "Hej, jag heter Mubas. Jag vill boka en tid för att klippa håret.",
+        "marked": "Hej, ja<s class=\"sil\">g</s> heter Mubas. Ja<s class=\"sil\">g</s> vill boka en tid för att klippa håret.",
+        "en": "Hello, my name is Mubas. I’d like to book a haircut.",
+        "instructionEn": "Introduce yourself and say what you’d like."
+      },
+      {
+        "speaker": "Frisören",
+        "id": "s14_t2",
+        "text": "Ja. Vilken dag passar dig?",
+        "marked": "Ja. Vilken da<s class=\"sil\">g</s> passar di<s class=\"sil\">g</s>?",
+        "en": "Yes. Which day suits you?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara.",
+        "alternatives": [
+          {
+            "id": "s14_t3_a2",
+            "text": "Helst på fredag.",
+            "marked": "Helst på fredag.",
+            "en": "Preferably on Friday."
+          },
+          {
+            "id": "s14_t3_a3",
+            "text": "Kanske på fredag efter jobbet?",
+            "marked": "Kanske på fredag efter jobbet?",
+            "en": "Maybe on Friday after work?"
+          }
+        ],
+        "id": "s14_t3_a1",
+        "text": "På fredag efter klockan tolv, om det går.",
+        "marked": "På fredag efter klockan tolv, om de<s class=\"sil\">t</s> går.",
+        "en": "On Friday after twelve, if possible.",
+        "instructionEn": "Reply."
+      },
+      {
+        "speaker": "Frisören",
+        "id": "s14_t4",
+        "text": "På fredag har vi en tid klockan fyra.",
+        "marked": "På fredag har vi en tid klockan fyra.",
+        "en": "We have an appointment on Friday at four."
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara jakande.",
+        "alternatives": [
+          {
+            "id": "s14_t5_a2",
+            "text": "Bra, jag tar den.",
+            "marked": "Bra, ja<s class=\"sil\">g</s> tar den.",
+            "en": "Great, I’ll take it."
+          },
+          {
+            "id": "s14_t5_a3",
+            "text": "Ja, tack. Fyra är bra.",
+            "marked": "Ja, tack. Fyra är bra.",
+            "en": "Yes, please. Four is fine."
+          }
+        ],
+        "id": "s14_t5_a1",
+        "text": "Det passar bra.",
+        "marked": "De<s class=\"sil\">t</s> passar bra.",
+        "en": "That suits me well.",
+        "instructionEn": "Say yes."
+      },
+      {
+        "speaker": "Frisören",
+        "id": "s14_t6",
+        "text": "Vad vill du göra med håret?",
+        "marked": "Va<s class=\"sil\">d</s> vill du göra me<s class=\"sil\">d</s> håret?",
+        "en": "What would you like done with your hair?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Berätta.",
+        "alternatives": [
+          {
+            "id": "s14_t7_a2",
+            "text": "Kort på sidorna, tack. Samma som förra gången.",
+            "marked": "Kort på sidorna, tack. <span class=\"xtra\">Samma som förra gången.</span>",
+            "en": "Short on the sides, please. The same as last time.",
+            "extraEn": "The same as last time."
+          },
+          {
+            "id": "s14_t7_a3",
+            "text": "Jag vill klippa håret kort, tack. På sommaren är det skönt med kort hår.",
+            "marked": "Ja<s class=\"sil\">g</s> vill klippa håret kort, tack. <span class=\"xtra\">På sommaren är de<s class=\"sil\">t</s> skönt me<s class=\"sil\">d</s> kort hår.</span>",
+            "en": "I’d like my hair cut short, please. It’s nice to have short hair in summer.",
+            "extraEn": "It’s nice to have short hair in summer."
+          }
+        ],
+        "id": "s14_t7_a1",
+        "text": "Bara lite kortare, tack. Håret har blivit för långt.",
+        "marked": "Bara lite kortare, tack. <span class=\"xtra\">Håret har blivit för långt.</span>",
+        "en": "Just a little shorter, please. My hair’s got too long.",
+        "extraEn": "My hair’s got too long.",
+        "instructionEn": "Explain what you’d like."
+      },
+      {
+        "speaker": "Frisören",
+        "id": "s14_t8",
+        "text": "Okej. Det kostar fyrtio euro.",
+        "marked": "Okej. De<s class=\"sil\">t</s> kostar fyrti<s class=\"sil\">o</s> euro.",
+        "en": "OK. That’ll be forty euros."
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Tacka och avsluta.",
+        "alternatives": [
+          {
+            "id": "s14_t9_a2",
+            "text": "Okej, tack så mycket. Hej då!",
+            "marked": "Okej, tack så mycket. Hej då!",
+            "en": "OK, thank you very much. Goodbye!"
+          },
+          {
+            "id": "s14_t9_a3",
+            "text": "Det går bra. Tack!",
+            "marked": "De<s class=\"sil\">t</s> går bra. Tack!",
+            "en": "That’s fine. Thanks!"
+          }
+        ],
+        "id": "s14_t9_a1",
+        "text": "Tack! Vi ses på fredag.",
+        "marked": "Tack! Vi ses på fredag.",
+        "en": "Thanks! See you on Friday.",
+        "instructionEn": "Thank them and end the call."
+      },
+      {
+        "speaker": "Frisören",
+        "id": "s14_t10",
+        "text": "Välkommen. Hej då!",
+        "marked": "Välkommen. Hej då!",
+        "en": "We look forward to seeing you. Goodbye!"
+      }
+    ],
+    "titleEn": "Book a hair appointment",
+    "questionsEn": [
+      "You call a hair salon to make an appointment."
+    ]
+  },
+  {
+    "id": "s25",
+    "number": 10,
+    "title": "Hämta ett paket",
+    "questions": [
+      "Du har fått ett meddelande: ett paket till dig ryms inte i brevlådan. Ring och kom överens om en tid."
+    ],
+    "lines": [
+      {
+        "speaker": "Budbärare",
+        "id": "s25_t0",
+        "text": "Budfirma Jokinen, hur kan jag hjälpa dig?",
+        "marked": "Budfirma Jokinen, hur kan ja<s class=\"sil\">g</s> <s class=\"sil\">h</s>jälpa di<s class=\"sil\">g</s>?",
+        "en": "Jokinen Couriers, how can I help you?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Presentera dig och berätta din situation.",
+        "alternatives": [
+          {
+            "id": "s25_t1_a2",
+            "text": "Hej, det är Mubas. Paketet var för stort för min brevlåda. När kan ni komma igen?",
+            "marked": "Hej, de<s class=\"sil\">t</s> är Mubas. Paketet var för stort för min brevlåda. <span class=\"xtra\">När kan ni komma igen?</span>",
+            "en": "Hi, it’s Mubas. The parcel was too big for my letterbox. When can you come back?",
+            "extraEn": "When can you come back?"
+          },
+          {
+            "id": "s25_t1_a3",
+            "text": "Hej, det är Mubas. Mitt paket var för stort för brevlådan. Kan vi bestämma en ny tid?",
+            "marked": "Hej, de<s class=\"sil\">t</s> är Mubas. Mitt paket var för stort för brevlådan. <span class=\"xtra\">Kan vi bestämma en ny tid?</span>",
+            "en": "Hi, it’s Mubas. My parcel was too big for the letterbox. Can we arrange another time?",
+            "extraEn": "Can we arrange another time?"
+          }
+        ],
+        "id": "s25_t1_a1",
+        "text": "Hej, jag heter Mubas. Mitt paket fick inte plats i brevlådan. Jag fick ett meddelande om det.",
+        "marked": "Hej, ja<s class=\"sil\">g</s> heter Mubas. Mitt paket fick inte plats i brevlådan. <span class=\"xtra\">Ja<s class=\"sil\">g</s> fick ett meddelande om de<s class=\"sil\">t</s>.</span>",
+        "en": "Hello, my name is Mubas. My parcel didn’t fit in the letterbox. I got a message about it.",
+        "extraEn": "I got a message about it.",
+        "instructionEn": "Introduce yourself and explain your situation."
+      },
+      {
+        "speaker": "Budbärare",
+        "id": "s25_t2",
+        "text": "Jag förstår. Säg ditt namn och din adress, så tittar jag.",
+        "marked": "Ja<s class=\"sil\">g</s> förstår. Säg ditt namn o<s class=\"sil\">ch</s> din adress, så tittar ja<s class=\"sil\">g</s>.",
+        "en": "I see. Tell me your name and address and I’ll take a look."
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara på frågan.",
+        "alternatives": [
+          {
+            "id": "s25_t3_a2",
+            "text": "Jag heter Mubas Saeed. Jag bor på Storgatan fem.",
+            "marked": "Ja<s class=\"sil\">g</s> heter Mubas Saeed. Ja<s class=\"sil\">g</s> bor på Storgatan fem.",
+            "en": "My name is Mubas Saeed. I live at five Storgatan."
+          },
+          {
+            "id": "s25_t3_a3",
+            "text": "Mubas Saeed. Adressen är Storgatan fem.",
+            "marked": "Mubas Saeed. Adressen är Storgatan fem.",
+            "en": "Mubas Saeed. The address is five Storgatan."
+          }
+        ],
+        "id": "s25_t3_a1",
+        "text": "Mubas Saeed, Storgatan fem i Esbo.",
+        "marked": "Mubas Saeed, Storgatan fem i Esbo.",
+        "en": "Mubas Saeed, five Storgatan in Espoo.",
+        "instructionEn": "Answer the question."
+      },
+      {
+        "speaker": "Budbärare",
+        "id": "s25_t4",
+        "text": "Ja, jag hittade det. Det är ett stort paket, så du måste vara hemma. När kan vi leverera?",
+        "marked": "Ja, ja<s class=\"sil\">g</s> hittade de<s class=\"sil\">t</s>. De<s class=\"sil\">t</s> är ett stort paket, så du måste vara hemma. När kan vi leverera?",
+        "en": "Yes, I’ve found it. It’s a large parcel, so you’ll need to be at home. When can we deliver it?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara på frågan.",
+        "alternatives": [
+          {
+            "id": "s25_t5_a2",
+            "text": "På lördag förmiddag.",
+            "marked": "På lördag förmiddag.",
+            "en": "On Saturday morning."
+          },
+          {
+            "id": "s25_t5_a3",
+            "text": "På fredag, hela dagen.",
+            "marked": "På fredag, hela dagen.",
+            "en": "Any time on Friday."
+          }
+        ],
+        "id": "s25_t5_a1",
+        "text": "I morgon efter klockan fem.",
+        "marked": "I morgon efter klockan fem.",
+        "en": "Tomorrow after five.",
+        "instructionEn": "Answer the question."
+      },
+      {
+        "speaker": "Budbärare",
+        "id": "s25_t6",
+        "text": "Ja, det går bra. Kan vi nå dig på det här numret före leveransen?",
+        "marked": "Ja, de<s class=\"sil\">t</s> går bra. Kan vi nå di<s class=\"sil\">g</s> på de<s class=\"sil\">t</s> här numret före leveransen?",
+        "en": "Yes, that’s fine. Can we reach you on this number before the delivery?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara på frågan.",
+        "alternatives": [
+          {
+            "id": "s25_t7_a2",
+            "text": "Ja, ring mig gärna.",
+            "marked": "Ja, ring mi<s class=\"sil\">g</s> gärna.",
+            "en": "Yes, please call me."
+          },
+          {
+            "id": "s25_t7_a3",
+            "text": "Ja, det går bra.",
+            "marked": "Ja, de<s class=\"sil\">t</s> går bra.",
+            "en": "Yes, that’s fine."
+          }
+        ],
+        "id": "s25_t7_a1",
+        "text": "Ja, det är mitt nummer.",
+        "marked": "Ja, de<s class=\"sil\">t</s> är mitt nummer.",
+        "en": "Yes, that’s my number.",
+        "instructionEn": "Answer the question."
+      },
+      {
+        "speaker": "Budbärare",
+        "id": "s25_t8",
+        "text": "Okej. Vi skickar paketet igen.",
+        "marked": "Okej. Vi skickar paketet igen.",
+        "en": "OK. We’ll send the parcel again."
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Avsluta samtalet artigt.",
+        "alternatives": [
+          {
+            "id": "s25_t9_a2",
+            "text": "Bra, tack för hjälpen.",
+            "marked": "Bra, tack för <s class=\"sil\">h</s>jälpen.",
+            "en": "Great, thanks for your help."
+          },
+          {
+            "id": "s25_t9_a3",
+            "text": "Tack, ha en bra dag!",
+            "marked": "Tack, ha en bra da<s class=\"sil\">g</s>!",
+            "en": "Thanks, have a good day!"
+          }
+        ],
+        "id": "s25_t9_a1",
+        "text": "Tack så mycket. Hej då!",
+        "marked": "Tack så mycket. Hej då!",
+        "en": "Thank you very much. Goodbye!",
+        "instructionEn": "End the call politely."
+      }
+    ],
+    "titleEn": "Collect a parcel",
+    "questionsEn": [
+      "You’ve received a message saying that a parcel for you won’t fit in your letterbox. Call and arrange a time."
+    ]
+  },
+  {
+    "id": "s46",
+    "number": 11,
+    "title": "Byta datum på teaterbiljetter",
+    "questions": [
+      "Du har köpt biljetter till teatern, men du kan inte gå. Ring teatern och försök ändra datumet."
+    ],
+    "lines": [
+      {
+        "speaker": "Kvinna",
+        "id": "s46_t0",
+        "text": "Sari, stadsteaterns biljettkassa.",
+        "marked": "Sari, stadsteaterns biljettkassa.",
+        "en": "City Theatre box office, Sari speaking."
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Presentera dig och förklara ditt ärende.",
+        "alternatives": [
+          {
+            "id": "s46_t1_a2",
+            "text": "Hej, det är Mubas. Jag kan inte gå på föreställningen. Kan jag byta dag? Jag måste jobba den kvällen.",
+            "marked": "Hej, de<s class=\"sil\">t</s> är Mubas. Ja<s class=\"sil\">g</s> kan inte gå på föreställningen. Kan ja<s class=\"sil\">g</s> byta da<s class=\"sil\">g</s>? <span class=\"xtra\">Ja<s class=\"sil\">g</s> måste jobba den kvällen.</span>",
+            "en": "Hi, it’s Mubas. I can’t make it to the performance. Can I switch to another day? I have to work that evening.",
+            "extraEn": "I have to work that evening."
+          },
+          {
+            "id": "s46_t1_a3",
+            "text": "Hej, jag heter Mubas. Jag har två biljetter och vill ändra datumet. Min mamma kommer på besök då.",
+            "marked": "Hej, ja<s class=\"sil\">g</s> heter Mubas. Ja<s class=\"sil\">g</s> har två biljetter o<s class=\"sil\">ch</s> vill ändra datumet. <span class=\"xtra\">Min mamma kommer på besök då.</span>",
+            "en": "Hello, my name is Mubas. I have two tickets and I’d like to change the date. My mum’s coming to visit then.",
+            "extraEn": "My mum’s coming to visit then."
+          }
+        ],
+        "id": "s46_t1_a1",
+        "text": "Hej, jag heter Mubas. Jag vill byta datum på mina biljetter. Jag kan tyvärr inte komma den dagen.",
+        "marked": "Hej, ja<s class=\"sil\">g</s> heter Mubas. Ja<s class=\"sil\">g</s> vill byta datum på mina biljetter. <span class=\"xtra\">Ja<s class=\"sil\">g</s> kan tyvärr inte komma den dagen.</span>",
+        "en": "Hello, my name is Mubas. I’d like to change the date on my tickets. I’m afraid I can’t come that day.",
+        "extraEn": "I’m afraid I can’t come that day.",
+        "instructionEn": "Introduce yourself and explain why you’re calling."
+      },
+      {
+        "speaker": "Kvinna",
+        "id": "s46_t2",
+        "text": "Vilket namn och vilket datum gäller biljetterna?",
+        "marked": "Vilket namn o<s class=\"sil\">ch</s> vilket datum gäller biljetterna?",
+        "en": "What name are the tickets under and what date are they for?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara.",
+        "alternatives": [
+          {
+            "id": "s46_t3_a2",
+            "text": "På namnet Saeed, fredag den tionde.",
+            "marked": "På namnet Saeed, fredag den tionde.",
+            "en": "Under the name Saeed, Friday the tenth."
+          },
+          {
+            "id": "s46_t3_a3",
+            "text": "Saeed, nästa lördag.",
+            "marked": "Saeed, nästa lördag.",
+            "en": "Saeed, next Saturday."
+          }
+        ],
+        "id": "s46_t3_a1",
+        "text": "Mubas Saeed, den tionde mars.",
+        "marked": "Mubas Saeed, den tionde mars.",
+        "en": "Mubas Saeed, the tenth of March.",
+        "instructionEn": "Reply."
+      },
+      {
+        "speaker": "Kvinna",
+        "id": "s46_t4",
+        "text": "Tack, jag hittade bokningen. Vilken dag vill du byta till?",
+        "marked": "Tack, ja<s class=\"sil\">g</s> hittade bokningen. Vilken da<s class=\"sil\">g</s> vill du byta till?",
+        "en": "Thanks, I’ve found the booking. Which day would you like to switch to?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara.",
+        "alternatives": [
+          {
+            "id": "s46_t5_a2",
+            "text": "Till nästa fredag, tack.",
+            "marked": "Till nästa fredag, tack.",
+            "en": "Next Friday, please."
+          },
+          {
+            "id": "s46_t5_a3",
+            "text": "Den tjugonde mars, tack.",
+            "marked": "Den tjugonde mars, tack.",
+            "en": "The twentieth of March, please."
+          }
+        ],
+        "id": "s46_t5_a1",
+        "text": "Till den sjuttonde, om det går.",
+        "marked": "Till den sjuttonde, om de<s class=\"sil\">t</s> går.",
+        "en": "The seventeenth, if possible.",
+        "instructionEn": "Reply."
+      },
+      {
+        "speaker": "Kvinna",
+        "id": "s46_t6",
+        "text": "Det finns två föreställningar den dagen, klockan tre och klockan sju. Vilken vill du ha?",
+        "marked": "De<s class=\"sil\">t</s> finns två föreställningar den dagen, klockan tre o<s class=\"sil\">ch</s> klockan sju. Vilken vill du ha?",
+        "en": "There are two performances that day, at three and seven. Which would you like?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara.",
+        "alternatives": [
+          {
+            "id": "s46_t7_a2",
+            "text": "Den på eftermiddagen.",
+            "marked": "Den på eftermiddagen.",
+            "en": "The afternoon one."
+          },
+          {
+            "id": "s46_t7_a3",
+            "text": "Klockan tre passar bäst.",
+            "marked": "Klockan tre passar bäst.",
+            "en": "Three o’clock works best."
+          }
+        ],
+        "id": "s46_t7_a1",
+        "text": "Klockan sju på kvällen, tack.",
+        "marked": "Klockan sju på kvällen, tack.",
+        "en": "Seven in the evening, please.",
+        "instructionEn": "Reply."
+      },
+      {
+        "speaker": "Kvinna",
+        "id": "s46_t8",
+        "text": "Okej. Du har dyrare biljetter på första raden, men det finns inga platser kvar där. De nya platserna är på rad tolv.",
+        "marked": "Okej. Du har dyrare biljetter på första raden, men de<s class=\"sil\">t</s> finns inga platser kvar där. De nya platserna är på rad tolv.",
+        "en": "OK. You have more expensive tickets in the front row, but there are no seats left there. The new seats are in row twelve."
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Du håller inte med. Be om ersättning för de dyrare biljetterna.",
+        "alternatives": [
+          {
+            "id": "s46_t9_a2",
+            "text": "Det är inte bra. Jag vill ha ersättning för de dyrare biljetterna. Jag valde första raden, för jag ser dåligt.",
+            "marked": "De<s class=\"sil\">t</s> är inte bra. Ja<s class=\"sil\">g</s> vill ha ersättning för de dyrare biljetterna. <span class=\"xtra\">Ja<s class=\"sil\">g</s> valde första raden, för ja<s class=\"sil\">g</s> ser dåli<s class=\"sil\">g</s>t.</span>",
+            "en": "That’s not good. I’d like compensation for the more expensive tickets. I chose the front row because my eyesight is poor.",
+            "extraEn": "I chose the front row because my eyesight is poor."
+          },
+          {
+            "id": "s46_t9_a3",
+            "text": "Jag håller inte med. Kan ni ge mig skillnaden tillbaka? De nya platserna är billigare.",
+            "marked": "Ja<s class=\"sil\">g</s> håller inte me<s class=\"sil\">d</s>. Kan ni ge mi<s class=\"sil\">g</s> skillnaden tillbaka? <span class=\"xtra\">De nya platserna är billigare.</span>",
+            "en": "I disagree. Could you refund the difference? The new seats are cheaper.",
+            "extraEn": "The new seats are cheaper."
+          }
+        ],
+        "id": "s46_t9_a1",
+        "text": "Men jag betalade mer för första raden. Kan jag få tillbaka lite pengar? Rad tolv är inte lika bra.",
+        "marked": "Men ja<s class=\"sil\">g</s> betalade mer för första raden. Kan ja<s class=\"sil\">g</s> få tillbaka lite pengar? <span class=\"xtra\">Rad tolv är inte lika bra.</span>",
+        "en": "But I paid more for the front row. Could I get some money back? Row twelve isn’t as good.",
+        "extraEn": "Row twelve isn’t as good.",
+        "instructionEn": "You disagree. Ask for compensation for the more expensive tickets."
+      },
+      {
+        "speaker": "Kvinna",
+        "id": "s46_t10",
+        "text": "Tyvärr kan vi inte ge pengar tillbaka, men vi kan bjuda på kaffe och bulle i pausen. Hur låter det?",
+        "marked": "Tyvärr kan vi inte ge pengar tillbaka, men vi kan bjuda på kaffe o<s class=\"sil\">ch</s> bulle i pausen. Hur låter de<s class=\"sil\">t</s>?",
+        "en": "Unfortunately we can’t give you a refund, but we can offer you coffee and a bun during the interval. How does that sound?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Du är nöjd. Avsluta samtalet.",
+        "alternatives": [
+          {
+            "id": "s46_t11_a2",
+            "text": "Bra, tack så mycket. Hej då!",
+            "marked": "Bra, tack så mycket. Hej då!",
+            "en": "Great, thank you very much. Goodbye!"
+          },
+          {
+            "id": "s46_t11_a3",
+            "text": "Det är okej. Tack för hjälpen!",
+            "marked": "De<s class=\"sil\">t</s> är okej. Tack för <s class=\"sil\">h</s>jälpen!",
+            "en": "That’s fine. Thanks for your help!"
+          }
+        ],
+        "id": "s46_t11_a1",
+        "text": "Okej, det låter bra. Tack!",
+        "marked": "Okej, de<s class=\"sil\">t</s> låter bra. Tack!",
+        "en": "OK, that sounds good. Thanks!",
+        "instructionEn": "You’re happy with that. End the call."
+      }
+    ],
+    "titleEn": "Change the date on your theatre tickets",
+    "questionsEn": [
+      "You’ve bought theatre tickets, but you can’t go. Call the theatre and try to change the date."
+    ]
+  },
+  {
+    "id": "s06",
+    "number": 12,
+    "title": "Byta en tröja",
+    "questions": [
+      "Du har köpt en tröja, men den är för liten. Du går tillbaka till butiken."
+    ],
+    "lines": [
+      {
+        "speaker": "Butiksbiträdet",
+        "id": "s06_t0",
+        "text": "Hej, kan jag hjälpa dig?",
+        "marked": "Hej, kan ja<s class=\"sil\">g</s> <s class=\"sil\">h</s>jälpa di<s class=\"sil\">g</s>?",
+        "en": "Hello, can I help you?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Berätta varför du kommer.",
+        "alternatives": [
+          {
+            "id": "s06_t1_a2",
+            "text": "Hej! Jag vill byta den här tröjan.",
+            "marked": "Hej! Ja<s class=\"sil\">g</s> vill byta den här tröjan.",
+            "en": "Hi! I’d like to exchange this jumper."
+          },
+          {
+            "id": "s06_t1_a3",
+            "text": "Hej, tröjan passar inte. Kan jag byta den?",
+            "marked": "Hej, tröjan passar inte. Kan ja<s class=\"sil\">g</s> byta den?",
+            "en": "Hi, the jumper doesn’t fit. Can I exchange it?"
+          }
+        ],
+        "id": "s06_t1_a1",
+        "text": "Hej, jag köpte den här tröjan i går. Den är för liten.",
+        "marked": "Hej, ja<s class=\"sil\">g</s> köpte den här tröjan i går. Den är för liten.",
+        "en": "Hi, I bought this jumper yesterday. It’s too small.",
+        "instructionEn": "Explain why you’re here."
+      },
+      {
+        "speaker": "Butiksbiträdet",
+        "id": "s06_t2",
+        "text": "Har du kvittot?",
+        "marked": "Har du kvittot?",
+        "en": "Do you have the receipt?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara.",
+        "alternatives": [
+          {
+            "id": "s06_t3_a2",
+            "text": "Ja, varsågod.",
+            "marked": "Ja, varsågo<s class=\"sil\">d</s>.",
+            "en": "Yes, here you go."
+          },
+          {
+            "id": "s06_t3_a3",
+            "text": "Ja, jag har det i telefonen.",
+            "marked": "Ja, ja<s class=\"sil\">g</s> har de<s class=\"sil\">t</s> i telefonen.",
+            "en": "Yes, I have it on my phone."
+          }
+        ],
+        "id": "s06_t3_a1",
+        "text": "Ja, här är kvittot.",
+        "marked": "Ja, här är kvittot.",
+        "en": "Yes, here’s the receipt.",
+        "instructionEn": "Reply."
+      },
+      {
+        "speaker": "Butiksbiträdet",
+        "id": "s06_t4",
+        "text": "Bra. Vilken storlek vill du ha?",
+        "marked": "Bra. Vilken storlek vill du ha?",
+        "en": "Good. What size would you like?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara.",
+        "alternatives": [
+          {
+            "id": "s06_t5_a2",
+            "text": "Jag behöver medium.",
+            "marked": "Ja<s class=\"sil\">g</s> behöver medium.",
+            "en": "I need a medium."
+          },
+          {
+            "id": "s06_t5_a3",
+            "text": "En storlek större, tack.",
+            "marked": "En storlek större, tack.",
+            "en": "One size up, please."
+          }
+        ],
+        "id": "s06_t5_a1",
+        "text": "En större, tack.",
+        "marked": "En större, tack.",
+        "en": "A bigger one, please.",
+        "instructionEn": "Reply."
+      },
+      {
+        "speaker": "Butiksbiträdet",
+        "id": "s06_t6",
+        "text": "Tyvärr har vi inte den storleken i blått.",
+        "marked": "Tyvärr har vi inte den storleken i blått.",
+        "en": "I’m afraid we don’t have that size in blue."
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Reagera och fråga om något annat.",
+        "alternatives": [
+          {
+            "id": "s06_t7_a2",
+            "text": "Vad tråkigt. Har ni den i en annan färg? Jag gillar tröjan mycket.",
+            "marked": "Va<s class=\"sil\">d</s> tråki<s class=\"sil\">g</s>t. Har ni den i en annan färg? <span class=\"xtra\">Ja<s class=\"sil\">g</s> gillar tröjan mycket.</span>",
+            "en": "That’s a pity. Do you have it in another colour? I really like the jumper.",
+            "extraEn": "I really like the jumper."
+          },
+          {
+            "id": "s06_t7_a3",
+            "text": "Okej. Finns det en annan färg i min storlek? Jag behöver den till helgen.",
+            "marked": "Okej. Finns de<s class=\"sil\">t</s> en annan färg i min storlek? <span class=\"xtra\">Ja<s class=\"sil\">g</s> behöver den till helgen.</span>",
+            "en": "OK. Is there another colour in my size? I need it for the weekend.",
+            "extraEn": "I need it for the weekend."
+          }
+        ],
+        "id": "s06_t7_a1",
+        "text": "Okej, vad synd. Finns den i svart? Svart passar till allt.",
+        "marked": "Okej, va<s class=\"sil\">d</s> synd. Finns den i svart? <span class=\"xtra\">Svart passar till allt.</span>",
+        "en": "OK, that’s a shame. Does it come in black? Black goes with everything.",
+        "extraEn": "Black goes with everything.",
+        "instructionEn": "React and ask about another option."
+      },
+      {
+        "speaker": "Butiksbiträdet",
+        "id": "s06_t8",
+        "text": "Ja, vi har den i svart.",
+        "marked": "Ja, vi har den i svart.",
+        "en": "Yes, we have it in black."
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara och avsluta.",
+        "alternatives": [
+          {
+            "id": "s06_t9_a2",
+            "text": "Mycket bra. Tack för hjälpen.",
+            "marked": "Mycket bra. Tack för <s class=\"sil\">h</s>jälpen.",
+            "en": "Very good. Thanks for your help."
+          },
+          {
+            "id": "s06_t9_a3",
+            "text": "Okej, svart är bra. Tack så mycket.",
+            "marked": "Okej, svart är bra. Tack så mycket.",
+            "en": "OK, black is fine. Thank you very much."
+          }
+        ],
+        "id": "s06_t9_a1",
+        "text": "Bra, då tar jag den svarta. Tack!",
+        "marked": "Bra, då tar ja<s class=\"sil\">g</s> den svarta. Tack!",
+        "en": "Great, I’ll take the black one then. Thanks!",
+        "instructionEn": "Reply and end the conversation."
+      },
+      {
+        "speaker": "Butiksbiträdet",
+        "id": "s06_t10",
+        "text": "Varsågod. Ha en bra dag!",
+        "marked": "Varsågo<s class=\"sil\">d</s>. Ha en bra da<s class=\"sil\">g</s>!",
+        "en": "You’re welcome. Have a good day!"
+      }
+    ],
+    "titleEn": "Exchange a jumper",
+    "questionsEn": [
+      "You’ve bought a jumper, but it’s too small. You go back to the shop."
+    ]
+  },
+  {
+    "id": "s07",
+    "number": 13,
+    "title": "På restaurangen",
+    "questions": [
+      "Du är på en restaurang med en vän."
+    ],
+    "lines": [
+      {
+        "speaker": "Servitören",
+        "id": "s07_t0",
+        "text": "Hej och välkommen! Har ni bokat bord?",
+        "marked": "Hej o<s class=\"sil\">ch</s> välkommen! Har ni bokat bord?",
+        "en": "Hello and welcome! Have you booked a table?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara.",
+        "alternatives": [
+          {
+            "id": "s07_t1_a2",
+            "text": "Ja, på namnet Mubas.",
+            "marked": "Ja, på namnet Mubas.",
+            "en": "Yes, under the name Mubas."
+          },
+          {
+            "id": "s07_t1_a3",
+            "text": "Nej. Finns det ett bord ledigt?",
+            "marked": "Nej. Finns de<s class=\"sil\">t</s> ett bord ledi<s class=\"sil\">g</s>t?",
+            "en": "No. Is there a table available?"
+          }
+        ],
+        "id": "s07_t1_a1",
+        "text": "Nej, tyvärr inte. Har ni ett bord för två?",
+        "marked": "Nej, tyvärr inte. Har ni ett bord för två?",
+        "en": "No, I’m afraid we haven’t. Do you have a table for two?",
+        "instructionEn": "Reply."
+      },
+      {
+        "speaker": "Servitören",
+        "id": "s07_t2",
+        "text": "Ja, varsågoda. Här är menyn. Vad vill ni dricka?",
+        "marked": "Ja, varsågoda. Här är menyn. Va<s class=\"sil\">d</s> vill ni dricka?",
+        "en": "Yes, here you are. Here’s the menu. What would you like to drink?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Beställ något att dricka.",
+        "alternatives": [
+          {
+            "id": "s07_t3_a2",
+            "text": "Jag tar en kopp kaffe, tack.",
+            "marked": "Ja<s class=\"sil\">g</s> tar en kopp kaffe, tack.",
+            "en": "I’ll have a cup of coffee, please."
+          },
+          {
+            "id": "s07_t3_a3",
+            "text": "Två koppar te, tack.",
+            "marked": "Två koppar te, tack.",
+            "en": "Two cups of tea, please."
+          }
+        ],
+        "id": "s07_t3_a1",
+        "text": "Ett glas vatten, tack.",
+        "marked": "Ett glas vatten, tack.",
+        "en": "A glass of water, please.",
+        "instructionEn": "Order something to drink."
+      },
+      {
+        "speaker": "Servitören",
+        "id": "s07_t4",
+        "text": "Och vad vill ni äta?",
+        "marked": "O<s class=\"sil\">ch</s> va<s class=\"sil\">d</s> vill ni äta?",
+        "en": "And what would you like to eat?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Beställ mat.",
+        "alternatives": [
+          {
+            "id": "s07_t5_a2",
+            "text": "Jag vill ha kyckling, tack. Den ska inte vara för stark.",
+            "marked": "Ja<s class=\"sil\">g</s> vill ha kyckling, tack. <span class=\"xtra\">Den ska inte vara för stark.</span>",
+            "en": "I’d like the chicken, please. I don’t want it too spicy.",
+            "extraEn": "I don’t want it too spicy."
+          },
+          {
+            "id": "s07_t5_a3",
+            "text": "Jag tar samma som min vän, tack. Det ser så gott ut.",
+            "marked": "Ja<s class=\"sil\">g</s> tar samma som min vän, tack. <span class=\"xtra\">De<s class=\"sil\">t</s> ser så gott ut.</span>",
+            "en": "I’ll have the same as my friend, please. It looks so good.",
+            "extraEn": "It looks so good."
+          }
+        ],
+        "id": "s07_t5_a1",
+        "text": "Jag tar fisken med potatis, tack. Jag äter inte kött.",
+        "marked": "Ja<s class=\"sil\">g</s> tar fisken me<s class=\"sil\">d</s> potatis, tack. <span class=\"xtra\">Ja<s class=\"sil\">g</s> äter inte kött.</span>",
+        "en": "I’ll have the fish with potatoes, please. I don’t eat meat.",
+        "extraEn": "I don’t eat meat.",
+        "instructionEn": "Order some food."
+      },
+      {
+        "speaker": "Servitören",
+        "id": "s07_t6",
+        "text": "Hur smakade maten?",
+        "marked": "Hur smakade maten?",
+        "en": "How was the food?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara.",
+        "alternatives": [
+          {
+            "id": "s07_t7_a2",
+            "text": "Mycket gott. Jag gillade maten.",
+            "marked": "Mycket gott. Ja<s class=\"sil\">g</s> gillade maten.",
+            "en": "Very good. I enjoyed the food."
+          },
+          {
+            "id": "s07_t7_a3",
+            "text": "Gott, men lite kallt.",
+            "marked": "Gott, men lite kallt.",
+            "en": "Tasty, but a bit cold."
+          }
+        ],
+        "id": "s07_t7_a1",
+        "text": "Det var mycket gott, tack!",
+        "marked": "De<s class=\"sil\">t</s> var mycket gott, tack!",
+        "en": "It was delicious, thank you!",
+        "instructionEn": "Reply."
+      },
+      {
+        "speaker": "Servitören",
+        "id": "s07_t8",
+        "text": "Vill ni ha något mer? Kaffe eller efterrätt?",
+        "marked": "Vill ni ha nå<s class=\"sil\">go</s>t mer? Kaffe eller efterrätt?",
+        "en": "Would you like anything else? Coffee or dessert?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara nekande och be om notan.",
+        "alternatives": [
+          {
+            "id": "s07_t9_a2",
+            "text": "Nej tack, vi är mätta. Notan, tack.",
+            "marked": "Nej tack, vi är mätta. Notan, tack.",
+            "en": "No thanks, we’re full. The bill, please."
+          },
+          {
+            "id": "s07_t9_a3",
+            "text": "Nej tack. Kan du komma med notan?",
+            "marked": "Nej tack. Kan du komma me<s class=\"sil\">d</s> notan?",
+            "en": "No thanks. Could you bring us the bill?"
+          }
+        ],
+        "id": "s07_t9_a1",
+        "text": "Nej tack. Kan vi få notan?",
+        "marked": "Nej tack. Kan vi få notan?",
+        "en": "No thanks. Could we have the bill?",
+        "instructionEn": "Say no and ask for the bill."
+      },
+      {
+        "speaker": "Servitören",
+        "id": "s07_t10",
+        "text": "Självklart, jag kommer med den direkt.",
+        "marked": "Självklart, ja<s class=\"sil\">g</s> kommer me<s class=\"sil\">d</s> den direkt.",
+        "en": "Of course, I’ll bring it right away."
+      }
+    ],
+    "titleEn": "At the restaurant",
+    "questionsEn": [
+      "You’re at a restaurant with a friend."
+    ]
+  },
+  {
+    "id": "s29",
+    "number": 14,
+    "title": "Fel på kaffet",
+    "questions": [
+      "Du är på ett kafé. Det är något fel på kaffet."
+    ],
+    "lines": [
+      {
+        "speaker": "Försäljare",
+        "id": "s29_t0",
+        "text": "Hej! Smakar kaffet bra?",
+        "marked": "Hej! Smakar kaffet bra?",
+        "en": "Hi! Does the coffee taste good?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara nekande och berätta vad problemet är.",
+        "alternatives": [
+          {
+            "id": "s29_t1_a2",
+            "text": "Inte riktigt. Det smakar bränt.",
+            "marked": "Inte rikti<s class=\"sil\">g</s>t. De<s class=\"sil\">t</s> smakar bränt.",
+            "en": "Not really. It tastes burnt."
+          },
+          {
+            "id": "s29_t1_a3",
+            "text": "Nej, det är för starkt.",
+            "marked": "Nej, de<s class=\"sil\">t</s> är för starkt.",
+            "en": "No, it’s too strong."
+          }
+        ],
+        "id": "s29_t1_a1",
+        "text": "Nej, tyvärr. Det är kallt.",
+        "marked": "Nej, tyvärr. De<s class=\"sil\">t</s> är kallt.",
+        "en": "No, I’m afraid not. It’s cold.",
+        "instructionEn": "Say no and explain what’s wrong."
+      },
+      {
+        "speaker": "Försäljare",
+        "id": "s29_t2",
+        "text": "Åh, jag är ledsen. Jag kan ge dig ett nytt kaffe i stället.",
+        "marked": "Åh, ja<s class=\"sil\">g</s> är ledsen. Ja<s class=\"sil\">g</s> kan ge di<s class=\"sil\">g</s> ett nytt kaffe i stället.",
+        "en": "Oh, I’m sorry. I can get you a fresh coffee instead."
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara nekande och berätta varför du inte vill ha en kopp till.",
+        "alternatives": [
+          {
+            "id": "s29_t3_a2",
+            "text": "Nej tack, jag blir orolig om jag dricker för mycket kaffe. Jag har redan druckit två koppar.",
+            "marked": "Nej tack, ja<s class=\"sil\">g</s> blir orolig om ja<s class=\"sil\">g</s> dricker för mycket kaffe. <span class=\"xtra\">Ja<s class=\"sil\">g</s> har redan druckit två koppar.</span>",
+            "en": "No thanks, I get anxious if I drink too much coffee. I’ve already had two cups.",
+            "extraEn": "I’ve already had two cups."
+          },
+          {
+            "id": "s29_t3_a3",
+            "text": "Nej tack, för jag kan inte sova, om jag dricker mer. Jag ska sova tidigt i kväll.",
+            "marked": "Nej tack, för ja<s class=\"sil\">g</s> kan inte sova, om ja<s class=\"sil\">g</s> dricker mer. <span class=\"xtra\">Ja<s class=\"sil\">g</s> ska sova tidi<s class=\"sil\">g</s>t i kväll.</span>",
+            "en": "No thanks, I won’t be able to sleep if I have any more. I’m going to bed early tonight.",
+            "extraEn": "I’m going to bed early tonight."
+          }
+        ],
+        "id": "s29_t3_a1",
+        "text": "Nej tack, jag har redan druckit mycket kaffe i dag. Tre koppar är nog för mig.",
+        "marked": "Nej tack, ja<s class=\"sil\">g</s> har redan druckit mycket kaffe i da<s class=\"sil\">g</s>. <span class=\"xtra\">Tre koppar är nog för mi<s class=\"sil\">g</s>.</span>",
+        "en": "No thanks, I’ve already had a lot of coffee today. Three cups are enough for me.",
+        "extraEn": "Three cups are enough for me.",
+        "instructionEn": "Say no and explain why you don’t want another cup."
+      },
+      {
+        "speaker": "Försäljare",
+        "id": "s29_t4",
+        "text": "Det förstår jag. Vill du ha en annan dryck?",
+        "marked": "De<s class=\"sil\">t</s> förstår ja<s class=\"sil\">g</s>. Vill du ha en annan dryck?",
+        "en": "I understand. Would you like a different drink?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara och be om en annan dryck från listan.",
+        "alternatives": [
+          {
+            "id": "s29_t5_a2",
+            "text": "Ja tack, en varm choklad.",
+            "marked": "Ja tack, en varm choklad.",
+            "en": "Yes, a hot chocolate, please."
+          },
+          {
+            "id": "s29_t5_a3",
+            "text": "Kan jag få ett glas vatten?",
+            "marked": "Kan ja<s class=\"sil\">g</s> få ett glas vatten?",
+            "en": "Could I have a glass of water?"
+          }
+        ],
+        "id": "s29_t5_a1",
+        "text": "Ja, gärna en kopp te.",
+        "marked": "Ja, gärna en kopp te.",
+        "en": "Yes, I’d love a cup of tea.",
+        "instructionEn": "Reply and ask for another drink from the menu."
+      },
+      {
+        "speaker": "Försäljare",
+        "id": "s29_t6",
+        "text": "Okej. Vi har färska bullar också. Får jag ge dig en gratis?",
+        "marked": "Okej. Vi har färska bullar också. Får ja<s class=\"sil\">g</s> ge di<s class=\"sil\">g</s> en gratis?",
+        "en": "OK. We also have fresh buns. Can I offer you one for free?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Berätta vad du tycker om bullen.",
+        "alternatives": [
+          {
+            "id": "s29_t7_a2",
+            "text": "Mm, den är så god.",
+            "marked": "Mm, den är så go<s class=\"sil\">d</s>.",
+            "en": "Mmm, it’s so good."
+          },
+          {
+            "id": "s29_t7_a3",
+            "text": "Tack, den smakar fantastiskt.",
+            "marked": "Tack, den smakar fantastiskt.",
+            "en": "Thanks, it tastes fantastic."
+          }
+        ],
+        "id": "s29_t7_a1",
+        "text": "Ja tack! Den är mycket god.",
+        "marked": "Ja tack! Den är mycket go<s class=\"sil\">d</s>.",
+        "en": "Yes, please! It’s delicious.",
+        "instructionEn": "Say what you think of the bun."
+      },
+      {
+        "speaker": "Försäljare",
+        "id": "s29_t8",
+        "text": "Här är din dryck. Och jag ber om ursäkt för det som hände.",
+        "marked": "Här är din dryck. O<s class=\"sil\">ch</s> ja<s class=\"sil\">g</s> ber om ursäkt för de<s class=\"sil\">t</s> som hände.",
+        "en": "Here’s your drink. And I’m sorry about what happened."
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Tacka och beröm personalen.",
+        "alternatives": [
+          {
+            "id": "s29_t9_a2",
+            "text": "Tack så mycket, du är så snäll.",
+            "marked": "Tack så mycket, du är så snäll.",
+            "en": "Thank you so much, you’re very kind."
+          },
+          {
+            "id": "s29_t9_a3",
+            "text": "Tack! Ni är så hjälpsamma här.",
+            "marked": "Tack! Ni är så <s class=\"sil\">h</s>jälpsamma här.",
+            "en": "Thanks! You’re all so helpful here."
+          }
+        ],
+        "id": "s29_t9_a1",
+        "text": "Tack, ni har en mycket bra service.",
+        "marked": "Tack, ni har en mycket bra service.",
+        "en": "Thanks, the service here is very good.",
+        "instructionEn": "Thank them and compliment the staff."
+      },
+      {
+        "speaker": "Försäljare",
+        "id": "s29_t10",
+        "text": "Tack för att du sa det. Kundernas åsikter är viktiga för oss.",
+        "marked": "Tack för att du sa de<s class=\"sil\">t</s>. Kundernas åsikter är vikti<s class=\"sil\">g</s>a för oss.",
+        "en": "Thank you for saying that. Our customers’ opinions are important to us."
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Avsluta samtalet artigt.",
+        "alternatives": [
+          {
+            "id": "s29_t11_a2",
+            "text": "Tack, hej då!",
+            "marked": "Tack, hej då!",
+            "en": "Thanks, goodbye!"
+          },
+          {
+            "id": "s29_t11_a3",
+            "text": "Vi ses nästa gång!",
+            "marked": "Vi ses nästa gång!",
+            "en": "See you next time!"
+          }
+        ],
+        "id": "s29_t11_a1",
+        "text": "Ha en bra dag!",
+        "marked": "Ha en bra da<s class=\"sil\">g</s>!",
+        "en": "Have a good day!",
+        "instructionEn": "End the conversation politely."
+      }
+    ],
+    "titleEn": "A problem with the coffee",
+    "questionsEn": [
+      "You’re at a café. There’s something wrong with the coffee."
+    ]
+  },
+  {
+    "id": "s31",
+    "number": 15,
+    "title": "Lämna tillbaka en apparat",
+    "questions": [
+      "Du har köpt en apparat till hemmet. Den är trasig, och du lämnar tillbaka den till butiken."
+    ],
+    "lines": [
+      {
+        "speaker": "Säljare",
+        "id": "s31_t0",
+        "text": "Kan jag hjälpa dig med något?",
+        "marked": "Kan ja<s class=\"sil\">g</s> <s class=\"sil\">h</s>jälpa di<s class=\"sil\">g</s> me<s class=\"sil\">d</s> nå<s class=\"sil\">go</s>t?",
+        "en": "Can I help you with anything?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara och berätta din situation.",
+        "alternatives": [
+          {
+            "id": "s31_t1_a2",
+            "text": "Ja, min nya lampa fungerar inte. Den slutade fungera efter en dag.",
+            "marked": "Ja, min nya lampa fungerar inte. <span class=\"xtra\">Den slutade fungera efter en da<s class=\"sil\">g</s>.</span>",
+            "en": "Yes, my new lamp doesn’t work. It stopped working after a day.",
+            "extraEn": "It stopped working after a day."
+          },
+          {
+            "id": "s31_t1_a3",
+            "text": "Ja, jag köpte en dator här, men den är trasig. Den startar inte alls.",
+            "marked": "Ja, ja<s class=\"sil\">g</s> köpte en dator här, men den är trasi<s class=\"sil\">g</s>. <span class=\"xtra\">Den startar inte alls.</span>",
+            "en": "Yes, I bought a computer here, but it’s broken. It won’t start at all.",
+            "extraEn": "It won’t start at all."
+          }
+        ],
+        "id": "s31_t1_a1",
+        "text": "Ja, jag köpte en telefon här, men den fungerar inte. Jag köpte den för två veckor sedan.",
+        "marked": "Ja, ja<s class=\"sil\">g</s> köpte en telefon här, men den fungerar inte. <span class=\"xtra\">Ja<s class=\"sil\">g</s> köpte den för två veckor se<s class=\"sil\">da</s>n.</span>",
+        "en": "Yes, I bought a phone here, but it doesn’t work. I bought it two weeks ago.",
+        "extraEn": "I bought it two weeks ago.",
+        "instructionEn": "Reply and explain your situation."
+      },
+      {
+        "speaker": "Säljare",
+        "id": "s31_t2",
+        "text": "Åh. Har du kvittot?",
+        "marked": "Åh. Har du kvittot?",
+        "en": "Oh. Do you have the receipt?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara och ge kvittot.",
+        "alternatives": [
+          {
+            "id": "s31_t3_a2",
+            "text": "Ja, här.",
+            "marked": "Ja, här.",
+            "en": "Yes, here."
+          },
+          {
+            "id": "s31_t3_a3",
+            "text": "Ja, här är kvittot.",
+            "marked": "Ja, här är kvittot.",
+            "en": "Yes, here’s the receipt."
+          }
+        ],
+        "id": "s31_t3_a1",
+        "text": "Ja, här är det.",
+        "marked": "Ja, här är de<s class=\"sil\">t</s>.",
+        "en": "Yes, here it is.",
+        "instructionEn": "Reply and hand over the receipt."
+      },
+      {
+        "speaker": "Säljare",
+        "id": "s31_t4",
+        "text": "Tack. Garantin gäller fortfarande. Jag kan ge dig en ny likadan.",
+        "marked": "Tack. Garantin gäller fortfarande. Ja<s class=\"sil\">g</s> kan ge di<s class=\"sil\">g</s> en ny likadan.",
+        "en": "Thanks. It’s still under warranty. I can give you a new one just like it."
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Du vill inte ha samma produkt. Berätta varför.",
+        "alternatives": [
+          {
+            "id": "s31_t5_a2",
+            "text": "Nej tack, den här modellen är dålig. Min vän hade samma problem.",
+            "marked": "Nej tack, den här modellen är dåli<s class=\"sil\">g</s>. <span class=\"xtra\">Min vän hade samma problem.</span>",
+            "en": "No thanks, this model isn’t very good. My friend had the same problem.",
+            "extraEn": "My friend had the same problem."
+          },
+          {
+            "id": "s31_t5_a3",
+            "text": "Nej tack, jag vill ha en annan, eftersom min vän hade samma problem. Jag vill ha något som håller länge.",
+            "marked": "Nej tack, ja<s class=\"sil\">g</s> vill ha en annan, eftersom min vän hade samma problem. <span class=\"xtra\">Ja<s class=\"sil\">g</s> vill ha nå<s class=\"sil\">go</s>t som håller länge.</span>",
+            "en": "No thanks, I’d like a different one because my friend had the same problem. I want something that will last a long time.",
+            "extraEn": "I want something that will last a long time."
+          }
+        ],
+        "id": "s31_t5_a1",
+        "text": "Nej tack, jag vill inte ha samma modell, för den gick sönder så snabbt. Jag tror inte att den är bra.",
+        "marked": "Nej tack, ja<s class=\"sil\">g</s> vill inte ha samma modell, för den gick sönder så snabbt. <span class=\"xtra\">Ja<s class=\"sil\">g</s> tror inte att den är bra.</span>",
+        "en": "No thanks, I don’t want the same model because it broke so quickly. I don’t think it’s any good.",
+        "extraEn": "I don’t think it’s any good.",
+        "instructionEn": "You don’t want the same product. Explain why."
+      },
+      {
+        "speaker": "Säljare",
+        "id": "s31_t6",
+        "text": "Det kan man förstå. Jag kan inte ge pengarna tillbaka, men vill du ha något annat från samma märke?",
+        "marked": "De<s class=\"sil\">t</s> kan man förstå. Ja<s class=\"sil\">g</s> kan inte ge pengarna tillbaka, men vill du ha nå<s class=\"sil\">go</s>t annat från samma märke?",
+        "en": "That’s understandable. I can’t give you a refund, but would you like something else from the same brand?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara och säg vilken produkt du vill ha i stället.",
+        "alternatives": [
+          {
+            "id": "s31_t7_a2",
+            "text": "Ja, jag tar den nya modellen.",
+            "marked": "Ja, ja<s class=\"sil\">g</s> tar den nya modellen.",
+            "en": "Yes, I’ll take the new model."
+          },
+          {
+            "id": "s31_t7_a3",
+            "text": "Kan jag få den som kostar lite mer?",
+            "marked": "Kan ja<s class=\"sil\">g</s> få den som kostar lite mer?",
+            "en": "Could I have the one that costs a little more?"
+          }
+        ],
+        "id": "s31_t7_a1",
+        "text": "Ja, gärna den större modellen.",
+        "marked": "Ja, gärna den större modellen.",
+        "en": "Yes, I’d like the larger model, please.",
+        "instructionEn": "Reply and say which product you’d like instead."
+      },
+      {
+        "speaker": "Säljare",
+        "id": "s31_t8",
+        "text": "Ja, så länge det är samma märke går det bra. Vi går och tittar.",
+        "marked": "Ja, så länge de<s class=\"sil\">t</s> är samma märke går de<s class=\"sil\">t</s> bra. Vi går o<s class=\"sil\">ch</s> tittar.",
+        "en": "Yes, as long as it’s the same brand, that’s fine. Let’s go and take a look."
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara och tacka.",
+        "alternatives": [
+          {
+            "id": "s31_t9_a2",
+            "text": "Tack för hjälpen.",
+            "marked": "Tack för <s class=\"sil\">h</s>jälpen.",
+            "en": "Thanks for your help."
+          },
+          {
+            "id": "s31_t9_a3",
+            "text": "Toppen, tack!",
+            "marked": "Toppen, tack!",
+            "en": "Brilliant, thanks!"
+          }
+        ],
+        "id": "s31_t9_a1",
+        "text": "Bra, tack så mycket!",
+        "marked": "Bra, tack så mycket!",
+        "en": "Great, thank you very much!",
+        "instructionEn": "Reply and thank them."
+      }
+    ],
+    "titleEn": "Return an appliance",
+    "questionsEn": [
+      "You’ve bought an appliance for your home. It’s broken and you’re taking it back to the shop."
+    ]
+  },
+  {
+    "id": "s40",
+    "number": 16,
+    "title": "Fel lån på biblioteket",
+    "questions": [
+      "Du har fått en påminnelse om en bok som du inte har lånat. Ring till biblioteket och förklara."
+    ],
+    "lines": [
+      {
+        "speaker": "Tjänsteman",
+        "id": "s40_t0",
+        "text": "Kummila bibliotek, vad kan jag hjälpa dig med?",
+        "marked": "Kummila bibliotek, va<s class=\"sil\">d</s> kan ja<s class=\"sil\">g</s> <s class=\"sil\">h</s>jälpa di<s class=\"sil\">g</s> me<s class=\"sil\">d</s>?",
+        "en": "Kummila Library, how can I help you?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Presentera dig och förklara ditt ärende.",
+        "alternatives": [
+          {
+            "id": "s40_t1_a2",
+            "text": "Hej, det är Mubas Saeed. Jag fick en påminnelse om en bok jag inte har lånat. Jag har inte lånat något på länge.",
+            "marked": "Hej, de<s class=\"sil\">t</s> är Mubas Saeed. Ja<s class=\"sil\">g</s> fick en påminnelse om en bok ja<s class=\"sil\">g</s> inte har lånat. <span class=\"xtra\">Ja<s class=\"sil\">g</s> har inte lånat nå<s class=\"sil\">go</s>t på länge.</span>",
+            "en": "Hi, it’s Mubas Saeed. I got a reminder about a book I haven’t borrowed. I haven’t borrowed anything in a long time.",
+            "extraEn": "I haven’t borrowed anything in a long time."
+          },
+          {
+            "id": "s40_t1_a3",
+            "text": "Hej, jag heter Mubas Saeed. På mitt kort finns en bok jag inte har lånat. Kan ni hjälpa mig?",
+            "marked": "Hej, ja<s class=\"sil\">g</s> heter Mubas Saeed. På mitt kort finns en bok ja<s class=\"sil\">g</s> inte har lånat. <span class=\"xtra\">Kan ni <s class=\"sil\">h</s>jälpa mi<s class=\"sil\">g</s>?</span>",
+            "en": "Hello, my name is Mubas Saeed. There’s a book on my card that I haven’t borrowed. Can you help me?",
+            "extraEn": "Can you help me?"
+          }
+        ],
+        "id": "s40_t1_a1",
+        "text": "Hej, jag heter Mubas Saeed. Jag har fått en påminnelse om en bok jag aldrig lånat. Kan ni hjälpa mig?",
+        "marked": "Hej, ja<s class=\"sil\">g</s> heter Mubas Saeed. Ja<s class=\"sil\">g</s> har fått en påminnelse om en bok ja<s class=\"sil\">g</s> aldri<s class=\"sil\">g</s> lånat. <span class=\"xtra\">Kan ni <s class=\"sil\">h</s>jälpa mi<s class=\"sil\">g</s>?</span>",
+        "en": "Hello, my name is Mubas Saeed. I’ve received a reminder about a book I’ve never borrowed. Can you help me?",
+        "extraEn": "Can you help me?",
+        "instructionEn": "Introduce yourself and explain why you’re calling."
+      },
+      {
+        "speaker": "Tjänsteman",
+        "id": "s40_t2",
+        "text": "Åh, det är ovanligt. Kan du säga ditt efternamn igen?",
+        "marked": "Åh, de<s class=\"sil\">t</s> är ovanligt. Kan du säga ditt efternamn igen?",
+        "en": "Oh, that’s unusual. Could you say your surname again?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara på frågan.",
+        "alternatives": [
+          {
+            "id": "s40_t3_a2",
+            "text": "Mitt efternamn är Saeed.",
+            "marked": "Mitt efternamn är Saeed.",
+            "en": "My surname is Saeed."
+          },
+          {
+            "id": "s40_t3_a3",
+            "text": "Saeed, med två e.",
+            "marked": "Saeed, me<s class=\"sil\">d</s> två e.",
+            "en": "Saeed, with two e’s."
+          }
+        ],
+        "id": "s40_t3_a1",
+        "text": "Saeed. S, A, E, E, D.",
+        "marked": "Saeed. S, A, E, E, D.",
+        "en": "Saeed. S, A, E, E, D.",
+        "instructionEn": "Answer the question."
+      },
+      {
+        "speaker": "Tjänsteman",
+        "id": "s40_t4",
+        "text": "Tack, jag hittade det. En lärobok i finska lånades i ditt namn för två veckor sedan.",
+        "marked": "Tack, ja<s class=\"sil\">g</s> hittade de<s class=\"sil\">t</s>. En lärobok i finska lånades i ditt namn för två veckor se<s class=\"sil\">da</s>n.",
+        "en": "Thanks, I’ve found it. A Finnish language textbook was borrowed in your name two weeks ago."
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Du har inte varit på biblioteket på länge. Berätta var du var för två veckor sedan.",
+        "alternatives": [
+          {
+            "id": "s40_t5_a2",
+            "text": "Jag var inte här då. Jag var hos min familj i mitt hemland. Jag kom tillbaka i lördags.",
+            "marked": "Ja<s class=\"sil\">g</s> var inte här då. Ja<s class=\"sil\">g</s> var hos min familj i mitt hemland. <span class=\"xtra\">Ja<s class=\"sil\">g</s> kom tillbaka i lördags.</span>",
+            "en": "I wasn’t here then. I was with my family in my home country. I came back on Saturday.",
+            "extraEn": "I came back on Saturday."
+          },
+          {
+            "id": "s40_t5_a3",
+            "text": "För två veckor sedan var jag sjuk hemma, och jag har inte varit på biblioteket på flera månader. Jag läser oftast på nätet nu.",
+            "marked": "För två veckor se<s class=\"sil\">da</s>n var ja<s class=\"sil\">g</s> sjuk hemma, o<s class=\"sil\">ch</s> ja<s class=\"sil\">g</s> har inte varit på biblioteket på flera månader. <span class=\"xtra\">Ja<s class=\"sil\">g</s> läser oftast på nätet nu.</span>",
+            "en": "Two weeks ago I was at home ill, and I haven’t been to the library for months. I usually read online now.",
+            "extraEn": "I usually read online now."
+          }
+        ],
+        "id": "s40_t5_a1",
+        "text": "Det är fel. För två veckor sedan var jag i Stockholm. Jag var där en vecka för jobbet.",
+        "marked": "De<s class=\"sil\">t</s> är fel. För två veckor se<s class=\"sil\">da</s>n var ja<s class=\"sil\">g</s> i Stockholm. <span class=\"xtra\">Ja<s class=\"sil\">g</s> var där en vecka för jobbet.</span>",
+        "en": "That’s wrong. Two weeks ago I was in Stockholm. I was there for a week for work.",
+        "extraEn": "I was there for a week for work.",
+        "instructionEn": "You haven’t been to the library in a long time. Say where you were two weeks ago."
+      },
+      {
+        "speaker": "Tjänsteman",
+        "id": "s40_t6",
+        "text": "Verkligen? Då måste det vara ett misstag. Kan någon annan ha använt ditt bibliotekskort?",
+        "marked": "Verkli<s class=\"sil\">g</s>en? Då måste de<s class=\"sil\">t</s> vara ett misstag. Kan nå<s class=\"sil\">go</s>n annan ha använt ditt bibliotekskort?",
+        "en": "Really? Then there must be a mistake. Could someone else have used your library card?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara nekande och förklara varför.",
+        "alternatives": [
+          {
+            "id": "s40_t7_a2",
+            "text": "Nej, ingen annan har mitt kort.",
+            "marked": "Nej, ingen annan har mitt kort.",
+            "en": "No, nobody else has my card."
+          },
+          {
+            "id": "s40_t7_a3",
+            "text": "Nej, kortet är alltid hemma.",
+            "marked": "Nej, kortet är alltid hemma.",
+            "en": "No, the card is always at home."
+          }
+        ],
+        "id": "s40_t7_a1",
+        "text": "Nej, jag har kortet i min plånbok.",
+        "marked": "Nej, ja<s class=\"sil\">g</s> har kortet i min plånbok.",
+        "en": "No, I keep the card in my wallet.",
+        "instructionEn": "Say no and explain why."
+      },
+      {
+        "speaker": "Tjänsteman",
+        "id": "s40_t8",
+        "text": "Jag måste undersöka det här. Jag ringer tillbaka. Kan jag ringa det här numret?",
+        "marked": "Ja<s class=\"sil\">g</s> måste undersöka de<s class=\"sil\">t</s> här. Ja<s class=\"sil\">g</s> ringer tillbaka. Kan ja<s class=\"sil\">g</s> ringa de<s class=\"sil\">t</s> här numret?",
+        "en": "I’ll have to look into this. I’ll call you back. Can I call this number?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara och avsluta samtalet artigt.",
+        "alternatives": [
+          {
+            "id": "s40_t9_a2",
+            "text": "Ja, ring mig gärna. Hej då!",
+            "marked": "Ja, ring mi<s class=\"sil\">g</s> gärna. Hej då!",
+            "en": "Yes, please call me. Goodbye!"
+          },
+          {
+            "id": "s40_t9_a3",
+            "text": "Ja, tack. Ha en bra dag!",
+            "marked": "Ja, tack. Ha en bra da<s class=\"sil\">g</s>!",
+            "en": "Yes, thank you. Have a good day!"
+          }
+        ],
+        "id": "s40_t9_a1",
+        "text": "Ja, det går bra. Tack för hjälpen!",
+        "marked": "Ja, de<s class=\"sil\">t</s> går bra. Tack för <s class=\"sil\">h</s>jälpen!",
+        "en": "Yes, that’s fine. Thanks for your help!",
+        "instructionEn": "Reply and end the call politely."
+      },
+      {
+        "speaker": "Tjänsteman",
+        "id": "s40_t10",
+        "text": "Tack för att du ringde. Jag hoppas att det löser sig.",
+        "marked": "Tack för att du ringde. Ja<s class=\"sil\">g</s> hoppas att de<s class=\"sil\">t</s> löser si<s class=\"sil\">g</s>.",
+        "en": "Thanks for calling. I hope it gets sorted out."
+      }
+    ],
+    "titleEn": "A library loan mix-up",
+    "questionsEn": [
+      "You’ve received a reminder about a book you haven’t borrowed. Call the library and explain."
+    ]
+  },
+  {
+    "id": "s43",
+    "number": 17,
+    "title": "Fel på hotellrummet",
+    "questions": [
+      "Du har just kommit till ditt hotell. Det är något fel på rummet. Ring receptionen och klaga."
+    ],
+    "lines": [
+      {
+        "speaker": "Tjänsteman",
+        "id": "s43_t0",
+        "text": "Receptionen på Hotell Må Bra. Hur kan jag hjälpa dig?",
+        "marked": "Receptionen på Hotell Må Bra. Hur kan ja<s class=\"sil\">g</s> <s class=\"sil\">h</s>jälpa di<s class=\"sil\">g</s>?",
+        "en": "Hotel Må Bra reception. How can I help you?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Hälsa och berätta vad du vill säga.",
+        "alternatives": [
+          {
+            "id": "s43_t1_a2",
+            "text": "Hej! Duschen fungerar inte i mitt rum. Det kommer inget varmt vatten.",
+            "marked": "Hej! Duschen fungerar inte i mitt rum. <span class=\"xtra\">De<s class=\"sil\">t</s> kommer inget varmt vatten.</span>",
+            "en": "Hi! The shower in my room isn’t working. There’s no hot water.",
+            "extraEn": "There’s no hot water."
+          },
+          {
+            "id": "s43_t1_a3",
+            "text": "Hej, mitt rum är mycket kallt. Jag kan inte sova i ett så kallt rum.",
+            "marked": "Hej, mitt rum är mycket kallt. <span class=\"xtra\">Ja<s class=\"sil\">g</s> kan inte sova i ett så kallt rum.</span>",
+            "en": "Hi, my room is very cold. I can’t sleep in such a cold room.",
+            "extraEn": "I can’t sleep in such a cold room."
+          }
+        ],
+        "id": "s43_t1_a1",
+        "text": "Hej, det är ett problem med mitt rum. Det är smutsigt. Det ser ut som att ingen har städat.",
+        "marked": "Hej, de<s class=\"sil\">t</s> är ett problem me<s class=\"sil\">d</s> mitt rum. De<s class=\"sil\">t</s> är smutsigt. <span class=\"xtra\">De<s class=\"sil\">t</s> ser ut som att ingen har städat.</span>",
+        "en": "Hi, there’s a problem with my room. It’s dirty. It looks like nobody’s cleaned it.",
+        "extraEn": "It looks like nobody’s cleaned it.",
+        "instructionEn": "Say hello and explain the problem."
+      },
+      {
+        "speaker": "Tjänsteman",
+        "id": "s43_t2",
+        "text": "Åh, jag är ledsen att höra det. Vilket rumsnummer har du?",
+        "marked": "Åh, ja<s class=\"sil\">g</s> är ledsen att höra de<s class=\"sil\">t</s>. Vilket rumsnummer har du?",
+        "en": "Oh, I’m sorry to hear that. What’s your room number?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara.",
+        "alternatives": [
+          {
+            "id": "s43_t3_a2",
+            "text": "Det är rum fyrtiotvå.",
+            "marked": "De<s class=\"sil\">t</s> är rum fyrtiotvå.",
+            "en": "It’s room forty-two."
+          },
+          {
+            "id": "s43_t3_a3",
+            "text": "Rum trehundra.",
+            "marked": "Rum trehundra.",
+            "en": "Room three hundred."
+          }
+        ],
+        "id": "s43_t3_a1",
+        "text": "Rum tvåhundrafem.",
+        "marked": "Rum tvåhundrafem.",
+        "en": "Room two hundred and five.",
+        "instructionEn": "Reply."
+      },
+      {
+        "speaker": "Tjänsteman",
+        "id": "s43_t4",
+        "text": "Tack. Det är mycket tråkigt, men vi försöker lösa det direkt.",
+        "marked": "Tack. De<s class=\"sil\">t</s> är mycket tråki<s class=\"sil\">g</s>t, men vi försöker lösa de<s class=\"sil\">t</s> direkt.",
+        "en": "Thank you. We’re very sorry about that, but we’ll try to sort it out straight away."
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Du är inte nöjd och vill byta rum.",
+        "alternatives": [
+          {
+            "id": "s43_t5_a2",
+            "text": "Kan jag få ett annat rum?",
+            "marked": "Kan ja<s class=\"sil\">g</s> få ett annat rum?",
+            "en": "Could I have a different room?"
+          },
+          {
+            "id": "s43_t5_a3",
+            "text": "Jag vill inte stanna här. Har ni ett annat rum?",
+            "marked": "Ja<s class=\"sil\">g</s> vill inte stanna här. Har ni ett annat rum?",
+            "en": "I don’t want to stay here. Do you have another room?"
+          }
+        ],
+        "id": "s43_t5_a1",
+        "text": "Jag vill byta rum, tack.",
+        "marked": "Ja<s class=\"sil\">g</s> vill byta rum, tack.",
+        "en": "I’d like to change rooms, please.",
+        "instructionEn": "You’re not satisfied and you want to change rooms."
+      },
+      {
+        "speaker": "Tjänsteman",
+        "id": "s43_t6",
+        "text": "Tyvärr är hotellet fullt. Kan vi bjuda på middag för två i restaurangen i stället?",
+        "marked": "Tyvärr är hotellet fullt. Kan vi bjuda på middag för två i restaurangen i stället?",
+        "en": "I’m afraid the hotel is full. Can we offer you dinner for two in the restaurant instead?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Du är inte nöjd än. Du vill ha något mer.",
+        "alternatives": [
+          {
+            "id": "s43_t7_a2",
+            "text": "Det är snällt, men jag vill få tillbaka lite pengar. Rummet är inte som på bilderna.",
+            "marked": "De<s class=\"sil\">t</s> är snällt, men ja<s class=\"sil\">g</s> vill få tillbaka lite pengar. <span class=\"xtra\">Rummet är inte som på bilderna.</span>",
+            "en": "That’s kind of you, but I’d like some money back. The room doesn’t look like the pictures.",
+            "extraEn": "The room doesn’t look like the pictures."
+          },
+          {
+            "id": "s43_t7_a3",
+            "text": "Tack, men kan jag få rabatt på rummet också? Jag vill vila efter resan.",
+            "marked": "Tack, men kan ja<s class=\"sil\">g</s> få rabatt på rummet också? <span class=\"xtra\">Ja<s class=\"sil\">g</s> vill vila efter resan.</span>",
+            "en": "Thanks, but could I also get a discount on the room? I’d like to rest after my journey.",
+            "extraEn": "I’d like to rest after my journey."
+          }
+        ],
+        "id": "s43_t7_a1",
+        "text": "Tack, men jag vill också ha rabatt på rummet. Jag betalade mycket för det här rummet.",
+        "marked": "Tack, men ja<s class=\"sil\">g</s> vill också ha rabatt på rummet. <span class=\"xtra\">Ja<s class=\"sil\">g</s> betalade mycket för de<s class=\"sil\">t</s> här rummet.</span>",
+        "en": "Thanks, but I’d also like a discount on the room. I paid a lot for this room.",
+        "extraEn": "I paid a lot for this room.",
+        "instructionEn": "You’re still not satisfied. You want something more."
+      },
+      {
+        "speaker": "Tjänsteman",
+        "id": "s43_t8",
+        "text": "Jag förstår. Jag måste fråga min chef. Kan du komma till receptionen?",
+        "marked": "Ja<s class=\"sil\">g</s> förstår. Ja<s class=\"sil\">g</s> måste fråga min chef. Kan du komma till receptionen?",
+        "en": "I understand. I’ll have to ask my manager. Can you come to reception?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara jakande och lägg på.",
+        "alternatives": [
+          {
+            "id": "s43_t9_a2",
+            "text": "Ja, jag är där om fem minuter.",
+            "marked": "Ja, ja<s class=\"sil\">g</s> är där om fem minuter.",
+            "en": "Yes, I’ll be there in five minutes."
+          },
+          {
+            "id": "s43_t9_a3",
+            "text": "Okej, jag kommer ner.",
+            "marked": "Okej, ja<s class=\"sil\">g</s> kommer ner.",
+            "en": "OK, I’ll come down."
+          }
+        ],
+        "id": "s43_t9_a1",
+        "text": "Ja, jag kommer nu. Hej!",
+        "marked": "Ja, ja<s class=\"sil\">g</s> kommer nu. Hej!",
+        "en": "Yes, I’m on my way. Bye!",
+        "instructionEn": "Say yes and hang up."
+      }
+    ],
+    "titleEn": "A problem with your hotel room",
+    "questionsEn": [
+      "You’ve just arrived at your hotel. There’s something wrong with the room. Call reception and complain."
+    ]
+  },
+  {
+    "id": "s04",
+    "number": 18,
+    "title": "En cykel i en annons",
+    "questions": [
+      "Du har sett en annons om en begagnad cykel. Du ringer säljaren."
+    ],
+    "lines": [
+      {
+        "speaker": "Säljaren",
+        "id": "s04_t0",
+        "text": "Hej, det är Anna.",
+        "marked": "Hej, de<s class=\"sil\">t</s> är Anna.",
+        "en": "Hello, it’s Anna."
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Presentera dig och säg varför du ringer.",
+        "alternatives": [
+          {
+            "id": "s04_t1_a2",
+            "text": "Hej, det är Mubas. Finns cykeln kvar?",
+            "marked": "Hej, de<s class=\"sil\">t</s> är Mubas. Finns cykeln kvar?",
+            "en": "Hi, it’s Mubas. Is the bike still available?"
+          },
+          {
+            "id": "s04_t1_a3",
+            "text": "Hej, det är Mubas. Jag ringer om cykeln i annonsen.",
+            "marked": "Hej, de<s class=\"sil\">t</s> är Mubas. Ja<s class=\"sil\">g</s> ringer om cykeln i annonsen.",
+            "en": "Hi, it’s Mubas. I’m calling about the bike in the advert."
+          }
+        ],
+        "id": "s04_t1_a1",
+        "text": "Hej, jag heter Mubas. Jag ringer om cykeln.",
+        "marked": "Hej, ja<s class=\"sil\">g</s> heter Mubas. Ja<s class=\"sil\">g</s> ringer om cykeln.",
+        "en": "Hello, my name is Mubas. I’m calling about the bike.",
+        "instructionEn": "Introduce yourself and explain why you’re calling."
+      },
+      {
+        "speaker": "Säljaren",
+        "id": "s04_t2",
+        "text": "Ja, den finns kvar.",
+        "marked": "Ja, den finns kvar.",
+        "en": "Yes, it’s still available."
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Fråga om cykeln.",
+        "alternatives": [
+          {
+            "id": "s04_t3_a2",
+            "text": "Vad bra. Är den i bra skick? Jag vill inte laga den själv.",
+            "marked": "Va<s class=\"sil\">d</s> bra. Är den i bra skick? <span class=\"xtra\">Ja<s class=\"sil\">g</s> vill inte laga den själv.</span>",
+            "en": "That’s good. Is it in good condition? I don’t want to have to fix it myself.",
+            "extraEn": "I don’t want to have to fix it myself."
+          },
+          {
+            "id": "s04_t3_a3",
+            "text": "Okej. Hur gammal är den, och fungerar allt? Jag vill använda den varje dag.",
+            "marked": "Okej. Hur gammal är den, o<s class=\"sil\">ch</s> fungerar allt? <span class=\"xtra\">Ja<s class=\"sil\">g</s> vill använda den varje da<s class=\"sil\">g</s>.</span>",
+            "en": "OK. How old is it and does everything work? I want to use it every day.",
+            "extraEn": "I want to use it every day."
+          }
+        ],
+        "id": "s04_t3_a1",
+        "text": "Bra! Hur gammal är den? Jag behöver den för att cykla till jobbet.",
+        "marked": "Bra! Hur gammal är den? <span class=\"xtra\">Ja<s class=\"sil\">g</s> behöver den för att cykla till jobbet.</span>",
+        "en": "Great! How old is it? I need it to cycle to work.",
+        "extraEn": "I need it to cycle to work.",
+        "instructionEn": "Ask about the bike."
+      },
+      {
+        "speaker": "Säljaren",
+        "id": "s04_t4",
+        "text": "Den är tre år gammal och i bra skick.",
+        "marked": "Den är tre år gammal o<s class=\"sil\">ch</s> i bra skick.",
+        "en": "It’s three years old and in good condition."
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Fråga om priset.",
+        "alternatives": [
+          {
+            "id": "s04_t5_a2",
+            "text": "Hur mycket vill du ha för den?",
+            "marked": "Hur mycket vill du ha för den?",
+            "en": "How much do you want for it?"
+          },
+          {
+            "id": "s04_t5_a3",
+            "text": "Vad är priset?",
+            "marked": "Va<s class=\"sil\">d</s> är priset?",
+            "en": "What’s the price?"
+          }
+        ],
+        "id": "s04_t5_a1",
+        "text": "Vad kostar den?",
+        "marked": "Va<s class=\"sil\">d</s> kostar den?",
+        "en": "How much does it cost?",
+        "instructionEn": "Ask about the price."
+      },
+      {
+        "speaker": "Säljaren",
+        "id": "s04_t6",
+        "text": "Jag vill ha hundra euro.",
+        "marked": "Ja<s class=\"sil\">g</s> vill ha hundra euro.",
+        "en": "I’d like a hundred euros."
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Pruta lite.",
+        "alternatives": [
+          {
+            "id": "s04_t7_a2",
+            "text": "Går det att få den för nittio euro? Jag kan hämta den själv.",
+            "marked": "Går de<s class=\"sil\">t</s> att få den för nitti<s class=\"sil\">o</s> euro? <span class=\"xtra\">Ja<s class=\"sil\">g</s> kan hämta den själv.</span>",
+            "en": "Could I have it for ninety euros? I can pick it up myself.",
+            "extraEn": "I can pick it up myself."
+          },
+          {
+            "id": "s04_t7_a3",
+            "text": "Hmm, det är mycket. Kan du sänka priset lite? Cykeln är ju tre år gammal.",
+            "marked": "Hmm, de<s class=\"sil\">t</s> är mycket. Kan du sänka priset lite? <span class=\"xtra\">Cykeln är ju tre år gammal.</span>",
+            "en": "Hmm, that’s a lot. Could you lower the price a little? The bike is three years old, after all.",
+            "extraEn": "The bike is three years old, after all."
+          }
+        ],
+        "id": "s04_t7_a1",
+        "text": "Det är lite dyrt. Kan du ta åttio euro? Jag kan betala direkt.",
+        "marked": "De<s class=\"sil\">t</s> är lite dyrt. Kan du ta åtti<s class=\"sil\">o</s> euro? <span class=\"xtra\">Ja<s class=\"sil\">g</s> kan betala direkt.</span>",
+        "en": "That’s a bit expensive. Would you take eighty euros? I can pay right away.",
+        "extraEn": "I can pay right away.",
+        "instructionEn": "Haggle a little."
+      },
+      {
+        "speaker": "Säljaren",
+        "id": "s04_t8",
+        "text": "Okej, nittio euro. När kan du komma och titta?",
+        "marked": "Okej, nitti<s class=\"sil\">o</s> euro. När kan du komma o<s class=\"sil\">ch</s> titta?",
+        "en": "OK, ninety euros. When can you come and take a look?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara.",
+        "alternatives": [
+          {
+            "id": "s04_t9_a2",
+            "text": "I morgon efter jobbet, om det går bra.",
+            "marked": "I morgon efter jobbet, om de<s class=\"sil\">t</s> går bra.",
+            "en": "Tomorrow after work, if that’s OK."
+          },
+          {
+            "id": "s04_t9_a3",
+            "text": "På lördag förmiddag passar mig bra.",
+            "marked": "På lördag förmiddag passar mi<s class=\"sil\">g</s> bra.",
+            "en": "Saturday morning works well for me."
+          }
+        ],
+        "id": "s04_t9_a1",
+        "text": "Kan jag komma i kväll klockan sex?",
+        "marked": "Kan ja<s class=\"sil\">g</s> komma i kväll klockan sex?",
+        "en": "Can I come at six this evening?",
+        "instructionEn": "Reply."
+      },
+      {
+        "speaker": "Säljaren",
+        "id": "s04_t10",
+        "text": "Det passar bra. Välkommen!",
+        "marked": "De<s class=\"sil\">t</s> passar bra. Välkommen!",
+        "en": "That works well. See you then!"
+      }
+    ],
+    "titleEn": "An advert for a bike",
+    "questionsEn": [
+      "You’ve seen an advert for a second-hand bike. You call the seller."
+    ]
+  },
+  {
+    "id": "s05",
+    "number": 19,
+    "title": "Hyra en festlokal",
+    "questions": [
+      "Du ska ha en fest. Du ringer och vill hyra en festlokal."
+    ],
+    "lines": [
+      {
+        "speaker": "Festlokalen",
+        "id": "s05_t0",
+        "text": "Festlokalen Solsidan, hej. Hur kan jag hjälpa dig?",
+        "marked": "Festlokalen Solsidan, hej. Hur kan ja<s class=\"sil\">g</s> <s class=\"sil\">h</s>jälpa di<s class=\"sil\">g</s>?",
+        "en": "Hello, Solsidan function hall. How can I help you?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Presentera dig och berätta vad du vill.",
+        "alternatives": [
+          {
+            "id": "s05_t1_a2",
+            "text": "Hej, det är Mubas. Jag ska fira min födelsedag och behöver en lokal. Min lägenhet är för liten.",
+            "marked": "Hej, de<s class=\"sil\">t</s> är Mubas. Ja<s class=\"sil\">g</s> ska fira min födelsedag o<s class=\"sil\">ch</s> behöver en lokal. <span class=\"xtra\">Min lägenhet är för liten.</span>",
+            "en": "Hi, it’s Mubas. I’m going to celebrate my birthday and I need a venue. My flat is too small.",
+            "extraEn": "My flat is too small."
+          },
+          {
+            "id": "s05_t1_a3",
+            "text": "Hej, jag heter Mubas. Har ni en lokal ledig för en fest? Vi är ganska många gäster.",
+            "marked": "Hej, ja<s class=\"sil\">g</s> heter Mubas. Har ni en lokal ledi<s class=\"sil\">g</s> för en fest? <span class=\"xtra\">Vi är ganska många gäster.</span>",
+            "en": "Hello, my name is Mubas. Do you have a venue available for a party? There’ll be quite a few of us.",
+            "extraEn": "There’ll be quite a few of us."
+          }
+        ],
+        "id": "s05_t1_a1",
+        "text": "Hej, jag heter Mubas. Jag vill hyra en lokal för en fest. Det är min födelsedag.",
+        "marked": "Hej, ja<s class=\"sil\">g</s> heter Mubas. Ja<s class=\"sil\">g</s> vill hyra en lokal för en fest. <span class=\"xtra\">De<s class=\"sil\">t</s> är min födelsedag.</span>",
+        "en": "Hello, my name is Mubas. I’d like to hire a venue for a party. It’s my birthday.",
+        "extraEn": "It’s my birthday.",
+        "instructionEn": "Introduce yourself and say what you’d like."
+      },
+      {
+        "speaker": "Festlokalen",
+        "id": "s05_t2",
+        "text": "Vilken dag gäller det?",
+        "marked": "Vilken da<s class=\"sil\">g</s> gäller de<s class=\"sil\">t</s>?",
+        "en": "Which day is it for?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara.",
+        "alternatives": [
+          {
+            "id": "s05_t3_a2",
+            "text": "Nästa fredag, om det går.",
+            "marked": "Nästa fredag, om de<s class=\"sil\">t</s> går.",
+            "en": "Next Friday, if possible."
+          },
+          {
+            "id": "s05_t3_a3",
+            "text": "Den femte december.",
+            "marked": "Den femte december.",
+            "en": "The fifth of December."
+          }
+        ],
+        "id": "s05_t3_a1",
+        "text": "Lördag den tjugonde november.",
+        "marked": "Lördag den tjugonde november.",
+        "en": "Saturday the twentieth of November.",
+        "instructionEn": "Reply."
+      },
+      {
+        "speaker": "Festlokalen",
+        "id": "s05_t4",
+        "text": "Hur många gäster kommer?",
+        "marked": "Hur många gäster kommer?",
+        "en": "How many guests are coming?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara.",
+        "alternatives": [
+          {
+            "id": "s05_t5_a2",
+            "text": "Vi blir tjugo personer.",
+            "marked": "Vi blir tjugo personer.",
+            "en": "There’ll be twenty of us."
+          },
+          {
+            "id": "s05_t5_a3",
+            "text": "Kanske fyrtio gäster.",
+            "marked": "Kanske fyrti<s class=\"sil\">o</s> gäster.",
+            "en": "Maybe forty guests."
+          }
+        ],
+        "id": "s05_t5_a1",
+        "text": "Ungefär trettio personer.",
+        "marked": "Ungefär tretti<s class=\"sil\">o</s> personer.",
+        "en": "About thirty people.",
+        "instructionEn": "Reply."
+      },
+      {
+        "speaker": "Festlokalen",
+        "id": "s05_t6",
+        "text": "Det går bra. Vill ni ha mat också?",
+        "marked": "De<s class=\"sil\">t</s> går bra. Vill ni ha mat också?",
+        "en": "That’s fine. Would you like food as well?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara och berätta vad ni vill ha.",
+        "alternatives": [
+          {
+            "id": "s05_t7_a2",
+            "text": "Nej tack, vi tar med egen mat. Min mamma lagar mat till alla.",
+            "marked": "Nej tack, vi tar me<s class=\"sil\">d</s> egen mat. <span class=\"xtra\">Min mamma lagar mat till alla.</span>",
+            "en": "No thanks, we’ll bring our own food. My mum’s cooking for everyone.",
+            "extraEn": "My mum’s cooking for everyone."
+          },
+          {
+            "id": "s05_t7_a3",
+            "text": "Ja, kaffe och kaka, tack. Vi äter middag hemma innan.",
+            "marked": "Ja, kaffe o<s class=\"sil\">ch</s> kaka, tack. <span class=\"xtra\">Vi äter middag hemma innan.</span>",
+            "en": "Yes, coffee and cake, please. We’ll have dinner at home beforehand.",
+            "extraEn": "We’ll have dinner at home beforehand."
+          }
+        ],
+        "id": "s05_t7_a1",
+        "text": "Ja, gärna. Kan ni laga varm mat? Några gäster äter inte kött.",
+        "marked": "Ja, gärna. Kan ni laga varm mat? <span class=\"xtra\">Nå<s class=\"sil\">g</s>ra gäster äter inte kött.</span>",
+        "en": "Yes, please. Can you prepare hot food? Some guests don’t eat meat.",
+        "extraEn": "Some guests don’t eat meat.",
+        "instructionEn": "Reply and say what you’d like."
+      },
+      {
+        "speaker": "Festlokalen",
+        "id": "s05_t8",
+        "text": "Lokalen kostar trehundra euro.",
+        "marked": "Lokalen kostar trehundra euro.",
+        "en": "The venue costs three hundred euros."
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Fråga om något mer.",
+        "alternatives": [
+          {
+            "id": "s05_t9_a2",
+            "text": "Hur länge kan vi vara där?",
+            "marked": "Hur länge kan vi vara där?",
+            "en": "How long can we stay there?"
+          },
+          {
+            "id": "s05_t9_a3",
+            "text": "Kan vi komma dit innan och göra fint?",
+            "marked": "Kan vi komma dit innan o<s class=\"sil\">ch</s> göra fint?",
+            "en": "Can we come early and decorate?"
+          }
+        ],
+        "id": "s05_t9_a1",
+        "text": "Kan vi stanna till klockan elva?",
+        "marked": "Kan vi stanna till klockan elva?",
+        "en": "Can we stay until eleven?",
+        "instructionEn": "Ask about something else."
+      },
+      {
+        "speaker": "Festlokalen",
+        "id": "s05_t10",
+        "text": "Ja, det går bra. Ni kan vara där till midnatt.",
+        "marked": "Ja, de<s class=\"sil\">t</s> går bra. Ni kan vara där till midnatt.",
+        "en": "Yes, that’s fine. You can stay until midnight."
+      }
+    ],
+    "titleEn": "Hire a party venue",
+    "questionsEn": [
+      "You’re having a party. You call to hire a venue."
+    ]
+  },
+  {
+    "id": "s24",
+    "number": 20,
+    "title": "Renovera köket",
+    "questions": [
+      "Du vill renovera ditt kök. Du ringer till en firma och ber om en offert."
+    ],
+    "lines": [
+      {
+        "speaker": "Försäljare",
+        "id": "s24_t0",
+        "text": "Remont-Alexi, Anna.",
+        "marked": "Remont-Alexi, Anna.",
+        "en": "Remont-Alexi, Anna speaking."
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Hälsa och berätta varför du ringer.",
+        "alternatives": [
+          {
+            "id": "s24_t1_a2",
+            "text": "Hej! Jag ringer om en köksrenovering.",
+            "marked": "Hej! Ja<s class=\"sil\">g</s> ringer om en köksrenovering.",
+            "en": "Hi! I’m calling about a kitchen renovation."
+          },
+          {
+            "id": "s24_t1_a3",
+            "text": "Hej, jag vill ha en offert för mitt kök.",
+            "marked": "Hej, ja<s class=\"sil\">g</s> vill ha en offert för mitt kök.",
+            "en": "Hello, I’d like a quote for my kitchen."
+          }
+        ],
+        "id": "s24_t1_a1",
+        "text": "Hej, jag heter Mubas. Jag vill renovera mitt kök.",
+        "marked": "Hej, ja<s class=\"sil\">g</s> heter Mubas. Ja<s class=\"sil\">g</s> vill renovera mitt kök.",
+        "en": "Hello, my name is Mubas. I’d like to renovate my kitchen.",
+        "instructionEn": "Say hello and explain why you’re calling."
+      },
+      {
+        "speaker": "Försäljare",
+        "id": "s24_t2",
+        "text": "Ja, vi gör köksrenoveringar. Vad har du tänkt dig?",
+        "marked": "Ja, vi gör köksrenoveringar. Va<s class=\"sil\">d</s> har du tänkt di<s class=\"sil\">g</s>?",
+        "en": "Yes, we do kitchen renovations. What did you have in mind?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara och berätta vad du vill renovera.",
+        "alternatives": [
+          {
+            "id": "s24_t3_a2",
+            "text": "Jag vill byta allt i köket, för det är gammalt. Mycket fungerar dåligt.",
+            "marked": "Ja<s class=\"sil\">g</s> vill byta allt i köket, för de<s class=\"sil\">t</s> är gammalt. <span class=\"xtra\">Mycket fungerar dåli<s class=\"sil\">g</s>t.</span>",
+            "en": "I’d like to replace everything in the kitchen because it’s old. A lot of things don’t work properly.",
+            "extraEn": "A lot of things don’t work properly."
+          },
+          {
+            "id": "s24_t3_a3",
+            "text": "Hela köket är gammalt, så jag vill ha ett nytt kök. Jag lagar mycket mat.",
+            "marked": "Hela köket är gammalt, så ja<s class=\"sil\">g</s> vill ha ett nytt kök. <span class=\"xtra\">Ja<s class=\"sil\">g</s> lagar mycket mat.</span>",
+            "en": "The whole kitchen is old, so I’d like a new kitchen. I do a lot of cooking.",
+            "extraEn": "I do a lot of cooking."
+          }
+        ],
+        "id": "s24_t3_a1",
+        "text": "Jag vill ha ett nytt golv och nya lampor i köket. Köket är mycket gammalt.",
+        "marked": "Ja<s class=\"sil\">g</s> vill ha ett nytt golv o<s class=\"sil\">ch</s> nya lampor i köket. <span class=\"xtra\">Köket är mycket gammalt.</span>",
+        "en": "I’d like a new floor and new lights in the kitchen. The kitchen is very old.",
+        "extraEn": "The kitchen is very old.",
+        "instructionEn": "Reply and say what you’d like to renovate."
+      },
+      {
+        "speaker": "Försäljare",
+        "id": "s24_t4",
+        "text": "När ska renoveringen vara klar?",
+        "marked": "När ska renoveringen vara klar?",
+        "en": "When do you need the renovation finished?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara.",
+        "alternatives": [
+          {
+            "id": "s24_t5_a2",
+            "text": "I mars.",
+            "marked": "I mars.",
+            "en": "In March."
+          },
+          {
+            "id": "s24_t5_a3",
+            "text": "Så snart som möjligt.",
+            "marked": "Så snart som möjligt.",
+            "en": "As soon as possible."
+          }
+        ],
+        "id": "s24_t5_a1",
+        "text": "Före sommaren, om möjligt.",
+        "marked": "Före sommaren, om möjligt.",
+        "en": "Before summer, if possible.",
+        "instructionEn": "Reply."
+      },
+      {
+        "speaker": "Försäljare",
+        "id": "s24_t6",
+        "text": "Vi kan komma och titta. Vad sägs om fredag morgon?",
+        "marked": "Vi kan komma o<s class=\"sil\">ch</s> titta. Va<s class=\"sil\">d</s> sägs om fredag morgon?",
+        "en": "We can come and take a look. How about Friday morning?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara nekande, förklara varför och föreslå en ny tid.",
+        "alternatives": [
+          {
+            "id": "s24_t7_a2",
+            "text": "Fredag passar inte, för jag är på en kurs. Kan ni komma på måndag? Efter klockan fyra är bäst.",
+            "marked": "Fredag passar inte, för ja<s class=\"sil\">g</s> är på en kurs. Kan ni komma på måndag? <span class=\"xtra\">Efter klockan fyra är bäst.</span>",
+            "en": "Friday doesn’t work for me because I’ll be on a course. Can you come on Monday? After four would be best.",
+            "extraEn": "After four would be best."
+          },
+          {
+            "id": "s24_t7_a3",
+            "text": "Då är jag på jobbet. Kanske tisdag efter fyra? Jag slutar klockan tre.",
+            "marked": "Då är ja<s class=\"sil\">g</s> på jobbet. Kanske tisdag efter fyra? <span class=\"xtra\">Ja<s class=\"sil\">g</s> slutar klockan tre.</span>",
+            "en": "I’ll be at work then. Maybe Tuesday after four? I finish at three.",
+            "extraEn": "I finish at three."
+          }
+        ],
+        "id": "s24_t7_a1",
+        "text": "Tyvärr jobbar jag på fredag. Går det på lördag? Jag är hemma hela dagen då.",
+        "marked": "Tyvärr jobbar ja<s class=\"sil\">g</s> på fredag. Går de<s class=\"sil\">t</s> på lördag? <span class=\"xtra\">Ja<s class=\"sil\">g</s> är hemma hela dagen då.</span>",
+        "en": "I’m afraid I’m working on Friday. Would Saturday work? I’ll be at home all day then.",
+        "extraEn": "I’ll be at home all day then.",
+        "instructionEn": "Say no, explain why and suggest another time."
+      },
+      {
+        "speaker": "Försäljare",
+        "id": "s24_t8",
+        "text": "Ja, det går också bra. Kan du säga din adress?",
+        "marked": "Ja, de<s class=\"sil\">t</s> går också bra. Kan du säga din adress?",
+        "en": "Yes, that works too. Can you give me your address?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara och be om ett pris.",
+        "alternatives": [
+          {
+            "id": "s24_t9_a2",
+            "text": "Det är Storgatan fem. Hur mycket kostar en sådan renovering? Jag har inte så mycket pengar.",
+            "marked": "De<s class=\"sil\">t</s> är Storgatan fem. Hur mycket kostar en sådan renovering? <span class=\"xtra\">Ja<s class=\"sil\">g</s> har inte så mycket pengar.</span>",
+            "en": "It’s five Storgatan. How much does a renovation like that cost? I don’t have much money.",
+            "extraEn": "I don’t have much money."
+          },
+          {
+            "id": "s24_t9_a3",
+            "text": "Storgatan fem. Kan du säga ett pris, ungefär? Jag frågar också andra.",
+            "marked": "Storgatan fem. Kan du säga ett pris, ungefär? <span class=\"xtra\">Ja<s class=\"sil\">g</s> frågar också andra.</span>",
+            "en": "Five Storgatan. Could you give me a rough price? I’m asking other companies too.",
+            "extraEn": "I’m asking other companies too."
+          }
+        ],
+        "id": "s24_t9_a1",
+        "text": "Storgatan fem i Esbo. Vad kostar det ungefär? Jag vill veta innan ni kommer.",
+        "marked": "Storgatan fem i Esbo. Va<s class=\"sil\">d</s> kostar de<s class=\"sil\">t</s> ungefär? <span class=\"xtra\">Ja<s class=\"sil\">g</s> vill veta innan ni kommer.</span>",
+        "en": "Five Storgatan in Espoo. Roughly how much will it cost? I’d like to know before you come.",
+        "extraEn": "I’d like to know before you come.",
+        "instructionEn": "Reply and ask for a price."
+      },
+      {
+        "speaker": "Försäljare",
+        "id": "s24_t10",
+        "text": "Det beror på din budget. Hur mycket tänker du betala?",
+        "marked": "De<s class=\"sil\">t</s> beror på din budget. Hur mycket tänker du betala?",
+        "en": "That depends on your budget. How much are you planning to spend?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara.",
+        "alternatives": [
+          {
+            "id": "s24_t11_a2",
+            "text": "Inte mer än åttatusen euro.",
+            "marked": "Inte mer än åttatusen euro.",
+            "en": "No more than eight thousand euros."
+          },
+          {
+            "id": "s24_t11_a3",
+            "text": "Jag tänkte cirka femtusen euro.",
+            "marked": "Ja<s class=\"sil\">g</s> tänkte cirka femtusen euro.",
+            "en": "I was thinking around five thousand euros."
+          }
+        ],
+        "id": "s24_t11_a1",
+        "text": "Ungefär tiotusen euro.",
+        "marked": "Ungefär tiotusen euro.",
+        "en": "About ten thousand euros.",
+        "instructionEn": "Reply."
+      },
+      {
+        "speaker": "Försäljare",
+        "id": "s24_t12",
+        "text": "Det är en bra början. Vi gör en plan när vi kommer.",
+        "marked": "De<s class=\"sil\">t</s> är en bra början. Vi gör en plan när vi kommer.",
+        "en": "That’s a good start. We’ll make a plan when we come."
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Tacka och avsluta samtalet.",
+        "alternatives": [
+          {
+            "id": "s24_t13_a2",
+            "text": "Tack, vi ses då.",
+            "marked": "Tack, vi ses då.",
+            "en": "Thanks, see you then."
+          },
+          {
+            "id": "s24_t13_a3",
+            "text": "Bra, tack för hjälpen!",
+            "marked": "Bra, tack för <s class=\"sil\">h</s>jälpen!",
+            "en": "Great, thanks for your help!"
+          }
+        ],
+        "id": "s24_t13_a1",
+        "text": "Tack så mycket. Hej då!",
+        "marked": "Tack så mycket. Hej då!",
+        "en": "Thank you very much. Goodbye!",
+        "instructionEn": "Thank them and end the call."
+      },
+      {
+        "speaker": "Försäljare",
+        "id": "s24_t14",
+        "text": "Tack, hej då!",
+        "marked": "Tack, hej då!",
+        "en": "Thanks, goodbye!"
+      }
+    ],
+    "titleEn": "Renovate the kitchen",
+    "questionsEn": [
+      "You want to renovate your kitchen. You call a company and ask for a quote."
+    ]
+  },
+  {
+    "id": "s28",
+    "number": 21,
+    "title": "Hos frisören",
+    "questions": [
+      "Du är hos frisören. Du vill klippa och färga håret."
+    ],
+    "lines": [
+      {
+        "speaker": "Frisör",
+        "id": "s28_t0",
+        "text": "Hej! Du har en tid hos mig. Sätt dig här. Är det första gången du är här?",
+        "marked": "Hej! Du har en tid hos mi<s class=\"sil\">g</s>. Sätt di<s class=\"sil\">g</s> här. Är de<s class=\"sil\">t</s> första gången du är här?",
+        "en": "Hi! You have an appointment with me. Take a seat here. Is this your first time here?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Säg hej och svara på frågan.",
+        "alternatives": [
+          {
+            "id": "s28_t1_a2",
+            "text": "Hej! Nej, jag har varit här förut.",
+            "marked": "Hej! Nej, ja<s class=\"sil\">g</s> har varit här förut.",
+            "en": "Hi! No, I’ve been here before."
+          },
+          {
+            "id": "s28_t1_a3",
+            "text": "Hej! Ja, en vän rekommenderade er.",
+            "marked": "Hej! Ja, en vän rekommenderade er.",
+            "en": "Hi! Yes, a friend recommended you."
+          }
+        ],
+        "id": "s28_t1_a1",
+        "text": "Hej! Ja, det är första gången.",
+        "marked": "Hej! Ja, de<s class=\"sil\">t</s> är första gången.",
+        "en": "Hi! Yes, it’s my first time.",
+        "instructionEn": "Say hello and answer the question."
+      },
+      {
+        "speaker": "Frisör",
+        "id": "s28_t2",
+        "text": "Okej. Vad vill du att vi gör i dag?",
+        "marked": "Okej. Va<s class=\"sil\">d</s> vill du att vi gör i da<s class=\"sil\">g</s>?",
+        "en": "OK. What would you like us to do today?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara och berätta vilken frisyr du vill ha.",
+        "alternatives": [
+          {
+            "id": "s28_t3_a2",
+            "text": "Kort på sidorna, tack. Jag vill också färga håret brunt. Jag vill prova något nytt.",
+            "marked": "Kort på sidorna, tack. Ja<s class=\"sil\">g</s> vill också färga håret brunt. <span class=\"xtra\">Ja<s class=\"sil\">g</s> vill prova nå<s class=\"sil\">go</s>t nytt.</span>",
+            "en": "Short on the sides, please. I’d also like my hair dyed brown. I want to try something new.",
+            "extraEn": "I want to try something new."
+          },
+          {
+            "id": "s28_t3_a3",
+            "text": "Bara lite kortare, och jag vill färga det brunt. Jag vill se lite yngre ut.",
+            "marked": "Bara lite kortare, o<s class=\"sil\">ch</s> ja<s class=\"sil\">g</s> vill färga de<s class=\"sil\">t</s> brunt. <span class=\"xtra\">Ja<s class=\"sil\">g</s> vill se lite yngre ut.</span>",
+            "en": "Just a bit shorter, and I’d like it dyed brown. I want to look a little younger.",
+            "extraEn": "I want to look a little younger."
+          }
+        ],
+        "id": "s28_t3_a1",
+        "text": "Jag vill klippa håret kort och färga det mörkt. Jag har lite grått hår nu.",
+        "marked": "Ja<s class=\"sil\">g</s> vill klippa håret kort o<s class=\"sil\">ch</s> färga de<s class=\"sil\">t</s> mörkt. <span class=\"xtra\">Ja<s class=\"sil\">g</s> har lite grått hår nu.</span>",
+        "en": "I’d like my hair cut short and dyed a dark colour. I’ve got a few grey hairs now.",
+        "extraEn": "I’ve got a few grey hairs now.",
+        "instructionEn": "Reply and describe the hairstyle you’d like."
+      },
+      {
+        "speaker": "Frisör",
+        "id": "s28_t4",
+        "text": "Jag ska se. Här är ett exempel i tidningen. Blir det bra?",
+        "marked": "Ja<s class=\"sil\">g</s> ska se. Här är ett exempel i tidningen. Blir de<s class=\"sil\">t</s> bra?",
+        "en": "Let me see. Here’s an example in this magazine. Would that work?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Du håller inte med. Berätta varför frisyren inte passar dig.",
+        "alternatives": [
+          {
+            "id": "s28_t5_a2",
+            "text": "Nej, jag tycker inte om den, för den är för lång. Jag vill ha något enklare.",
+            "marked": "Nej, ja<s class=\"sil\">g</s> tycker inte om den, för den är för lång. <span class=\"xtra\">Ja<s class=\"sil\">g</s> vill ha nå<s class=\"sil\">go</s>t enklare.</span>",
+            "en": "No, I don’t like it because it’s too long. I want something simpler.",
+            "extraEn": "I want something simpler."
+          },
+          {
+            "id": "s28_t5_a3",
+            "text": "Nej, den är för modern. Jag vill ha något enkelt. Jag jobbar på ett kontor.",
+            "marked": "Nej, den är för modern. Ja<s class=\"sil\">g</s> vill ha nå<s class=\"sil\">go</s>t enkelt. <span class=\"xtra\">Ja<s class=\"sil\">g</s> jobbar på ett kontor.</span>",
+            "en": "No, that’s too modern. I’d like something simple. I work in an office.",
+            "extraEn": "I work in an office."
+          }
+        ],
+        "id": "s28_t5_a1",
+        "text": "Nej, den är för kort för mig. På vintern blir jag kall om huvudet.",
+        "marked": "Nej, den är för kort för mi<s class=\"sil\">g</s>. <span class=\"xtra\">På vintern blir ja<s class=\"sil\">g</s> kall om huvudet.</span>",
+        "en": "No, that’s too short for me. My head gets cold in winter.",
+        "extraEn": "My head gets cold in winter.",
+        "instructionEn": "Disagree and explain why the hairstyle wouldn’t suit you."
+      },
+      {
+        "speaker": "Frisör",
+        "id": "s28_t6",
+        "text": "Ah, nu förstår jag. Vill du ha något att dricka?",
+        "marked": "Ah, nu förstår ja<s class=\"sil\">g</s>. Vill du ha nå<s class=\"sil\">go</s>t att dricka?",
+        "en": "Ah, now I understand. Would you like something to drink?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara.",
+        "alternatives": [
+          {
+            "id": "s28_t7_a2",
+            "text": "Gärna en kaffe.",
+            "marked": "Gärna en kaffe.",
+            "en": "I’d love a coffee."
+          },
+          {
+            "id": "s28_t7_a3",
+            "text": "Nej tack, det är bra.",
+            "marked": "Nej tack, de<s class=\"sil\">t</s> är bra.",
+            "en": "No, thanks. I’m fine."
+          }
+        ],
+        "id": "s28_t7_a1",
+        "text": "Ja tack, ett glas vatten.",
+        "marked": "Ja tack, ett glas vatten.",
+        "en": "Yes, please. A glass of water.",
+        "instructionEn": "Reply."
+      },
+      {
+        "speaker": "Frisör",
+        "id": "s28_t8",
+        "text": "På bordet finns tidningar, och vi har wifi om du vill surfa.",
+        "marked": "På bordet finns tidningar, o<s class=\"sil\">ch</s> vi har wifi om du vill surfa.",
+        "en": "There are magazines on the table, and we have Wi-Fi if you want to go online."
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara och berätta vad du vill göra.",
+        "alternatives": [
+          {
+            "id": "s28_t9_a2",
+            "text": "Bra, jag surfar lite.",
+            "marked": "Bra, ja<s class=\"sil\">g</s> surfar lite.",
+            "en": "Great, I’ll go online for a bit."
+          },
+          {
+            "id": "s28_t9_a3",
+            "text": "Tack, jag vill bara vila.",
+            "marked": "Tack, ja<s class=\"sil\">g</s> vill bara vila.",
+            "en": "Thanks, I’d just like to relax."
+          }
+        ],
+        "id": "s28_t9_a1",
+        "text": "Tack, jag läser en tidning.",
+        "marked": "Tack, ja<s class=\"sil\">g</s> läser en tidning.",
+        "en": "Thanks, I’ll read a magazine.",
+        "instructionEn": "Reply and say what you’d like to do."
+      },
+      {
+        "speaker": "Frisör",
+        "id": "s28_t10",
+        "text": "Bra. Jag hämtar mina saker, och sedan börjar vi.",
+        "marked": "Bra. Ja<s class=\"sil\">g</s> hämtar mina saker, o<s class=\"sil\">ch</s> se<s class=\"sil\">da</s>n börjar vi.",
+        "en": "Good. I’ll get my things and then we’ll get started."
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara.",
+        "alternatives": [
+          {
+            "id": "s28_t11_a2",
+            "text": "Toppen.",
+            "marked": "Toppen.",
+            "en": "Great."
+          },
+          {
+            "id": "s28_t11_a3",
+            "text": "Bra, jag väntar här.",
+            "marked": "Bra, ja<s class=\"sil\">g</s> väntar här.",
+            "en": "Good, I’ll wait here."
+          }
+        ],
+        "id": "s28_t11_a1",
+        "text": "Okej, tack.",
+        "marked": "Okej, tack.",
+        "en": "OK, thanks.",
+        "instructionEn": "Reply."
+      }
+    ],
+    "titleEn": "At the hairdresser’s",
+    "questionsEn": [
+      "You’re at the hairdresser’s. You’d like a haircut and a colour."
+    ]
+  },
+  {
+    "id": "s33",
+    "number": 22,
+    "title": "Fisketillstånd",
+    "questions": [
+      "Du vill fiska, men du har inget fisketillstånd. Du ringer och frågar."
+    ],
+    "lines": [
+      {
+        "speaker": "Tjänsteman",
+        "id": "s33_t0",
+        "text": "Skogsförvaltningen, hur kan jag hjälpa dig?",
+        "marked": "Skogsförvaltningen, hur kan ja<s class=\"sil\">g</s> <s class=\"sil\">h</s>jälpa di<s class=\"sil\">g</s>?",
+        "en": "Forestry office, how can I help you?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Säg hej och berätta vad du vill.",
+        "alternatives": [
+          {
+            "id": "s33_t1_a2",
+            "text": "Hej, jag har en fråga om fisketillstånd.",
+            "marked": "Hej, ja<s class=\"sil\">g</s> har en fråga om fisketillstånd.",
+            "en": "Hi, I have a question about fishing permits."
+          },
+          {
+            "id": "s33_t1_a3",
+            "text": "Hej! Hur får jag ett fisketillstånd?",
+            "marked": "Hej! Hur får ja<s class=\"sil\">g</s> ett fisketillstånd?",
+            "en": "Hi! How do I get a fishing permit?"
+          }
+        ],
+        "id": "s33_t1_a1",
+        "text": "Hej! Jag vill fiska, men jag har inget fisketillstånd.",
+        "marked": "Hej! Ja<s class=\"sil\">g</s> vill fiska, men ja<s class=\"sil\">g</s> har inget fisketillstånd.",
+        "en": "Hi! I want to go fishing, but I don’t have a fishing permit.",
+        "instructionEn": "Say hello and explain what you’d like."
+      },
+      {
+        "speaker": "Tjänsteman",
+        "id": "s33_t2",
+        "text": "Ja. Var ska du fiska?",
+        "marked": "Ja. Var ska du fiska?",
+        "en": "Right. Where will you be fishing?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara på frågan.",
+        "alternatives": [
+          {
+            "id": "s33_t3_a2",
+            "text": "Vid havet.",
+            "marked": "Vid havet.",
+            "en": "By the sea."
+          },
+          {
+            "id": "s33_t3_a3",
+            "text": "I havet nära Helsingfors.",
+            "marked": "I havet nära Helsingfors.",
+            "en": "In the sea near Helsinki."
+          }
+        ],
+        "id": "s33_t3_a1",
+        "text": "I en sjö nära Esbo.",
+        "marked": "I en sjö nära Esbo.",
+        "en": "In a lake near Espoo.",
+        "instructionEn": "Answer the question."
+      },
+      {
+        "speaker": "Tjänsteman",
+        "id": "s33_t4",
+        "text": "Priset beror på hur och var du fiskar.",
+        "marked": "Priset beror på hur o<s class=\"sil\">ch</s> var du fiskar.",
+        "en": "The price depends on how and where you fish."
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Fråga efter priset.",
+        "alternatives": [
+          {
+            "id": "s33_t5_a2",
+            "text": "Hur mycket kostar ett tillstånd?",
+            "marked": "Hur mycket kostar ett tillstånd?",
+            "en": "How much is a permit?"
+          },
+          {
+            "id": "s33_t5_a3",
+            "text": "Kan du säga priset?",
+            "marked": "Kan du säga priset?",
+            "en": "Could you tell me the price?"
+          }
+        ],
+        "id": "s33_t5_a1",
+        "text": "Vad kostar det ungefär?",
+        "marked": "Va<s class=\"sil\">d</s> kostar de<s class=\"sil\">t</s> ungefär?",
+        "en": "Roughly how much does it cost?",
+        "instructionEn": "Ask about the price."
+      },
+      {
+        "speaker": "Tjänsteman",
+        "id": "s33_t6",
+        "text": "Ett tillstånd för fritidsfiske kostar cirka 63 euro per år. Men det är enklast att köpa tillståndet på nätet.",
+        "marked": "Ett tillstånd för fritidsfiske kostar cirka 63 euro per år. Men de<s class=\"sil\">t</s> är enklast att köpa tillståndet på nätet.",
+        "en": "A recreational fishing permit costs about 63 euros a year. But the easiest way to buy one is online."
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Fråga efter adressen till webbplatsen.",
+        "alternatives": [
+          {
+            "id": "s33_t7_a2",
+            "text": "Var på nätet kan jag köpa det?",
+            "marked": "Var på nätet kan ja<s class=\"sil\">g</s> köpa de<s class=\"sil\">t</s>?",
+            "en": "Where can I buy it online?"
+          },
+          {
+            "id": "s33_t7_a3",
+            "text": "Kan du säga adressen till sidan?",
+            "marked": "Kan du säga adressen till sidan?",
+            "en": "Could you tell me the website address?"
+          }
+        ],
+        "id": "s33_t7_a1",
+        "text": "Vilken sida på nätet?",
+        "marked": "Vilken sida på nätet?",
+        "en": "Which website?",
+        "instructionEn": "Ask for the website address."
+      },
+      {
+        "speaker": "Tjänsteman",
+        "id": "s33_t8",
+        "text": "Till exempel fisketillstand.net. Fiske på vintern kräver ingen licens.",
+        "marked": "Till exempel fisketillstand.net. Fiske på vintern kräver ingen licens.",
+        "en": "For example, fisketillstand.net. You don’t need a licence to fish in winter."
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Tacka och avsluta samtalet.",
+        "alternatives": [
+          {
+            "id": "s33_t9_a2",
+            "text": "Bra, tack så mycket.",
+            "marked": "Bra, tack så mycket.",
+            "en": "Great, thanks very much."
+          },
+          {
+            "id": "s33_t9_a3",
+            "text": "Tack, ha en bra dag!",
+            "marked": "Tack, ha en bra da<s class=\"sil\">g</s>!",
+            "en": "Thanks, have a nice day!"
+          }
+        ],
+        "id": "s33_t9_a1",
+        "text": "Tack för hjälpen. Hej då!",
+        "marked": "Tack för <s class=\"sil\">h</s>jälpen. Hej då!",
+        "en": "Thanks for your help. Goodbye!",
+        "instructionEn": "Thank the person and end the call."
+      }
+    ],
+    "titleEn": "A fishing permit",
+    "questionsEn": [
+      "You want to go fishing, but you don’t have a fishing permit. You call to ask about it."
+    ]
+  },
+  {
+    "id": "s45",
+    "number": 23,
+    "title": "En telefonundersökning",
+    "questions": [
+      "Du väntar på bussen när telefonen ringer. Den som ringer gör en undersökning."
+    ],
+    "lines": [
+      {
+        "speaker": "Forskare",
+        "id": "s45_t0",
+        "text": "Hej, det är Saara från Gallup Finland. Vi gör en undersökning om hur invandrare använder internet. Har du tid att svara?",
+        "marked": "Hej, de<s class=\"sil\">t</s> är Saara från Gallup Finland. Vi gör en undersökning om hur invandrare använder internet. Har du tid att svara?",
+        "en": "Hi, it’s Saara from Gallup Finland. We’re doing a survey on how immigrants use the internet. Do you have time to answer a few questions?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara jakande.",
+        "alternatives": [
+          {
+            "id": "s45_t1_a2",
+            "text": "Ja, några minuter.",
+            "marked": "Ja, nå<s class=\"sil\">g</s>ra minuter.",
+            "en": "Yes, I’ve got a few minutes."
+          },
+          {
+            "id": "s45_t1_a3",
+            "text": "Ja, gärna.",
+            "marked": "Ja, gärna.",
+            "en": "Yes, I’d be happy to."
+          }
+        ],
+        "id": "s45_t1_a1",
+        "text": "Ja, det går bra.",
+        "marked": "Ja, de<s class=\"sil\">t</s> går bra.",
+        "en": "Yes, that’s fine.",
+        "instructionEn": "Say yes."
+      },
+      {
+        "speaker": "Forskare",
+        "id": "s45_t2",
+        "text": "Använder du internet, och hur mycket?",
+        "marked": "Använder du internet, o<s class=\"sil\">ch</s> hur mycket?",
+        "en": "Do you use the internet, and how much?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara.",
+        "alternatives": [
+          {
+            "id": "s45_t3_a2",
+            "text": "Ja, mycket, för jobbet och hemma.",
+            "marked": "Ja, mycket, för jobbet o<s class=\"sil\">ch</s> hemma.",
+            "en": "Yes, a lot, for work and at home."
+          },
+          {
+            "id": "s45_t3_a3",
+            "text": "Ja, ungefär två timmar om dagen.",
+            "marked": "Ja, ungefär två timmar om dagen.",
+            "en": "Yes, about two hours a day."
+          }
+        ],
+        "id": "s45_t3_a1",
+        "text": "Ja, varje dag, kanske tre timmar.",
+        "marked": "Ja, varje da<s class=\"sil\">g</s>, kanske tre timmar.",
+        "en": "Yes, every day, maybe three hours.",
+        "instructionEn": "Reply."
+      },
+      {
+        "speaker": "Forskare",
+        "id": "s45_t4",
+        "text": "Och har du internet i telefonen?",
+        "marked": "O<s class=\"sil\">ch</s> har du internet i telefonen?",
+        "en": "And do you have internet access on your phone?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara.",
+        "alternatives": [
+          {
+            "id": "s45_t5_a2",
+            "text": "Ja, alltid.",
+            "marked": "Ja, alltid.",
+            "en": "Yes, always."
+          },
+          {
+            "id": "s45_t5_a3",
+            "text": "Ja, jag använder det hela tiden.",
+            "marked": "Ja, ja<s class=\"sil\">g</s> använder de<s class=\"sil\">t</s> hela tiden.",
+            "en": "Yes, I use it all the time."
+          }
+        ],
+        "id": "s45_t5_a1",
+        "text": "Ja, det har jag.",
+        "marked": "Ja, de<s class=\"sil\">t</s> har ja<s class=\"sil\">g</s>.",
+        "en": "Yes, I do.",
+        "instructionEn": "Reply."
+      },
+      {
+        "speaker": "Forskare",
+        "id": "s45_t6",
+        "text": "Vad gör du på internet?",
+        "marked": "Va<s class=\"sil\">d</s> gör du på internet?",
+        "en": "What do you do online?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara.",
+        "alternatives": [
+          {
+            "id": "s45_t7_a2",
+            "text": "Jag tittar på filmer och lär mig svenska.",
+            "marked": "Ja<s class=\"sil\">g</s> tittar på filmer o<s class=\"sil\">ch</s> lär mi<s class=\"sil\">g</s> svenska.",
+            "en": "I watch films and learn Swedish."
+          },
+          {
+            "id": "s45_t7_a3",
+            "text": "Jag betalar räkningar och handlar.",
+            "marked": "Ja<s class=\"sil\">g</s> betalar räkningar o<s class=\"sil\">ch</s> handlar.",
+            "en": "I pay bills and shop."
+          }
+        ],
+        "id": "s45_t7_a1",
+        "text": "Jag läser nyheter och pratar med min familj.",
+        "marked": "Ja<s class=\"sil\">g</s> läser nyheter o<s class=\"sil\">ch</s> pratar me<s class=\"sil\">d</s> min familj.",
+        "en": "I read the news and talk to my family.",
+        "instructionEn": "Reply."
+      },
+      {
+        "speaker": "Forskare",
+        "id": "s45_t8",
+        "text": "Använder du internet mer eller mindre nu än innan du flyttade till Finland?",
+        "marked": "Använder du internet mer eller mindre nu än innan du flyttade till Finland?",
+        "en": "Do you use the internet more or less now than before you moved to Finland?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Du ser bussen komma. Svara och avsluta samtalet artigt.",
+        "alternatives": [
+          {
+            "id": "s45_t9_a2",
+            "text": "Mer, tror jag. Ursäkta, jag måste gå nu.",
+            "marked": "Mer, tror ja<s class=\"sil\">g</s>. Ursäkta, ja<s class=\"sil\">g</s> måste gå nu.",
+            "en": "More, I think. Excuse me, I have to go now."
+          },
+          {
+            "id": "s45_t9_a3",
+            "text": "Ungefär lika mycket. Min buss är här, hej!",
+            "marked": "Ungefär lika mycket. Min buss är här, hej!",
+            "en": "About the same. My bus is here, bye!"
+          }
+        ],
+        "id": "s45_t9_a1",
+        "text": "Mer nu. Förlåt, min buss kommer. Hej då!",
+        "marked": "Mer nu. Förlåt, min buss kommer. Hej då!",
+        "en": "More now. Sorry, my bus is coming. Bye!",
+        "instructionEn": "You see the bus coming. Reply and politely end the call."
+      },
+      {
+        "speaker": "Forskare",
+        "id": "s45_t10",
+        "text": "Tack så mycket. Ha en bra dag!",
+        "marked": "Tack så mycket. Ha en bra da<s class=\"sil\">g</s>!",
+        "en": "Thank you very much. Have a nice day!"
+      }
+    ],
+    "titleEn": "A phone survey",
+    "questionsEn": [
+      "You’re waiting for the bus when your phone rings. The caller is conducting a survey."
+    ]
+  },
+  {
+    "id": "s47",
+    "number": 24,
+    "title": "Anmäla sig till en kurs",
+    "questions": [
+      "Du vill gå en kurs på medborgarinstitutet. Ring och be om mer information."
+    ],
+    "lines": [
+      {
+        "speaker": "Sekreterare",
+        "id": "s47_t0",
+        "text": "Medborgarinstitutets kansli, hur kan jag hjälpa dig?",
+        "marked": "Medborgarinstitutets kansli, hur kan ja<s class=\"sil\">g</s> <s class=\"sil\">h</s>jälpa di<s class=\"sil\">g</s>?",
+        "en": "Adult education centre office, how can I help you?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Presentera dig och berätta vilken kurs du vill gå.",
+        "alternatives": [
+          {
+            "id": "s47_t1_a2",
+            "text": "Hej, det är Mubas. Jag vill gå en kurs i svenska. Finns det platser? Jag har ett viktigt prov i januari.",
+            "marked": "Hej, de<s class=\"sil\">t</s> är Mubas. Ja<s class=\"sil\">g</s> vill gå en kurs i svenska. Finns de<s class=\"sil\">t</s> platser? <span class=\"xtra\">Ja<s class=\"sil\">g</s> har ett vikti<s class=\"sil\">g</s>t prov i januari.</span>",
+            "en": "Hi, it’s Mubas. I’d like to take a Swedish course. Are there any places left? I have an important exam in January.",
+            "extraEn": "I have an important exam in January."
+          },
+          {
+            "id": "s47_t1_a3",
+            "text": "Hej, jag heter Mubas. Jag är intresserad av kursen i finska. Jag vill prata med mina kollegor.",
+            "marked": "Hej, ja<s class=\"sil\">g</s> heter Mubas. Ja<s class=\"sil\">g</s> är intresserad a<s class=\"sil\">v</s> kursen i finska. <span class=\"xtra\">Ja<s class=\"sil\">g</s> vill prata me<s class=\"sil\">d</s> mina kollegor.</span>",
+            "en": "Hi, my name’s Mubas. I’m interested in the Finnish course. I want to talk to my colleagues.",
+            "extraEn": "I want to talk to my colleagues."
+          }
+        ],
+        "id": "s47_t1_a1",
+        "text": "Hej, jag heter Mubas. Jag vill anmäla mig till kursen där man lagar mat. Jag vill lära mig att laga finsk mat.",
+        "marked": "Hej, ja<s class=\"sil\">g</s> heter Mubas. Ja<s class=\"sil\">g</s> vill anmäla mi<s class=\"sil\">g</s> till kursen där man lagar mat. <span class=\"xtra\">Ja<s class=\"sil\">g</s> vill lära mi<s class=\"sil\">g</s> att laga finsk mat.</span>",
+        "en": "Hi, my name’s Mubas. I’d like to sign up for the cooking course. I want to learn how to cook Finnish food.",
+        "extraEn": "I want to learn how to cook Finnish food.",
+        "instructionEn": "Introduce yourself and say which course you’d like to take."
+      },
+      {
+        "speaker": "Sekreterare",
+        "id": "s47_t2",
+        "text": "Det finns fortfarande platser. Vilket namn ska jag skriva?",
+        "marked": "De<s class=\"sil\">t</s> finns fortfarande platser. Vilket namn ska ja<s class=\"sil\">g</s> skriva?",
+        "en": "There are still places available. What name should I put down?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara och fråga om priset.",
+        "alternatives": [
+          {
+            "id": "s47_t3_a2",
+            "text": "Saeed. Hur mycket kostar det?",
+            "marked": "Saeed. Hur mycket kostar de<s class=\"sil\">t</s>?",
+            "en": "Saeed. How much does it cost?"
+          },
+          {
+            "id": "s47_t3_a3",
+            "text": "Mubas Saeed. Och vad är priset?",
+            "marked": "Mubas Saeed. O<s class=\"sil\">ch</s> va<s class=\"sil\">d</s> är priset?",
+            "en": "Mubas Saeed. And what’s the price?"
+          }
+        ],
+        "id": "s47_t3_a1",
+        "text": "Mubas Saeed. Vad kostar kursen?",
+        "marked": "Mubas Saeed. Va<s class=\"sil\">d</s> kostar kursen?",
+        "en": "Mubas Saeed. How much is the course?",
+        "instructionEn": "Reply and ask about the price."
+      },
+      {
+        "speaker": "Sekreterare",
+        "id": "s47_t4",
+        "text": "Kursen kostar tjugofem euro per termin, eller fyrtio euro för hela året.",
+        "marked": "Kursen kostar tjugofem euro per termin, eller fyrti<s class=\"sil\">o</s> euro för hela året.",
+        "en": "The course costs twenty-five euros per term or forty euros for the whole year."
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Fråga hur du ska betala.",
+        "alternatives": [
+          {
+            "id": "s47_t5_a2",
+            "text": "Kan jag betala med kort?",
+            "marked": "Kan ja<s class=\"sil\">g</s> betala me<s class=\"sil\">d</s> kort?",
+            "en": "Can I pay by card?"
+          },
+          {
+            "id": "s47_t5_a3",
+            "text": "Ska jag betala med kort eller kontant?",
+            "marked": "Ska ja<s class=\"sil\">g</s> betala me<s class=\"sil\">d</s> kort eller kontant?",
+            "en": "Should I pay by card or in cash?"
+          }
+        ],
+        "id": "s47_t5_a1",
+        "text": "Hur betalar jag?",
+        "marked": "Hur betalar ja<s class=\"sil\">g</s>?",
+        "en": "How do I pay?",
+        "instructionEn": "Ask how to pay."
+      },
+      {
+        "speaker": "Sekreterare",
+        "id": "s47_t6",
+        "text": "Du kan betala kontant första gången. Har du gått kurs hos oss tidigare?",
+        "marked": "Du kan betala kontant första gången. Har du gått kurs hos oss tidigare?",
+        "en": "You can pay in cash at the first class. Have you taken a course with us before?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara.",
+        "alternatives": [
+          {
+            "id": "s47_t7_a2",
+            "text": "Ja, förra året.",
+            "marked": "Ja, förra året.",
+            "en": "Yes, last year."
+          },
+          {
+            "id": "s47_t7_a3",
+            "text": "Nej, aldrig.",
+            "marked": "Nej, aldri<s class=\"sil\">g</s>.",
+            "en": "No, never."
+          }
+        ],
+        "id": "s47_t7_a1",
+        "text": "Nej, det är första gången.",
+        "marked": "Nej, de<s class=\"sil\">t</s> är första gången.",
+        "en": "No, it’s my first time.",
+        "instructionEn": "Reply."
+      },
+      {
+        "speaker": "Sekreterare",
+        "id": "s47_t8",
+        "text": "Okej. Vi har ett nytt kontor på Ahtogatan fyra. Det finns gratis parkering på gården.",
+        "marked": "Okej. Vi har ett nytt kontor på Ahtogatan fyra. De<s class=\"sil\">t</s> finns gratis parkering på gården.",
+        "en": "OK. We have a new office at Ahtogatan 4. There’s free parking in the courtyard."
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Avsluta samtalet.",
+        "alternatives": [
+          {
+            "id": "s47_t9_a2",
+            "text": "Bra, tack för informationen.",
+            "marked": "Bra, tack för informationen.",
+            "en": "Great, thanks for the information."
+          },
+          {
+            "id": "s47_t9_a3",
+            "text": "Tack, vi ses!",
+            "marked": "Tack, vi ses!",
+            "en": "Thanks, see you!"
+          }
+        ],
+        "id": "s47_t9_a1",
+        "text": "Tack så mycket. Hej då!",
+        "marked": "Tack så mycket. Hej då!",
+        "en": "Thank you very much. Goodbye!",
+        "instructionEn": "End the call."
+      }
+    ],
+    "titleEn": "Signing up for a course",
+    "questionsEn": [
+      "You’d like to take a course at the adult education centre. Call and ask for more information."
+    ]
+  },
+  {
+    "id": "s48",
+    "number": 25,
+    "title": "Boka tid för vigsel",
+    "questions": [
+      "Du och din partner vill gifta er. Gå till myndigheten och boka en tid."
+    ],
+    "lines": [
+      {
+        "speaker": "Tjänsteman",
+        "id": "s48_t0",
+        "text": "Hej, vad kan jag hjälpa dig med?",
+        "marked": "Hej, va<s class=\"sil\">d</s> kan ja<s class=\"sil\">g</s> <s class=\"sil\">h</s>jälpa di<s class=\"sil\">g</s> me<s class=\"sil\">d</s>?",
+        "en": "Hello, how can I help you?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Hälsa och berätta om ditt ärende.",
+        "alternatives": [
+          {
+            "id": "s48_t1_a2",
+            "text": "Hej! Jag och min partner vill gifta oss. Kan vi boka en tid?",
+            "marked": "Hej! Ja<s class=\"sil\">g</s> o<s class=\"sil\">ch</s> min partner vill gifta oss. Kan vi boka en tid?",
+            "en": "Hi! My partner and I would like to get married. Can we book a time?"
+          },
+          {
+            "id": "s48_t1_a3",
+            "text": "Hej! Vi vill boka en tid här, för vi ska gifta oss.",
+            "marked": "Hej! Vi vill boka en tid här, för vi ska gifta oss.",
+            "en": "Hi! We’d like to book a time here because we’re getting married."
+          }
+        ],
+        "id": "s48_t1_a1",
+        "text": "Hej! Vi ska gifta oss och vill boka en tid för det.",
+        "marked": "Hej! Vi ska gifta oss o<s class=\"sil\">ch</s> vill boka en tid för de<s class=\"sil\">t</s>.",
+        "en": "Hi! We’re getting married and we’d like to book a time for the ceremony.",
+        "instructionEn": "Say hello and explain why you’re there."
+      },
+      {
+        "speaker": "Tjänsteman",
+        "id": "s48_t2",
+        "text": "Okej. Är ni båda över arton år?",
+        "marked": "Okej. Är ni båda över arton år?",
+        "en": "OK. Are you both over eighteen?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara jakande.",
+        "alternatives": [
+          {
+            "id": "s48_t3_a2",
+            "text": "Ja, båda två.",
+            "marked": "Ja, båda två.",
+            "en": "Yes, both of us."
+          },
+          {
+            "id": "s48_t3_a3",
+            "text": "Ja, vi är trettio.",
+            "marked": "Ja, vi är tretti<s class=\"sil\">o</s>.",
+            "en": "Yes, we’re thirty."
+          }
+        ],
+        "id": "s48_t3_a1",
+        "text": "Ja, det är vi.",
+        "marked": "Ja, de<s class=\"sil\">t</s> är vi.",
+        "en": "Yes, we are.",
+        "instructionEn": "Say yes."
+      },
+      {
+        "speaker": "Tjänsteman",
+        "id": "s48_t4",
+        "text": "Och ingen av er är redan gift eller släkt med den andra?",
+        "marked": "O<s class=\"sil\">ch</s> ingen a<s class=\"sil\">v</s> er är redan gift eller släkt me<s class=\"sil\">d</s> den andra?",
+        "en": "And neither of you is already married or related to the other?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara nekande.",
+        "alternatives": [
+          {
+            "id": "s48_t5_a2",
+            "text": "Nej, inte alls.",
+            "marked": "Nej, inte alls.",
+            "en": "No, not at all."
+          },
+          {
+            "id": "s48_t5_a3",
+            "text": "Nej.",
+            "marked": "Nej.",
+            "en": "No."
+          }
+        ],
+        "id": "s48_t5_a1",
+        "text": "Nej, ingen av oss.",
+        "marked": "Nej, ingen a<s class=\"sil\">v</s> oss.",
+        "en": "No, neither of us.",
+        "instructionEn": "Say no."
+      },
+      {
+        "speaker": "Tjänsteman",
+        "id": "s48_t6",
+        "text": "Då kan vi börja. Det finns en blankett på vår webbplats. Jag kan också skriva ut den.",
+        "marked": "Då kan vi börja. De<s class=\"sil\">t</s> finns en blankett på vår webbplats. Ja<s class=\"sil\">g</s> kan också skriva ut den.",
+        "en": "Then we can get started. There’s a form on our website. I can also print it out."
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara.",
+        "alternatives": [
+          {
+            "id": "s48_t7_a2",
+            "text": "Jag tar den från webbplatsen.",
+            "marked": "Ja<s class=\"sil\">g</s> tar den från webbplatsen.",
+            "en": "I’ll get it from the website."
+          },
+          {
+            "id": "s48_t7_a3",
+            "text": "Tack, kan jag få den nu?",
+            "marked": "Tack, kan ja<s class=\"sil\">g</s> få den nu?",
+            "en": "Thanks, could I have it now?"
+          }
+        ],
+        "id": "s48_t7_a1",
+        "text": "Ja tack, skriv gärna ut den.",
+        "marked": "Ja tack, skriv gärna ut den.",
+        "en": "Yes, please print it out.",
+        "instructionEn": "Reply."
+      },
+      {
+        "speaker": "Tjänsteman",
+        "id": "s48_t8",
+        "text": "Kan du ge mig ditt personnummer?",
+        "marked": "Kan du ge mi<s class=\"sil\">g</s> ditt personnummer?",
+        "en": "Could you give me your personal identity code?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara.",
+        "alternatives": [
+          {
+            "id": "s48_t9_a2",
+            "text": "Ja, det står här på kortet.",
+            "marked": "Ja, de<s class=\"sil\">t</s> står här på kortet.",
+            "en": "Yes, it’s right here on the card."
+          },
+          {
+            "id": "s48_t9_a3",
+            "text": "Ja, här.",
+            "marked": "Ja, här.",
+            "en": "Yes, here."
+          }
+        ],
+        "id": "s48_t9_a1",
+        "text": "Ja, här är det.",
+        "marked": "Ja, här är de<s class=\"sil\">t</s>.",
+        "en": "Yes, here it is.",
+        "instructionEn": "Reply."
+      },
+      {
+        "speaker": "Tjänsteman",
+        "id": "s48_t10",
+        "text": "Tack. När blanketten är klar tar du hit den, så bokar vi en tid.",
+        "marked": "Tack. När blanketten är klar tar du hit den, så bokar vi en tid.",
+        "en": "Thanks. Once you’ve filled in the form, bring it here and we’ll book a time."
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Fråga efter priset.",
+        "alternatives": [
+          {
+            "id": "s48_t11_a2",
+            "text": "Kostar det något?",
+            "marked": "Kostar de<s class=\"sil\">t</s> nå<s class=\"sil\">go</s>t?",
+            "en": "Is there a fee?"
+          },
+          {
+            "id": "s48_t11_a3",
+            "text": "Hur mycket ska vi betala?",
+            "marked": "Hur mycket ska vi betala?",
+            "en": "How much do we have to pay?"
+          }
+        ],
+        "id": "s48_t11_a1",
+        "text": "Vad kostar det?",
+        "marked": "Va<s class=\"sil\">d</s> kostar de<s class=\"sil\">t</s>?",
+        "en": "How much does it cost?",
+        "instructionEn": "Ask about the price."
+      },
+      {
+        "speaker": "Tjänsteman",
+        "id": "s48_t12",
+        "text": "Det kostar ingenting här. Om ni vill göra det någon annanstans betalar ni resekostnaderna.",
+        "marked": "De<s class=\"sil\">t</s> kostar ingenting här. Om ni vill göra de<s class=\"sil\">t</s> nå<s class=\"sil\">go</s>n annanstans betalar ni resekostnaderna.",
+        "en": "It’s free here. If you want to hold the ceremony somewhere else, you’ll pay the travel expenses."
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Tacka och avsluta samtalet.",
+        "alternatives": [
+          {
+            "id": "s48_t13_a2",
+            "text": "Bra, tack för hjälpen.",
+            "marked": "Bra, tack för <s class=\"sil\">h</s>jälpen.",
+            "en": "Great, thanks for your help."
+          },
+          {
+            "id": "s48_t13_a3",
+            "text": "Tack, vi kommer snart tillbaka.",
+            "marked": "Tack, vi kommer snart tillbaka.",
+            "en": "Thanks, we’ll be back soon."
+          }
+        ],
+        "id": "s48_t13_a1",
+        "text": "Tack så mycket. Hej då!",
+        "marked": "Tack så mycket. Hej då!",
+        "en": "Thank you very much. Goodbye!",
+        "instructionEn": "Thank the person and end the conversation."
+      }
+    ],
+    "titleEn": "Booking a wedding ceremony",
+    "questionsEn": [
+      "You and your partner want to get married. Go to the registry office and book a time."
+    ]
+  },
+  {
+    "id": "s09",
+    "number": 26,
+    "title": "Grannen klagar",
+    "questions": [
+      "Du hade gäster i går kväll. Din granne knackar på dörren."
+    ],
+    "lines": [
+      {
+        "speaker": "Granne",
+        "id": "s09_t0",
+        "text": "Hej, jag bor under dig. Det var mycket ljud här i går kväll.",
+        "marked": "Hej, ja<s class=\"sil\">g</s> bor under di<s class=\"sil\">g</s>. De<s class=\"sil\">t</s> var mycket <s class=\"sil\">l</s>jud här i går kväll.",
+        "en": "Hi, I live downstairs. There was a lot of noise up here last night."
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Be om ursäkt och förklara.",
+        "alternatives": [
+          {
+            "id": "s09_t1_a2",
+            "text": "Oj, förlåt. Vi hade gäster, och vi lyssnade på musik. Jag tänkte inte på att det var så sent.",
+            "marked": "Oj, förlåt. Vi hade gäster, o<s class=\"sil\">ch</s> vi lyssnade på musik. <span class=\"xtra\">Ja<s class=\"sil\">g</s> tänkte inte på att de<s class=\"sil\">t</s> var så sent.</span>",
+            "en": "Oh, sorry. We had guests over and we were listening to music. I didn’t realise it was so late.",
+            "extraEn": "I didn’t realise it was so late."
+          },
+          {
+            "id": "s09_t1_a3",
+            "text": "Jag är verkligen ledsen. Vi pratade för högt, när mina vänner var här. Det var inte meningen.",
+            "marked": "Ja<s class=\"sil\">g</s> är verkli<s class=\"sil\">g</s>en ledsen. Vi pratade för högt, när mina vänner var här. <span class=\"xtra\">De<s class=\"sil\">t</s> var inte meningen.</span>",
+            "en": "I’m really sorry. We were talking too loudly when my friends were here. We didn’t mean to.",
+            "extraEn": "We didn’t mean to."
+          }
+        ],
+        "id": "s09_t1_a1",
+        "text": "Förlåt! Jag hade en fest, för det var min födelsedag. Vi pratade och skrattade för högt.",
+        "marked": "Förlåt! Ja<s class=\"sil\">g</s> hade en fest, för de<s class=\"sil\">t</s> var min födelsedag. <span class=\"xtra\">Vi pratade o<s class=\"sil\">ch</s> skrattade för högt.</span>",
+        "en": "I’m sorry! I had a party because it was my birthday. We were talking and laughing too loudly.",
+        "extraEn": "We were talking and laughing too loudly.",
+        "instructionEn": "Apologise and explain."
+      },
+      {
+        "speaker": "Granne",
+        "id": "s09_t2",
+        "text": "Jag kunde inte sova förrän klockan två.",
+        "marked": "Ja<s class=\"sil\">g</s> kunde inte sova förrän klockan två.",
+        "en": "I couldn’t get to sleep until two o’clock."
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Reagera.",
+        "alternatives": [
+          {
+            "id": "s09_t3_a2",
+            "text": "Förlåt, det var inte bra.",
+            "marked": "Förlåt, de<s class=\"sil\">t</s> var inte bra.",
+            "en": "Sorry, that wasn’t right."
+          },
+          {
+            "id": "s09_t3_a3",
+            "text": "Oj, det var sent. Jag är ledsen.",
+            "marked": "Oj, de<s class=\"sil\">t</s> var sent. Ja<s class=\"sil\">g</s> är ledsen.",
+            "en": "Oh, that was late. I’m sorry."
+          }
+        ],
+        "id": "s09_t3_a1",
+        "text": "Det förstår jag. Det händer inte igen.",
+        "marked": "De<s class=\"sil\">t</s> förstår ja<s class=\"sil\">g</s>. De<s class=\"sil\">t</s> händer inte igen.",
+        "en": "I understand. It won’t happen again.",
+        "instructionEn": "React."
+      },
+      {
+        "speaker": "Granne",
+        "id": "s09_t4",
+        "text": "Jag måste gå till jobbet tidigt.",
+        "marked": "Ja<s class=\"sil\">g</s> måste gå till jobbet tidi<s class=\"sil\">g</s>t.",
+        "en": "I have to go to work early."
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Lova något.",
+        "alternatives": [
+          {
+            "id": "s09_t5_a2",
+            "text": "Jag lovar att vara tystare.",
+            "marked": "Ja<s class=\"sil\">g</s> lovar att vara tystare.",
+            "en": "I promise to be quieter."
+          },
+          {
+            "id": "s09_t5_a3",
+            "text": "Nästa gång slutar vi klockan tio.",
+            "marked": "Nästa gång slutar vi klockan tio.",
+            "en": "Next time we’ll finish at ten."
+          }
+        ],
+        "id": "s09_t5_a1",
+        "text": "Nästa gång säger jag till innan.",
+        "marked": "Nästa gång säger ja<s class=\"sil\">g</s> till innan.",
+        "en": "Next time I’ll let you know beforehand.",
+        "instructionEn": "Make a promise."
+      },
+      {
+        "speaker": "Granne",
+        "id": "s09_t6",
+        "text": "Okej. Tack för att du förstår.",
+        "marked": "Okej. Tack för att du förstår.",
+        "en": "OK. Thanks for understanding."
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Bjud grannen på något.",
+        "alternatives": [
+          {
+            "id": "s09_t7_a2",
+            "text": "Kom in på en kopp kaffe någon dag.",
+            "marked": "Kom in på en kopp kaffe nå<s class=\"sil\">go</s>n da<s class=\"sil\">g</s>.",
+            "en": "Come in for a cup of coffee one day."
+          },
+          {
+            "id": "s09_t7_a3",
+            "text": "Här, ta lite kakor.",
+            "marked": "Här, ta lite kakor.",
+            "en": "Here, have some biscuits."
+          }
+        ],
+        "id": "s09_t7_a1",
+        "text": "Vill du ha lite kaka? Vi har kvar.",
+        "marked": "Vill du ha lite kaka? Vi har kvar.",
+        "en": "Would you like some cake? We’ve got some left.",
+        "instructionEn": "Offer your neighbour something."
+      },
+      {
+        "speaker": "Granne",
+        "id": "s09_t8",
+        "text": "Åh, vad snällt av dig!",
+        "marked": "Åh, va<s class=\"sil\">d</s> snällt a<s class=\"sil\">v</s> di<s class=\"sil\">g</s>!",
+        "en": "Oh, that’s so kind of you!"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Avsluta.",
+        "alternatives": [
+          {
+            "id": "s09_t9_a2",
+            "text": "Hej då, och förlåt igen.",
+            "marked": "Hej då, o<s class=\"sil\">ch</s> förlåt igen.",
+            "en": "Bye, and sorry again."
+          },
+          {
+            "id": "s09_t9_a3",
+            "text": "Vi ses!",
+            "marked": "Vi ses!",
+            "en": "See you!"
+          }
+        ],
+        "id": "s09_t9_a1",
+        "text": "Ha en bra dag!",
+        "marked": "Ha en bra da<s class=\"sil\">g</s>!",
+        "en": "Have a nice day!",
+        "instructionEn": "End the conversation."
+      },
+      {
+        "speaker": "Granne",
+        "id": "s09_t10",
+        "text": "Hej då!",
+        "marked": "Hej då!",
+        "en": "Bye!"
+      }
+    ],
+    "titleEn": "A neighbour complains",
+    "questionsEn": [
+      "You had guests over last night. Your neighbour knocks on your door."
+    ]
+  },
+  {
+    "id": "s03",
+    "number": 27,
+    "title": "Kranen läcker",
+    "questions": [
+      "Kranen i ditt kök läcker. Du ringer till fastighetsskötaren."
+    ],
+    "lines": [
+      {
+        "speaker": "Fastighetsskötaren",
+        "id": "s03_t0",
+        "text": "Fastighetsservice, Jonas.",
+        "marked": "Fastighetsservice, Jonas.",
+        "en": "Building maintenance, Jonas speaking."
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Presentera dig och berätta om problemet.",
+        "alternatives": [
+          {
+            "id": "s03_t1_a2",
+            "text": "Hej, det är Mubas. Kranen i köket läcker. Det kommer vatten hela tiden.",
+            "marked": "Hej, de<s class=\"sil\">t</s> är Mubas. Kranen i köket läcker. <span class=\"xtra\">De<s class=\"sil\">t</s> kommer vatten hela tiden.</span>",
+            "en": "Hi, it’s Mubas. The kitchen tap is leaking. Water keeps coming out.",
+            "extraEn": "Water keeps coming out."
+          },
+          {
+            "id": "s03_t1_a3",
+            "text": "Hej, jag heter Mubas och bor på Solvägen fem. Kranen i köket läcker. Jag kan inte använda köket.",
+            "marked": "Hej, ja<s class=\"sil\">g</s> heter Mubas o<s class=\"sil\">ch</s> bor på Solvägen fem. Kranen i köket läcker. <span class=\"xtra\">Ja<s class=\"sil\">g</s> kan inte använda köket.</span>",
+            "en": "Hi, my name’s Mubas and I live at Solvägen 5. The kitchen tap is leaking. I can’t use the kitchen.",
+            "extraEn": "I can’t use the kitchen."
+          }
+        ],
+        "id": "s03_t1_a1",
+        "text": "Hej, jag heter Mubas. Kranen i mitt kök läcker. Det kommer vatten på golvet.",
+        "marked": "Hej, ja<s class=\"sil\">g</s> heter Mubas. Kranen i mitt kök läcker. <span class=\"xtra\">De<s class=\"sil\">t</s> kommer vatten på golvet.</span>",
+        "en": "Hi, my name’s Mubas. The tap in my kitchen is leaking. Water is getting on the floor.",
+        "extraEn": "Water is getting on the floor.",
+        "instructionEn": "Introduce yourself and explain the problem."
+      },
+      {
+        "speaker": "Fastighetsskötaren",
+        "id": "s03_t2",
+        "text": "Okej. Sedan när har den läckt?",
+        "marked": "Okej. Se<s class=\"sil\">da</s>n när har den läckt?",
+        "en": "OK. How long has it been leaking?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara.",
+        "alternatives": [
+          {
+            "id": "s03_t3_a2",
+            "text": "I två dagar.",
+            "marked": "I två dagar.",
+            "en": "For two days."
+          },
+          {
+            "id": "s03_t3_a3",
+            "text": "Sedan i dag på morgonen.",
+            "marked": "Se<s class=\"sil\">da</s>n i da<s class=\"sil\">g</s> på morgonen.",
+            "en": "Since this morning."
+          }
+        ],
+        "id": "s03_t3_a1",
+        "text": "Sedan i går kväll.",
+        "marked": "Se<s class=\"sil\">da</s>n i går kväll.",
+        "en": "Since last night.",
+        "instructionEn": "Reply."
+      },
+      {
+        "speaker": "Fastighetsskötaren",
+        "id": "s03_t4",
+        "text": "Jag kan komma i morgon förmiddag. Är du hemma då?",
+        "marked": "Ja<s class=\"sil\">g</s> kan komma i morgon förmiddag. Är du hemma då?",
+        "en": "I can come tomorrow morning. Will you be home then?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara nekande och berätta när du är hemma.",
+        "alternatives": [
+          {
+            "id": "s03_t5_a2",
+            "text": "Nej, då jobbar jag. Jag är hemma på eftermiddagen, efter fyra. Går det bra för dig?",
+            "marked": "Nej, då jobbar ja<s class=\"sil\">g</s>. Ja<s class=\"sil\">g</s> är hemma på eftermiddagen, efter fyra. <span class=\"xtra\">Går de<s class=\"sil\">t</s> bra för di<s class=\"sil\">g</s>?</span>",
+            "en": "No, I’ll be at work then. I’ll be home in the afternoon, after four. Does that work for you?",
+            "extraEn": "Does that work for you?"
+          },
+          {
+            "id": "s03_t5_a3",
+            "text": "Tyvärr inte, men jag är hemma från klockan fem. Jag har ett möte på förmiddagen.",
+            "marked": "Tyvärr inte, men ja<s class=\"sil\">g</s> är hemma från klockan fem. <span class=\"xtra\">Ja<s class=\"sil\">g</s> har ett möte på förmiddagen.</span>",
+            "en": "Unfortunately not, but I’ll be home from five onwards. I have a meeting in the morning.",
+            "extraEn": "I have a meeting in the morning."
+          }
+        ],
+        "id": "s03_t5_a1",
+        "text": "Tyvärr inte. Jag är hemma efter klockan fyra. Jag jobbar till tre i morgon.",
+        "marked": "Tyvärr inte. Ja<s class=\"sil\">g</s> är hemma efter klockan fyra. <span class=\"xtra\">Ja<s class=\"sil\">g</s> jobbar till tre i morgon.</span>",
+        "en": "Unfortunately not. I’ll be home after four. I’m working until three tomorrow.",
+        "extraEn": "I’m working until three tomorrow.",
+        "instructionEn": "Say no and explain when you’ll be home."
+      },
+      {
+        "speaker": "Fastighetsskötaren",
+        "id": "s03_t6",
+        "text": "Det går bra. Jag kommer klockan fem.",
+        "marked": "De<s class=\"sil\">t</s> går bra. Ja<s class=\"sil\">g</s> kommer klockan fem.",
+        "en": "That’s fine. I’ll come at five."
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Fråga om något.",
+        "alternatives": [
+          {
+            "id": "s03_t7_a2",
+            "text": "Okej. Kostar det något?",
+            "marked": "Okej. Kostar de<s class=\"sil\">t</s> nå<s class=\"sil\">go</s>t?",
+            "en": "OK. Will it cost anything?"
+          },
+          {
+            "id": "s03_t7_a3",
+            "text": "Hur lång tid tar det och vad kostar det?",
+            "marked": "Hur lång tid tar de<s class=\"sil\">t</s> o<s class=\"sil\">ch</s> va<s class=\"sil\">d</s> kostar de<s class=\"sil\">t</s>?",
+            "en": "How long will it take and how much will it cost?"
+          }
+        ],
+        "id": "s03_t7_a1",
+        "text": "Bra. Hur länge tar det?",
+        "marked": "Bra. Hur länge tar de<s class=\"sil\">t</s>?",
+        "en": "Great. How long will it take?",
+        "instructionEn": "Ask a question."
+      },
+      {
+        "speaker": "Fastighetsskötaren",
+        "id": "s03_t8",
+        "text": "Det tar bara en halvtimme och det kostar inget.",
+        "marked": "De<s class=\"sil\">t</s> tar bara en halvtimme o<s class=\"sil\">ch</s> de<s class=\"sil\">t</s> kostar inget.",
+        "en": "It’ll only take half an hour and it’s free."
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Tacka och avsluta.",
+        "alternatives": [
+          {
+            "id": "s03_t9_a2",
+            "text": "Mycket bra, tack för hjälpen. Hej då!",
+            "marked": "Mycket bra, tack för <s class=\"sil\">h</s>jälpen. Hej då!",
+            "en": "Very good, thanks for your help. Goodbye!"
+          },
+          {
+            "id": "s03_t9_a3",
+            "text": "Toppen, tack! Vi ses i morgon.",
+            "marked": "Toppen, tack! Vi ses i morgon.",
+            "en": "Great, thanks! See you tomorrow."
+          }
+        ],
+        "id": "s03_t9_a1",
+        "text": "Vad bra! Tack så mycket.",
+        "marked": "Va<s class=\"sil\">d</s> bra! Tack så mycket.",
+        "en": "That’s great! Thanks very much.",
+        "instructionEn": "Say thank you and end the call."
+      },
+      {
+        "speaker": "Fastighetsskötaren",
+        "id": "s03_t10",
+        "text": "Hej då!",
+        "marked": "Hej då!",
+        "en": "Goodbye!"
+      }
+    ],
+    "titleEn": "A leaking tap",
+    "questionsEn": [
+      "The tap in your kitchen is leaking. You call the building caretaker."
+    ]
+  },
+  {
+    "id": "s26",
+    "number": 28,
+    "title": "Disponenten ringer om oljud",
+    "questions": [
+      "En granne har klagat på oljud från din lägenhet. Disponenten ringer dig. Börja med att svara i telefonen."
+    ],
+    "lines": [
+      {
+        "speaker": "Du",
+        "instruction": "Svara i telefonen.",
+        "alternatives": [
+          {
+            "id": "s26_t0_a2",
+            "text": "Hej, Mubas här.",
+            "marked": "Hej, Mubas här.",
+            "en": "Hi, Mubas here."
+          },
+          {
+            "id": "s26_t0_a3",
+            "text": "Hallå?",
+            "marked": "Hallå?",
+            "en": "Hello?"
+          }
+        ],
+        "id": "s26_t0_a1",
+        "text": "Hallå, det är Mubas.",
+        "marked": "Hallå, de<s class=\"sil\">t</s> är Mubas.",
+        "en": "Hello, it’s Mubas.",
+        "instructionEn": "Answer the phone."
+      },
+      {
+        "speaker": "DISPONENT",
+        "id": "s26_t1",
+        "text": "Det är disponent Virtanen. En granne har klagat på oljud från din lägenhet. Hade ni en fest?",
+        "marked": "De<s class=\"sil\">t</s> är disponent Virtanen. En granne har klagat på oljud från din lägenhet. Hade ni en fest?",
+        "en": "This is Virtanen, the property manager. A neighbour has complained about noise from your flat. Did you have a party?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara och berätta vilken typ av fest du hade.",
+        "alternatives": [
+          {
+            "id": "s26_t2_a2",
+            "text": "Ja, vi hade en liten middag med vänner. Vi var bara sex personer.",
+            "marked": "Ja, vi hade en liten middag me<s class=\"sil\">d</s> vänner. <span class=\"xtra\">Vi var bara sex personer.</span>",
+            "en": "Yes, we had a small dinner with friends. There were only six of us.",
+            "extraEn": "There were only six of us."
+          },
+          {
+            "id": "s26_t2_a3",
+            "text": "Ja, min bror tog examen, så vi firade. Hela familjen var här.",
+            "marked": "Ja, min bror tog examen, så vi firade. <span class=\"xtra\">Hela familjen var här.</span>",
+            "en": "Yes, my brother graduated, so we celebrated. The whole family was here.",
+            "extraEn": "The whole family was here."
+          }
+        ],
+        "id": "s26_t2_a1",
+        "text": "Ja, det var en fest för min födelsedag. Vi var ungefär tjugo personer.",
+        "marked": "Ja, de<s class=\"sil\">t</s> var en fest för min födelsedag. <span class=\"xtra\">Vi var ungefär tjugo personer.</span>",
+        "en": "Yes, it was my birthday party. There were about twenty of us.",
+        "extraEn": "There were about twenty of us.",
+        "instructionEn": "Reply and explain what kind of party you had."
+      },
+      {
+        "speaker": "DISPONENT",
+        "id": "s26_t3",
+        "text": "Jag förstår. När åkte gästerna hem?",
+        "marked": "Ja<s class=\"sil\">g</s> förstår. När åkte gästerna hem?",
+        "en": "I see. When did your guests go home?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara på frågan.",
+        "alternatives": [
+          {
+            "id": "s26_t4_a2",
+            "text": "Ungefär klockan tolv på natten.",
+            "marked": "Ungefär klockan tolv på natten.",
+            "en": "Around midnight."
+          },
+          {
+            "id": "s26_t4_a3",
+            "text": "Före klockan tolv.",
+            "marked": "Före klockan tolv.",
+            "en": "Before midnight."
+          }
+        ],
+        "id": "s26_t4_a1",
+        "text": "Klockan elva.",
+        "marked": "Klockan elva.",
+        "en": "At eleven.",
+        "instructionEn": "Answer the question."
+      },
+      {
+        "speaker": "DISPONENT",
+        "id": "s26_t5",
+        "text": "Enligt grannen pågick ljudet till klockan fem på morgonen. Vad säger du om det?",
+        "marked": "Enli<s class=\"sil\">g</s>t grannen pågick <s class=\"sil\">l</s>judet till klockan fem på morgonen. Va<s class=\"sil\">d</s> säger du om de<s class=\"sil\">t</s>?",
+        "en": "According to your neighbour, the noise went on until five in the morning. What do you have to say about that?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Du håller inte med.",
+        "alternatives": [
+          {
+            "id": "s26_t6_a2",
+            "text": "Nej, det är inte sant. Det var tyst efter tolv.",
+            "marked": "Nej, de<s class=\"sil\">t</s> är inte sant. De<s class=\"sil\">t</s> var tyst efter tolv.",
+            "en": "No, that’s not true. It was quiet after midnight."
+          },
+          {
+            "id": "s26_t6_a3",
+            "text": "Jag håller inte med. Vi slutade tidigt.",
+            "marked": "Ja<s class=\"sil\">g</s> håller inte me<s class=\"sil\">d</s>. Vi slutade tidi<s class=\"sil\">g</s>t.",
+            "en": "I disagree. We finished early."
+          }
+        ],
+        "id": "s26_t6_a1",
+        "text": "Det stämmer inte. Vid tolv hade alla gått hem.",
+        "marked": "De<s class=\"sil\">t</s> stämmer inte. Vid tolv hade alla gått hem.",
+        "en": "That’s not right. Everyone had gone home by midnight.",
+        "instructionEn": "Disagree."
+      },
+      {
+        "speaker": "DISPONENT",
+        "id": "s26_t7",
+        "text": "Det är svårt för mig att veta vad som är sant. Har du haft problem med grannarna tidigare?",
+        "marked": "De<s class=\"sil\">t</s> är svårt för mi<s class=\"sil\">g</s> att veta va<s class=\"sil\">d</s> som är sant. Har du haft problem me<s class=\"sil\">d</s> grannarna tidigare?",
+        "en": "It’s hard for me to tell what’s true. Have you had problems with your neighbours before?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara på frågan.",
+        "alternatives": [
+          {
+            "id": "s26_t8_a2",
+            "text": "Nej, det är första gången.",
+            "marked": "Nej, de<s class=\"sil\">t</s> är första gången.",
+            "en": "No, this is the first time."
+          },
+          {
+            "id": "s26_t8_a3",
+            "text": "Nej, vi har det bra med grannarna.",
+            "marked": "Nej, vi har de<s class=\"sil\">t</s> bra me<s class=\"sil\">d</s> grannarna.",
+            "en": "No, we get on well with our neighbours."
+          }
+        ],
+        "id": "s26_t8_a1",
+        "text": "Nej, aldrig.",
+        "marked": "Nej, aldri<s class=\"sil\">g</s>.",
+        "en": "No, never.",
+        "instructionEn": "Answer the question."
+      },
+      {
+        "speaker": "DISPONENT",
+        "id": "s26_t9",
+        "text": "Och hyr du eller äger du bostaden?",
+        "marked": "O<s class=\"sil\">ch</s> hyr du eller äger du bostaden?",
+        "en": "And do you rent or own your home?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara på frågan.",
+        "alternatives": [
+          {
+            "id": "s26_t10_a2",
+            "text": "Jag äger den.",
+            "marked": "Ja<s class=\"sil\">g</s> äger den.",
+            "en": "I own it."
+          },
+          {
+            "id": "s26_t10_a3",
+            "text": "Jag hyr lägenheten.",
+            "marked": "Ja<s class=\"sil\">g</s> hyr lägenheten.",
+            "en": "I rent the flat."
+          }
+        ],
+        "id": "s26_t10_a1",
+        "text": "Jag hyr den.",
+        "marked": "Ja<s class=\"sil\">g</s> hyr den.",
+        "en": "I rent it.",
+        "instructionEn": "Answer the question."
+      },
+      {
+        "speaker": "DISPONENT",
+        "id": "s26_t11",
+        "text": "Den här gången blir det bara en varning. Nästa gång kan du sätta upp en lapp i trappan före festen.",
+        "marked": "Den här gången blir de<s class=\"sil\">t</s> bara en varning. Nästa gång kan du sätta upp en lapp i trappan före festen.",
+        "en": "This time you’ll just get a warning. Next time you can put up a note in the stairwell before the party."
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara.",
+        "alternatives": [
+          {
+            "id": "s26_t12_a2",
+            "text": "Bra, det ska jag göra.",
+            "marked": "Bra, de<s class=\"sil\">t</s> ska ja<s class=\"sil\">g</s> göra.",
+            "en": "Good, I’ll do that."
+          },
+          {
+            "id": "s26_t12_a3",
+            "text": "Jag förstår. Förlåt för besväret.",
+            "marked": "Ja<s class=\"sil\">g</s> förstår. Förlåt för besväret.",
+            "en": "I understand. Sorry for the trouble."
+          }
+        ],
+        "id": "s26_t12_a1",
+        "text": "Okej, det gör jag. Tack.",
+        "marked": "Okej, de<s class=\"sil\">t</s> gör ja<s class=\"sil\">g</s>. Tack.",
+        "en": "OK, I’ll do that. Thanks.",
+        "instructionEn": "Reply."
+      },
+      {
+        "speaker": "DISPONENT",
+        "id": "s26_t13",
+        "text": "Bra. Tack och ha en bra dag.",
+        "marked": "Bra. Tack o<s class=\"sil\">ch</s> ha en bra da<s class=\"sil\">g</s>.",
+        "en": "Good. Thanks and have a nice day."
+      }
+    ],
+    "titleEn": "The property manager calls about noise",
+    "questionsEn": [
+      "A neighbour has complained about noise from your flat. The property manager calls you. Start by answering the phone."
+    ]
+  },
+  {
+    "id": "s49",
+    "number": 29,
+    "title": "Hemförsäkringen",
+    "questions": [
+      "Ett problem har uppstått i ditt hem. Du vill använda din hemförsäkring."
+    ],
+    "lines": [
+      {
+        "speaker": "Tjänsteman",
+        "id": "s49_t0",
+        "text": "Försäkringsbolaget Trygg, hur kan jag hjälpa dig?",
+        "marked": "Försäkringsbolaget Trygg, hur kan ja<s class=\"sil\">g</s> <s class=\"sil\">h</s>jälpa di<s class=\"sil\">g</s>?",
+        "en": "Trygg Insurance, how can I help you?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Hälsa och berätta om ditt ärende.",
+        "alternatives": [
+          {
+            "id": "s49_t1_a2",
+            "text": "Hej! Det kommer vatten från taket i mitt badrum. Jag vill använda min hemförsäkring. Jag tror att det kommer från grannen.",
+            "marked": "Hej! De<s class=\"sil\">t</s> kommer vatten från taket i mitt badrum. Ja<s class=\"sil\">g</s> vill använda min hemförsäkring. <span class=\"xtra\">Ja<s class=\"sil\">g</s> tror att de<s class=\"sil\">t</s> kommer från grannen.</span>",
+            "en": "Hi! Water is coming through my bathroom ceiling. I’d like to make a claim on my home insurance. I think it’s coming from my neighbour’s flat.",
+            "extraEn": "I think it’s coming from my neighbour’s flat."
+          },
+          {
+            "id": "s49_t1_a3",
+            "text": "Hej! Det är vatten på golvet i mitt kök. Jag vill använda min hemförsäkring. Jag har aldrig haft ett sådant problem förut.",
+            "marked": "Hej! De<s class=\"sil\">t</s> är vatten på golvet i mitt kök. Ja<s class=\"sil\">g</s> vill använda min hemförsäkring. <span class=\"xtra\">Ja<s class=\"sil\">g</s> har aldri<s class=\"sil\">g</s> haft ett sådant problem förut.</span>",
+            "en": "Hi! There’s water on my kitchen floor. I’d like to make a claim on my home insurance. I’ve never had a problem like this before.",
+            "extraEn": "I’ve never had a problem like this before."
+          }
+        ],
+        "id": "s49_t1_a1",
+        "text": "Hej! Det har kommit mycket vatten i mitt kök. Jag vill använda min hemförsäkring. Golvet är trasigt.",
+        "marked": "Hej! De<s class=\"sil\">t</s> har kommit mycket vatten i mitt kök. Ja<s class=\"sil\">g</s> vill använda min hemförsäkring. <span class=\"xtra\">Golvet är trasigt.</span>",
+        "en": "Hi! A lot of water has got into my kitchen. I’d like to make a claim on my home insurance. The floor is damaged.",
+        "extraEn": "The floor is damaged.",
+        "instructionEn": "Say hello and explain why you’re calling."
+      },
+      {
+        "speaker": "Tjänsteman",
+        "id": "s49_t2",
+        "text": "Oj, vad tråkigt. När och hur märkte du det?",
+        "marked": "Oj, va<s class=\"sil\">d</s> tråki<s class=\"sil\">g</s>t. När o<s class=\"sil\">ch</s> hur märkte du de<s class=\"sil\">t</s>?",
+        "en": "Oh, I’m sorry to hear that. When and how did you notice it?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara.",
+        "alternatives": [
+          {
+            "id": "s49_t3_a2",
+            "text": "Jag såg vatten på golvet i dag på morgonen.",
+            "marked": "Ja<s class=\"sil\">g</s> såg vatten på golvet i da<s class=\"sil\">g</s> på morgonen.",
+            "en": "I saw water on the floor this morning."
+          },
+          {
+            "id": "s49_t3_a3",
+            "text": "För två dagar sedan såg jag vatten på golvet.",
+            "marked": "För två dagar se<s class=\"sil\">da</s>n såg ja<s class=\"sil\">g</s> vatten på golvet.",
+            "en": "I saw water on the floor two days ago."
+          }
+        ],
+        "id": "s49_t3_a1",
+        "text": "I går kväll. Golvet var fullt av vatten.",
+        "marked": "I går kväll. Golvet var fullt a<s class=\"sil\">v</s> vatten.",
+        "en": "Last night. The floor was covered in water.",
+        "instructionEn": "Reply."
+      },
+      {
+        "speaker": "Tjänsteman",
+        "id": "s49_t4",
+        "text": "Kan du säga ditt namn och din adress, så letar jag fram din försäkring?",
+        "marked": "Kan du säga ditt namn o<s class=\"sil\">ch</s> din adress, så letar ja<s class=\"sil\">g</s> fram din försäkring?",
+        "en": "Could you tell me your name and address so I can look up your policy?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara.",
+        "alternatives": [
+          {
+            "id": "s49_t5_a2",
+            "text": "Jag heter Mubas Saeed och bor på Storgatan fem.",
+            "marked": "Ja<s class=\"sil\">g</s> heter Mubas Saeed o<s class=\"sil\">ch</s> bor på Storgatan fem.",
+            "en": "My name’s Mubas Saeed and I live at Storgatan 5."
+          },
+          {
+            "id": "s49_t5_a3",
+            "text": "Mubas Saeed. Storgatan fem.",
+            "marked": "Mubas Saeed. Storgatan fem.",
+            "en": "Mubas Saeed. Storgatan 5."
+          }
+        ],
+        "id": "s49_t5_a1",
+        "text": "Mubas Saeed, Storgatan fem i Esbo.",
+        "marked": "Mubas Saeed, Storgatan fem i Esbo.",
+        "en": "Mubas Saeed, Storgatan 5 in Espoo.",
+        "instructionEn": "Reply."
+      },
+      {
+        "speaker": "Tjänsteman",
+        "id": "s49_t6",
+        "text": "Tack. Tyvärr är den senaste räkningen inte betald, så försäkringen gäller inte just nu.",
+        "marked": "Tack. Tyvärr är den senaste räkningen inte betald, så försäkringen gäller inte just nu.",
+        "en": "Thanks. Unfortunately, the last bill hasn’t been paid, so your insurance isn’t valid at the moment."
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara och säg att du inte har fått räkningen.",
+        "alternatives": [
+          {
+            "id": "s49_t7_a2",
+            "text": "Jag har inte fått den räkningen.",
+            "marked": "Ja<s class=\"sil\">g</s> har inte fått den räkningen.",
+            "en": "I haven’t received that bill."
+          },
+          {
+            "id": "s49_t7_a3",
+            "text": "Jag har aldrig fått den räkningen.",
+            "marked": "Ja<s class=\"sil\">g</s> har aldri<s class=\"sil\">g</s> fått den räkningen.",
+            "en": "I never got that bill."
+          }
+        ],
+        "id": "s49_t7_a1",
+        "text": "Men jag har inte fått någon räkning.",
+        "marked": "Men ja<s class=\"sil\">g</s> har inte fått nå<s class=\"sil\">go</s>n räkning.",
+        "en": "But I haven’t received a bill.",
+        "instructionEn": "Reply and say you haven’t received the bill."
+      },
+      {
+        "speaker": "Tjänsteman",
+        "id": "s49_t8",
+        "text": "Verkligen? Räkningen skickades för två månader sedan, och en påminnelse tre veckor senare.",
+        "marked": "Verkli<s class=\"sil\">g</s>en? Räkningen skickades för två månader se<s class=\"sil\">da</s>n, o<s class=\"sil\">ch</s> en påminnelse tre veckor senare.",
+        "en": "Really? We sent the bill two months ago and a reminder three weeks later."
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara och säg att du har haft problem med posten.",
+        "alternatives": [
+          {
+            "id": "s49_t9_a2",
+            "text": "Posten kommer inte alltid till mig.",
+            "marked": "Posten kommer inte alltid till mi<s class=\"sil\">g</s>.",
+            "en": "My post doesn’t always reach me."
+          },
+          {
+            "id": "s49_t9_a3",
+            "text": "Många brev har försvunnit på sistone.",
+            "marked": "Många brev har försvunnit på sistone.",
+            "en": "A lot of letters have gone missing lately."
+          }
+        ],
+        "id": "s49_t9_a1",
+        "text": "Jag har haft problem med posten.",
+        "marked": "Ja<s class=\"sil\">g</s> har haft problem me<s class=\"sil\">d</s> posten.",
+        "en": "I’ve had problems with the post.",
+        "instructionEn": "Reply and say you’ve had problems with the post."
+      },
+      {
+        "speaker": "Tjänsteman",
+        "id": "s49_t10",
+        "text": "Ja, posten har varit dålig på sistone. Du har alltid betalat i tid, så vi försöker lösa det. Kan du komma till vårt kontor?",
+        "marked": "Ja, posten har varit dåli<s class=\"sil\">g</s> på sistone. Du har alltid betalat i tid, så vi försöker lösa de<s class=\"sil\">t</s>. Kan du komma till vårt kontor?",
+        "en": "Yes, the postal service has been poor lately. You’ve always paid on time, so we’ll try to sort it out. Can you come to our office?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara och säg när du kan komma.",
+        "alternatives": [
+          {
+            "id": "s49_t11_a2",
+            "text": "Ja, på fredag efter klockan tolv.",
+            "marked": "Ja, på fredag efter klockan tolv.",
+            "en": "Yes, on Friday after twelve."
+          },
+          {
+            "id": "s49_t11_a3",
+            "text": "Ja, jag kan komma i dag efter fyra.",
+            "marked": "Ja, ja<s class=\"sil\">g</s> kan komma i da<s class=\"sil\">g</s> efter fyra.",
+            "en": "Yes, I can come today after four."
+          }
+        ],
+        "id": "s49_t11_a1",
+        "text": "Ja, i morgon klockan tio.",
+        "marked": "Ja, i morgon klockan tio.",
+        "en": "Yes, tomorrow at ten.",
+        "instructionEn": "Reply and say when you can come."
+      },
+      {
+        "speaker": "Tjänsteman",
+        "id": "s49_t12",
+        "text": "Okej. Jag skriver in det i kalendern. Vi ses då.",
+        "marked": "Okej. Ja<s class=\"sil\">g</s> skriver in de<s class=\"sil\">t</s> i kalendern. Vi ses då.",
+        "en": "OK. I’ll put it in the calendar. See you then."
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Tacka och avsluta samtalet.",
+        "alternatives": [
+          {
+            "id": "s49_t13_a2",
+            "text": "Tack för hjälpen!",
+            "marked": "Tack för <s class=\"sil\">h</s>jälpen!",
+            "en": "Thanks for your help!"
+          },
+          {
+            "id": "s49_t13_a3",
+            "text": "Tack för hjälpen. Vi ses då!",
+            "marked": "Tack för <s class=\"sil\">h</s>jälpen. Vi ses då!",
+            "en": "Thanks for your help. See you then!"
+          }
+        ],
+        "id": "s49_t13_a1",
+        "text": "Tack så mycket. Hej då!",
+        "marked": "Tack så mycket. Hej då!",
+        "en": "Thank you very much. Goodbye!",
+        "instructionEn": "Say thank you and end the call."
+      }
+    ],
+    "titleEn": "Home insurance",
+    "questionsEn": [
+      "Something has gone wrong at home. You want to make a claim on your home insurance."
+    ]
+  },
+  {
+    "id": "s11",
+    "number": 30,
+    "title": "Sjuk – ring chefen",
+    "questions": [
+      "Du är sjuk och kan inte komma till jobbet. Du ringer din chef."
+    ],
+    "lines": [
+      {
+        "speaker": "Chefen",
+        "id": "s11_t0",
+        "text": "Hej, det är Maria.",
+        "marked": "Hej, de<s class=\"sil\">t</s> är Maria.",
+        "en": "Hi, it’s Maria."
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Presentera dig och säg varför du ringer.",
+        "alternatives": [
+          {
+            "id": "s11_t1_a2",
+            "text": "Hej Maria, det är Mubas. Jag kan inte komma till jobbet i dag.",
+            "marked": "Hej Maria, de<s class=\"sil\">t</s> är Mubas. Ja<s class=\"sil\">g</s> kan inte komma till jobbet i da<s class=\"sil\">g</s>.",
+            "en": "Hi Maria, it’s Mubas. I can’t come to work today."
+          },
+          {
+            "id": "s11_t1_a3",
+            "text": "Hej, det är Mubas. Tyvärr mår jag inte bra.",
+            "marked": "Hej, de<s class=\"sil\">t</s> är Mubas. Tyvärr mår ja<s class=\"sil\">g</s> inte bra.",
+            "en": "Hi, it’s Mubas. Unfortunately, I’m not feeling well."
+          }
+        ],
+        "id": "s11_t1_a1",
+        "text": "Hej, det är Mubas. Jag är sjuk i dag.",
+        "marked": "Hej, de<s class=\"sil\">t</s> är Mubas. Ja<s class=\"sil\">g</s> är sjuk i da<s class=\"sil\">g</s>.",
+        "en": "Hi, it’s Mubas. I’m ill today.",
+        "instructionEn": "Introduce yourself and say why you’re calling."
+      },
+      {
+        "speaker": "Chefen",
+        "id": "s11_t2",
+        "text": "Åh nej. Vad är det?",
+        "marked": "Åh nej. Va<s class=\"sil\">d</s> är de<s class=\"sil\">t</s>?",
+        "en": "Oh no. What’s wrong?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Berätta.",
+        "alternatives": [
+          {
+            "id": "s11_t3_a2",
+            "text": "Jag har hög feber.",
+            "marked": "Ja<s class=\"sil\">g</s> har hög feber.",
+            "en": "I’ve got a high fever."
+          },
+          {
+            "id": "s11_t3_a3",
+            "text": "Jag har ont i magen.",
+            "marked": "Ja<s class=\"sil\">g</s> har ont i magen.",
+            "en": "I’ve got a stomach ache."
+          }
+        ],
+        "id": "s11_t3_a1",
+        "text": "Jag har feber och ont i huvudet.",
+        "marked": "Ja<s class=\"sil\">g</s> har feber o<s class=\"sil\">ch</s> ont i huvudet.",
+        "en": "I’ve got a fever and a headache.",
+        "instructionEn": "Explain."
+      },
+      {
+        "speaker": "Chefen",
+        "id": "s11_t4",
+        "text": "Hur länge tror du att du är borta?",
+        "marked": "Hur länge tror du att du är borta?",
+        "en": "How long do you think you’ll be off?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara.",
+        "alternatives": [
+          {
+            "id": "s11_t5_a2",
+            "text": "Jag hoppas att jag kommer tillbaka på torsdag.",
+            "marked": "Ja<s class=\"sil\">g</s> hoppas att ja<s class=\"sil\">g</s> kommer tillbaka på torsdag.",
+            "en": "I hope to be back on Thursday."
+          },
+          {
+            "id": "s11_t5_a3",
+            "text": "Jag vet inte än. Jag ringer i morgon.",
+            "marked": "Ja<s class=\"sil\">g</s> vet inte än. Ja<s class=\"sil\">g</s> ringer i morgon.",
+            "en": "I don’t know yet. I’ll call tomorrow."
+          }
+        ],
+        "id": "s11_t5_a1",
+        "text": "Kanske två dagar.",
+        "marked": "Kanske två dagar.",
+        "en": "Maybe two days.",
+        "instructionEn": "Reply."
+      },
+      {
+        "speaker": "Chefen",
+        "id": "s11_t6",
+        "text": "Okej. Kan någon ta hand om ditt möte i dag?",
+        "marked": "Okej. Kan nå<s class=\"sil\">go</s>n ta hand om ditt möte i da<s class=\"sil\">g</s>?",
+        "en": "OK. Can someone take care of your meeting today?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara och föreslå något.",
+        "alternatives": [
+          {
+            "id": "s11_t7_a2",
+            "text": "Nej, ingen kan ta mötet. Kan vi flytta det till nästa vecka? Jag ringer kunden och säger det.",
+            "marked": "Nej, ingen kan ta mötet. Kan vi flytta de<s class=\"sil\">t</s> till nästa vecka? <span class=\"xtra\">Ja<s class=\"sil\">g</s> ringer kunden o<s class=\"sil\">ch</s> säger de<s class=\"sil\">t</s>.</span>",
+            "en": "No, no one can take the meeting. Can we move it to next week? I’ll call the client and let them know.",
+            "extraEn": "I’ll call the client and let them know."
+          },
+          {
+            "id": "s11_t7_a3",
+            "text": "Jag tror inte det. Jag kan mejla kunden och flytta mötet. Det är inget stort problem.",
+            "marked": "Ja<s class=\"sil\">g</s> tror inte de<s class=\"sil\">t</s>. Ja<s class=\"sil\">g</s> kan mejla kunden o<s class=\"sil\">ch</s> flytta mötet. <span class=\"xtra\">De<s class=\"sil\">t</s> är inget stort problem.</span>",
+            "en": "I don’t think so. I can email the client and reschedule the meeting. It’s not a big problem.",
+            "extraEn": "It’s not a big problem."
+          }
+        ],
+        "id": "s11_t7_a1",
+        "text": "Kanske kan Anna ta det? Hon vet allt om projektet. Jag skickar mina papper till henne.",
+        "marked": "Kanske kan Anna ta de<s class=\"sil\">t</s>? Hon vet allt om projektet. <span class=\"xtra\">Ja<s class=\"sil\">g</s> skickar mina papper till henne.</span>",
+        "en": "Maybe Anna could take it? She knows everything about the project. I’ll send her my documents.",
+        "extraEn": "I’ll send her my documents.",
+        "instructionEn": "Reply and make a suggestion."
+      },
+      {
+        "speaker": "Chefen",
+        "id": "s11_t8",
+        "text": "Bra. Krya på dig!",
+        "marked": "Bra. Krya på di<s class=\"sil\">g</s>!",
+        "en": "Good. Get well soon!"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Tacka och avsluta.",
+        "alternatives": [
+          {
+            "id": "s11_t9_a2",
+            "text": "Tack. Jag ringer i morgon.",
+            "marked": "Tack. Ja<s class=\"sil\">g</s> ringer i morgon.",
+            "en": "Thanks. I’ll call tomorrow."
+          },
+          {
+            "id": "s11_t9_a3",
+            "text": "Tack för att du förstår.",
+            "marked": "Tack för att du förstår.",
+            "en": "Thanks for understanding."
+          }
+        ],
+        "id": "s11_t9_a1",
+        "text": "Tack så mycket. Hej då!",
+        "marked": "Tack så mycket. Hej då!",
+        "en": "Thank you very much. Goodbye!",
+        "instructionEn": "Say thank you and end the call."
+      },
+      {
+        "speaker": "Chefen",
+        "id": "s11_t10",
+        "text": "Hej då!",
+        "marked": "Hej då!",
+        "en": "Bye!"
+      }
+    ],
+    "titleEn": "Calling your boss when you’re ill",
+    "questionsEn": [
+      "You’re ill and can’t come to work. You call your boss."
+    ]
+  },
+  {
+    "id": "s08",
+    "number": 31,
+    "title": "Planera ett möte",
+    "questions": [
+      "Din kollega vill planera ett möte med dig."
+    ],
+    "lines": [
+      {
+        "speaker": "Kollega",
+        "id": "s08_t0",
+        "text": "Hej! Har du tid för ett möte den här veckan?",
+        "marked": "Hej! Har du tid för ett möte den här veckan?",
+        "en": "Hi! Do you have time for a meeting this week?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara.",
+        "alternatives": [
+          {
+            "id": "s08_t1_a2",
+            "text": "Ja, gärna. Vilken dag?",
+            "marked": "Ja, gärna. Vilken da<s class=\"sil\">g</s>?",
+            "en": "Yes, I’d be happy to. Which day?"
+          },
+          {
+            "id": "s08_t1_a3",
+            "text": "Ja, men inte i dag.",
+            "marked": "Ja, men inte i da<s class=\"sil\">g</s>.",
+            "en": "Yes, but not today."
+          }
+        ],
+        "id": "s08_t1_a1",
+        "text": "Ja, självklart. När passar det dig?",
+        "marked": "Ja, självklart. När passar de<s class=\"sil\">t</s> di<s class=\"sil\">g</s>?",
+        "en": "Yes, of course. When would suit you?",
+        "instructionEn": "Reply."
+      },
+      {
+        "speaker": "Kollega",
+        "id": "s08_t2",
+        "text": "Passar det på onsdag klockan nio?",
+        "marked": "Passar de<s class=\"sil\">t</s> på onsdag klockan nio?",
+        "en": "Would Wednesday at nine work for you?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara nekande och föreslå en annan tid.",
+        "alternatives": [
+          {
+            "id": "s08_t3_a2",
+            "text": "Nej, då är jag hos läkaren. Går det på torsdag klockan ett? Då har jag tid hela eftermiddagen.",
+            "marked": "Nej, då är ja<s class=\"sil\">g</s> hos läkaren. Går de<s class=\"sil\">t</s> på torsdag klockan ett? <span class=\"xtra\">Då har ja<s class=\"sil\">g</s> tid hela eftermiddagen.</span>",
+            "en": "No, I’ll be at the doctor’s then. Would Thursday at one work? I’m free all afternoon then.",
+            "extraEn": "I’m free all afternoon then."
+          },
+          {
+            "id": "s08_t3_a3",
+            "text": "Tyvärr passar inte onsdag. Vad sägs om torsdag klockan ett? Jag är på en kurs på onsdag.",
+            "marked": "Tyvärr passar inte onsdag. Va<s class=\"sil\">d</s> sägs om torsdag klockan ett? <span class=\"xtra\">Ja<s class=\"sil\">g</s> är på en kurs på onsdag.</span>",
+            "en": "Unfortunately, Wednesday doesn’t work for me. How about Thursday at one? I’m on a course on Wednesday.",
+            "extraEn": "I’m on a course on Wednesday."
+          }
+        ],
+        "id": "s08_t3_a1",
+        "text": "Tyvärr inte. Kan vi ta torsdag klockan ett i stället? På onsdag har jag ett annat möte.",
+        "marked": "Tyvärr inte. Kan vi ta torsdag klockan ett i stället? <span class=\"xtra\">På onsdag har ja<s class=\"sil\">g</s> ett annat möte.</span>",
+        "en": "Unfortunately not. Could we do Thursday at one instead? I’ve got another meeting on Wednesday.",
+        "extraEn": "I’ve got another meeting on Wednesday.",
+        "instructionEn": "Say no and suggest another time."
+      },
+      {
+        "speaker": "Kollega",
+        "id": "s08_t4",
+        "text": "Torsdag klockan ett går bra. Vad vill du prata om?",
+        "marked": "Torsdag klockan ett går bra. Va<s class=\"sil\">d</s> vill du prata om?",
+        "en": "Thursday at one is fine. What would you like to talk about?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Berätta.",
+        "alternatives": [
+          {
+            "id": "s08_t5_a2",
+            "text": "Jag vill planera nästa månad. Vi har mycket att göra i januari.",
+            "marked": "Ja<s class=\"sil\">g</s> vill planera nästa månad. <span class=\"xtra\">Vi har mycket att göra i januari.</span>",
+            "en": "I’d like to plan for next month. We have a lot to do in January.",
+            "extraEn": "We have a lot to do in January."
+          },
+          {
+            "id": "s08_t5_a3",
+            "text": "Vi behöver prata om kunderna. Några kunder är inte nöjda.",
+            "marked": "Vi behöver prata om kunderna. <span class=\"xtra\">Nå<s class=\"sil\">g</s>ra kunder är inte nöjda.</span>",
+            "en": "We need to talk about our customers. Some customers aren’t happy.",
+            "extraEn": "Some customers aren’t happy."
+          }
+        ],
+        "id": "s08_t5_a1",
+        "text": "Vi måste prata om det nya projektet. Kunden vill ha en plan till nästa vecka.",
+        "marked": "Vi måste prata om de<s class=\"sil\">t</s> nya projektet. <span class=\"xtra\">Kunden vill ha en plan till nästa vecka.</span>",
+        "en": "We need to talk about the new project. The client wants a plan by next week.",
+        "extraEn": "The client wants a plan by next week.",
+        "instructionEn": "Explain."
+      },
+      {
+        "speaker": "Kollega",
+        "id": "s08_t6",
+        "text": "Okej. Ska jag boka ett rum?",
+        "marked": "Okej. Ska ja<s class=\"sil\">g</s> boka ett rum?",
+        "en": "OK. Shall I book a room?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara.",
+        "alternatives": [
+          {
+            "id": "s08_t7_a2",
+            "text": "Nej, jag bokar rummet.",
+            "marked": "Nej, ja<s class=\"sil\">g</s> bokar rummet.",
+            "en": "No, I’ll book the room."
+          },
+          {
+            "id": "s08_t7_a3",
+            "text": "Vi kan sitta i köket.",
+            "marked": "Vi kan sitta i köket.",
+            "en": "We can sit in the kitchen."
+          }
+        ],
+        "id": "s08_t7_a1",
+        "text": "Ja, tack. Det är bra.",
+        "marked": "Ja, tack. De<s class=\"sil\">t</s> är bra.",
+        "en": "Yes, please. That would be good.",
+        "instructionEn": "Reply."
+      },
+      {
+        "speaker": "Kollega",
+        "id": "s08_t8",
+        "text": "Bra. Ska vi bjuda chefen också?",
+        "marked": "Bra. Ska vi bjuda chefen också?",
+        "en": "Good. Shall we invite the boss too?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Ge din åsikt.",
+        "alternatives": [
+          {
+            "id": "s08_t9_a2",
+            "text": "Nej, inte den här gången.",
+            "marked": "Nej, inte den här gången.",
+            "en": "No, not this time."
+          },
+          {
+            "id": "s08_t9_a3",
+            "text": "Kanske. Jag frågar henne i dag.",
+            "marked": "Kanske. Ja<s class=\"sil\">g</s> frågar henne i da<s class=\"sil\">g</s>.",
+            "en": "Maybe. I’ll ask her today."
+          }
+        ],
+        "id": "s08_t9_a1",
+        "text": "Ja, det är bra.",
+        "marked": "Ja, de<s class=\"sil\">t</s> är bra.",
+        "en": "Yes, that’s a good idea.",
+        "instructionEn": "Give your opinion."
+      },
+      {
+        "speaker": "Kollega",
+        "id": "s08_t10",
+        "text": "Okej, vi ses på torsdag!",
+        "marked": "Okej, vi ses på torsdag!",
+        "en": "OK, see you on Thursday!"
+      }
+    ],
+    "titleEn": "Planning a meeting",
+    "questionsEn": [
+      "Your colleague wants to plan a meeting with you."
+    ]
+  },
+  {
+    "id": "s12",
+    "number": 32,
+    "title": "En arbetsintervju",
+    "questions": [
+      "Du är på en arbetsintervju."
+    ],
+    "lines": [
+      {
+        "speaker": "Intervjuaren",
+        "id": "s12_t0",
+        "text": "Välkommen! Kan du berätta lite om dig själv?",
+        "marked": "Välkommen! Kan du berätta lite om di<s class=\"sil\">g</s> själv?",
+        "en": "Welcome! Could you tell us a little about yourself?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Presentera dig.",
+        "alternatives": [
+          {
+            "id": "s12_t1_a2",
+            "text": "Jag heter Mubas. Jag har bott i Finland i flera år. Jag har jobbat med kunder i fem år.",
+            "marked": "Ja<s class=\"sil\">g</s> heter Mubas. Ja<s class=\"sil\">g</s> har bott i Finland i flera år. <span class=\"xtra\">Ja<s class=\"sil\">g</s> har jobbat me<s class=\"sil\">d</s> kunder i fem år.</span>",
+            "en": "My name’s Mubas. I’ve lived in Finland for several years. I’ve worked with customers for five years.",
+            "extraEn": "I’ve worked with customers for five years."
+          },
+          {
+            "id": "s12_t1_a3",
+            "text": "Jag heter Mubas. Jag är glad och gillar att lära mig nya saker. Jag kommer från en stor familj.",
+            "marked": "Ja<s class=\"sil\">g</s> heter Mubas. Ja<s class=\"sil\">g</s> är glad o<s class=\"sil\">ch</s> gillar att lära mi<s class=\"sil\">g</s> nya saker. <span class=\"xtra\">Ja<s class=\"sil\">g</s> kommer från en stor familj.</span>",
+            "en": "My name’s Mubas. I’m cheerful and I like learning new things. I come from a big family.",
+            "extraEn": "I come from a big family."
+          }
+        ],
+        "id": "s12_t1_a1",
+        "text": "Jag heter Mubas. Jag bor i Esbo och jobbar på ett kontor. På fritiden tränar jag och lär mig svenska.",
+        "marked": "Ja<s class=\"sil\">g</s> heter Mubas. Ja<s class=\"sil\">g</s> bor i Esbo o<s class=\"sil\">ch</s> jobbar på ett kontor. <span class=\"xtra\">På fritiden tränar ja<s class=\"sil\">g</s> o<s class=\"sil\">ch</s> lär mi<s class=\"sil\">g</s> svenska.</span>",
+        "en": "My name’s Mubas. I live in Espoo and work in an office. In my free time, I work out and study Swedish.",
+        "extraEn": "In my free time, I work out and study Swedish.",
+        "instructionEn": "Introduce yourself."
+      },
+      {
+        "speaker": "Intervjuaren",
+        "id": "s12_t2",
+        "text": "Varför vill du ha det här jobbet?",
+        "marked": "Varför vill du ha de<s class=\"sil\">t</s> här jobbet?",
+        "en": "Why do you want this job?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara.",
+        "alternatives": [
+          {
+            "id": "s12_t3_a2",
+            "text": "Jag vill lära mig nya saker. Jag har hört bra saker om er.",
+            "marked": "Ja<s class=\"sil\">g</s> vill lära mi<s class=\"sil\">g</s> nya saker. <span class=\"xtra\">Ja<s class=\"sil\">g</s> har hört bra saker om er.</span>",
+            "en": "I want to learn new things. I’ve heard good things about you.",
+            "extraEn": "I’ve heard good things about you."
+          },
+          {
+            "id": "s12_t3_a3",
+            "text": "Jag gillar att jobba med människor. I det här jobbet träffar man många kunder.",
+            "marked": "Ja<s class=\"sil\">g</s> gillar att jobba me<s class=\"sil\">d</s> människor. <span class=\"xtra\">I de<s class=\"sil\">t</s> här jobbet träffar man många kunder.</span>",
+            "en": "I like working with people. You meet a lot of customers in this job.",
+            "extraEn": "You meet a lot of customers in this job."
+          }
+        ],
+        "id": "s12_t3_a1",
+        "text": "Jobbet verkar intressant, och jag vill lära mig mer. Jag har läst mycket om ert företag.",
+        "marked": "Jobbet verkar intressant, o<s class=\"sil\">ch</s> ja<s class=\"sil\">g</s> vill lära mi<s class=\"sil\">g</s> mer. <span class=\"xtra\">Ja<s class=\"sil\">g</s> har läst mycket om ert företag.</span>",
+        "en": "The job sounds interesting, and I’d like to learn more. I’ve read a lot about your company.",
+        "extraEn": "I’ve read a lot about your company.",
+        "instructionEn": "Reply."
+      },
+      {
+        "speaker": "Intervjuaren",
+        "id": "s12_t4",
+        "text": "Vad är du bra på?",
+        "marked": "Va<s class=\"sil\">d</s> är du bra på?",
+        "en": "What are you good at?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Berätta.",
+        "alternatives": [
+          {
+            "id": "s12_t5_a2",
+            "text": "Jag är alltid i tid och jobbar noga. Jag gör inte många fel.",
+            "marked": "Ja<s class=\"sil\">g</s> är alltid i tid o<s class=\"sil\">ch</s> jobbar noga. <span class=\"xtra\">Ja<s class=\"sil\">g</s> gör inte många fel.</span>",
+            "en": "I’m always on time and I work carefully. I don’t make many mistakes.",
+            "extraEn": "I don’t make many mistakes."
+          },
+          {
+            "id": "s12_t5_a3",
+            "text": "Jag är bra på att jobba med andra. Jag lyssnar och hjälper gärna till.",
+            "marked": "Ja<s class=\"sil\">g</s> är bra på att jobba me<s class=\"sil\">d</s> andra. <span class=\"xtra\">Ja<s class=\"sil\">g</s> lyssnar o<s class=\"sil\">ch</s> <s class=\"sil\">h</s>jälper gärna till.</span>",
+            "en": "I’m good at working with others. I listen and I’m happy to help.",
+            "extraEn": "I listen and I’m happy to help."
+          }
+        ],
+        "id": "s12_t5_a1",
+        "text": "Jag är bra på datorer. Jag lär mig nya program snabbt.",
+        "marked": "Ja<s class=\"sil\">g</s> är bra på datorer. <span class=\"xtra\">Ja<s class=\"sil\">g</s> lär mi<s class=\"sil\">g</s> nya program snabbt.</span>",
+        "en": "I’m good with computers. I learn to use new software quickly.",
+        "extraEn": "I learn to use new software quickly.",
+        "instructionEn": "Explain."
+      },
+      {
+        "speaker": "Intervjuaren",
+        "id": "s12_t6",
+        "text": "Kan du jobba på helger?",
+        "marked": "Kan du jobba på helger?",
+        "en": "Can you work at weekends?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara.",
+        "alternatives": [
+          {
+            "id": "s12_t7_a2",
+            "text": "Ibland, men inte varje helg.",
+            "marked": "Ibland, men inte varje helg.",
+            "en": "Sometimes, but not every weekend."
+          },
+          {
+            "id": "s12_t7_a3",
+            "text": "Helst inte, men det går om det behövs.",
+            "marked": "Helst inte, men de<s class=\"sil\">t</s> går om de<s class=\"sil\">t</s> behövs.",
+            "en": "I’d rather not, but I can if necessary."
+          }
+        ],
+        "id": "s12_t7_a1",
+        "text": "Ja, det går bra.",
+        "marked": "Ja, de<s class=\"sil\">t</s> går bra.",
+        "en": "Yes, that’s fine.",
+        "instructionEn": "Reply."
+      },
+      {
+        "speaker": "Intervjuaren",
+        "id": "s12_t8",
+        "text": "Har du några frågor till oss?",
+        "marked": "Har du nå<s class=\"sil\">g</s>ra frågor till oss?",
+        "en": "Do you have any questions for us?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Ställ en fråga.",
+        "alternatives": [
+          {
+            "id": "s12_t9_a2",
+            "text": "Hur ser en vanlig arbetsdag ut?",
+            "marked": "Hur ser en vanli<s class=\"sil\">g</s> arbetsdag ut?",
+            "en": "What’s a typical working day like?"
+          },
+          {
+            "id": "s12_t9_a3",
+            "text": "Hur många kollegor får jag?",
+            "marked": "Hur många kollegor får ja<s class=\"sil\">g</s>?",
+            "en": "How many colleagues will I have?"
+          }
+        ],
+        "id": "s12_t9_a1",
+        "text": "Ja. När kan jag börja?",
+        "marked": "Ja. När kan ja<s class=\"sil\">g</s> börja?",
+        "en": "Yes. When can I start?",
+        "instructionEn": "Ask a question."
+      },
+      {
+        "speaker": "Intervjuaren",
+        "id": "s12_t10",
+        "text": "Bra frågor. Vi hör av oss nästa vecka.",
+        "marked": "Bra frågor. Vi hör a<s class=\"sil\">v</s> oss nästa vecka.",
+        "en": "Good questions. We’ll be in touch next week."
+      }
+    ],
+    "titleEn": "A job interview",
+    "questionsEn": [
+      "You’re at a job interview."
+    ]
+  },
+  {
+    "id": "s36",
+    "number": 33,
+    "title": "Sjuk – ring chefen",
+    "questions": [
+      "Du är sjuk. Berätta det för din chef."
+    ],
+    "lines": [
+      {
+        "speaker": "Chef",
+        "id": "s36_t0",
+        "text": "Nieminen.",
+        "marked": "Nieminen.",
+        "en": "Nieminen speaking."
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Presentera dig och berätta vad du vill säga.",
+        "alternatives": [
+          {
+            "id": "s36_t1_a2",
+            "text": "Hej, Mubas här. Jag är sjuk och kan inte jobba i dag.",
+            "marked": "Hej, Mubas här. Ja<s class=\"sil\">g</s> är sjuk o<s class=\"sil\">ch</s> kan inte jobba i da<s class=\"sil\">g</s>.",
+            "en": "Hi, Mubas here. I’m ill and can’t work today."
+          },
+          {
+            "id": "s36_t1_a3",
+            "text": "Hej, det är Mubas. Jag har feber.",
+            "marked": "Hej, de<s class=\"sil\">t</s> är Mubas. Ja<s class=\"sil\">g</s> har feber.",
+            "en": "Hi, it’s Mubas. I’ve got a fever."
+          }
+        ],
+        "id": "s36_t1_a1",
+        "text": "Hej, det är Mubas. Jag är sjuk i dag.",
+        "marked": "Hej, de<s class=\"sil\">t</s> är Mubas. Ja<s class=\"sil\">g</s> är sjuk i da<s class=\"sil\">g</s>.",
+        "en": "Hi, it’s Mubas. I’m ill today.",
+        "instructionEn": "Introduce yourself and explain why you’re calling."
+      },
+      {
+        "speaker": "Chef",
+        "id": "s36_t2",
+        "text": "Ah, det går inte att hjälpa. Har du ringt företagshälsovården?",
+        "marked": "Ah, de<s class=\"sil\">t</s> går inte att <s class=\"sil\">h</s>jälpa. Har du ringt företagshälsovården?",
+        "en": "Ah, it can’t be helped. Have you called occupational health?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara.",
+        "alternatives": [
+          {
+            "id": "s36_t3_a2",
+            "text": "Nej, inte än. Jag ringer dem nu.",
+            "marked": "Nej, inte än. Ja<s class=\"sil\">g</s> ringer dem nu.",
+            "en": "No, not yet. I’ll call them now."
+          },
+          {
+            "id": "s36_t3_a3",
+            "text": "Ja, jag ringde tidigt i dag.",
+            "marked": "Ja, ja<s class=\"sil\">g</s> ringde tidi<s class=\"sil\">g</s>t i da<s class=\"sil\">g</s>.",
+            "en": "Yes, I called early today."
+          }
+        ],
+        "id": "s36_t3_a1",
+        "text": "Ja, jag har en tid klockan tio.",
+        "marked": "Ja, ja<s class=\"sil\">g</s> har en tid klockan tio.",
+        "en": "Yes, I have an appointment at ten.",
+        "instructionEn": "Reply."
+      },
+      {
+        "speaker": "Chef",
+        "id": "s36_t4",
+        "text": "Okej. Har du något viktigt arbete som behöver en ersättare?",
+        "marked": "Okej. Har du nå<s class=\"sil\">go</s>t vikti<s class=\"sil\">g</s>t arbete som behöver en ersättare?",
+        "en": "OK. Do you have any important work that someone needs to cover for you?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara.",
+        "alternatives": [
+          {
+            "id": "s36_t5_a2",
+            "text": "Nej, inget viktigt i dag.",
+            "marked": "Nej, inget vikti<s class=\"sil\">g</s>t i da<s class=\"sil\">g</s>.",
+            "en": "No, nothing important today."
+          },
+          {
+            "id": "s36_t5_a3",
+            "text": "Ja, rapporten. Anna kan hjälpa till.",
+            "marked": "Ja, rapporten. Anna kan <s class=\"sil\">h</s>jälpa till.",
+            "en": "Yes, the report. Anna can help."
+          }
+        ],
+        "id": "s36_t5_a1",
+        "text": "Ja, jag har ett möte klockan två. Kan någon ta det?",
+        "marked": "Ja, ja<s class=\"sil\">g</s> har ett möte klockan två. Kan nå<s class=\"sil\">go</s>n ta de<s class=\"sil\">t</s>?",
+        "en": "Yes, I have a meeting at two. Can someone take it?",
+        "instructionEn": "Reply."
+      },
+      {
+        "speaker": "Chef",
+        "id": "s36_t6",
+        "text": "Okej. Krya på dig. Säg till när du vet hur lång din sjukskrivning blir.",
+        "marked": "Okej. Krya på di<s class=\"sil\">g</s>. Säg till när du vet hur lång din sjukskrivning blir.",
+        "en": "OK. Get well soon. Let me know when you know how long you’ll be on sick leave."
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara.",
+        "alternatives": [
+          {
+            "id": "s36_t7_a2",
+            "text": "Okej, det gör jag. Tack.",
+            "marked": "Okej, de<s class=\"sil\">t</s> gör ja<s class=\"sil\">g</s>. Tack.",
+            "en": "OK, I’ll do that. Thanks."
+          },
+          {
+            "id": "s36_t7_a3",
+            "text": "Tack, jag hör av mig.",
+            "marked": "Tack, ja<s class=\"sil\">g</s> hör a<s class=\"sil\">v</s> mi<s class=\"sil\">g</s>.",
+            "en": "Thanks, I’ll be in touch."
+          }
+        ],
+        "id": "s36_t7_a1",
+        "text": "Tack, jag ringer i morgon.",
+        "marked": "Tack, ja<s class=\"sil\">g</s> ringer i morgon.",
+        "en": "Thanks, I’ll call tomorrow.",
+        "instructionEn": "Reply."
+      }
+    ],
+    "titleEn": "Calling your boss when you’re ill",
+    "questionsEn": [
+      "You’re ill. Tell your boss."
+    ]
+  },
+  {
+    "id": "s37",
+    "number": 34,
+    "title": "På seminariet",
+    "questions": [
+      "Du är på ett seminarium med en kollega. I pausen pratar ni om presentationerna."
+    ],
+    "lines": [
+      {
+        "speaker": "Kollega",
+        "id": "s37_t0",
+        "text": "Vilken bra presentation den andra var i dag! Gillade du den?",
+        "marked": "Vilken bra presentation den andra var i da<s class=\"sil\">g</s>! Gillade du den?",
+        "en": "The second presentation today was so good! Did you like it?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara och berätta vad du tyckte om presentationen.",
+        "alternatives": [
+          {
+            "id": "s37_t1_a2",
+            "text": "Ja, jag gillade den. Hon pratade tydligt.",
+            "marked": "Ja, ja<s class=\"sil\">g</s> gillade den. Hon pratade tydligt.",
+            "en": "Yes, I liked it. She spoke clearly."
+          },
+          {
+            "id": "s37_t1_a3",
+            "text": "Ja, den var bra, men lite lång.",
+            "marked": "Ja, den var bra, men lite lång.",
+            "en": "Yes, it was good, but a bit long."
+          }
+        ],
+        "id": "s37_t1_a1",
+        "text": "Ja, den var mycket intressant.",
+        "marked": "Ja, den var mycket intressant.",
+        "en": "Yes, it was very interesting.",
+        "instructionEn": "Reply and say what you thought of the presentation."
+      },
+      {
+        "speaker": "Kollega",
+        "id": "s37_t2",
+        "text": "Jag kommer inte ihåg vad hon heter. Minns du vilken tid hennes presentation var?",
+        "marked": "Ja<s class=\"sil\">g</s> kommer inte ihåg va<s class=\"sil\">d</s> hon heter. Minns du vilken tid hennes presentation var?",
+        "en": "I can’t remember her name. Do you remember what time her presentation was?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara.",
+        "alternatives": [
+          {
+            "id": "s37_t3_a2",
+            "text": "Efter klockan tolv, tror jag.",
+            "marked": "Efter klockan tolv, tror ja<s class=\"sil\">g</s>.",
+            "en": "After twelve, I think."
+          },
+          {
+            "id": "s37_t3_a3",
+            "text": "Jag tror att den var klockan elva.",
+            "marked": "Ja<s class=\"sil\">g</s> tror att den var klockan elva.",
+            "en": "I think it was at eleven."
+          }
+        ],
+        "id": "s37_t3_a1",
+        "text": "Den var klockan tio.",
+        "marked": "Den var klockan tio.",
+        "en": "It was at ten.",
+        "instructionEn": "Reply."
+      },
+      {
+        "speaker": "Kollega",
+        "id": "s37_t4",
+        "text": "Ja, här! Helena Roihu. Jag blev inspirerad när jag lyssnade. Hur var det för dig?",
+        "marked": "Ja, här! Helena Roihu. Ja<s class=\"sil\">g</s> blev inspirerad när ja<s class=\"sil\">g</s> lyssnade. Hur var de<s class=\"sil\">t</s> för di<s class=\"sil\">g</s>?",
+        "en": "Yes, here it is! Helena Roihu. I felt inspired listening to her. How about you?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara.",
+        "alternatives": [
+          {
+            "id": "s37_t5_a2",
+            "text": "Ja, jag fick mycket att tänka på.",
+            "marked": "Ja, ja<s class=\"sil\">g</s> fick mycket att tänka på.",
+            "en": "Yes, it gave me a lot to think about."
+          },
+          {
+            "id": "s37_t5_a3",
+            "text": "Jag tyckte att den var bra.",
+            "marked": "Ja<s class=\"sil\">g</s> tyckte att den var bra.",
+            "en": "I thought it was good."
+          }
+        ],
+        "id": "s37_t5_a1",
+        "text": "Jag också. Jag lärde mig mycket.",
+        "marked": "Ja<s class=\"sil\">g</s> också. Ja<s class=\"sil\">g</s> lärde mi<s class=\"sil\">g</s> mycket.",
+        "en": "Me too. I learnt a lot.",
+        "instructionEn": "Reply."
+      },
+      {
+        "speaker": "Kollega",
+        "id": "s37_t6",
+        "text": "Den tredje talaren var också bra, men ämnet var inte så intressant.",
+        "marked": "Den tredje talaren var också bra, men ämnet var inte så intressant.",
+        "en": "The third speaker was good too, but the topic wasn’t that interesting."
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Kommentera och fråga om tid och plats för nästa presentation.",
+        "alternatives": [
+          {
+            "id": "s37_t7_a2",
+            "text": "Ja, det var lite tråkigt. Var och när börjar nästa? Jag hoppas att den är bättre.",
+            "marked": "Ja, de<s class=\"sil\">t</s> var lite tråki<s class=\"sil\">g</s>t. Var o<s class=\"sil\">ch</s> när börjar nästa? <span class=\"xtra\">Ja<s class=\"sil\">g</s> hoppas att den är bättre.</span>",
+            "en": "Yes, it was a bit boring. Where and when does the next one start? I hope it’s better.",
+            "extraEn": "I hope it’s better."
+          },
+          {
+            "id": "s37_t7_a3",
+            "text": "Kanske. Vet du var och när nästa presentation är? Jag har inte programmet.",
+            "marked": "Kanske. Vet du var o<s class=\"sil\">ch</s> när nästa presentation är? <span class=\"xtra\">Ja<s class=\"sil\">g</s> har inte programmet.</span>",
+            "en": "Maybe. Do you know where and when the next presentation is? I don’t have the programme.",
+            "extraEn": "I don’t have the programme."
+          }
+        ],
+        "id": "s37_t7_a1",
+        "text": "Jag håller med. När och var är nästa presentation? Jag vill inte komma för sent.",
+        "marked": "Ja<s class=\"sil\">g</s> håller me<s class=\"sil\">d</s>. När o<s class=\"sil\">ch</s> var är nästa presentation? <span class=\"xtra\">Ja<s class=\"sil\">g</s> vill inte komma för sent.</span>",
+        "en": "I agree. When and where is the next presentation? I don’t want to be late.",
+        "extraEn": "I don’t want to be late.",
+        "instructionEn": "Comment and ask when and where the next presentation is."
+      },
+      {
+        "speaker": "Kollega",
+        "id": "s37_t8",
+        "text": "Den är där borta i rum tre. Den börjar om fem minuter. Ska vi ta lite kaffe med oss?",
+        "marked": "Den är där borta i rum tre. Den börjar om fem minuter. Ska vi ta lite kaffe me<s class=\"sil\">d</s> oss?",
+        "en": "It’s over there in room three. It starts in five minutes. Shall we take some coffee with us?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara.",
+        "alternatives": [
+          {
+            "id": "s37_t9_a2",
+            "text": "Ja, vi går.",
+            "marked": "Ja, vi går.",
+            "en": "Yes, let’s go."
+          },
+          {
+            "id": "s37_t9_a3",
+            "text": "Ja, jag behöver kaffe.",
+            "marked": "Ja, ja<s class=\"sil\">g</s> behöver kaffe.",
+            "en": "Yes, I need coffee."
+          }
+        ],
+        "id": "s37_t9_a1",
+        "text": "Ja, gärna!",
+        "marked": "Ja, gärna!",
+        "en": "Yes, I’d love to!",
+        "instructionEn": "Reply."
+      }
+    ],
+    "titleEn": "At the seminar",
+    "questionsEn": [
+      "You’re at a seminar with a colleague. During the break, you talk about the presentations."
+    ]
+  },
+  {
+    "id": "s38",
+    "number": 35,
+    "title": "Boka ett möte med en kollega",
+    "questions": [
+      "Din kollega vill boka ett möte."
+    ],
+    "lines": [
+      {
+        "speaker": "Kollega",
+        "id": "s38_t0",
+        "text": "Vi måste träffas och prata om projektet. När har du tid?",
+        "marked": "Vi måste träffas o<s class=\"sil\">ch</s> prata om projektet. När har du tid?",
+        "en": "We need to meet to talk about the project. When are you free?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara och föreslå en tid nästa vecka.",
+        "alternatives": [
+          {
+            "id": "s38_t1_a2",
+            "text": "Jag har tid på tisdag nästa vecka efter tolv.",
+            "marked": "Ja<s class=\"sil\">g</s> har tid på tisdag nästa vecka efter tolv.",
+            "en": "I’m free after twelve next Tuesday."
+          },
+          {
+            "id": "s38_t1_a3",
+            "text": "Vad sägs om onsdag morgon nästa vecka?",
+            "marked": "Va<s class=\"sil\">d</s> sägs om onsdag morgon nästa vecka?",
+            "en": "How about Wednesday morning next week?"
+          }
+        ],
+        "id": "s38_t1_a1",
+        "text": "Passar måndag nästa vecka klockan tio?",
+        "marked": "Passar måndag nästa vecka klockan tio?",
+        "en": "Would next Monday at ten work for you?",
+        "instructionEn": "Reply and suggest a time next week."
+      },
+      {
+        "speaker": "Kollega",
+        "id": "s38_t2",
+        "text": "Låt mig kolla. Hmm, det passar inte. Vad sägs om fredag morgon?",
+        "marked": "Låt mi<s class=\"sil\">g</s> kolla. Hmm, de<s class=\"sil\">t</s> passar inte. Va<s class=\"sil\">d</s> sägs om fredag morgon?",
+        "en": "Let me check. Hmm, that won’t work. How about Friday morning?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara nekande och förklara varför.",
+        "alternatives": [
+          {
+            "id": "s38_t3_a2",
+            "text": "Nej, jag har ett annat möte då.",
+            "marked": "Nej, ja<s class=\"sil\">g</s> har ett annat möte då.",
+            "en": "No, I have another meeting then."
+          },
+          {
+            "id": "s38_t3_a3",
+            "text": "Det går inte. Jag är på en kurs.",
+            "marked": "De<s class=\"sil\">t</s> går inte. Ja<s class=\"sil\">g</s> är på en kurs.",
+            "en": "I can’t. I’m on a course."
+          }
+        ],
+        "id": "s38_t3_a1",
+        "text": "Tyvärr, på fredag är jag ledig.",
+        "marked": "Tyvärr, på fredag är ja<s class=\"sil\">g</s> ledi<s class=\"sil\">g</s>.",
+        "en": "Sorry, I’m off on Friday.",
+        "instructionEn": "Say no and explain why."
+      },
+      {
+        "speaker": "Kollega",
+        "id": "s38_t4",
+        "text": "Då måste vi vänta några veckor. Vad sägs om tisdag den tjugofemte?",
+        "marked": "Då måste vi vänta nå<s class=\"sil\">g</s>ra veckor. Va<s class=\"sil\">d</s> sägs om tisdag den tjugofemte?",
+        "en": "Then we’ll have to wait a few weeks. How about Tuesday the twenty-fifth?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara jakande och föreslå en tid.",
+        "alternatives": [
+          {
+            "id": "s38_t5_a2",
+            "text": "Ja, gärna. På eftermiddagen?",
+            "marked": "Ja, gärna. På eftermiddagen?",
+            "en": "Yes, I’d love to. In the afternoon?"
+          },
+          {
+            "id": "s38_t5_a3",
+            "text": "Ja, tisdag klockan två passar.",
+            "marked": "Ja, tisdag klockan två passar.",
+            "en": "Yes, Tuesday at two works for me."
+          }
+        ],
+        "id": "s38_t5_a1",
+        "text": "Ja, det går bra. Klockan nio?",
+        "marked": "Ja, de<s class=\"sil\">t</s> går bra. Klockan nio?",
+        "en": "Yes, that works. How about nine?",
+        "instructionEn": "Say yes and suggest a time."
+      },
+      {
+        "speaker": "Kollega",
+        "id": "s38_t6",
+        "text": "Ja, det går bra. Det är svårt att hitta en tid som passar oss båda.",
+        "marked": "Ja, de<s class=\"sil\">t</s> går bra. De<s class=\"sil\">t</s> är svårt att hitta en tid som passar oss båda.",
+        "en": "Yes, that’s fine. It’s hard to find a time that works for both of us."
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara och berätta varför du är upptagen.",
+        "alternatives": [
+          {
+            "id": "s38_t7_a2",
+            "text": "Ja, vi har många nya kunder. Alla vill ha hjälp på en gång.",
+            "marked": "Ja, vi har många nya kunder. <span class=\"xtra\">Alla vill ha <s class=\"sil\">h</s>jälp på en gång.</span>",
+            "en": "Yes, we have a lot of new clients. They all want help at once.",
+            "extraEn": "They all want help at once."
+          },
+          {
+            "id": "s38_t7_a3",
+            "text": "Ja, jag har tre projekt på en gång. Det är lite för mycket för mig.",
+            "marked": "Ja, ja<s class=\"sil\">g</s> har tre projekt på en gång. <span class=\"xtra\">De<s class=\"sil\">t</s> är lite för mycket för mi<s class=\"sil\">g</s>.</span>",
+            "en": "Yes, I’m working on three projects at once. It’s a bit too much for me.",
+            "extraEn": "It’s a bit too much for me."
+          }
+        ],
+        "id": "s38_t7_a1",
+        "text": "Ja, jag har många möten den här veckan. Jag jobbar ofta till klockan sex.",
+        "marked": "Ja, ja<s class=\"sil\">g</s> har många möten den här veckan. <span class=\"xtra\">Ja<s class=\"sil\">g</s> jobbar ofta till klockan sex.</span>",
+        "en": "Yes, I have a lot of meetings this week. I often work until six.",
+        "extraEn": "I often work until six.",
+        "instructionEn": "Reply and explain why you’re busy."
+      },
+      {
+        "speaker": "Kollega",
+        "id": "s38_t8",
+        "text": "Så är det. Men bra att vi har en tid nu. Jag skickar ett meddelande om var vi träffas.",
+        "marked": "Så är de<s class=\"sil\">t</s>. Men bra att vi har en tid nu. Ja<s class=\"sil\">g</s> skickar ett meddelande om var vi träffas.",
+        "en": "It is. But I’m glad we’ve found a time now. I’ll send you a message about where we’re meeting."
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara.",
+        "alternatives": [
+          {
+            "id": "s38_t9_a2",
+            "text": "Okej, jag väntar på ditt meddelande.",
+            "marked": "Okej, ja<s class=\"sil\">g</s> väntar på ditt meddelande.",
+            "en": "OK, I’ll wait for your message."
+          },
+          {
+            "id": "s38_t9_a3",
+            "text": "Toppen, tack!",
+            "marked": "Toppen, tack!",
+            "en": "Great, thanks!"
+          }
+        ],
+        "id": "s38_t9_a1",
+        "text": "Bra, tack. Vi ses då.",
+        "marked": "Bra, tack. Vi ses då.",
+        "en": "Great, thanks. See you then.",
+        "instructionEn": "Reply."
+      }
+    ],
+    "titleEn": "Arrange a meeting with a colleague",
+    "questionsEn": [
+      "Your colleague wants to schedule a meeting."
+    ]
+  },
+  {
+    "id": "s39",
+    "number": 36,
+    "title": "Efter affärsresan",
+    "questions": [
+      "Du har varit på affärsresa. Du pratar med dina kollegor i kafferummet."
+    ],
+    "lines": [
+      {
+        "speaker": "Kollega",
+        "id": "s39_t0",
+        "text": "Det var länge sedan vi sågs. Var har du varit?",
+        "marked": "De<s class=\"sil\">t</s> var länge se<s class=\"sil\">da</s>n vi sågs. Var har du varit?",
+        "en": "It’s been a while since we last saw each other. Where have you been?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara och berätta var du var på affärsresa.",
+        "alternatives": [
+          {
+            "id": "s39_t1_a2",
+            "text": "Jag har varit i Berlin i en vecka.",
+            "marked": "Ja<s class=\"sil\">g</s> har varit i Berlin i en vecka.",
+            "en": "I’ve been in Berlin for a week."
+          },
+          {
+            "id": "s39_t1_a3",
+            "text": "Jag var på en kurs i London.",
+            "marked": "Ja<s class=\"sil\">g</s> var på en kurs i London.",
+            "en": "I was on a course in London."
+          }
+        ],
+        "id": "s39_t1_a1",
+        "text": "Jag var på en affärsresa i Stockholm.",
+        "marked": "Ja<s class=\"sil\">g</s> var på en affärsresa i Stockholm.",
+        "en": "I was on a business trip to Stockholm.",
+        "instructionEn": "Reply and say where you went on your business trip."
+      },
+      {
+        "speaker": "Kollega",
+        "id": "s39_t2",
+        "text": "Jaha. Hur var resan?",
+        "marked": "Jaha. Hur var resan?",
+        "en": "Oh, I see. How was the trip?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara och berätta vad du gjorde.",
+        "alternatives": [
+          {
+            "id": "s39_t3_a2",
+            "text": "Den var intressant. Jag var på en stor kurs. Jag lärde mig mycket nytt.",
+            "marked": "Den var intressant. Ja<s class=\"sil\">g</s> var på en stor kurs. <span class=\"xtra\">Ja<s class=\"sil\">g</s> lärde mi<s class=\"sil\">g</s> mycket nytt.</span>",
+            "en": "It was interesting. I attended a big training course. I learned lots of new things.",
+            "extraEn": "I learned lots of new things."
+          },
+          {
+            "id": "s39_t3_a3",
+            "text": "Bra, men jobbig. Vi hade många möten. Jag hade ingen tid att se staden.",
+            "marked": "Bra, men jobbig. Vi hade många möten. <span class=\"xtra\">Ja<s class=\"sil\">g</s> hade ingen tid att se staden.</span>",
+            "en": "Good, but tiring. We had a lot of meetings. I didn’t have time to see the city.",
+            "extraEn": "I didn’t have time to see the city."
+          }
+        ],
+        "id": "s39_t3_a1",
+        "text": "Bra! Jag träffade nya kunder. Vi åt middag med dem varje kväll.",
+        "marked": "Bra! Ja<s class=\"sil\">g</s> träffade nya kunder. <span class=\"xtra\">Vi åt middag me<s class=\"sil\">d</s> dem varje kväll.</span>",
+        "en": "Good! I met some new clients. We had dinner with them every evening.",
+        "extraEn": "We had dinner with them every evening.",
+        "instructionEn": "Reply and explain what you did."
+      },
+      {
+        "speaker": "Kollega",
+        "id": "s39_t4",
+        "text": "Var allt bra ordnat? Hotell och sådant?",
+        "marked": "Var allt bra ordnat? Hotell o<s class=\"sil\">ch</s> sådant?",
+        "en": "Was everything well organised? The hotel and so on?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara.",
+        "alternatives": [
+          {
+            "id": "s39_t5_a2",
+            "text": "Ja, allt fungerade bra.",
+            "marked": "Ja, allt fungerade bra.",
+            "en": "Yes, everything went well."
+          },
+          {
+            "id": "s39_t5_a3",
+            "text": "Hotellet var okej, men lite dyrt.",
+            "marked": "Hotellet var okej, men lite dyrt.",
+            "en": "The hotel was OK, but a bit expensive."
+          }
+        ],
+        "id": "s39_t5_a1",
+        "text": "Ja, hotellet var mycket bra.",
+        "marked": "Ja, hotellet var mycket bra.",
+        "en": "Yes, the hotel was very good.",
+        "instructionEn": "Reply."
+      },
+      {
+        "speaker": "Kollega",
+        "id": "s39_t6",
+        "text": "Det låter bra! Hur var frukosten på hotellet?",
+        "marked": "De<s class=\"sil\">t</s> låter bra! Hur var frukosten på hotellet?",
+        "en": "That sounds good! How was breakfast at the hotel?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara.",
+        "alternatives": [
+          {
+            "id": "s39_t7_a2",
+            "text": "Den var okej.",
+            "marked": "Den var okej.",
+            "en": "It was OK."
+          },
+          {
+            "id": "s39_t7_a3",
+            "text": "Det fanns mycket att välja på.",
+            "marked": "De<s class=\"sil\">t</s> fanns mycket att välja på.",
+            "en": "There was plenty to choose from."
+          }
+        ],
+        "id": "s39_t7_a1",
+        "text": "Den var mycket god.",
+        "marked": "Den var mycket go<s class=\"sil\">d</s>.",
+        "en": "It was delicious.",
+        "instructionEn": "Reply."
+      },
+      {
+        "speaker": "Kollega",
+        "id": "s39_t8",
+        "text": "Det är trevligt att resa ibland, men affärsresor är jobbiga. Hur känner du dig nu?",
+        "marked": "De<s class=\"sil\">t</s> är trevli<s class=\"sil\">g</s>t att resa ibland, men affärsresor är jobbiga. Hur känner du di<s class=\"sil\">g</s> nu?",
+        "en": "It’s nice to travel sometimes, but business trips are tiring. How do you feel now?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara.",
+        "alternatives": [
+          {
+            "id": "s39_t9_a2",
+            "text": "Jag mår bra, men jag behöver sova.",
+            "marked": "Ja<s class=\"sil\">g</s> mår bra, men ja<s class=\"sil\">g</s> behöver sova.",
+            "en": "I’m fine, but I need some sleep."
+          },
+          {
+            "id": "s39_t9_a3",
+            "text": "Bra, det är skönt att vara hemma.",
+            "marked": "Bra, de<s class=\"sil\">t</s> är skönt att vara hemma.",
+            "en": "Good, it’s nice to be home."
+          }
+        ],
+        "id": "s39_t9_a1",
+        "text": "Jag är lite trött.",
+        "marked": "Ja<s class=\"sil\">g</s> är lite trött.",
+        "en": "I’m a bit tired.",
+        "instructionEn": "Reply."
+      },
+      {
+        "speaker": "Kollega",
+        "id": "s39_t10",
+        "text": "Men nu måste jag tillbaka till jobbet. Trevligt att se dig igen.",
+        "marked": "Men nu måste ja<s class=\"sil\">g</s> tillbaka till jobbet. Trevli<s class=\"sil\">g</s>t att se di<s class=\"sil\">g</s> igen.",
+        "en": "Well, I need to get back to work now. It was nice to see you again."
+      }
+    ],
+    "titleEn": "After a business trip",
+    "questionsEn": [
+      "You’ve been away on business. You’re talking to your colleagues in the break room."
+    ]
+  },
+  {
+    "id": "s15",
+    "number": 37,
+    "title": "En turist frågar om vägen",
+    "questions": [
+      "En turist stannar dig på gatan."
+    ],
+    "lines": [
+      {
+        "speaker": "Turist",
+        "id": "s15_t0",
+        "text": "Ursäkta, talar du svenska?",
+        "marked": "Ursäkta, talar du svenska?",
+        "en": "Excuse me, do you speak Swedish?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara.",
+        "alternatives": [
+          {
+            "id": "s15_t1_a2",
+            "text": "Ja, jag talar lite svenska.",
+            "marked": "Ja, ja<s class=\"sil\">g</s> talar lite svenska.",
+            "en": "Yes, I speak a little Swedish."
+          },
+          {
+            "id": "s15_t1_a3",
+            "text": "Ja. Vad behöver du?",
+            "marked": "Ja. Va<s class=\"sil\">d</s> behöver du?",
+            "en": "Yes. What do you need?"
+          }
+        ],
+        "id": "s15_t1_a1",
+        "text": "Ja, lite. Kan jag hjälpa dig?",
+        "marked": "Ja, lite. Kan ja<s class=\"sil\">g</s> <s class=\"sil\">h</s>jälpa di<s class=\"sil\">g</s>?",
+        "en": "Yes, a little. Can I help you?",
+        "instructionEn": "Reply."
+      },
+      {
+        "speaker": "Turist",
+        "id": "s15_t2",
+        "text": "Jag letar efter tågstationen. Är den långt härifrån?",
+        "marked": "Ja<s class=\"sil\">g</s> letar efter tågstationen. Är den långt härifrån?",
+        "en": "I’m looking for the train station. Is it far from here?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara.",
+        "alternatives": [
+          {
+            "id": "s15_t3_a2",
+            "text": "Det tar ungefär tio minuter till fots.",
+            "marked": "De<s class=\"sil\">t</s> tar ungefär tio minuter till fots.",
+            "en": "It’s about a ten-minute walk."
+          },
+          {
+            "id": "s15_t3_a3",
+            "text": "Nej, bara fem minuter härifrån.",
+            "marked": "Nej, bara fem minuter härifrån.",
+            "en": "No, it’s only five minutes from here."
+          }
+        ],
+        "id": "s15_t3_a1",
+        "text": "Nej, den är ganska nära.",
+        "marked": "Nej, den är ganska nära.",
+        "en": "No, it’s quite close.",
+        "instructionEn": "Reply."
+      },
+      {
+        "speaker": "Turist",
+        "id": "s15_t4",
+        "text": "Hur går jag dit?",
+        "marked": "Hur går ja<s class=\"sil\">g</s> dit?",
+        "en": "How do I get there on foot?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Förklara vägen.",
+        "alternatives": [
+          {
+            "id": "s15_t5_a2",
+            "text": "Gå till höger vid banken. Där ser du den. Det är ett stort grått hus.",
+            "marked": "Gå till höger vid banken. Där ser du den. <span class=\"xtra\">De<s class=\"sil\">t</s> är ett stort grått hus.</span>",
+            "en": "Turn right at the bank. You’ll see it there. It’s a big grey building.",
+            "extraEn": "It’s a big grey building."
+          },
+          {
+            "id": "s15_t5_a3",
+            "text": "Gå på den här gatan. Sedan ligger den till höger. Den är mycket stor.",
+            "marked": "Gå på den här gatan. Se<s class=\"sil\">da</s>n ligger den till höger. <span class=\"xtra\">Den är mycket stor.</span>",
+            "en": "Walk down this street. It’ll be on your right. It’s very big.",
+            "extraEn": "It’s very big."
+          }
+        ],
+        "id": "s15_t5_a1",
+        "text": "Gå rakt fram och sväng sedan vänster. Då ser du stationen på höger sida.",
+        "marked": "Gå rakt fram o<s class=\"sil\">ch</s> sväng se<s class=\"sil\">da</s>n vänster. <span class=\"xtra\">Då ser du stationen på höger sida.</span>",
+        "en": "Go straight ahead and then turn left. You’ll see the station on your right.",
+        "extraEn": "You’ll see the station on your right.",
+        "instructionEn": "Give directions."
+      },
+      {
+        "speaker": "Turist",
+        "id": "s15_t6",
+        "text": "Finns det en buss också?",
+        "marked": "Finns de<s class=\"sil\">t</s> en buss också?",
+        "en": "Is there a bus too?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara.",
+        "alternatives": [
+          {
+            "id": "s15_t7_a2",
+            "text": "Ja, men det går fortare att gå.",
+            "marked": "Ja, men de<s class=\"sil\">t</s> går fortare att gå.",
+            "en": "Yes, but it’s quicker to walk."
+          },
+          {
+            "id": "s15_t7_a3",
+            "text": "Jag tror det. Bussen går från gatan där borta.",
+            "marked": "Ja<s class=\"sil\">g</s> tror de<s class=\"sil\">t</s>. Bussen går från gatan där borta.",
+            "en": "I think so. The bus leaves from that street over there."
+          }
+        ],
+        "id": "s15_t7_a1",
+        "text": "Ja, buss nummer två går dit.",
+        "marked": "Ja, buss nummer två går dit.",
+        "en": "Yes, the number two bus goes there.",
+        "instructionEn": "Reply."
+      },
+      {
+        "speaker": "Turist",
+        "id": "s15_t8",
+        "text": "Tack så mycket för hjälpen!",
+        "marked": "Tack så mycket för <s class=\"sil\">h</s>jälpen!",
+        "en": "Thanks so much for your help!"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara och avsluta.",
+        "alternatives": [
+          {
+            "id": "s15_t9_a2",
+            "text": "Inga problem! Ha en bra dag.",
+            "marked": "Inga problem! Ha en bra da<s class=\"sil\">g</s>.",
+            "en": "No problem! Have a nice day."
+          },
+          {
+            "id": "s15_t9_a3",
+            "text": "Det var så lite. Lycka till!",
+            "marked": "De<s class=\"sil\">t</s> var så lite. Lycka till!",
+            "en": "It was nothing. Good luck!"
+          }
+        ],
+        "id": "s15_t9_a1",
+        "text": "Ingen orsak. Trevlig resa!",
+        "marked": "Ingen orsak. Trevli<s class=\"sil\">g</s> resa!",
+        "en": "You’re welcome. Have a good trip!",
+        "instructionEn": "Reply and end the conversation."
+      },
+      {
+        "speaker": "Turist",
+        "id": "s15_t10",
+        "text": "Tack, hej då!",
+        "marked": "Tack, hej då!",
+        "en": "Thanks, bye!"
+      }
+    ],
+    "titleEn": "A tourist asks for directions",
+    "questionsEn": [
+      "A tourist stops you in the street."
+    ]
+  },
+  {
+    "id": "s13",
+    "number": 38,
+    "title": "På apoteket",
+    "questions": [
+      "Du är förkyld och går till apoteket."
+    ],
+    "lines": [
+      {
+        "speaker": "Farmaceuten",
+        "id": "s13_t0",
+        "text": "Hej, hur kan jag hjälpa dig?",
+        "marked": "Hej, hur kan ja<s class=\"sil\">g</s> <s class=\"sil\">h</s>jälpa di<s class=\"sil\">g</s>?",
+        "en": "Hi, how can I help you?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Berätta vad du behöver.",
+        "alternatives": [
+          {
+            "id": "s13_t1_a2",
+            "text": "Hej! Jag behöver något mot ont i huvudet.",
+            "marked": "Hej! Ja<s class=\"sil\">g</s> behöver nå<s class=\"sil\">go</s>t mot ont i huvudet.",
+            "en": "Hi! I need something for a headache."
+          },
+          {
+            "id": "s13_t1_a3",
+            "text": "Hej, jag har ont i halsen. Vad kan jag ta?",
+            "marked": "Hej, ja<s class=\"sil\">g</s> har ont i halsen. Va<s class=\"sil\">d</s> kan ja<s class=\"sil\">g</s> ta?",
+            "en": "Hi, I have a sore throat. What can I take?"
+          }
+        ],
+        "id": "s13_t1_a1",
+        "text": "Hej, jag är förkyld. Har ni något som hjälper?",
+        "marked": "Hej, ja<s class=\"sil\">g</s> är förkyld. Har ni nå<s class=\"sil\">go</s>t som <s class=\"sil\">h</s>jälper?",
+        "en": "Hi, I have a cold. Do you have anything that would help?",
+        "instructionEn": "Say what you need."
+      },
+      {
+        "speaker": "Farmaceuten",
+        "id": "s13_t2",
+        "text": "Har du feber också?",
+        "marked": "Har du feber också?",
+        "en": "Do you have a fever too?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara.",
+        "alternatives": [
+          {
+            "id": "s13_t3_a2",
+            "text": "Ja, lite feber.",
+            "marked": "Ja, lite feber.",
+            "en": "Yes, a slight fever."
+          },
+          {
+            "id": "s13_t3_a3",
+            "text": "Jag tror inte det.",
+            "marked": "Ja<s class=\"sil\">g</s> tror inte de<s class=\"sil\">t</s>.",
+            "en": "I don’t think so."
+          }
+        ],
+        "id": "s13_t3_a1",
+        "text": "Nej, ingen feber.",
+        "marked": "Nej, ingen feber.",
+        "en": "No, no fever.",
+        "instructionEn": "Reply."
+      },
+      {
+        "speaker": "Farmaceuten",
+        "id": "s13_t4",
+        "text": "Då rekommenderar jag de här tabletterna.",
+        "marked": "Då rekommenderar ja<s class=\"sil\">g</s> de här tabletterna.",
+        "en": "In that case, I recommend these tablets."
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Fråga hur man tar dem.",
+        "alternatives": [
+          {
+            "id": "s13_t5_a2",
+            "text": "Hur ofta kan jag ta dem?",
+            "marked": "Hur ofta kan ja<s class=\"sil\">g</s> ta dem?",
+            "en": "How often can I take them?"
+          },
+          {
+            "id": "s13_t5_a3",
+            "text": "Hur många ska jag ta och hur ofta?",
+            "marked": "Hur många ska ja<s class=\"sil\">g</s> ta o<s class=\"sil\">ch</s> hur ofta?",
+            "en": "How many should I take and how often?"
+          }
+        ],
+        "id": "s13_t5_a1",
+        "text": "Hur många ska jag ta?",
+        "marked": "Hur många ska ja<s class=\"sil\">g</s> ta?",
+        "en": "How many should I take?",
+        "instructionEn": "Ask how to take them."
+      },
+      {
+        "speaker": "Farmaceuten",
+        "id": "s13_t6",
+        "text": "Två tabletter tre gånger om dagen.",
+        "marked": "Två tabletter tre gånger om dagen.",
+        "en": "Two tablets three times a day."
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Fråga om priset.",
+        "alternatives": [
+          {
+            "id": "s13_t7_a2",
+            "text": "Tack. Hur mycket blir det?",
+            "marked": "Tack. Hur mycket blir de<s class=\"sil\">t</s>?",
+            "en": "Thanks. How much will that be?"
+          },
+          {
+            "id": "s13_t7_a3",
+            "text": "Bra. Vad blir det?",
+            "marked": "Bra. Va<s class=\"sil\">d</s> blir de<s class=\"sil\">t</s>?",
+            "en": "Good. How much is that?"
+          }
+        ],
+        "id": "s13_t7_a1",
+        "text": "Okej. Vad kostar de?",
+        "marked": "Okej. Va<s class=\"sil\">d</s> kostar de?",
+        "en": "OK. How much do they cost?",
+        "instructionEn": "Ask about the price."
+      },
+      {
+        "speaker": "Farmaceuten",
+        "id": "s13_t8",
+        "text": "Det blir åtta euro.",
+        "marked": "De<s class=\"sil\">t</s> blir åtta euro.",
+        "en": "That’ll be eight euros."
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Betala och avsluta.",
+        "alternatives": [
+          {
+            "id": "s13_t9_a2",
+            "text": "Här är kortet. Tack!",
+            "marked": "Här är kortet. Tack!",
+            "en": "Here’s my card. Thanks!"
+          },
+          {
+            "id": "s13_t9_a3",
+            "text": "Här är åtta euro. Tack för hjälpen!",
+            "marked": "Här är åtta euro. Tack för <s class=\"sil\">h</s>jälpen!",
+            "en": "Here’s eight euros. Thanks for your help!"
+          }
+        ],
+        "id": "s13_t9_a1",
+        "text": "Jag betalar med kort. Tack, hej då!",
+        "marked": "Ja<s class=\"sil\">g</s> betalar me<s class=\"sil\">d</s> kort. Tack, hej då!",
+        "en": "I’ll pay by card. Thanks, bye!",
+        "instructionEn": "Pay and end the conversation."
+      },
+      {
+        "speaker": "Farmaceuten",
+        "id": "s13_t10",
+        "text": "Krya på dig!",
+        "marked": "Krya på di<s class=\"sil\">g</s>!",
+        "en": "Get well soon!"
+      }
+    ],
+    "titleEn": "At the pharmacy",
+    "questionsEn": [
+      "You have a cold and go to the pharmacy."
+    ]
+  },
+  {
+    "id": "s19",
+    "number": 39,
+    "title": "Vad ska man ha på sig?",
+    "questions": [
+      "Du har blivit inbjuden till en stor fest. Din kollega ringer och vill veta hur man ska klä sig."
+    ],
+    "lines": [
+      {
+        "speaker": "Kollega",
+        "id": "s19_t0",
+        "text": "Hej! Hjälp! På inbjudan till företagsfesten står det mörk kostym. Vad ska du ha på dig?",
+        "marked": "Hej! <s class=\"sil\">H</s>jälp! På inbjudan till företagsfesten står de<s class=\"sil\">t</s> mörk kostym. Va<s class=\"sil\">d</s> ska du ha på di<s class=\"sil\">g</s>?",
+        "en": "Hi! Help! The invitation to the company party says “dark suit”. What are you going to wear?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara.",
+        "alternatives": [
+          {
+            "id": "s19_t1_a2",
+            "text": "Jag har en blå kostym och en vit skjorta.",
+            "marked": "Ja<s class=\"sil\">g</s> har en blå kostym o<s class=\"sil\">ch</s> en vit skjorta.",
+            "en": "I have a blue suit and a white shirt."
+          },
+          {
+            "id": "s19_t1_a3",
+            "text": "Jag vet inte än. Kanske min mörka kostym.",
+            "marked": "Ja<s class=\"sil\">g</s> vet inte än. Kanske min mörka kostym.",
+            "en": "I don’t know yet. Maybe my dark suit."
+          }
+        ],
+        "id": "s19_t1_a1",
+        "text": "Jag ska ha min svarta kostym.",
+        "marked": "Ja<s class=\"sil\">g</s> ska ha min svarta kostym.",
+        "en": "I’m going to wear my black suit.",
+        "instructionEn": "Reply."
+      },
+      {
+        "speaker": "Kollega",
+        "id": "s19_t2",
+        "text": "Åh nej! För kvinnor betyder det en lång klänning, och jag har ingen. Kan jag ha den korta klänningen?",
+        "marked": "Åh nej! För kvinnor betyder de<s class=\"sil\">t</s> en lång klänning, o<s class=\"sil\">ch</s> ja<s class=\"sil\">g</s> har ingen. Kan ja<s class=\"sil\">g</s> ha den korta klänningen?",
+        "en": "Oh no! For women that means a long dress, and I don’t have one. Can I wear my short dress?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Berätta din åsikt.",
+        "alternatives": [
+          {
+            "id": "s19_t3_a2",
+            "text": "Jag tror att den korta är för enkel för den här festen. Det är en fin fest.",
+            "marked": "Ja<s class=\"sil\">g</s> tror att den korta är för enkel för den här festen. <span class=\"xtra\">De<s class=\"sil\">t</s> är en fin fest.</span>",
+            "en": "I think the short one is too plain for this party. It’s a formal event.",
+            "extraEn": "It’s a formal event."
+          },
+          {
+            "id": "s19_t3_a3",
+            "text": "Hmm, det är en fin fest, så jag skulle köpa en lång. Du kan använda den igen.",
+            "marked": "Hmm, de<s class=\"sil\">t</s> är en fin fest, så ja<s class=\"sil\">g</s> skulle köpa en lång. <span class=\"xtra\">Du kan använda den igen.</span>",
+            "en": "Hmm, it’s a formal event, so I’d buy a long one. You can wear it again.",
+            "extraEn": "You can wear it again."
+          }
+        ],
+        "id": "s19_t3_a1",
+        "text": "Jag tycker att en lång klänning är bättre. Alla andra kommer att ha långa klänningar.",
+        "marked": "Ja<s class=\"sil\">g</s> tycker att en lång klänning är bättre. <span class=\"xtra\">Alla andra kommer att ha långa klänningar.</span>",
+        "en": "I think a long dress would be better. Everyone else will be wearing long dresses.",
+        "extraEn": "Everyone else will be wearing long dresses.",
+        "instructionEn": "Give your opinion."
+      },
+      {
+        "speaker": "Kollega",
+        "id": "s19_t4",
+        "text": "Ja, det stämmer. Jag måste nog gå och handla. Men jag känner inte staden. Var kan jag köpa en sådan klänning?",
+        "marked": "Ja, de<s class=\"sil\">t</s> stämmer. Ja<s class=\"sil\">g</s> måste nog gå o<s class=\"sil\">ch</s> handla. Men ja<s class=\"sil\">g</s> känner inte staden. Var kan ja<s class=\"sil\">g</s> köpa en sådan klänning?",
+        "en": "Yes, that’s true. I suppose I’ll have to go shopping. But I don’t know the city. Where can I buy a dress like that?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara.",
+        "alternatives": [
+          {
+            "id": "s19_t5_a2",
+            "text": "Prova de stora affärerna i centrum.",
+            "marked": "Prova de stora affärerna i centrum.",
+            "en": "Try the big shops in the city centre."
+          },
+          {
+            "id": "s19_t5_a3",
+            "text": "Du kan titta i affärerna nära bussen.",
+            "marked": "Du kan titta i affärerna nära bussen.",
+            "en": "You could look in the shops near the bus stop."
+          }
+        ],
+        "id": "s19_t5_a1",
+        "text": "Det finns bra affärer i centrum.",
+        "marked": "De<s class=\"sil\">t</s> finns bra affärer i centrum.",
+        "en": "There are some good shops in the city centre.",
+        "instructionEn": "Reply."
+      },
+      {
+        "speaker": "Kollega",
+        "id": "s19_t6",
+        "text": "Det låter bra! Vill du följa med mig och säga om jag ser hemsk ut?",
+        "marked": "De<s class=\"sil\">t</s> låter bra! Vill du följa me<s class=\"sil\">d</s> mi<s class=\"sil\">g</s> o<s class=\"sil\">ch</s> säga om ja<s class=\"sil\">g</s> ser hemsk ut?",
+        "en": "That sounds good! Will you come with me and tell me if I look awful?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara.",
+        "alternatives": [
+          {
+            "id": "s19_t7_a2",
+            "text": "Visst, jag följer med.",
+            "marked": "Visst, ja<s class=\"sil\">g</s> följer me<s class=\"sil\">d</s>.",
+            "en": "Sure, I’ll come with you."
+          },
+          {
+            "id": "s19_t7_a3",
+            "text": "Tyvärr har jag inte tid, men skicka en bild!",
+            "marked": "Tyvärr har ja<s class=\"sil\">g</s> inte tid, men skicka en bild!",
+            "en": "Sorry, I don’t have time, but send me a photo!"
+          }
+        ],
+        "id": "s19_t7_a1",
+        "text": "Ja, gärna! Vi kan gå på lördag.",
+        "marked": "Ja, gärna! Vi kan gå på lördag.",
+        "en": "Yes, I’d love to! We can go on Saturday.",
+        "instructionEn": "Reply."
+      },
+      {
+        "speaker": "Kollega",
+        "id": "s19_t8",
+        "text": "Okej, tack! Nu måste jag gå.",
+        "marked": "Okej, tack! Nu måste ja<s class=\"sil\">g</s> gå.",
+        "en": "OK, thanks! I have to go now."
+      }
+    ],
+    "titleEn": "What should you wear?",
+    "questionsEn": [
+      "You’ve been invited to a big party. Your colleague calls to ask what to wear."
+    ]
+  },
+  {
+    "id": "s27",
+    "number": 40,
+    "title": "Glömt något på gymmet",
+    "questions": [
+      "Du har glömt något på gymmet. Ring och fråga om det."
+    ],
+    "lines": [
+      {
+        "speaker": "Kvinna",
+        "id": "s27_t0",
+        "text": "Ilona Idrottscentrum, hur kan jag hjälpa till?",
+        "marked": "Ilona Idrottscentrum, hur kan ja<s class=\"sil\">g</s> <s class=\"sil\">h</s>jälpa till?",
+        "en": "Ilona Sports Centre, how can I help?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Presentera dig och förklara varför du ringer.",
+        "alternatives": [
+          {
+            "id": "s27_t1_a2",
+            "text": "Hej, det är Mubas. Jag tror att jag glömde min mössa på gymmet. Den är ny, så jag vill gärna ha den.",
+            "marked": "Hej, de<s class=\"sil\">t</s> är Mubas. Ja<s class=\"sil\">g</s> tror att ja<s class=\"sil\">g</s> glömde min mössa på gymmet. <span class=\"xtra\">Den är ny, så ja<s class=\"sil\">g</s> vill gärna ha den.</span>",
+            "en": "Hi, it’s Mubas. I think I left my hat at the gym. It’s new, so I’d really like to get it back.",
+            "extraEn": "It’s new, so I’d really like to get it back."
+          },
+          {
+            "id": "s27_t1_a3",
+            "text": "Hej, jag heter Mubas. Jag har glömt min väska hos er. Mina nycklar är i väskan.",
+            "marked": "Hej, ja<s class=\"sil\">g</s> heter Mubas. Ja<s class=\"sil\">g</s> har glömt min väska hos er. <span class=\"xtra\">Mina nycklar är i väskan.</span>",
+            "en": "Hi, my name is Mubas. I’ve left my bag at your gym. My keys are in the bag.",
+            "extraEn": "My keys are in the bag."
+          }
+        ],
+        "id": "s27_t1_a1",
+        "text": "Hej, jag heter Mubas. Jag glömde min jacka hos er. Det var efter träningen.",
+        "marked": "Hej, ja<s class=\"sil\">g</s> heter Mubas. Ja<s class=\"sil\">g</s> glömde min jacka hos er. <span class=\"xtra\">De<s class=\"sil\">t</s> var efter träningen.</span>",
+        "en": "Hi, my name is Mubas. I left my jacket at your gym. It was after my workout.",
+        "extraEn": "It was after my workout.",
+        "instructionEn": "Introduce yourself and explain why you’re calling."
+      },
+      {
+        "speaker": "Kvinna",
+        "id": "s27_t2",
+        "text": "Vad synd! Kan du säga hur den ser ut?",
+        "marked": "Va<s class=\"sil\">d</s> synd! Kan du säga hur den ser ut?",
+        "en": "Oh, that’s a shame! Can you tell me what it looks like?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara och ge minst två detaljer om saken.",
+        "alternatives": [
+          {
+            "id": "s27_t3_a2",
+            "text": "Den är röd och ganska liten. Min mamma har gjort den.",
+            "marked": "Den är röd o<s class=\"sil\">ch</s> ganska liten. <span class=\"xtra\">Min mamma har <s class=\"sil\">g</s>jort den.</span>",
+            "en": "It’s red and quite small. My mum made it.",
+            "extraEn": "My mum made it."
+          },
+          {
+            "id": "s27_t3_a3",
+            "text": "Den är blå och har ett rött märke. Mitt namn står på den.",
+            "marked": "Den är blå o<s class=\"sil\">ch</s> har ett rött märke. <span class=\"xtra\">Mitt namn står på den.</span>",
+            "en": "It’s blue with a red logo. My name is on it.",
+            "extraEn": "My name is on it."
+          }
+        ],
+        "id": "s27_t3_a1",
+        "text": "Den är svart och ganska stor. Jag köpte den förra veckan.",
+        "marked": "Den är svart o<s class=\"sil\">ch</s> ganska stor. <span class=\"xtra\">Ja<s class=\"sil\">g</s> köpte den förra veckan.</span>",
+        "en": "It’s black and quite big. I bought it last week.",
+        "extraEn": "I bought it last week.",
+        "instructionEn": "Reply and give at least two details about the item."
+      },
+      {
+        "speaker": "Kvinna",
+        "id": "s27_t4",
+        "text": "Hmm. Vi har inte fått in något sådant. När tappade du den?",
+        "marked": "Hmm. Vi har inte fått in nå<s class=\"sil\">go</s>t sådant. När tappade du den?",
+        "en": "Hmm. No one’s handed in anything like that. When did you lose it?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara på frågan.",
+        "alternatives": [
+          {
+            "id": "s27_t5_a2",
+            "text": "I måndags efter jobbet.",
+            "marked": "I måndags efter jobbet.",
+            "en": "On Monday after work."
+          },
+          {
+            "id": "s27_t5_a3",
+            "text": "I dag på morgonen, klockan åtta.",
+            "marked": "I da<s class=\"sil\">g</s> på morgonen, klockan åtta.",
+            "en": "This morning at eight."
+          }
+        ],
+        "id": "s27_t5_a1",
+        "text": "I går kväll, ungefär klockan sju.",
+        "marked": "I går kväll, ungefär klockan sju.",
+        "en": "Yesterday evening, around seven.",
+        "instructionEn": "Answer the question."
+      },
+      {
+        "speaker": "Kvinna",
+        "id": "s27_t6",
+        "text": "Den kanske finns kvar. Jag kan sätta upp en lapp. Vem kontaktar vi?",
+        "marked": "Den kanske finns kvar. Ja<s class=\"sil\">g</s> kan sätta upp en lapp. Vem kontaktar vi?",
+        "en": "It might still be here. I can put up a notice. Who should we contact?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara ja och ge dina kontaktuppgifter.",
+        "alternatives": [
+          {
+            "id": "s27_t7_a2",
+            "text": "Ja gärna. Mitt namn är Mubas, och numret är 040 123 4567.",
+            "marked": "Ja gärna. Mitt namn är Mubas, o<s class=\"sil\">ch</s> numret är 040 123 4567.",
+            "en": "Yes, please. My name is Mubas and my number is 040 123 4567."
+          },
+          {
+            "id": "s27_t7_a3",
+            "text": "Ja tack. Mitt nummer är 040 123 4567.",
+            "marked": "Ja tack. Mitt nummer är 040 123 4567.",
+            "en": "Yes, thanks. My number is 040 123 4567."
+          }
+        ],
+        "id": "s27_t7_a1",
+        "text": "Ja, tack. Ring mig på 040 123 4567.",
+        "marked": "Ja, tack. Ring mi<s class=\"sil\">g</s> på 040 123 4567.",
+        "en": "Yes, please. Call me on 040 123 4567.",
+        "instructionEn": "Say yes and give your contact details."
+      },
+      {
+        "speaker": "Kvinna",
+        "id": "s27_t8",
+        "text": "Okej. Jag sätter upp en lapp och hoppas att den dyker upp.",
+        "marked": "Okej. Ja<s class=\"sil\">g</s> sätter upp en lapp o<s class=\"sil\">ch</s> hoppas att den dyker upp.",
+        "en": "OK. I’ll put up a notice and hope it turns up."
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Avsluta samtalet artigt.",
+        "alternatives": [
+          {
+            "id": "s27_t9_a2",
+            "text": "Tack för hjälpen!",
+            "marked": "Tack för <s class=\"sil\">h</s>jälpen!",
+            "en": "Thanks for your help!"
+          },
+          {
+            "id": "s27_t9_a3",
+            "text": "Bra, tack. Ha en bra dag!",
+            "marked": "Bra, tack. Ha en bra da<s class=\"sil\">g</s>!",
+            "en": "Great, thanks. Have a nice day!"
+          }
+        ],
+        "id": "s27_t9_a1",
+        "text": "Tack så mycket. Hej då!",
+        "marked": "Tack så mycket. Hej då!",
+        "en": "Thank you very much. Goodbye!",
+        "instructionEn": "End the call politely."
+      }
+    ],
+    "titleEn": "Something left at the gym",
+    "questionsEn": [
+      "You’ve left something at the gym. Call and ask about it."
+    ]
+  },
+  {
+    "id": "s30",
+    "number": 41,
+    "title": "Vilse i en främmande stad",
+    "questions": [
+      "Du har gått vilse i en främmande stad. Du ber om hjälp på gatan."
+    ],
+    "lines": [
+      {
+        "speaker": "Du",
+        "instruction": "Be personen som kommer emot dig om hjälp.",
+        "alternatives": [
+          {
+            "id": "s30_t0_a2",
+            "text": "Ursäkta, jag har gått vilse. Kan du hjälpa mig?",
+            "marked": "Ursäkta, ja<s class=\"sil\">g</s> har gått vilse. Kan du <s class=\"sil\">h</s>jälpa mi<s class=\"sil\">g</s>?",
+            "en": "Excuse me, I’m lost. Can you help me?"
+          },
+          {
+            "id": "s30_t0_a3",
+            "text": "Hej, har du tid att hjälpa mig?",
+            "marked": "Hej, har du tid att <s class=\"sil\">h</s>jälpa mi<s class=\"sil\">g</s>?",
+            "en": "Hi, do you have time to help me?"
+          }
+        ],
+        "id": "s30_t0_a1",
+        "text": "Ursäkta, kan du hjälpa mig?",
+        "marked": "Ursäkta, kan du <s class=\"sil\">h</s>jälpa mi<s class=\"sil\">g</s>?",
+        "en": "Excuse me, can you help me?",
+        "instructionEn": "Ask the person walking towards you for help."
+      },
+      {
+        "speaker": "Man",
+        "id": "s30_t1",
+        "text": "Ja, självklart. Vart är du på väg?",
+        "marked": "Ja, självklart. Vart är du på väg?",
+        "en": "Yes, of course. Where are you heading?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara.",
+        "alternatives": [
+          {
+            "id": "s30_t2_a2",
+            "text": "Jag letar efter museet.",
+            "marked": "Ja<s class=\"sil\">g</s> letar efter museet.",
+            "en": "I’m looking for the museum."
+          },
+          {
+            "id": "s30_t2_a3",
+            "text": "Jag ska till Hotell Plaza.",
+            "marked": "Ja<s class=\"sil\">g</s> ska till Hotell Plaza.",
+            "en": "I’m going to the Plaza Hotel."
+          }
+        ],
+        "id": "s30_t2_a1",
+        "text": "Jag ska till stationen.",
+        "marked": "Ja<s class=\"sil\">g</s> ska till stationen.",
+        "en": "I’m going to the station.",
+        "instructionEn": "Reply."
+      },
+      {
+        "speaker": "Man",
+        "id": "s30_t3",
+        "text": "Tur att du är i närheten. Ser du den stora byggnaden där borta?",
+        "marked": "Tur att du är i närheten. Ser du den stora byggnaden där borta?",
+        "en": "Luckily, you’re close by. Can you see that big building over there?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Berätta vilken färg byggnaden har.",
+        "alternatives": [
+          {
+            "id": "s30_t4_a2",
+            "text": "Menar du den röda byggnaden?",
+            "marked": "Menar du den röda byggnaden?",
+            "en": "Do you mean the red building?"
+          },
+          {
+            "id": "s30_t4_a3",
+            "text": "Ja, den vita?",
+            "marked": "Ja, den vita?",
+            "en": "Yes, the white one?"
+          }
+        ],
+        "id": "s30_t4_a1",
+        "text": "Den gula?",
+        "marked": "Den gula?",
+        "en": "The yellow one?",
+        "instructionEn": "Say what colour the building is."
+      },
+      {
+        "speaker": "Man",
+        "id": "s30_t5",
+        "text": "Ja, det är den. Gå rakt fram till byggnaden. Sväng sedan till vänster och gå två kvarter rakt fram.",
+        "marked": "Ja, de<s class=\"sil\">t</s> är den. Gå rakt fram till byggnaden. Sväng se<s class=\"sil\">da</s>n till vänster o<s class=\"sil\">ch</s> gå två kvarter rakt fram.",
+        "en": "Yes, that’s the one. Go straight ahead to the building. Then turn left and walk straight ahead for two blocks."
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara och upprepa instruktionen.",
+        "alternatives": [
+          {
+            "id": "s30_t6_a2",
+            "text": "Så rakt fram, till vänster och sedan två kvarter?",
+            "marked": "Så rakt fram, till vänster o<s class=\"sil\">ch</s> se<s class=\"sil\">da</s>n två kvarter?",
+            "en": "So straight ahead, left and then two blocks?"
+          },
+          {
+            "id": "s30_t6_a3",
+            "text": "Jag går rakt fram, svänger vänster och går två kvarter.",
+            "marked": "Ja<s class=\"sil\">g</s> går rakt fram, svänger vänster o<s class=\"sil\">ch</s> går två kvarter.",
+            "en": "I go straight ahead, turn left and walk two blocks."
+          }
+        ],
+        "id": "s30_t6_a1",
+        "text": "Okej, rakt fram, sedan vänster och två kvarter.",
+        "marked": "Okej, rakt fram, se<s class=\"sil\">da</s>n vänster o<s class=\"sil\">ch</s> två kvarter.",
+        "en": "OK, straight ahead, then left and two blocks.",
+        "instructionEn": "Reply and repeat the directions."
+      },
+      {
+        "speaker": "Man",
+        "id": "s30_t7",
+        "text": "Precis. Det är inte långt, ungefär en halv kilometer.",
+        "marked": "Precis. De<s class=\"sil\">t</s> är inte långt, ungefär en halv kilometer.",
+        "en": "Exactly. It’s not far, about half a kilometre."
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara och tacka.",
+        "alternatives": [
+          {
+            "id": "s30_t8_a2",
+            "text": "Vad snällt, tack!",
+            "marked": "Va<s class=\"sil\">d</s> snällt, tack!",
+            "en": "That’s very kind of you, thanks!"
+          },
+          {
+            "id": "s30_t8_a3",
+            "text": "Tack, ha en bra dag!",
+            "marked": "Tack, ha en bra da<s class=\"sil\">g</s>!",
+            "en": "Thanks, have a nice day!"
+          }
+        ],
+        "id": "s30_t8_a1",
+        "text": "Tack så mycket för hjälpen!",
+        "marked": "Tack så mycket för <s class=\"sil\">h</s>jälpen!",
+        "en": "Thanks so much for your help!",
+        "instructionEn": "Reply and thank the person."
+      },
+      {
+        "speaker": "Man",
+        "id": "s30_t9",
+        "text": "Det var så lite!",
+        "marked": "De<s class=\"sil\">t</s> var så lite!",
+        "en": "You’re welcome!"
+      }
+    ],
+    "titleEn": "Lost in an unfamiliar city",
+    "questionsEn": [
+      "You’ve got lost in an unfamiliar city. You ask someone in the street for help."
+    ]
+  },
+  {
+    "id": "s32",
+    "number": 42,
+    "title": "Vilse i skogen",
+    "questions": [
+      "Du har gått vilse i skogen. Du ringer en vän."
+    ],
+    "lines": [
+      {
+        "speaker": "Vän",
+        "id": "s32_t0",
+        "text": "Hej! Hur mår du?",
+        "marked": "Hej! Hur mår du?",
+        "en": "Hi! How are you?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Säg hej och berätta vad ditt problem är.",
+        "alternatives": [
+          {
+            "id": "s32_t1_a2",
+            "text": "Hej, jag behöver hjälp. Jag hittar inte hem från skogen.",
+            "marked": "Hej, ja<s class=\"sil\">g</s> behöver <s class=\"sil\">h</s>jälp. Ja<s class=\"sil\">g</s> hittar inte hem från skogen.",
+            "en": "Hi, I need help. I can’t find my way home from the woods."
+          },
+          {
+            "id": "s32_t1_a3",
+            "text": "Hej! Jag är i skogen och vet inte var jag är.",
+            "marked": "Hej! Ja<s class=\"sil\">g</s> är i skogen o<s class=\"sil\">ch</s> vet inte var ja<s class=\"sil\">g</s> är.",
+            "en": "Hi! I’m in the woods and I don’t know where I am."
+          }
+        ],
+        "id": "s32_t1_a1",
+        "text": "Hej! Inte bra. Jag har gått vilse i skogen.",
+        "marked": "Hej! Inte bra. Ja<s class=\"sil\">g</s> har gått vilse i skogen.",
+        "en": "Hi! Not good. I’m lost in the woods.",
+        "instructionEn": "Say hello and explain what’s wrong."
+      },
+      {
+        "speaker": "Vän",
+        "id": "s32_t2",
+        "text": "Nej! Var i skogen är du?",
+        "marked": "Nej! Var i skogen är du?",
+        "en": "Oh no! Where in the woods are you?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara på frågan.",
+        "alternatives": [
+          {
+            "id": "s32_t3_a2",
+            "text": "Jag vet inte. Jag ser bara träd.",
+            "marked": "Ja<s class=\"sil\">g</s> vet inte. Ja<s class=\"sil\">g</s> ser bara träd.",
+            "en": "I don’t know. All I can see is trees."
+          },
+          {
+            "id": "s32_t3_a3",
+            "text": "Kanske två kilometer från parkeringen.",
+            "marked": "Kanske två kilometer från parkeringen.",
+            "en": "Maybe two kilometres from the car park."
+          }
+        ],
+        "id": "s32_t3_a1",
+        "text": "Nära en stor sjö.",
+        "marked": "Nära en stor sjö.",
+        "en": "Near a big lake.",
+        "instructionEn": "Answer the question."
+      },
+      {
+        "speaker": "Vän",
+        "id": "s32_t4",
+        "text": "Okej, men hur kom du dit?",
+        "marked": "Okej, men hur kom du dit?",
+        "en": "OK, but how did you get there?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara på frågan.",
+        "alternatives": [
+          {
+            "id": "s32_t5_a2",
+            "text": "Jag gick på en promenad.",
+            "marked": "Ja<s class=\"sil\">g</s> gick på en promenad.",
+            "en": "I went for a walk."
+          },
+          {
+            "id": "s32_t5_a3",
+            "text": "Jag gick på en liten väg, men sedan tog den slut.",
+            "marked": "Ja<s class=\"sil\">g</s> gick på en liten väg, men se<s class=\"sil\">da</s>n tog den slut.",
+            "en": "I was walking along a small road, but then it came to an end."
+          }
+        ],
+        "id": "s32_t5_a1",
+        "text": "Jag ville se en sjö och gick för långt.",
+        "marked": "Ja<s class=\"sil\">g</s> ville se en sjö o<s class=\"sil\">ch</s> gick för långt.",
+        "en": "I wanted to see a lake and walked too far.",
+        "instructionEn": "Answer the question."
+      },
+      {
+        "speaker": "Vän",
+        "id": "s32_t6",
+        "text": "Som tur är har du mobilen. Jag ringer nödnumret. Är du varmt klädd?",
+        "marked": "Som tur är har du mobilen. Ja<s class=\"sil\">g</s> ringer nödnumret. Är du varmt klädd?",
+        "en": "Luckily, you’ve got your phone. I’ll call the emergency services. Are you dressed warmly?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara nekande och berätta vilka kläder du har.",
+        "alternatives": [
+          {
+            "id": "s32_t7_a2",
+            "text": "Nej, jag har bara byxor och en tröja.",
+            "marked": "Nej, ja<s class=\"sil\">g</s> har bara byxor o<s class=\"sil\">ch</s> en tröja.",
+            "en": "No, I’m just wearing trousers and a jumper."
+          },
+          {
+            "id": "s32_t7_a3",
+            "text": "Nej, jag har ingen mössa och bara en tunn jacka.",
+            "marked": "Nej, ja<s class=\"sil\">g</s> har ingen mössa o<s class=\"sil\">ch</s> bara en tunn jacka.",
+            "en": "No, I haven’t got a hat and I’ve only got a thin jacket."
+          }
+        ],
+        "id": "s32_t7_a1",
+        "text": "Nej, jag har bara en tunn jacka.",
+        "marked": "Nej, ja<s class=\"sil\">g</s> har bara en tunn jacka.",
+        "en": "No, I’ve only got a thin jacket.",
+        "instructionEn": "Say no and describe what you’re wearing."
+      },
+      {
+        "speaker": "Vän",
+        "id": "s32_t8",
+        "text": "Åh nej! Då har vi bråttom. Håll dig varm och oroa dig inte. Någon kommer snart.",
+        "marked": "Åh nej! Då har vi bråttom. Håll di<s class=\"sil\">g</s> varm o<s class=\"sil\">ch</s> oroa di<s class=\"sil\">g</s> inte. Nå<s class=\"sil\">go</s>n kommer snart.",
+        "en": "Oh no! Then we need to hurry. Stay warm and don’t worry. Someone will be there soon."
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Tacka och lägg på.",
+        "alternatives": [
+          {
+            "id": "s32_t9_a2",
+            "text": "Tack, jag väntar här.",
+            "marked": "Tack, ja<s class=\"sil\">g</s> väntar här.",
+            "en": "Thanks, I’ll wait here."
+          },
+          {
+            "id": "s32_t9_a3",
+            "text": "Tack, du är en bra vän.",
+            "marked": "Tack, du är en bra vän.",
+            "en": "Thanks, you’re a good friend."
+          }
+        ],
+        "id": "s32_t9_a1",
+        "text": "Tack så mycket. Hej!",
+        "marked": "Tack så mycket. Hej!",
+        "en": "Thanks so much. Bye!",
+        "instructionEn": "Say thank you and hang up."
+      }
+    ],
+    "titleEn": "Lost in the woods",
+    "questionsEn": [
+      "You’ve got lost in the woods. You call a friend."
+    ]
+  },
+  {
+    "id": "s34",
+    "number": 43,
+    "title": "Ring nödnumret",
+    "questions": [
+      "Du ser en ung kvinna ligga på gatan. Hon svarar inte. Du ringer nödnumret."
+    ],
+    "lines": [
+      {
+        "speaker": "Tjänsteman",
+        "id": "s34_t0",
+        "text": "Hundratolv, vad har hänt?",
+        "marked": "Hundratolv, va<s class=\"sil\">d</s> har hänt?",
+        "en": "112, what’s happened?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Presentera dig och förklara varför du ringer.",
+        "alternatives": [
+          {
+            "id": "s34_t1_a2",
+            "text": "Hej, det är Mubas. Jag är på Storgatan fem i Esbo. En kvinna här svarar inte. Jag är rädd att hon är skadad.",
+            "marked": "Hej, de<s class=\"sil\">t</s> är Mubas. Ja<s class=\"sil\">g</s> är på Storgatan fem i Esbo. En kvinna här svarar inte. <span class=\"xtra\">Ja<s class=\"sil\">g</s> är rädd att hon är skadad.</span>",
+            "en": "Hi, it’s Mubas. I’m at Storgatan 5 in Espoo. There’s a woman here who’s not responding. I’m afraid she’s hurt.",
+            "extraEn": "I’m afraid she’s hurt."
+          },
+          {
+            "id": "s34_t1_a3",
+            "text": "Hej, jag heter Mubas. En kvinna på Storgatan fem i Esbo svarar inte. Jag behöver en ambulans.",
+            "marked": "Hej, ja<s class=\"sil\">g</s> heter Mubas. En kvinna på Storgatan fem i Esbo svarar inte. <span class=\"xtra\">Ja<s class=\"sil\">g</s> behöver en ambulans.</span>",
+            "en": "Hi, my name is Mubas. There’s a woman at Storgatan 5 in Espoo who’s not responding. I need an ambulance.",
+            "extraEn": "I need an ambulance."
+          }
+        ],
+        "id": "s34_t1_a1",
+        "text": "Hej, jag heter Mubas. En kvinna ligger på gatan och svarar inte. Adressen är Storgatan fem i Esbo. Jag är här hos henne.",
+        "marked": "Hej, ja<s class=\"sil\">g</s> heter Mubas. En kvinna ligger på gatan o<s class=\"sil\">ch</s> svarar inte. Adressen är Storgatan fem i Esbo. <span class=\"xtra\">Ja<s class=\"sil\">g</s> är här hos henne.</span>",
+        "en": "Hi, my name is Mubas. A woman is lying in the street and she’s not responding. The address is Storgatan 5 in Espoo. I’m here with her.",
+        "extraEn": "I’m here with her.",
+        "instructionEn": "Introduce yourself and explain why you’re calling."
+      },
+      {
+        "speaker": "Tjänsteman",
+        "id": "s34_t2",
+        "text": "Andas personen?",
+        "marked": "Andas personen?",
+        "en": "Is the person breathing?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara.",
+        "alternatives": [
+          {
+            "id": "s34_t3_a2",
+            "text": "Ja, men långsamt.",
+            "marked": "Ja, men långsamt.",
+            "en": "Yes, but slowly."
+          },
+          {
+            "id": "s34_t3_a3",
+            "text": "Jag tror det.",
+            "marked": "Ja<s class=\"sil\">g</s> tror de<s class=\"sil\">t</s>.",
+            "en": "I think so."
+          }
+        ],
+        "id": "s34_t3_a1",
+        "text": "Ja, hon andas.",
+        "marked": "Ja, hon andas.",
+        "en": "Yes, she’s breathing.",
+        "instructionEn": "Reply."
+      },
+      {
+        "speaker": "Tjänsteman",
+        "id": "s34_t4",
+        "text": "Blöder hon?",
+        "marked": "Blöder hon?",
+        "en": "Is she bleeding?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara och säg om kvinnan har några skador.",
+        "alternatives": [
+          {
+            "id": "s34_t5_a2",
+            "text": "Ja, lite från huvudet.",
+            "marked": "Ja, lite från huvudet.",
+            "en": "Yes, a little from her head."
+          },
+          {
+            "id": "s34_t5_a3",
+            "text": "Ja, hon blöder från ett sår på armen.",
+            "marked": "Ja, hon blöder från ett sår på armen.",
+            "en": "Yes, she’s bleeding from a cut on her arm."
+          }
+        ],
+        "id": "s34_t5_a1",
+        "text": "Nej, jag ser inget blod och inga skador.",
+        "marked": "Nej, ja<s class=\"sil\">g</s> ser inget blod o<s class=\"sil\">ch</s> inga skador.",
+        "en": "No, I can’t see any blood or injuries.",
+        "instructionEn": "Reply and say whether the woman has any injuries."
+      },
+      {
+        "speaker": "Tjänsteman",
+        "id": "s34_t6",
+        "text": "Vet du vad som hände?",
+        "marked": "Vet du va<s class=\"sil\">d</s> som hände?",
+        "en": "Do you know what happened?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara.",
+        "alternatives": [
+          {
+            "id": "s34_t7_a2",
+            "text": "Jag tror att hon föll.",
+            "marked": "Ja<s class=\"sil\">g</s> tror att hon föll.",
+            "en": "I think she fell."
+          },
+          {
+            "id": "s34_t7_a3",
+            "text": "Nej, jag kom precis hit.",
+            "marked": "Nej, ja<s class=\"sil\">g</s> kom precis hit.",
+            "en": "No, I just got here."
+          }
+        ],
+        "id": "s34_t7_a1",
+        "text": "Nej, jag såg henne bara ligga där.",
+        "marked": "Nej, ja<s class=\"sil\">g</s> såg henne bara ligga där.",
+        "en": "No, I just saw her lying there.",
+        "instructionEn": "Reply."
+      },
+      {
+        "speaker": "Tjänsteman",
+        "id": "s34_t8",
+        "text": "Vi skickar hjälp. Kan du ge oss adressen igen?",
+        "marked": "Vi skickar <s class=\"sil\">h</s>jälp. Kan du ge oss adressen igen?",
+        "en": "We’re sending help. Can you give us the address again?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara.",
+        "alternatives": [
+          {
+            "id": "s34_t9_a2",
+            "text": "Storgatan fem i Esbo, nära busshållplatsen.",
+            "marked": "Storgatan fem i Esbo, nära busshållplatsen.",
+            "en": "Storgatan 5 in Espoo, near the bus stop."
+          },
+          {
+            "id": "s34_t9_a3",
+            "text": "Storgatan fem, nära affären.",
+            "marked": "Storgatan fem, nära affären.",
+            "en": "Storgatan 5, near the shop."
+          }
+        ],
+        "id": "s34_t9_a1",
+        "text": "Storgatan fem i Esbo.",
+        "marked": "Storgatan fem i Esbo.",
+        "en": "Storgatan 5 in Espoo.",
+        "instructionEn": "Reply."
+      },
+      {
+        "speaker": "Tjänsteman",
+        "id": "s34_t10",
+        "text": "Tack för att du ringde. Vänta och lägg inte på. Hjälpen är på väg.",
+        "marked": "Tack för att du ringde. Vänta o<s class=\"sil\">ch</s> lägg inte på. <s class=\"sil\">H</s>jälpen är på väg.",
+        "en": "Thank you for calling. Please stay on the line and don’t hang up. Help is on the way."
+      }
+    ],
+    "titleEn": "Calling the emergency services",
+    "questionsEn": [
+      "You see a young woman lying in the street. She doesn’t respond. You call the emergency services."
+    ]
+  },
+  {
+    "id": "s41",
+    "number": 44,
+    "title": "Tappat garderobslappen",
+    "questions": [
+      "Du ska gå hem från baren, men du hittar inte din garderobslapp."
+    ],
+    "lines": [
+      {
+        "speaker": "Du",
+        "instruction": "Hälsa på dörrvakten och förklara situationen.",
+        "alternatives": [
+          {
+            "id": "s41_t0_a2",
+            "text": "Hej! Jag har tappat lappen till garderoben.",
+            "marked": "Hej! Ja<s class=\"sil\">g</s> har tappat lappen till garderoben.",
+            "en": "Hi! I’ve lost my cloakroom ticket."
+          },
+          {
+            "id": "s41_t0_a3",
+            "text": "Hej, jag har ett problem. Min lapp är borta.",
+            "marked": "Hej, ja<s class=\"sil\">g</s> har ett problem. Min lapp är borta.",
+            "en": "Hi, I have a problem. My ticket’s gone."
+          }
+        ],
+        "id": "s41_t0_a1",
+        "text": "Hej! Jag hittar inte min garderobslapp.",
+        "marked": "Hej! Ja<s class=\"sil\">g</s> hittar inte min garderobslapp.",
+        "en": "Hi! I can’t find my cloakroom ticket.",
+        "instructionEn": "Greet the bouncer and explain the situation."
+      },
+      {
+        "speaker": "Dörrvakt",
+        "id": "s41_t1",
+        "text": "Japp, en välkänd historia. Har du kollat alla fickor?",
+        "marked": "Japp, en välkänd historia. Har du kollat alla fickor?",
+        "en": "Yep, I’ve heard that one before. Have you checked all your pockets?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara.",
+        "alternatives": [
+          {
+            "id": "s41_t2_a2",
+            "text": "Ja, flera gånger.",
+            "marked": "Ja, flera gånger.",
+            "en": "Yes, several times."
+          },
+          {
+            "id": "s41_t2_a3",
+            "text": "Ja, den är inte där.",
+            "marked": "Ja, den är inte där.",
+            "en": "Yes, it’s not there."
+          }
+        ],
+        "id": "s41_t2_a1",
+        "text": "Ja, jag har kollat överallt.",
+        "marked": "Ja, ja<s class=\"sil\">g</s> har kollat överallt.",
+        "en": "Yes, I’ve looked everywhere.",
+        "instructionEn": "Reply."
+      },
+      {
+        "speaker": "Dörrvakt",
+        "id": "s41_t3",
+        "text": "Vem kom du med, och när?",
+        "marked": "Vem kom du me<s class=\"sil\">d</s>, o<s class=\"sil\">ch</s> när?",
+        "en": "Who did you come with and when?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara på frågan.",
+        "alternatives": [
+          {
+            "id": "s41_t4_a2",
+            "text": "Med min kollega, ungefär klockan tio.",
+            "marked": "Me<s class=\"sil\">d</s> min kollega, ungefär klockan tio.",
+            "en": "With my colleague, around ten."
+          },
+          {
+            "id": "s41_t4_a3",
+            "text": "Jag kom ensam klockan åtta.",
+            "marked": "Ja<s class=\"sil\">g</s> kom ensam klockan åtta.",
+            "en": "I came on my own at eight."
+          }
+        ],
+        "id": "s41_t4_a1",
+        "text": "Jag kom med två vänner klockan nio.",
+        "marked": "Ja<s class=\"sil\">g</s> kom me<s class=\"sil\">d</s> två vänner klockan nio.",
+        "en": "I came with two friends at nine.",
+        "instructionEn": "Answer the question."
+      },
+      {
+        "speaker": "Dörrvakt",
+        "id": "s41_t5",
+        "text": "Nu måste du berätta exakt hur din jacka ser ut.",
+        "marked": "Nu måste du berätta exakt hur din jacka ser ut.",
+        "en": "Now you’ll have to tell me exactly what your jacket looks like."
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Berätta vilken sorts jacka du har.",
+        "alternatives": [
+          {
+            "id": "s41_t6_a2",
+            "text": "En blå jacka, ganska kort.",
+            "marked": "En blå jacka, ganska kort.",
+            "en": "A blue jacket, quite short."
+          },
+          {
+            "id": "s41_t6_a3",
+            "text": "En lång grå jacka.",
+            "marked": "En lång grå jacka.",
+            "en": "A long grey jacket."
+          }
+        ],
+        "id": "s41_t6_a1",
+        "text": "Det är en svart och varm jacka.",
+        "marked": "De<s class=\"sil\">t</s> är en svart o<s class=\"sil\">ch</s> varm jacka.",
+        "en": "It’s a warm black jacket.",
+        "instructionEn": "Describe your jacket."
+      },
+      {
+        "speaker": "Dörrvakt",
+        "id": "s41_t7",
+        "text": "Vänta lite... är det den här?",
+        "marked": "Vänta lite... är de<s class=\"sil\">t</s> den här?",
+        "en": "Hang on a moment... is it this one?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara jakande.",
+        "alternatives": [
+          {
+            "id": "s41_t8_a2",
+            "text": "Ja, precis den.",
+            "marked": "Ja, precis den.",
+            "en": "Yes, that’s the one."
+          },
+          {
+            "id": "s41_t8_a3",
+            "text": "Ja, tack!",
+            "marked": "Ja, tack!",
+            "en": "Yes, thank you!"
+          }
+        ],
+        "id": "s41_t8_a1",
+        "text": "Ja, det är min!",
+        "marked": "Ja, de<s class=\"sil\">t</s> är min!",
+        "en": "Yes, that’s mine!",
+        "instructionEn": "Say yes."
+      },
+      {
+        "speaker": "Dörrvakt",
+        "id": "s41_t9",
+        "text": "Nästa gång ska du vara noga med lappen.",
+        "marked": "Nästa gång ska du vara noga me<s class=\"sil\">d</s> lappen.",
+        "en": "Take better care of your ticket next time."
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Tacka och avsluta samtalet.",
+        "alternatives": [
+          {
+            "id": "s41_t10_a2",
+            "text": "Jag lovar. Tack!",
+            "marked": "Ja<s class=\"sil\">g</s> lovar. Tack!",
+            "en": "I promise I will. Thanks!"
+          },
+          {
+            "id": "s41_t10_a3",
+            "text": "Tack, ha en bra kväll!",
+            "marked": "Tack, ha en bra kväll!",
+            "en": "Thanks, have a nice evening!"
+          }
+        ],
+        "id": "s41_t10_a1",
+        "text": "Tack så mycket! Hej då!",
+        "marked": "Tack så mycket! Hej då!",
+        "en": "Thanks very much! Bye!",
+        "instructionEn": "Say thank you and end the conversation."
+      }
+    ],
+    "titleEn": "A lost cloakroom ticket",
+    "questionsEn": [
+      "You’re about to leave the bar to go home, but you can’t find your cloakroom ticket."
+    ]
+  },
+  {
+    "id": "s44",
+    "number": 45,
+    "title": "Tåget är inställt",
+    "questions": [
+      "Du är på tågstationen. Du vet inte var ditt tåg går. Be personalen om hjälp."
+    ],
+    "lines": [
+      {
+        "speaker": "Tjänsteman",
+        "id": "s44_t0",
+        "text": "Hej, vad kan jag hjälpa dig med?",
+        "marked": "Hej, va<s class=\"sil\">d</s> kan ja<s class=\"sil\">g</s> <s class=\"sil\">h</s>jälpa di<s class=\"sil\">g</s> me<s class=\"sil\">d</s>?",
+        "en": "Hi, what can I help you with?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Be om råd. Berätta vart och när du ska resa.",
+        "alternatives": [
+          {
+            "id": "s44_t1_a2",
+            "text": "Hej, jag ska till Åbo klockan nio, men jag hittar inte mitt tåg. Kan du hjälpa mig? Jag har biljetten här.",
+            "marked": "Hej, ja<s class=\"sil\">g</s> ska till Åbo klockan nio, men ja<s class=\"sil\">g</s> hittar inte mitt tåg. Kan du <s class=\"sil\">h</s>jälpa mi<s class=\"sil\">g</s>? <span class=\"xtra\">Ja<s class=\"sil\">g</s> har biljetten här.</span>",
+            "en": "Hi, I’m going to Turku at nine, but I can’t find my train. Can you help me? I have my ticket here.",
+            "extraEn": "I have my ticket here."
+          },
+          {
+            "id": "s44_t1_a3",
+            "text": "Hej! Mitt tåg till Tammerfors klockan tio syns inte på tavlan. Var går det? Jag har inte så mycket tid.",
+            "marked": "Hej! Mitt tåg till Tammerfors klockan tio syns inte på tavlan. Var går de<s class=\"sil\">t</s>? <span class=\"xtra\">Ja<s class=\"sil\">g</s> har inte så mycket tid.</span>",
+            "en": "Hi! My ten o’clock train to Tampere isn’t on the board. Where does it leave from? I don’t have much time.",
+            "extraEn": "I don’t have much time."
+          }
+        ],
+        "id": "s44_t1_a1",
+        "text": "Hej! Jag ska till Tammerfors klockan tio. Var går tåget? Jag hittar det inte på tavlan.",
+        "marked": "Hej! Ja<s class=\"sil\">g</s> ska till Tammerfors klockan tio. Var går tåget? <span class=\"xtra\">Ja<s class=\"sil\">g</s> hittar de<s class=\"sil\">t</s> inte på tavlan.</span>",
+        "en": "Hi! I’m going to Tampere at ten. Where does the train leave from? I can’t find it on the board.",
+        "extraEn": "I can’t find it on the board.",
+        "instructionEn": "Ask for advice. Say where you’re going and when."
+      },
+      {
+        "speaker": "Tjänsteman",
+        "id": "s44_t2",
+        "text": "Det tåget är tyvärr inställt. Nästa tåg går om några timmar, och din biljett gäller.",
+        "marked": "De<s class=\"sil\">t</s> tåget är tyvärr inställt. Nästa tåg går om nå<s class=\"sil\">g</s>ra timmar, o<s class=\"sil\">ch</s> din biljett gäller.",
+        "en": "I’m afraid that train has been cancelled. The next train leaves in a few hours and your ticket is valid on it."
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Du funderar på saken. Fråga varför.",
+        "alternatives": [
+          {
+            "id": "s44_t3_a2",
+            "text": "Vad har hänt?",
+            "marked": "Va<s class=\"sil\">d</s> har hänt?",
+            "en": "What happened?"
+          },
+          {
+            "id": "s44_t3_a3",
+            "text": "Varför då?",
+            "marked": "Varför då?",
+            "en": "Why’s that?"
+          }
+        ],
+        "id": "s44_t3_a1",
+        "text": "Varför är det inställt?",
+        "marked": "Varför är de<s class=\"sil\">t</s> inställt?",
+        "en": "Why has it been cancelled?",
+        "instructionEn": "Think it over. Ask why."
+      },
+      {
+        "speaker": "Tjänsteman",
+        "id": "s44_t4",
+        "text": "Tåget hade ett fel på bromsarna, och vi hade inget annat tåg.",
+        "marked": "Tåget hade ett fel på bromsarna, o<s class=\"sil\">ch</s> vi hade inget annat tåg.",
+        "en": "There was a problem with the brakes and we didn’t have another train."
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Du är inte nöjd. Du har ett viktigt möte. Klaga.",
+        "alternatives": [
+          {
+            "id": "s44_t5_a2",
+            "text": "Jag kan inte vänta. Jag har ett viktigt möte klockan tolv. Jag ska träffa en kund.",
+            "marked": "Ja<s class=\"sil\">g</s> kan inte vänta. Ja<s class=\"sil\">g</s> har ett vikti<s class=\"sil\">g</s>t möte klockan tolv. <span class=\"xtra\">Ja<s class=\"sil\">g</s> ska träffa en kund.</span>",
+            "en": "I can’t wait. I have an important meeting at twelve. I’m meeting a client.",
+            "extraEn": "I’m meeting a client."
+          },
+          {
+            "id": "s44_t5_a3",
+            "text": "Det är ett stort problem för mig, eftersom jag har ett viktigt möte. Tåget borde gå i tid.",
+            "marked": "De<s class=\"sil\">t</s> är ett stort problem för mi<s class=\"sil\">g</s>, eftersom ja<s class=\"sil\">g</s> har ett vikti<s class=\"sil\">g</s>t möte. <span class=\"xtra\">Tåget borde gå i tid.</span>",
+            "en": "That’s a big problem for me because I have an important meeting. The train should run on time.",
+            "extraEn": "The train should run on time."
+          }
+        ],
+        "id": "s44_t5_a1",
+        "text": "Det är inte bra. Jag har ett viktigt möte klockan tolv. Jag kan inte vänta i flera timmar.",
+        "marked": "De<s class=\"sil\">t</s> är inte bra. Ja<s class=\"sil\">g</s> har ett vikti<s class=\"sil\">g</s>t möte klockan tolv. <span class=\"xtra\">Ja<s class=\"sil\">g</s> kan inte vänta i flera timmar.</span>",
+        "en": "That’s no good. I have an important meeting at twelve. I can’t wait for hours.",
+        "extraEn": "I can’t wait for hours.",
+        "instructionEn": "You’re unhappy about this. You have an important meeting. Complain."
+      },
+      {
+        "speaker": "Tjänsteman",
+        "id": "s44_t6",
+        "text": "Jag är verkligen ledsen, men vi kan inte göra något. Du kan ta bussen.",
+        "marked": "Ja<s class=\"sil\">g</s> är verkli<s class=\"sil\">g</s>en ledsen, men vi kan inte göra nå<s class=\"sil\">go</s>t. Du kan ta bussen.",
+        "en": "I’m really sorry, but there’s nothing we can do. You can take the bus."
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Be om ersättning.",
+        "alternatives": [
+          {
+            "id": "s44_t7_a2",
+            "text": "Jag vill ha ersättning för biljetten.",
+            "marked": "Ja<s class=\"sil\">g</s> vill ha ersättning för biljetten.",
+            "en": "I’d like to be reimbursed for my ticket."
+          },
+          {
+            "id": "s44_t7_a3",
+            "text": "Kan ni betala för bussen?",
+            "marked": "Kan ni betala för bussen?",
+            "en": "Can you pay for the bus?"
+          }
+        ],
+        "id": "s44_t7_a1",
+        "text": "Kan jag få pengarna tillbaka?",
+        "marked": "Kan ja<s class=\"sil\">g</s> få pengarna tillbaka?",
+        "en": "Can I get my money back?",
+        "instructionEn": "Ask for compensation."
+      },
+      {
+        "speaker": "Tjänsteman",
+        "id": "s44_t8",
+        "text": "Tyvärr ger vi ingen ersättning i sådana fall. Du kan skriva ett klagomål till kundtjänsten.",
+        "marked": "Tyvärr ger vi ingen ersättning i sådana fall. Du kan skriva ett klagomål till kundtjänsten.",
+        "en": "Unfortunately, we don’t offer compensation in cases like this. You can send a written complaint to customer service."
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Be om en e-postadress till kundtjänsten.",
+        "alternatives": [
+          {
+            "id": "s44_t9_a2",
+            "text": "Kan jag få mejladressen till kundtjänsten?",
+            "marked": "Kan ja<s class=\"sil\">g</s> få mejladressen till kundtjänsten?",
+            "en": "Could I have the email address for customer service?"
+          },
+          {
+            "id": "s44_t9_a3",
+            "text": "Vart kan jag skicka ett mejl?",
+            "marked": "Vart kan ja<s class=\"sil\">g</s> skicka ett mejl?",
+            "en": "Where can I send an email?"
+          }
+        ],
+        "id": "s44_t9_a1",
+        "text": "Vilken mejladress har kundtjänsten?",
+        "marked": "Vilken mejladress har kundtjänsten?",
+        "en": "What’s the email address for customer service?",
+        "instructionEn": "Ask for the customer service email address."
+      },
+      {
+        "speaker": "Tjänsteman",
+        "id": "s44_t10",
+        "text": "Du hittar adressen på vår webbplats.",
+        "marked": "Du hittar adressen på vår webbplats.",
+        "en": "You’ll find the address on our website."
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Tacka och avsluta samtalet.",
+        "alternatives": [
+          {
+            "id": "s44_t11_a2",
+            "text": "Okej, tack för hjälpen.",
+            "marked": "Okej, tack för <s class=\"sil\">h</s>jälpen.",
+            "en": "OK, thanks for your help."
+          },
+          {
+            "id": "s44_t11_a3",
+            "text": "Tack, jag skriver i dag.",
+            "marked": "Tack, ja<s class=\"sil\">g</s> skriver i da<s class=\"sil\">g</s>.",
+            "en": "Thanks, I’ll write to them today."
+          }
+        ],
+        "id": "s44_t11_a1",
+        "text": "Tack. Hej då.",
+        "marked": "Tack. Hej då.",
+        "en": "Thank you. Goodbye.",
+        "instructionEn": "Say thank you and end the conversation."
+      }
+    ],
+    "titleEn": "The train has been cancelled",
+    "questionsEn": [
+      "You’re at the train station. You don’t know where your train leaves from. Ask the staff for help."
+    ]
+  },
+  {
+    "id": "s20",
+    "number": 46,
+    "title": "Vännen ser trött ut",
+    "questions": [
+      "Din vän ser trött ut. Du är orolig för hen."
+    ],
+    "lines": [
+      {
+        "speaker": "Vän",
+        "id": "s20_t0",
+        "text": "God morgon.",
+        "marked": "Go<s class=\"sil\">d</s> morgon.",
+        "en": "Good morning."
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Berätta för din vän hur hen ser ut.",
+        "alternatives": [
+          {
+            "id": "s20_t1_a2",
+            "text": "Hej! Är allt okej? Du ser lite trött ut.",
+            "marked": "Hej! Är allt okej? Du ser lite trött ut.",
+            "en": "Hi! Is everything OK? You look a bit tired."
+          },
+          {
+            "id": "s20_t1_a3",
+            "text": "God morgon. Du ser inte så pigg ut i dag.",
+            "marked": "Go<s class=\"sil\">d</s> morgon. Du ser inte så pigg ut i da<s class=\"sil\">g</s>.",
+            "en": "Good morning. You don’t look very lively today."
+          }
+        ],
+        "id": "s20_t1_a1",
+        "text": "God morgon! Du ser trött ut.",
+        "marked": "Go<s class=\"sil\">d</s> morgon! Du ser trött ut.",
+        "en": "Good morning! You look tired.",
+        "instructionEn": "Tell your friend how they look."
+      },
+      {
+        "speaker": "Vän",
+        "id": "s20_t2",
+        "text": "Ja, jag har sovit väldigt dåligt på sistone. Kanske är det stress från jobbet. Jag vet inte vad som hjälper.",
+        "marked": "Ja, ja<s class=\"sil\">g</s> har sovit väldi<s class=\"sil\">g</s>t dåli<s class=\"sil\">g</s>t på sistone. Kanske är de<s class=\"sil\">t</s> stress från jobbet. Ja<s class=\"sil\">g</s> vet inte va<s class=\"sil\">d</s> som <s class=\"sil\">h</s>jälper.",
+        "en": "Yes, I’ve been sleeping really badly lately. Maybe it’s stress from work. I don’t know what would help."
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Ge din vän råd om hur hen kan sova bättre.",
+        "alternatives": [
+          {
+            "id": "s20_t3_a2",
+            "text": "Prova att promenera innan du sover. Frisk luft hjälper mig mycket.",
+            "marked": "Prova att promenera innan du sover. <span class=\"xtra\">Frisk luft <s class=\"sil\">h</s>jälper mi<s class=\"sil\">g</s> mycket.</span>",
+            "en": "Try going for a walk before bed. Fresh air really helps me.",
+            "extraEn": "Fresh air really helps me."
+          },
+          {
+            "id": "s20_t3_a3",
+            "text": "Du kan stänga av telefonen en timme innan du sover. Då blir huvudet lugnt.",
+            "marked": "Du kan stänga a<s class=\"sil\">v</s> telefonen en timme innan du sover. <span class=\"xtra\">Då blir huvudet lugnt.</span>",
+            "en": "You could turn your phone off an hour before bed. That helps your mind settle down.",
+            "extraEn": "That helps your mind settle down."
+          }
+        ],
+        "id": "s20_t3_a1",
+        "text": "Du borde inte dricka kaffe på kvällen. Te är bättre efter klockan sex.",
+        "marked": "Du borde inte dricka kaffe på kvällen. <span class=\"xtra\">Te är bättre efter klockan sex.</span>",
+        "en": "You shouldn’t drink coffee in the evening. Tea is better after six.",
+        "extraEn": "Tea is better after six.",
+        "instructionEn": "Give your friend advice on how to sleep better."
+      },
+      {
+        "speaker": "Vän",
+        "id": "s20_t4",
+        "text": "Tack, jag ska försöka. Du ser alltid så pigg ut. Har du aldrig svårt att sova?",
+        "marked": "Tack, ja<s class=\"sil\">g</s> ska försöka. Du ser alltid så pigg ut. Har du aldri<s class=\"sil\">g</s> svårt att sova?",
+        "en": "Thanks, I’ll try. You always look so full of energy. Don’t you ever have trouble sleeping?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara.",
+        "alternatives": [
+          {
+            "id": "s20_t5_a2",
+            "text": "Nej, inte ofta. Jag tränar mycket.",
+            "marked": "Nej, inte ofta. Ja<s class=\"sil\">g</s> tränar mycket.",
+            "en": "No, not often. I exercise a lot."
+          },
+          {
+            "id": "s20_t5_a3",
+            "text": "Ja, ibland. Då läser jag en bok.",
+            "marked": "Ja, ibland. Då läser ja<s class=\"sil\">g</s> en bok.",
+            "en": "Yes, sometimes. When that happens, I read a book."
+          }
+        ],
+        "id": "s20_t5_a1",
+        "text": "Ibland, men jag går och lägger mig tidigt.",
+        "marked": "Ibland, men ja<s class=\"sil\">g</s> går o<s class=\"sil\">ch</s> lägger mi<s class=\"sil\">g</s> tidi<s class=\"sil\">g</s>t.",
+        "en": "Sometimes, but I go to bed early.",
+        "instructionEn": "Reply."
+      },
+      {
+        "speaker": "Vän",
+        "id": "s20_t6",
+        "text": "Du har rätt. Jag måste börja sova mer.",
+        "marked": "Du har rätt. Ja<s class=\"sil\">g</s> måste börja sova mer.",
+        "en": "You’re right. I need to start getting more sleep."
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Erbjud dig att hjälpa din vän.",
+        "alternatives": [
+          {
+            "id": "s20_t7_a2",
+            "text": "Jag kan hjälpa dig med jobbet, om du vill. Då får du mindre stress.",
+            "marked": "Ja<s class=\"sil\">g</s> kan <s class=\"sil\">h</s>jälpa di<s class=\"sil\">g</s> me<s class=\"sil\">d</s> jobbet, om du vill. <span class=\"xtra\">Då får du mindre stress.</span>",
+            "en": "I can help you with work if you like. Then you’ll feel less stressed.",
+            "extraEn": "Then you’ll feel less stressed."
+          },
+          {
+            "id": "s20_t7_a3",
+            "text": "Vi kan träna tillsammans på lördag. Efter träning sover man bättre.",
+            "marked": "Vi kan träna tillsammans på lördag. <span class=\"xtra\">Efter träning sover man bättre.</span>",
+            "en": "We could work out together on Saturday. You sleep better after exercise.",
+            "extraEn": "You sleep better after exercise."
+          }
+        ],
+        "id": "s20_t7_a1",
+        "text": "Vill du promenera med mig i kväll? Det är bra för sömnen.",
+        "marked": "Vill du promenera me<s class=\"sil\">d</s> mi<s class=\"sil\">g</s> i kväll? <span class=\"xtra\">De<s class=\"sil\">t</s> är bra för sömnen.</span>",
+        "en": "Would you like to go for a walk with me this evening? It helps you sleep.",
+        "extraEn": "It helps you sleep.",
+        "instructionEn": "Offer to help your friend."
+      },
+      {
+        "speaker": "Vän",
+        "id": "s20_t8",
+        "text": "Tack så mycket. Det vore bra. Tack och lov finns det vänner som du.",
+        "marked": "Tack så mycket. De<s class=\"sil\">t</s> vore bra. Tack o<s class=\"sil\">ch</s> lov finns de<s class=\"sil\">t</s> vänner som du.",
+        "en": "Thanks so much. That would be good. Thank goodness for friends like you."
+      }
+    ],
+    "titleEn": "Your friend looks tired",
+    "questionsEn": [
+      "Your friend looks tired. You’re worried about them."
+    ]
+  },
+  {
+    "id": "s22",
+    "number": 47,
+    "title": "Vännen har skilt sig",
+    "questions": [
+      "Din vän har skilt sig. Hen är ledsen och upprörd."
+    ],
+    "lines": [
+      {
+        "speaker": "Vän",
+        "id": "s22_t0",
+        "text": "Nu har det hänt. I helgen packade Markku sina väskor och åkte.",
+        "marked": "Nu har de<s class=\"sil\">t</s> hänt. I helgen packade Markku sina väskor o<s class=\"sil\">ch</s> åkte.",
+        "en": "It’s finally happened. Markku packed his bags and left over the weekend."
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Reagera på ett lämpligt sätt.",
+        "alternatives": [
+          {
+            "id": "s22_t1_a2",
+            "text": "Oj, det är jag ledsen att höra.",
+            "marked": "Oj, de<s class=\"sil\">t</s> är ja<s class=\"sil\">g</s> ledsen att höra.",
+            "en": "Oh, I’m sorry to hear that."
+          },
+          {
+            "id": "s22_t1_a3",
+            "text": "Vad hemskt. Stackars dig.",
+            "marked": "Va<s class=\"sil\">d</s> hemskt. Stackars di<s class=\"sil\">g</s>.",
+            "en": "That’s awful. You poor thing."
+          }
+        ],
+        "id": "s22_t1_a1",
+        "text": "Nej, vad tråkigt!",
+        "marked": "Nej, va<s class=\"sil\">d</s> tråki<s class=\"sil\">g</s>t!",
+        "en": "Oh no, I’m so sorry!",
+        "instructionEn": "Respond appropriately."
+      },
+      {
+        "speaker": "Vän",
+        "id": "s22_t2",
+        "text": "Det är ingen överraskning. Men det är fortfarande en chock.",
+        "marked": "De<s class=\"sil\">t</s> är ingen överraskning. Men de<s class=\"sil\">t</s> är fortfarande en chock.",
+        "en": "It’s no surprise. But it’s still a shock."
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Fråga hur din vän mår.",
+        "alternatives": [
+          {
+            "id": "s22_t3_a2",
+            "text": "Hur känner du dig?",
+            "marked": "Hur känner du di<s class=\"sil\">g</s>?",
+            "en": "How do you feel?"
+          },
+          {
+            "id": "s22_t3_a3",
+            "text": "Mår du okej?",
+            "marked": "Mår du okej?",
+            "en": "Are you OK?"
+          }
+        ],
+        "id": "s22_t3_a1",
+        "text": "Hur mår du nu?",
+        "marked": "Hur mår du nu?",
+        "en": "How are you doing now?",
+        "instructionEn": "Ask your friend how they’re doing."
+      },
+      {
+        "speaker": "Vän",
+        "id": "s22_t4",
+        "text": "Ärligt talat känns det inte bra. Jag sov dåligt i natt, och jag gråter hela tiden.",
+        "marked": "Ärli<s class=\"sil\">g</s>t talat känns de<s class=\"sil\">t</s> inte bra. Ja<s class=\"sil\">g</s> sov dåli<s class=\"sil\">g</s>t i natt, o<s class=\"sil\">ch</s> ja<s class=\"sil\">g</s> gråter hela tiden.",
+        "en": "Honestly, I’m not doing well. I slept badly last night and I keep crying."
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Erbjud dig att hjälpa din vän.",
+        "alternatives": [
+          {
+            "id": "s22_t5_a2",
+            "text": "Jag kan hjälpa dig med barnen, om du vill. Jag kan hämta dem från skolan.",
+            "marked": "Ja<s class=\"sil\">g</s> kan <s class=\"sil\">h</s>jälpa di<s class=\"sil\">g</s> me<s class=\"sil\">d</s> barnen, om du vill. <span class=\"xtra\">Ja<s class=\"sil\">g</s> kan hämta dem från skolan.</span>",
+            "en": "I can help you with the kids if you like. I can pick them up from school.",
+            "extraEn": "I can pick them up from school."
+          },
+          {
+            "id": "s22_t5_a3",
+            "text": "Jag kan komma till dig i helgen och hjälpa till. Ring mig när du vill prata.",
+            "marked": "Ja<s class=\"sil\">g</s> kan komma till di<s class=\"sil\">g</s> i helgen o<s class=\"sil\">ch</s> <s class=\"sil\">h</s>jälpa till. <span class=\"xtra\">Ring mi<s class=\"sil\">g</s> när du vill prata.</span>",
+            "en": "I can come over this weekend and help out. Call me whenever you want to talk.",
+            "extraEn": "Call me whenever you want to talk."
+          }
+        ],
+        "id": "s22_t5_a1",
+        "text": "Vill du att jag kommer över i kväll? Vi kan laga mat och prata.",
+        "marked": "Vill du att ja<s class=\"sil\">g</s> kommer över i kväll? <span class=\"xtra\">Vi kan laga mat o<s class=\"sil\">ch</s> prata.</span>",
+        "en": "Would you like me to come over this evening? We can cook and talk.",
+        "extraEn": "We can cook and talk.",
+        "instructionEn": "Offer to help your friend."
+      },
+      {
+        "speaker": "Vän",
+        "id": "s22_t6",
+        "text": "Tack, det vore trevligt. Jag måste orka för barnens skull.",
+        "marked": "Tack, de<s class=\"sil\">t</s> vore trevli<s class=\"sil\">g</s>t. Ja<s class=\"sil\">g</s> måste orka för barnens skull.",
+        "en": "Thanks, that would be nice. I have to keep going for the kids’ sake."
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Reagera och fråga något om barnen.",
+        "alternatives": [
+          {
+            "id": "s22_t7_a2",
+            "text": "Det låter jobbigt. Var ska barnen bo?",
+            "marked": "De<s class=\"sil\">t</s> låter jobbi<s class=\"sil\">g</s>t. Var ska barnen bo?",
+            "en": "That sounds hard. Where will the kids live?"
+          },
+          {
+            "id": "s22_t7_a3",
+            "text": "Jag förstår. Ska barnen bo hos er båda?",
+            "marked": "Ja<s class=\"sil\">g</s> förstår. Ska barnen bo hos er båda?",
+            "en": "I understand. Will the kids live with both of you?"
+          }
+        ],
+        "id": "s22_t7_a1",
+        "text": "Jag förstår. Var ska barnen bo nu?",
+        "marked": "Ja<s class=\"sil\">g</s> förstår. Var ska barnen bo nu?",
+        "en": "I understand. Where will the kids live now?",
+        "instructionEn": "Respond and ask something about the children."
+      },
+      {
+        "speaker": "Vän",
+        "id": "s22_t8",
+        "text": "Jag tror att de bor en vecka hos mig och en vecka hos sin pappa.",
+        "marked": "Ja<s class=\"sil\">g</s> tror att de bor en vecka hos mi<s class=\"sil\">g</s> o<s class=\"sil\">ch</s> en vecka hos sin pappa.",
+        "en": "I think they’ll spend one week with me and one week with their dad."
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Du har bråttom. Avsluta samtalet artigt.",
+        "alternatives": [
+          {
+            "id": "s22_t9_a2",
+            "text": "Jag har tyvärr bråttom. Vi hörs snart!",
+            "marked": "Ja<s class=\"sil\">g</s> har tyvärr bråttom. Vi hörs snart!",
+            "en": "I’m afraid I’m in a hurry. Talk to you soon!"
+          },
+          {
+            "id": "s22_t9_a3",
+            "text": "Jag måste gå, men jag finns här för dig.",
+            "marked": "Ja<s class=\"sil\">g</s> måste gå, men ja<s class=\"sil\">g</s> finns här för di<s class=\"sil\">g</s>.",
+            "en": "I have to go, but I’m here for you."
+          }
+        ],
+        "id": "s22_t9_a1",
+        "text": "Förlåt, jag måste gå nu. Jag ringer i kväll.",
+        "marked": "Förlåt, ja<s class=\"sil\">g</s> måste gå nu. Ja<s class=\"sil\">g</s> ringer i kväll.",
+        "en": "Sorry, I have to go now. I’ll call this evening.",
+        "instructionEn": "You’re in a hurry. End the conversation politely."
+      },
+      {
+        "speaker": "Vän",
+        "id": "s22_t10",
+        "text": "Inga problem. Tack för att du lyssnade.",
+        "marked": "Inga problem. Tack för att du lyssnade.",
+        "en": "No problem. Thanks for listening."
+      }
+    ],
+    "titleEn": "Your friend has got divorced",
+    "questionsEn": [
+      "Your friend has got divorced. They’re sad and upset."
+    ]
+  },
+  {
+    "id": "s35",
+    "number": 48,
+    "title": "Vännen ligger på sjukhus",
+    "questions": [
+      "Din vän har varit med om en olycka och ligger på sjukhus. Du ringer hen."
+    ],
+    "lines": [
+      {
+        "speaker": "Vän",
+        "id": "s35_t0",
+        "text": "Maija.",
+        "marked": "Maija.",
+        "en": "Maija speaking."
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Presentera dig och förklara varför du ringer.",
+        "alternatives": [
+          {
+            "id": "s35_t1_a2",
+            "text": "Hej, det är Mubas. Jag hörde om olyckan. Var det du som blev skadad? Jag ville höra hur du mår.",
+            "marked": "Hej, de<s class=\"sil\">t</s> är Mubas. Ja<s class=\"sil\">g</s> hörde om olyckan. Var de<s class=\"sil\">t</s> du som blev skadad? <span class=\"xtra\">Ja<s class=\"sil\">g</s> ville höra hur du mår.</span>",
+            "en": "Hi, it’s Mubas. I heard about the accident. Were you the one who got hurt? I wanted to see how you’re doing.",
+            "extraEn": "I wanted to see how you’re doing."
+          },
+          {
+            "id": "s35_t1_a3",
+            "text": "Hej Maija, det är Mubas. Var det du som var med om olyckan? Jag tänker på dig.",
+            "marked": "Hej Maija, de<s class=\"sil\">t</s> är Mubas. Var de<s class=\"sil\">t</s> du som var me<s class=\"sil\">d</s> om olyckan? <span class=\"xtra\">Ja<s class=\"sil\">g</s> tänker på di<s class=\"sil\">g</s>.</span>",
+            "en": "Hi Maija, it’s Mubas. Were you the one in the accident? I’m thinking of you.",
+            "extraEn": "I’m thinking of you."
+          }
+        ],
+        "id": "s35_t1_a1",
+        "text": "Hej Maija, det är Mubas. Jag hörde om olyckan. Var det du? Jag blev så orolig.",
+        "marked": "Hej Maija, de<s class=\"sil\">t</s> är Mubas. Ja<s class=\"sil\">g</s> hörde om olyckan. Var de<s class=\"sil\">t</s> du? <span class=\"xtra\">Ja<s class=\"sil\">g</s> blev så orolig.</span>",
+        "en": "Hi Maija, it’s Mubas. I heard about the accident. Was it you? I was so worried.",
+        "extraEn": "I was so worried.",
+        "instructionEn": "Introduce yourself and explain why you’re calling."
+      },
+      {
+        "speaker": "Vän",
+        "id": "s35_t2",
+        "text": "Ja, det var jag. Jag cyklade till jobbet, och en bil körde på mig på övergångsstället.",
+        "marked": "Ja, de<s class=\"sil\">t</s> var ja<s class=\"sil\">g</s>. Ja<s class=\"sil\">g</s> cyklade till jobbet, o<s class=\"sil\">ch</s> en bil körde på mi<s class=\"sil\">g</s> på övergångsstället.",
+        "en": "Yes, it was me. I was cycling to work and a car hit me at the pedestrian crossing."
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Reagera och fråga något mer.",
+        "alternatives": [
+          {
+            "id": "s35_t3_a2",
+            "text": "Stackars dig! Gör det ont?",
+            "marked": "Stackars di<s class=\"sil\">g</s>! Gör de<s class=\"sil\">t</s> ont?",
+            "en": "You poor thing! Does it hurt?"
+          },
+          {
+            "id": "s35_t3_a3",
+            "text": "Vad hemskt! Var har du ont?",
+            "marked": "Va<s class=\"sil\">d</s> hemskt! Var har du ont?",
+            "en": "That’s terrible! Where does it hurt?"
+          }
+        ],
+        "id": "s35_t3_a1",
+        "text": "Nej, vad hemskt! Är du skadad?",
+        "marked": "Nej, va<s class=\"sil\">d</s> hemskt! Är du skadad?",
+        "en": "Oh no, that’s awful! Are you hurt?",
+        "instructionEn": "Respond and ask a follow-up question."
+      },
+      {
+        "speaker": "Vän",
+        "id": "s35_t4",
+        "text": "Min arm är bruten och ryggen gör ont. De ska röntga mig i dag. Som tur var hade jag hjälm.",
+        "marked": "Min arm är bruten o<s class=\"sil\">ch</s> ryggen gör ont. De ska röntga mi<s class=\"sil\">g</s> i da<s class=\"sil\">g</s>. Som tur var hade ja<s class=\"sil\">g</s> hjälm.",
+        "en": "My arm is broken and my back hurts. They’re going to X-ray me today. Luckily, I was wearing a helmet."
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Erbjud vännen hjälp.",
+        "alternatives": [
+          {
+            "id": "s35_t5_a2",
+            "text": "Vill du att jag handlar mat åt dig?",
+            "marked": "Vill du att ja<s class=\"sil\">g</s> handlar mat åt di<s class=\"sil\">g</s>?",
+            "en": "Would you like me to do your grocery shopping?"
+          },
+          {
+            "id": "s35_t5_a3",
+            "text": "Jag kan komma och hälsa på.",
+            "marked": "Ja<s class=\"sil\">g</s> kan komma o<s class=\"sil\">ch</s> hälsa på.",
+            "en": "I could come and visit."
+          }
+        ],
+        "id": "s35_t5_a1",
+        "text": "Kan jag hjälpa dig med något?",
+        "marked": "Kan ja<s class=\"sil\">g</s> <s class=\"sil\">h</s>jälpa di<s class=\"sil\">g</s> me<s class=\"sil\">d</s> nå<s class=\"sil\">go</s>t?",
+        "en": "Is there anything I can help you with?",
+        "instructionEn": "Offer to help your friend."
+      },
+      {
+        "speaker": "Vän",
+        "id": "s35_t6",
+        "text": "Ja tack, det vore bra. Du är en riktigt bra vän. När kan du komma?",
+        "marked": "Ja tack, de<s class=\"sil\">t</s> vore bra. Du är en rikti<s class=\"sil\">g</s>t bra vän. När kan du komma?",
+        "en": "Yes, please, that would be great. You’re a really good friend. When can you come?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara och fråga var hon ligger.",
+        "alternatives": [
+          {
+            "id": "s35_t7_a2",
+            "text": "På lördag. Vilket sjukhus är du på?",
+            "marked": "På lördag. Vilket sjukhus är du på?",
+            "en": "On Saturday. Which hospital are you in?"
+          },
+          {
+            "id": "s35_t7_a3",
+            "text": "I kväll. Var ligger du?",
+            "marked": "I kväll. Var ligger du?",
+            "en": "This evening. Where are you?"
+          }
+        ],
+        "id": "s35_t7_a1",
+        "text": "I morgon efter jobbet. Vilken avdelning är du på?",
+        "marked": "I morgon efter jobbet. Vilken avdelning är du på?",
+        "en": "Tomorrow after work. Which ward are you on?",
+        "instructionEn": "Reply and ask where she is."
+      },
+      {
+        "speaker": "Vän",
+        "id": "s35_t8",
+        "text": "Jag är på universitetssjukhuset, avdelning tio. Tack, vi ses snart.",
+        "marked": "Ja<s class=\"sil\">g</s> är på universitetssjukhuset, avdelning tio. Tack, vi ses snart.",
+        "en": "I’m at the university hospital, on ward ten. Thanks, see you soon."
+      }
+    ],
+    "titleEn": "Your friend is in hospital",
+    "questionsEn": [
+      "Your friend has had an accident and is in hospital. You call them."
+    ]
+  },
+  {
+    "id": "s42",
+    "number": 49,
+    "title": "Vännen vill gå ner i vikt",
+    "questions": [
+      "Din vän ringer och ber om råd om hur hen ska gå ner i vikt."
+    ],
+    "lines": [
+      {
+        "speaker": "Vän",
+        "id": "s42_t0",
+        "text": "Det är Jonna, hej! Hur är läget?",
+        "marked": "De<s class=\"sil\">t</s> är Jonna, hej! Hur är läget?",
+        "en": "Hi, it’s Jonna! How’s it going?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Hälsa på din vän och svara på frågan.",
+        "alternatives": [
+          {
+            "id": "s42_t1_a2",
+            "text": "Hej! Det är bra. Hur mår du?",
+            "marked": "Hej! De<s class=\"sil\">t</s> är bra. Hur mår du?",
+            "en": "Hi! I’m fine. How are you?"
+          },
+          {
+            "id": "s42_t1_a3",
+            "text": "Hej! Allt bra här.",
+            "marked": "Hej! Allt bra här.",
+            "en": "Hi! All good here."
+          }
+        ],
+        "id": "s42_t1_a1",
+        "text": "Hej Jonna! Bra, tack. Och du?",
+        "marked": "Hej Jonna! Bra, tack. O<s class=\"sil\">ch</s> du?",
+        "en": "Hi Jonna! Good, thanks. And you?",
+        "instructionEn": "Greet your friend and answer the question."
+      },
+      {
+        "speaker": "Vän",
+        "id": "s42_t2",
+        "text": "Jag har gått upp mycket i vikt. Jag jobbar för mycket och har ingen tid att träna. Vad ska jag göra?",
+        "marked": "Ja<s class=\"sil\">g</s> har gått upp mycket i vikt. Ja<s class=\"sil\">g</s> jobbar för mycket o<s class=\"sil\">ch</s> har ingen tid att träna. Va<s class=\"sil\">d</s> ska ja<s class=\"sil\">g</s> göra?",
+        "en": "I’ve put on a lot of weight. I work too much and don’t have time to exercise. What should I do?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Ge din vän råd.",
+        "alternatives": [
+          {
+            "id": "s42_t3_a2",
+            "text": "Ät mer grönsaker och mindre socker. Drick också mycket vatten.",
+            "marked": "Ät mer grönsaker o<s class=\"sil\">ch</s> mindre socker. <span class=\"xtra\">Drick också mycket vatten.</span>",
+            "en": "Eat more vegetables and less sugar. Drink plenty of water too.",
+            "extraEn": "Drink plenty of water too."
+          },
+          {
+            "id": "s42_t3_a3",
+            "text": "Prova att cykla till jobbet. Då behöver du inte gå till gymmet.",
+            "marked": "Prova att cykla till jobbet. <span class=\"xtra\">Då behöver du inte gå till gymmet.</span>",
+            "en": "Try cycling to work. Then you won’t need to go to the gym.",
+            "extraEn": "Then you won’t need to go to the gym."
+          }
+        ],
+        "id": "s42_t3_a1",
+        "text": "Du kan promenera varje dag, till exempel till jobbet. Det tar bara trettio minuter.",
+        "marked": "Du kan promenera varje da<s class=\"sil\">g</s>, till exempel till jobbet. <span class=\"xtra\">De<s class=\"sil\">t</s> tar bara tretti<s class=\"sil\">o</s> minuter.</span>",
+        "en": "You could walk every day, for example to work. It only takes thirty minutes.",
+        "extraEn": "It only takes thirty minutes.",
+        "instructionEn": "Give your friend some advice."
+      },
+      {
+        "speaker": "Vän",
+        "id": "s42_t4",
+        "text": "Ja, men det är så svårt. Jag behöver hjälp. Kan du hjälpa mig?",
+        "marked": "Ja, men de<s class=\"sil\">t</s> är så svårt. Ja<s class=\"sil\">g</s> behöver <s class=\"sil\">h</s>jälp. Kan du <s class=\"sil\">h</s>jälpa mi<s class=\"sil\">g</s>?",
+        "en": "Yes, but it’s so hard. I need help. Can you help me?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara jakande och föreslå hur du kan hjälpa.",
+        "alternatives": [
+          {
+            "id": "s42_t5_a2",
+            "text": "Ja, vi kan promenera två gånger i veckan.",
+            "marked": "Ja, vi kan promenera två gånger i veckan.",
+            "en": "Yes, we could go for a walk twice a week."
+          },
+          {
+            "id": "s42_t5_a3",
+            "text": "Ja, jag kan laga nyttig mat med dig.",
+            "marked": "Ja, ja<s class=\"sil\">g</s> kan laga nytti<s class=\"sil\">g</s> mat me<s class=\"sil\">d</s> di<s class=\"sil\">g</s>.",
+            "en": "Yes, I could cook healthy meals with you."
+          }
+        ],
+        "id": "s42_t5_a1",
+        "text": "Ja, vi kan träna tillsammans.",
+        "marked": "Ja, vi kan träna tillsammans.",
+        "en": "Yes, we could work out together.",
+        "instructionEn": "Say yes and suggest how you could help."
+      },
+      {
+        "speaker": "Vän",
+        "id": "s42_t6",
+        "text": "Tack så mycket! Jag visste att jag kunde lita på dig. När kan vi träffas?",
+        "marked": "Tack så mycket! Ja<s class=\"sil\">g</s> visste att ja<s class=\"sil\">g</s> kunde lita på di<s class=\"sil\">g</s>. När kan vi träffas?",
+        "en": "Thank you so much! I knew I could count on you. When can we meet?"
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Svara och föreslå tid och plats.",
+        "alternatives": [
+          {
+            "id": "s42_t7_a2",
+            "text": "I morgon efter jobbet vid gymmet.",
+            "marked": "I morgon efter jobbet vid gymmet.",
+            "en": "Tomorrow after work by the gym."
+          },
+          {
+            "id": "s42_t7_a3",
+            "text": "På söndag klockan två vid stranden.",
+            "marked": "På söndag klockan två vid stranden.",
+            "en": "On Sunday at two at the beach."
+          }
+        ],
+        "id": "s42_t7_a1",
+        "text": "På lördag klockan tio i parken.",
+        "marked": "På lördag klockan tio i parken.",
+        "en": "On Saturday at ten in the park.",
+        "instructionEn": "Reply and suggest a time and place."
+      },
+      {
+        "speaker": "Vän",
+        "id": "s42_t8",
+        "text": "Det är riktigt bra. Vi ses då, och tack igen.",
+        "marked": "De<s class=\"sil\">t</s> är rikti<s class=\"sil\">g</s>t bra. Vi ses då, o<s class=\"sil\">ch</s> tack igen.",
+        "en": "That’s great. See you then, and thanks again."
+      },
+      {
+        "speaker": "Du",
+        "instruction": "Avsluta samtalet.",
+        "alternatives": [
+          {
+            "id": "s42_t9_a2",
+            "text": "Ingen orsak. Hej!",
+            "marked": "Ingen orsak. Hej!",
+            "en": "You’re welcome. Bye!"
+          },
+          {
+            "id": "s42_t9_a3",
+            "text": "Det ska bli kul. Hej då!",
+            "marked": "De<s class=\"sil\">t</s> ska bli kul. Hej då!",
+            "en": "It’ll be fun. Bye!"
+          }
+        ],
+        "id": "s42_t9_a1",
+        "text": "Vi ses! Hej då!",
+        "marked": "Vi ses! Hej då!",
+        "en": "See you! Bye!",
+        "instructionEn": "End the call."
+      }
+    ],
+    "titleEn": "Your friend wants to lose weight",
+    "questionsEn": [
+      "Your friend calls to ask for advice on how to lose weight."
+    ]
+  },
+  {
     "id": "r01",
     "title": "Din väns pappa har dött",
     "questions": [
@@ -2861,6 +12744,3350 @@ const TASKS = [
     }
   },
   {
+    "id": "r21",
+    "title": "En begagnad tvättmaskin",
+    "questions": [
+      "Du har sett en annons om en begagnad tvättmaskin. Ring säljaren och be om mer information."
+    ],
+    "lines": [
+      {
+        "id": "y1790",
+        "text": "Hej, jag heter Mubas, och jag ringer om tvättmaskinen i annonsen.",
+        "marked": "Hej, ja<s class=\"sil\">g</s> heter Mubas, o<s class=\"sil\">ch</s> ja<s class=\"sil\">g</s> ringer om tvättmaskinen i annonsen.",
+        "en": "Hi, my name is Mubas, and I’m calling about the washing machine in the ad."
+      },
+      {
+        "id": "y1791",
+        "text": "Finns den kvar? Hur gammal är den, och fungerar den bra?",
+        "marked": "Finns den kvar? Hur gammal är den, o<s class=\"sil\">ch</s> fungerar den bra?",
+        "en": "Is it still available? How old is it, and does it work well?"
+      },
+      {
+        "id": "y1792",
+        "text": "Kan jag komma och titta på den i kväll?",
+        "marked": "Kan ja<s class=\"sil\">g</s> komma o<s class=\"sil\">ch</s> titta på den i kväll?",
+        "en": "Can I come and look at it this evening?"
+      },
+      {
+        "id": "y1793",
+        "text": "Om den är bra, kan jag hämta den själv på lördag.",
+        "marked": "Om den är bra, kan ja<s class=\"sil\">g</s> hämta den själv på lördag.",
+        "en": "If it’s good, I can pick it up myself on Saturday.",
+        "opt": true
+      }
+    ],
+    "titleEn": "Calling about a used washing machine",
+    "questionsEn": [
+      "You’ve seen an advert for a second-hand washing machine. Call the seller and ask for more information."
+    ]
+  },
+  {
+    "id": "r22",
+    "title": "Vägen hem till dig",
+    "questions": [
+      "Berätta för din vän hur hen kan ta sig till ditt hem med buss."
+    ],
+    "lines": [
+      {
+        "id": "y1794",
+        "text": "Det är lätt att komma hit med buss.",
+        "marked": "De<s class=\"sil\">t</s> är lätt att komma hit me<s class=\"sil\">d</s> buss.",
+        "en": "It’s easy to get here by bus."
+      },
+      {
+        "id": "y1795",
+        "text": "Du kan ta buss nummer tjugo från centrum, var tionde minut.",
+        "marked": "Du kan ta buss nummer tjugo från centrum, var tionde minut.",
+        "en": "You can take bus number twenty from the centre, every ten minutes."
+      },
+      {
+        "id": "y1796",
+        "text": "Gå av vid Solvägen och gå två minuter till höger.",
+        "marked": "Gå a<s class=\"sil\">v</s> vid Solvägen o<s class=\"sil\">ch</s> gå två minuter till höger.",
+        "en": "Get off at Solvägen and walk two minutes to the right."
+      },
+      {
+        "id": "y1797",
+        "text": "Mitt hus är det gula huset.",
+        "marked": "Mitt hus är de<s class=\"sil\">t</s> gula huset.",
+        "en": "My house is the yellow house."
+      },
+      {
+        "id": "y1798",
+        "text": "Ring mig, om du inte hittar, så kommer jag ut.",
+        "marked": "Ring mi<s class=\"sil\">g</s>, om du inte hittar, så kommer ja<s class=\"sil\">g</s> ut.",
+        "en": "Call me if you can’t find it, and I’ll come out.",
+        "opt": true
+      }
+    ],
+    "titleEn": "Giving directions",
+    "questionsEn": [
+      "Tell your friend how to get to your home by bus."
+    ]
+  },
+  {
+    "id": "r23",
+    "title": "Hjälp från apoteket",
+    "questions": [
+      "Du behöver något från apoteket och ber en vän om hjälp."
+    ],
+    "lines": [
+      {
+        "id": "y1799",
+        "text": "Hej, det är Mubas. Jag är sjuk i dag och kan inte gå ut.",
+        "marked": "Hej, de<s class=\"sil\">t</s> är Mubas. Ja<s class=\"sil\">g</s> är sjuk i da<s class=\"sil\">g</s> o<s class=\"sil\">ch</s> kan inte gå ut.",
+        "en": "Hi, it’s Mubas. I’m ill today and can’t go out."
+      },
+      {
+        "id": "y1800",
+        "text": "Kan du gå till apoteket åt mig?",
+        "marked": "Kan du gå till apoteket åt mi<s class=\"sil\">g</s>?",
+        "en": "Can you go to the pharmacy for me?"
+      },
+      {
+        "id": "y1801",
+        "text": "Jag behöver medicin mot feber och ont i halsen.",
+        "marked": "Ja<s class=\"sil\">g</s> behöver medicin mot feber o<s class=\"sil\">ch</s> ont i halsen.",
+        "en": "I need medicine for a fever and a sore throat."
+      },
+      {
+        "id": "y1802",
+        "text": "Jag betalar dig sedan. Tack!",
+        "marked": "Ja<s class=\"sil\">g</s> betalar di<s class=\"sil\">g</s> se<s class=\"sil\">da</s>n. Tack!",
+        "en": "I’ll pay you back later. Thanks!"
+      },
+      {
+        "id": "y1803",
+        "text": "Du kan lämna påsen utanför min lägenhet, så att du inte blir sjuk.",
+        "marked": "Du kan lämna påsen utanför min lägenhet, så att du inte blir sjuk.",
+        "en": "You can leave the bag outside my flat, so that you don’t get ill.",
+        "opt": true
+      }
+    ],
+    "titleEn": "Asking for help from the pharmacy",
+    "questionsEn": [
+      "You need something from the pharmacy. Ask a friend for help."
+    ]
+  },
+  {
+    "id": "r24",
+    "title": "Ett träningsprogram",
+    "questions": [
+      "Du går till gymmet och vill ha ett kost- och träningsprogram."
+    ],
+    "lines": [
+      {
+        "id": "y1804",
+        "text": "Hej, jag vill gärna ha ett program för träning och mat.",
+        "marked": "Hej, ja<s class=\"sil\">g</s> vill gärna ha ett program för träning o<s class=\"sil\">ch</s> mat.",
+        "en": "Hi, I would like a programme for training and food."
+      },
+      {
+        "id": "y1805",
+        "text": "Jag vill gå ner i vikt och bli starkare.",
+        "marked": "Ja<s class=\"sil\">g</s> vill gå ner i vikt o<s class=\"sil\">ch</s> bli starkare.",
+        "en": "I want to lose weight and get stronger."
+      },
+      {
+        "id": "y1806",
+        "text": "Jag kan träna tre gånger i veckan.",
+        "marked": "Ja<s class=\"sil\">g</s> kan träna tre gånger i veckan.",
+        "en": "I can train three times a week."
+      },
+      {
+        "id": "y1807",
+        "text": "Kan ni hjälpa mig? Vad kostar det?",
+        "marked": "Kan ni <s class=\"sil\">h</s>jälpa mi<s class=\"sil\">g</s>? Va<s class=\"sil\">d</s> kostar de<s class=\"sil\">t</s>?",
+        "en": "Can you help me? How much does it cost?"
+      },
+      {
+        "id": "y1808",
+        "text": "Jag har inte tränat på länge, så jag vill börja lugnt.",
+        "marked": "Ja<s class=\"sil\">g</s> har inte tränat på länge, så ja<s class=\"sil\">g</s> vill börja lugnt.",
+        "en": "I haven’t trained for a long time, so I want to start gently.",
+        "opt": true
+      }
+    ],
+    "titleEn": "Asking for a training programme",
+    "questionsEn": [
+      "You go to the gym and want a meal plan and a workout programme."
+    ]
+  },
+  {
+    "id": "r25",
+    "title": "En ny kollega",
+    "questions": [
+      "En ny anställd har kommit till din arbetsplats. Hen vet inte vad hen ska göra. Hjälp hen."
+    ],
+    "lines": [
+      {
+        "id": "y1809",
+        "text": "Hej och välkommen! Jag heter Mubas.",
+        "marked": "Hej o<s class=\"sil\">ch</s> välkommen! Ja<s class=\"sil\">g</s> heter Mubas.",
+        "en": "Hi and welcome! My name is Mubas."
+      },
+      {
+        "id": "y1810",
+        "text": "Jag kan visa dig allt. Här är din dator.",
+        "marked": "Ja<s class=\"sil\">g</s> kan visa di<s class=\"sil\">g</s> allt. Här är din dator.",
+        "en": "I can show you everything. Here is your computer."
+      },
+      {
+        "id": "y1811",
+        "text": "Först kan du läsa mejlet från chefen, och klockan tio har vi möte.",
+        "marked": "Först kan du läsa mejlet från chefen, o<s class=\"sil\">ch</s> klockan tio har vi möte.",
+        "en": "First you can read the email from the boss, and at ten we have a meeting."
+      },
+      {
+        "id": "y1812",
+        "text": "Fråga mig, om du behöver hjälp.",
+        "marked": "Fråga mi<s class=\"sil\">g</s>, om du behöver <s class=\"sil\">h</s>jälp.",
+        "en": "Ask me if you need help."
+      },
+      {
+        "id": "y1813",
+        "text": "Vi kan äta tillsammans i dag, så träffar du de andra.",
+        "marked": "Vi kan äta tillsammans i da<s class=\"sil\">g</s>, så träffar du de andra.",
+        "en": "We can eat together today, then you’ll meet the others.",
+        "opt": true
+      }
+    ],
+    "titleEn": "Helping a new colleague",
+    "questionsEn": [
+      "A new employee has joined your workplace. They don’t know what to do. Help them."
+    ]
+  },
+  {
+    "id": "r26",
+    "title": "Kollegan går på mammaledighet",
+    "questions": [
+      "Din kollega ska gå på mammaledighet. Vad säger du?"
+    ],
+    "lines": [
+      {
+        "id": "y1814",
+        "text": "Vad roligt! Grattis till barnet!",
+        "marked": "Va<s class=\"sil\">d</s> roli<s class=\"sil\">g</s>t! Grattis till barnet!",
+        "en": "How lovely! Congratulations on the baby!"
+      },
+      {
+        "id": "y1815",
+        "text": "Vi kommer att sakna dig här på jobbet.",
+        "marked": "Vi kommer att sakna di<s class=\"sil\">g</s> här på jobbet.",
+        "en": "We will miss you here at work."
+      },
+      {
+        "id": "y1816",
+        "text": "Jag hoppas att allt går bra, och att du får vila mycket.",
+        "marked": "Ja<s class=\"sil\">g</s> hoppas att allt går bra, o<s class=\"sil\">ch</s> att du får vila mycket.",
+        "en": "I hope everything goes well, and that you get a lot of rest."
+      },
+      {
+        "id": "y1817",
+        "text": "Lycka till, och ta hand om dig!",
+        "marked": "Lycka till, o<s class=\"sil\">ch</s> ta hand om di<s class=\"sil\">g</s>!",
+        "en": "Good luck, and take care!"
+      },
+      {
+        "id": "y1818",
+        "text": "Skicka gärna en bild på barnet, när det har kommit.",
+        "marked": "Skicka gärna en bild på barnet, när de<s class=\"sil\">t</s> har kommit.",
+        "en": "Please send a picture of the baby when it has arrived.",
+        "opt": true
+      }
+    ],
+    "titleEn": "A colleague goes on maternity leave",
+    "questionsEn": [
+      "Your colleague is going on maternity leave. What do you say?"
+    ]
+  },
+  {
+    "id": "r27",
+    "title": "Din vän har fått sparken",
+    "questions": [
+      "Din vän har fått sparken. Vad säger du?"
+    ],
+    "lines": [
+      {
+        "id": "y1819",
+        "text": "Nej, vad tråkigt att höra. Det är inte ditt fel.",
+        "marked": "Nej, va<s class=\"sil\">d</s> tråki<s class=\"sil\">g</s>t att höra. De<s class=\"sil\">t</s> är inte ditt fel.",
+        "en": "Oh no, how sad to hear. It isn’t your fault."
+      },
+      {
+        "id": "y1820",
+        "text": "Du är duktig, och du hittar säkert ett nytt jobb snart.",
+        "marked": "Du är duktig, o<s class=\"sil\">ch</s> du hittar säkert ett nytt jobb snart.",
+        "en": "You are good at what you do, and you will surely find a new job soon."
+      },
+      {
+        "id": "y1821",
+        "text": "Kan jag hjälpa dig, till exempel med din ansökan?",
+        "marked": "Kan ja<s class=\"sil\">g</s> <s class=\"sil\">h</s>jälpa di<s class=\"sil\">g</s>, till exempel me<s class=\"sil\">d</s> din ansökan?",
+        "en": "Can I help you, for example with your application?"
+      },
+      {
+        "id": "y1822",
+        "text": "Vi kan ta en kaffe i morgon och prata om det.",
+        "marked": "Vi kan ta en kaffe i morgon o<s class=\"sil\">ch</s> prata om de<s class=\"sil\">t</s>.",
+        "en": "We can have a coffee tomorrow and talk about it.",
+        "opt": true
+      }
+    ],
+    "titleEn": "A friend has been fired",
+    "questionsEn": [
+      "Your friend has been fired. What do you say?"
+    ]
+  },
+  {
+    "id": "r28",
+    "title": "En trasig biblioteksbok",
+    "questions": [
+      "Du vill lämna tillbaka en bok till biblioteket, men den är trasig. Förklara vad som hände."
+    ],
+    "lines": [
+      {
+        "id": "y1823",
+        "text": "Hej, jag vill lämna tillbaka den här boken.",
+        "marked": "Hej, ja<s class=\"sil\">g</s> vill lämna tillbaka den här boken.",
+        "en": "Hi, I want to return this book."
+      },
+      {
+        "id": "y1824",
+        "text": "Tyvärr är den trasig, för min son lekte med den.",
+        "marked": "Tyvärr är den trasi<s class=\"sil\">g</s>, för min son lekte me<s class=\"sil\">d</s> den.",
+        "en": "Unfortunately it’s damaged, because my son played with it."
+      },
+      {
+        "id": "y1825",
+        "text": "Jag är verkligen ledsen.",
+        "marked": "Ja<s class=\"sil\">g</s> är verkli<s class=\"sil\">g</s>en ledsen.",
+        "en": "I’m really sorry."
+      },
+      {
+        "id": "y1826",
+        "text": "Måste jag betala för boken?",
+        "marked": "Måste ja<s class=\"sil\">g</s> betala för boken?",
+        "en": "Do I have to pay for the book?"
+      },
+      {
+        "id": "y1827",
+        "text": "Jag kan också köpa en ny bok till biblioteket, om det är bättre.",
+        "marked": "Ja<s class=\"sil\">g</s> kan också köpa en ny bok till biblioteket, om de<s class=\"sil\">t</s> är bättre.",
+        "en": "I can also buy a new book for the library, if that’s better.",
+        "opt": true
+      }
+    ],
+    "titleEn": "Returning a damaged library book",
+    "questionsEn": [
+      "You want to return a book to the library, but it’s damaged. Explain what happened."
+    ]
+  },
+  {
+    "id": "r29",
+    "title": "Din vän tittar bara på telefonen",
+    "questions": [
+      "Du är tillsammans med en vän. Hen tittar hela tiden på sin telefon och talar inte med dig. Vad säger du?"
+    ],
+    "lines": [
+      {
+        "id": "y1828",
+        "text": "Du, kan du lägga bort telefonen en stund?",
+        "marked": "Du, kan du lägga bort telefonen en stund?",
+        "en": "Hey, can you put your phone away for a while?"
+      },
+      {
+        "id": "y1829",
+        "text": "Vi träffas inte så ofta, och jag vill gärna prata med dig.",
+        "marked": "Vi träffas inte så ofta, o<s class=\"sil\">ch</s> ja<s class=\"sil\">g</s> vill gärna prata me<s class=\"sil\">d</s> di<s class=\"sil\">g</s>.",
+        "en": "We don’t meet very often, and I would like to talk with you."
+      },
+      {
+        "id": "y1830",
+        "text": "Det känns som att du inte lyssnar på mig.",
+        "marked": "De<s class=\"sil\">t</s> känns som att du inte lyssnar på mi<s class=\"sil\">g</s>.",
+        "en": "It feels like you aren’t listening to me."
+      },
+      {
+        "id": "y1831",
+        "text": "Hur har du det nu?",
+        "marked": "Hur har du de<s class=\"sil\">t</s> nu?",
+        "en": "How are you doing now?"
+      },
+      {
+        "id": "y1832",
+        "text": "Om det är något viktigt, kan du svara, men sedan pratar vi.",
+        "marked": "Om de<s class=\"sil\">t</s> är nå<s class=\"sil\">go</s>t vikti<s class=\"sil\">g</s>t, kan du svara, men se<s class=\"sil\">da</s>n pratar vi.",
+        "en": "If it’s something important, you can answer, but then we talk.",
+        "opt": true
+      }
+    ],
+    "titleEn": "A friend is always on the phone",
+    "questionsEn": [
+      "You’re with a friend who keeps looking at their phone and isn’t talking to you. What do you say?"
+    ]
+  },
+  {
+    "id": "r30",
+    "title": "Boka en taxi till flygplatsen",
+    "questions": [
+      "Du vill boka en taxi till flygplatsen. Be om hjälp i receptionen. Berätta när och var flyget avgår."
+    ],
+    "lines": [
+      {
+        "id": "y1833",
+        "text": "Hej, kan du hjälpa mig att boka en taxi till flygplatsen?",
+        "marked": "Hej, kan du <s class=\"sil\">h</s>jälpa mi<s class=\"sil\">g</s> att boka en taxi till flygplatsen?",
+        "en": "Hi, can you help me book a taxi to the airport?"
+      },
+      {
+        "id": "y1834",
+        "text": "Mitt flyg går från Helsingfors-Vanda klockan nio i morgon.",
+        "marked": "Mitt flyg går från Helsingfors-Vanda klockan nio i morgon.",
+        "en": "My flight leaves from Helsinki-Vantaa at nine tomorrow."
+      },
+      {
+        "id": "y1835",
+        "text": "Taxin kan komma hit till hotellet klockan sex.",
+        "marked": "Taxin kan komma hit till hotellet klockan sex.",
+        "en": "The taxi can come here to the hotel at six."
+      },
+      {
+        "id": "y1836",
+        "text": "Tack så mycket!",
+        "marked": "Tack så mycket!",
+        "en": "Thank you very much!"
+      },
+      {
+        "id": "y1837",
+        "text": "Jag har två stora väskor, så jag behöver en stor bil.",
+        "marked": "Ja<s class=\"sil\">g</s> har två stora väskor, så ja<s class=\"sil\">g</s> behöver en stor bil.",
+        "en": "I have two big bags, so I need a big car.",
+        "opt": true
+      }
+    ],
+    "titleEn": "Booking a taxi to the airport",
+    "questionsEn": [
+      "You want to book a taxi to the airport. Ask for help at reception. Say when and where your flight leaves."
+    ]
+  },
+  {
+    "id": "r31",
+    "title": "Visa din hemstad",
+    "questions": [
+      "Din avlägsna vän/släkting kommer på besök för första gången. Berätta för din granne vad du ska visa dem i din hemstad."
+    ],
+    "lines": [
+      {
+        "id": "y1838",
+        "text": "Min släkting kommer på besök i helgen, och det är första gången.",
+        "marked": "Min släkting kommer på besök i helgen, o<s class=\"sil\">ch</s> de<s class=\"sil\">t</s> är första gången.",
+        "en": "My relative is visiting at the weekend, and it’s the first time."
+      },
+      {
+        "id": "y1839",
+        "text": "Jag ska visa henne centrum i Esbo och havet.",
+        "marked": "Ja<s class=\"sil\">g</s> ska visa henne centrum i Esbo o<s class=\"sil\">ch</s> havet.",
+        "en": "I’m going to show her the centre of Espoo and the sea."
+      },
+      {
+        "id": "y1840",
+        "text": "Vi ska också åka till Helsingfors och gå på ett kafé.",
+        "marked": "Vi ska också åka till Helsingfors o<s class=\"sil\">ch</s> gå på ett kafé.",
+        "en": "We’re also going to Helsinki and to a café."
+      },
+      {
+        "id": "y1841",
+        "text": "Vet du en bra restaurang här?",
+        "marked": "Vet du en bra restaurang här?",
+        "en": "Do you know a good restaurant here?",
+        "opt": true
+      }
+    ],
+    "titleEn": "Tell what you will show a visitor",
+    "questionsEn": [
+      "A friend or relative who lives far away is visiting for the first time. Tell your neighbour what you plan to show them in your home town."
+    ]
+  },
+  {
+    "id": "r32",
+    "title": "Någon besökte grannen",
+    "questions": [
+      "Din grannes hem besöks av någon, men grannen är inte hemma. Berätta för din granne hur besökaren såg ut."
+    ],
+    "lines": [
+      {
+        "id": "y1842",
+        "text": "Hej! En man var här i dag, och han ringde på hos dig.",
+        "marked": "Hej! En man var här i da<s class=\"sil\">g</s>, o<s class=\"sil\">ch</s> han ringde på hos di<s class=\"sil\">g</s>.",
+        "en": "Hi! A man was here today, and he rang your doorbell."
+      },
+      {
+        "id": "y1843",
+        "text": "Han var lång och hade svart hår och glasögon.",
+        "marked": "Han var lång o<s class=\"sil\">ch</s> hade svart hår o<s class=\"sil\">ch</s> glasögon.",
+        "en": "He was tall and had black hair and glasses."
+      },
+      {
+        "id": "y1844",
+        "text": "Han hade en blå jacka och en stor väska.",
+        "marked": "Han hade en blå jacka o<s class=\"sil\">ch</s> en stor väska.",
+        "en": "He had a blue jacket and a big bag."
+      },
+      {
+        "id": "y1845",
+        "text": "Sedan gick han.",
+        "marked": "Se<s class=\"sil\">da</s>n gick han.",
+        "en": "Then he left."
+      },
+      {
+        "id": "y1846",
+        "text": "Han sa inte vem han var, men han såg trevlig ut.",
+        "marked": "Han sa inte vem han var, men han såg trevli<s class=\"sil\">g</s> ut.",
+        "en": "He didn’t say who he was, but he looked nice.",
+        "opt": true
+      }
+    ],
+    "titleEn": "Describe a visitor",
+    "questionsEn": [
+      "Someone came to your neighbour’s home while they were out. Tell your neighbour what the visitor looked like."
+    ]
+  },
+  {
+    "id": "r33",
+    "title": "Pojkar mobbar en kamrat",
+    "questions": [
+      "Du ser två pojkar på gatan som retas med en skolkamrat. Gå in och berätta för pojkarna varför det inte är okej att mobba andra."
+    ],
+    "lines": [
+      {
+        "id": "y1847",
+        "text": "Hallå, sluta med det! Det är inte okej att mobba andra.",
+        "marked": "Hallå, sluta me<s class=\"sil\">d</s> de<s class=\"sil\">t</s>! De<s class=\"sil\">t</s> är inte okej att mobba andra.",
+        "en": "Hey, stop that! It isn’t okay to bully others."
+      },
+      {
+        "id": "y1848",
+        "text": "Han blir ledsen och rädd, när ni gör så.",
+        "marked": "Han blir ledsen o<s class=\"sil\">ch</s> rädd, när ni gör så.",
+        "en": "He gets sad and scared when you do that."
+      },
+      {
+        "id": "y1849",
+        "text": "Hur skulle ni känna er, om någon gjorde så mot er?",
+        "marked": "Hur skulle ni känna er, om nå<s class=\"sil\">go</s>n <s class=\"sil\">g</s>jorde så mot er?",
+        "en": "How would you (both) feel if someone did that to you?"
+      },
+      {
+        "id": "y1850",
+        "text": "Var snälla mot varandra.",
+        "marked": "Var snälla mot varandra.",
+        "en": "Be kind to each other."
+      },
+      {
+        "id": "y1851",
+        "text": "Om ni inte slutar, berättar jag det för skolan.",
+        "marked": "Om ni inte slutar, berättar ja<s class=\"sil\">g</s> de<s class=\"sil\">t</s> för skolan.",
+        "en": "If you don’t stop, I’ll tell the school.",
+        "opt": true
+      }
+    ],
+    "titleEn": "Stop bullying",
+    "questionsEn": [
+      "You see two boys teasing a schoolmate in the street. Step in and explain to the boys why it’s wrong to bully others."
+    ]
+  },
+  {
+    "id": "r34",
+    "title": "Tacka nej till mat",
+    "questions": [
+      "Du besöker en vän i en by. Vännen erbjuder dig mat eller dryck som du inte kan äta/dricka (fundera själv på varför). Tacka artigt nej."
+    ],
+    "lines": [
+      {
+        "id": "y1852",
+        "text": "Tack så mycket, det ser verkligen gott ut.",
+        "marked": "Tack så mycket, de<s class=\"sil\">t</s> ser verkli<s class=\"sil\">g</s>en gott ut.",
+        "en": "Thank you very much, it looks really good."
+      },
+      {
+        "id": "y1853",
+        "text": "Men tyvärr kan jag inte äta det, eftersom jag är allergisk mot fisk.",
+        "marked": "Men tyvärr kan ja<s class=\"sil\">g</s> inte äta de<s class=\"sil\">t</s>, eftersom ja<s class=\"sil\">g</s> är allergisk mot fisk.",
+        "en": "But unfortunately I can’t eat it, because I’m allergic to fish."
+      },
+      {
+        "id": "y1854",
+        "text": "Jag blir sjuk, om jag äter det.",
+        "marked": "Ja<s class=\"sil\">g</s> blir sjuk, om ja<s class=\"sil\">g</s> äter de<s class=\"sil\">t</s>.",
+        "en": "I get ill if I eat it."
+      },
+      {
+        "id": "y1855",
+        "text": "Kan jag få lite te i stället?",
+        "marked": "Kan ja<s class=\"sil\">g</s> få lite te i stället?",
+        "en": "Could I have some tea instead?"
+      },
+      {
+        "id": "y1856",
+        "text": "Det var snällt av dig att laga mat till mig.",
+        "marked": "De<s class=\"sil\">t</s> var snällt a<s class=\"sil\">v</s> di<s class=\"sil\">g</s> att laga mat till mi<s class=\"sil\">g</s>.",
+        "en": "It was kind of you to cook for me.",
+        "opt": true
+      }
+    ],
+    "titleEn": "Politely say no to food",
+    "questionsEn": [
+      "You’re visiting a friend in a village. They offer you something to eat or drink that you can’t have. Decide why and politely decline."
+    ]
+  },
+  {
+    "id": "r35",
+    "title": "En stor present",
+    "questions": [
+      "En vän kommer på besök. Hen har en riktigt stor och dyr present till dig. Vad säger du?"
+    ],
+    "lines": [
+      {
+        "id": "y1857",
+        "text": "Oj, vad fin! Tack så mycket!",
+        "marked": "Oj, va<s class=\"sil\">d</s> fin! Tack så mycket!",
+        "en": "Oh, how nice! Thank you very much!"
+      },
+      {
+        "id": "y1858",
+        "text": "Men du behövde inte köpa något så dyrt.",
+        "marked": "Men du behövde inte köpa nå<s class=\"sil\">go</s>t så dyrt.",
+        "en": "But you didn’t need to buy something so expensive."
+      },
+      {
+        "id": "y1859",
+        "text": "Jag blir verkligen glad, och jag kommer att använda den mycket.",
+        "marked": "Ja<s class=\"sil\">g</s> blir verkli<s class=\"sil\">g</s>en glad, o<s class=\"sil\">ch</s> ja<s class=\"sil\">g</s> kommer att använda den mycket.",
+        "en": "I’m really happy, and I will use it a lot."
+      },
+      {
+        "id": "y1860",
+        "text": "Kom in, vill du ha kaffe?",
+        "marked": "Kom in, vill du ha kaffe?",
+        "en": "Come in, would you like some coffee?"
+      },
+      {
+        "id": "y1861",
+        "text": "Nästa gång bjuder jag dig på middag.",
+        "marked": "Nästa gång bjuder ja<s class=\"sil\">g</s> di<s class=\"sil\">g</s> på middag.",
+        "en": "Next time I’ll treat you to dinner.",
+        "opt": true
+      }
+    ],
+    "titleEn": "React to a big gift",
+    "questionsEn": [
+      "A friend comes to visit and brings you a very big, expensive present. What do you say?"
+    ]
+  },
+  {
+    "id": "r36",
+    "title": "Bli sams med en vän",
+    "questions": [
+      "Du och din vän bråkade dagen innan om en liten sak. Du ringer din vän och vill bli sams. Lämna ett röstmeddelande till din vän."
+    ],
+    "lines": [
+      {
+        "id": "y1862",
+        "text": "Hej, det är jag. Förlåt för i går.",
+        "marked": "Hej, de<s class=\"sil\">t</s> är ja<s class=\"sil\">g</s>. Förlåt för i går.",
+        "en": "Hi, it’s me. Sorry about yesterday."
+      },
+      {
+        "id": "y1863",
+        "text": "Det var en liten sak, och jag var inte snäll.",
+        "marked": "De<s class=\"sil\">t</s> var en liten sak, o<s class=\"sil\">ch</s> ja<s class=\"sil\">g</s> var inte snäll.",
+        "en": "It was a small thing, and I wasn’t nice."
+      },
+      {
+        "id": "y1864",
+        "text": "Du är viktig för mig, och jag vill inte bråka med dig.",
+        "marked": "Du är vikti<s class=\"sil\">g</s> för mi<s class=\"sil\">g</s>, o<s class=\"sil\">ch</s> ja<s class=\"sil\">g</s> vill inte bråka me<s class=\"sil\">d</s> di<s class=\"sil\">g</s>.",
+        "en": "You are important to me, and I don’t want to quarrel with you."
+      },
+      {
+        "id": "y1865",
+        "text": "Ring mig när du kan.",
+        "marked": "Ring mi<s class=\"sil\">g</s> när du kan.",
+        "en": "Call me when you can."
+      },
+      {
+        "id": "y1866",
+        "text": "Vi kan ta en kaffe i helgen, om du vill.",
+        "marked": "Vi kan ta en kaffe i helgen, om du vill.",
+        "en": "We can have a coffee at the weekend, if you want.",
+        "opt": true
+      }
+    ],
+    "titleEn": "Voicemail to make up",
+    "questionsEn": [
+      "You and a friend argued about something minor yesterday. You call your friend to make up. Leave them a voicemail."
+    ]
+  },
+  {
+    "id": "r37",
+    "title": "Ett barn gråter ensamt",
+    "questions": [
+      "Ett litet barn gråter ensam på parkeringen till en affär. Du ser inte föräldrarna. Vad säger du till honom/henne?"
+    ],
+    "lines": [
+      {
+        "id": "y1867",
+        "text": "Hej, vad heter du? Var inte rädd, jag hjälper dig.",
+        "marked": "Hej, va<s class=\"sil\">d</s> heter du? Var inte rädd, ja<s class=\"sil\">g</s> <s class=\"sil\">h</s>jälper di<s class=\"sil\">g</s>.",
+        "en": "Hi, what’s your name? Don’t be scared, I’ll help you."
+      },
+      {
+        "id": "y1868",
+        "text": "Var är din mamma eller pappa?",
+        "marked": "Var är din mamma eller pappa?",
+        "en": "Where is your mum or dad?"
+      },
+      {
+        "id": "y1869",
+        "text": "Vi går in i affären tillsammans och frågar personalen.",
+        "marked": "Vi går in i affären tillsammans o<s class=\"sil\">ch</s> frågar personalen.",
+        "en": "We’ll go into the shop together and ask the staff."
+      },
+      {
+        "id": "y1870",
+        "text": "De hittar säkert dina föräldrar snart.",
+        "marked": "De hittar säkert dina föräldrar snart.",
+        "en": "They will surely find your parents soon."
+      },
+      {
+        "id": "y1871",
+        "text": "Du kan hålla min hand, om du vill.",
+        "marked": "Du kan hålla min hand, om du vill.",
+        "en": "You can hold my hand if you want.",
+        "opt": true
+      }
+    ],
+    "titleEn": "Help a crying child",
+    "questionsEn": [
+      "A small child is crying alone in a shop car park. You can’t see their parents. What do you say to the child?"
+    ]
+  },
+  {
+    "id": "r38",
+    "title": "Ge en komplimang",
+    "questions": [
+      "Din vän är verkligen vacker/snygg idag och välklädd. Ge honom/henne en komplimang."
+    ],
+    "lines": [
+      {
+        "id": "y1872",
+        "text": "Vad snygg du är i dag!",
+        "marked": "Va<s class=\"sil\">d</s> snygg du är i da<s class=\"sil\">g</s>!",
+        "en": "How smart you look today!"
+      },
+      {
+        "id": "y1873",
+        "text": "Jag gillar din nya jacka, och färgen passar dig verkligen.",
+        "marked": "Ja<s class=\"sil\">g</s> gillar din nya jacka, o<s class=\"sil\">ch</s> färgen passar di<s class=\"sil\">g</s> verkli<s class=\"sil\">g</s>en.",
+        "en": "I like your new jacket, and the colour really suits you."
+      },
+      {
+        "id": "y1874",
+        "text": "Du ser glad och fin ut.",
+        "marked": "Du ser glad o<s class=\"sil\">ch</s> fin ut.",
+        "en": "You look happy and nice."
+      },
+      {
+        "id": "y1875",
+        "text": "Var har du köpt den?",
+        "marked": "Var har du köpt den?",
+        "en": "Where did you buy it?"
+      },
+      {
+        "id": "y1876",
+        "text": "Jag vill också ha en sådan jacka.",
+        "marked": "Ja<s class=\"sil\">g</s> vill också ha en sådan jacka.",
+        "en": "I would like a jacket like that too.",
+        "opt": true
+      }
+    ],
+    "titleEn": "Give a compliment",
+    "questionsEn": [
+      "Your friend looks great today and is dressed very nicely. Give them a compliment."
+    ]
+  },
+  {
+    "id": "r39",
+    "title": "Du är viktig för mig",
+    "questions": [
+      "Du vill berätta för någon hur viktig hen är för dig. Berätta också varför hen är viktig för dig."
+    ],
+    "lines": [
+      {
+        "id": "y1877",
+        "text": "Jag vill säga en sak. Du är mycket viktig för mig.",
+        "marked": "Ja<s class=\"sil\">g</s> vill säga en sak. Du är mycket vikti<s class=\"sil\">g</s> för mi<s class=\"sil\">g</s>.",
+        "en": "I want to say something. You are very important to me."
+      },
+      {
+        "id": "y1878",
+        "text": "Du hjälper mig alltid, och du lyssnar när jag har problem.",
+        "marked": "Du <s class=\"sil\">h</s>jälper mi<s class=\"sil\">g</s> alltid, o<s class=\"sil\">ch</s> du lyssnar när ja<s class=\"sil\">g</s> har problem.",
+        "en": "You always help me, and you listen when I have problems."
+      },
+      {
+        "id": "y1879",
+        "text": "Du var min första vän i Finland.",
+        "marked": "Du var min första vän i Finland.",
+        "en": "You were my first friend in Finland."
+      },
+      {
+        "id": "y1880",
+        "text": "Tack för att du finns.",
+        "marked": "Tack för att du finns.",
+        "en": "Thank you for being there."
+      },
+      {
+        "id": "y1881",
+        "text": "Jag hoppas att vi är vänner hela livet.",
+        "marked": "Ja<s class=\"sil\">g</s> hoppas att vi är vänner hela livet.",
+        "en": "I hope we are friends all our lives.",
+        "opt": true
+      }
+    ],
+    "titleEn": "Tell someone they matter",
+    "questionsEn": [
+      "You want to tell someone how important they are to you. Tell them why, too."
+    ]
+  },
+  {
+    "id": "r40",
+    "title": "Bakom min rygg",
+    "questions": [
+      "Du har hört din vän säga dåliga saker om dig bakom din rygg. Vad säger du till honom/henne?"
+    ],
+    "lines": [
+      {
+        "id": "y1882",
+        "text": "Jag måste prata med dig. Jag hörde att du sa dåliga saker om mig.",
+        "marked": "Ja<s class=\"sil\">g</s> måste prata me<s class=\"sil\">d</s> di<s class=\"sil\">g</s>. Ja<s class=\"sil\">g</s> hörde att du sa dåliga saker om mi<s class=\"sil\">g</s>.",
+        "en": "I have to talk with you. I heard that you said bad things about me."
+      },
+      {
+        "id": "y1883",
+        "text": "Det gjorde mig ledsen.",
+        "marked": "De<s class=\"sil\">t</s> <s class=\"sil\">g</s>jorde mi<s class=\"sil\">g</s> ledsen.",
+        "en": "That made me sad."
+      },
+      {
+        "id": "y1884",
+        "text": "Om du har ett problem, kan du säga det till mig.",
+        "marked": "Om du har ett problem, kan du säga de<s class=\"sil\">t</s> till mi<s class=\"sil\">g</s>.",
+        "en": "If you have a problem, you can say it to me."
+      },
+      {
+        "id": "y1885",
+        "text": "Vi kan prata nu.",
+        "marked": "Vi kan prata nu.",
+        "en": "We can talk now."
+      },
+      {
+        "id": "y1886",
+        "text": "Jag trodde att vi var vänner.",
+        "marked": "Ja<s class=\"sil\">g</s> trodde att vi var vänner.",
+        "en": "I thought we were friends.",
+        "opt": true
+      }
+    ],
+    "titleEn": "Someone talked behind your back",
+    "questionsEn": [
+      "You’ve heard your friend saying bad things about you behind your back. What do you say to them?"
+    ]
+  },
+  {
+    "id": "r41",
+    "title": "Glömt bröllopspresenten",
+    "questions": [
+      "Du ska gå på bröllop, men du har glömt att köpa en bröllopspresent. Vad säger du till paret?"
+    ],
+    "lines": [
+      {
+        "id": "y1887",
+        "text": "Grattis! Ni är så fina tillsammans.",
+        "marked": "Grattis! Ni är så fina tillsammans.",
+        "en": "Congratulations! You look so good together."
+      },
+      {
+        "id": "y1888",
+        "text": "Förlåt, jag glömde att köpa en present till er, och det är så pinsamt.",
+        "marked": "Förlåt, ja<s class=\"sil\">g</s> glömde att köpa en present till er, o<s class=\"sil\">ch</s> de<s class=\"sil\">t</s> är så pinsamt.",
+        "en": "Sorry, I forgot to buy a present for you, and it’s so embarrassing."
+      },
+      {
+        "id": "y1889",
+        "text": "Jag ger er den nästa vecka.",
+        "marked": "Ja<s class=\"sil\">g</s> ger er den nästa vecka.",
+        "en": "I’ll give it to you next week."
+      },
+      {
+        "id": "y1890",
+        "text": "Jag önskar er lycka till!",
+        "marked": "Ja<s class=\"sil\">g</s> önskar er lycka till!",
+        "en": "I wish you all the best!"
+      },
+      {
+        "id": "y1891",
+        "text": "Ni kan säga vad ni behöver till ert nya hem.",
+        "marked": "Ni kan säga va<s class=\"sil\">d</s> ni behöver till ert nya hem.",
+        "en": "You can tell me what you need for your new home.",
+        "opt": true
+      }
+    ],
+    "titleEn": "Forgot the wedding gift",
+    "questionsEn": [
+      "You’re going to a wedding but you forgot to buy a wedding present. What do you say to the couple?"
+    ]
+  },
+  {
+    "id": "r42",
+    "title": "Vad ska jag packa?",
+    "questions": [
+      "Din vän har bjudit in dig till sin stuga för midsommarhelgen. Du vet inte vad du ska packa. Be en kollega om råd."
+    ],
+    "lines": [
+      {
+        "id": "y1892",
+        "text": "Hej, kan du ge mig ett råd?",
+        "marked": "Hej, kan du ge mi<s class=\"sil\">g</s> ett råd?",
+        "en": "Hi, can you give me some advice?"
+      },
+      {
+        "id": "y1893",
+        "text": "Jag ska till en väns stuga på midsommarhelgen, och det är första gången.",
+        "marked": "Ja<s class=\"sil\">g</s> ska till en väns stuga på midsommarhelgen, o<s class=\"sil\">ch</s> de<s class=\"sil\">t</s> är första gången.",
+        "en": "I’m going to a friend’s cottage at the Midsummer weekend, and it’s the first time."
+      },
+      {
+        "id": "y1894",
+        "text": "Vad ska jag packa? Behöver jag varma kläder?",
+        "marked": "Va<s class=\"sil\">d</s> ska ja<s class=\"sil\">g</s> packa? Behöver ja<s class=\"sil\">g</s> varma kläder?",
+        "en": "What should I pack? Do I need warm clothes?"
+      },
+      {
+        "id": "y1895",
+        "text": "Tack för hjälpen!",
+        "marked": "Tack för <s class=\"sil\">h</s>jälpen!",
+        "en": "Thanks for the help!"
+      },
+      {
+        "id": "y1896",
+        "text": "Jag vill också ta med en liten present till min vän.",
+        "marked": "Ja<s class=\"sil\">g</s> vill också ta me<s class=\"sil\">d</s> en liten present till min vän.",
+        "en": "I also want to bring a little present for my friend.",
+        "opt": true
+      }
+    ],
+    "titleEn": "Ask a colleague for advice",
+    "questionsEn": [
+      "A friend has invited you to their cottage for Midsummer weekend. You don’t know what to pack. Ask a colleague for advice."
+    ]
+  },
+  {
+    "id": "r43",
+    "title": "Bensinen är slut",
+    "questions": [
+      "En vän har lånat din bil. Hen har förbrukat all bensin och har inte fyllt på. Berätta för honom/henne vad du tycker om hens beteende."
+    ],
+    "lines": [
+      {
+        "id": "y1897",
+        "text": "Hej, jag måste säga en sak. Du lånade min bil i går.",
+        "marked": "Hej, ja<s class=\"sil\">g</s> måste säga en sak. Du lånade min bil i går.",
+        "en": "Hi, I have to say something. You borrowed my car yesterday."
+      },
+      {
+        "id": "y1898",
+        "text": "Nu finns det ingen bensin, och jag måste åka till jobbet.",
+        "marked": "Nu finns de<s class=\"sil\">t</s> ingen bensin, o<s class=\"sil\">ch</s> ja<s class=\"sil\">g</s> måste åka till jobbet.",
+        "en": "Now there’s no petrol, and I have to drive to work."
+      },
+      {
+        "id": "y1899",
+        "text": "Det är inte okej. Nästa gång måste du tanka bilen.",
+        "marked": "De<s class=\"sil\">t</s> är inte okej. Nästa gång måste du tanka bilen.",
+        "en": "That isn’t okay. Next time you have to fill up the car."
+      },
+      {
+        "id": "y1900",
+        "text": "Du kan betala för bensinen, så är det bra igen.",
+        "marked": "Du kan betala för bensinen, så är de<s class=\"sil\">t</s> bra igen.",
+        "en": "You can pay for the petrol, then it’s fine again.",
+        "opt": true
+      }
+    ],
+    "titleEn": "The tank is empty",
+    "questionsEn": [
+      "A friend borrowed your car, used up all the petrol and didn’t refill the tank. Tell them what you think of their behaviour."
+    ]
+  },
+  {
+    "id": "r44",
+    "title": "Varför jag vill ha en städare",
+    "questions": [
+      "Du vill anlita en städare för ditt hem. Berätta för din vän varför du inte längre vill städa huset själv."
+    ],
+    "lines": [
+      {
+        "id": "y1901",
+        "text": "Jag vill ha en städare, eftersom jag jobbar mycket och ofta är trött.",
+        "marked": "Ja<s class=\"sil\">g</s> vill ha en städare, eftersom ja<s class=\"sil\">g</s> jobbar mycket o<s class=\"sil\">ch</s> ofta är trött.",
+        "en": "I want a cleaner, because I work a lot and I’m often tired."
+      },
+      {
+        "id": "y1902",
+        "text": "Jag har inte tid att städa på kvällen.",
+        "marked": "Ja<s class=\"sil\">g</s> har inte tid att städa på kvällen.",
+        "en": "I don’t have time to clean in the evening."
+      },
+      {
+        "id": "y1903",
+        "text": "På helgen vill jag vila.",
+        "marked": "På helgen vill ja<s class=\"sil\">g</s> vila.",
+        "en": "At the weekend I want to rest."
+      },
+      {
+        "id": "y1904",
+        "text": "Det kostar lite, men det är värt det.",
+        "marked": "De<s class=\"sil\">t</s> kostar lite, men de<s class=\"sil\">t</s> är värt de<s class=\"sil\">t</s>.",
+        "en": "It costs a little, but it’s worth it."
+      },
+      {
+        "id": "y1905",
+        "text": "Kanske kan du också rekommendera en bra städare?",
+        "marked": "Kanske kan du också rekommendera en bra städare?",
+        "en": "Maybe you can recommend a good cleaner too?",
+        "opt": true
+      }
+    ],
+    "titleEn": "Why I want a cleaner",
+    "questionsEn": [
+      "You want to hire a cleaner for your home. Tell your friend why you no longer want to clean the house yourself."
+    ]
+  },
+  {
+    "id": "r45",
+    "title": "Lampan föll ner",
+    "questions": [
+      "Du har köpt en lampa från Ikea som har fallit ner från taket. Om lampan hade fallit på någons huvud hade det varit farligt. Klaga till Ikea och kräv ersättning."
+    ],
+    "lines": [
+      {
+        "id": "y1906",
+        "text": "Hej, jag har ett problem med en lampa från er.",
+        "marked": "Hej, ja<s class=\"sil\">g</s> har ett problem me<s class=\"sil\">d</s> en lampa från er.",
+        "en": "Hi, I have a problem with a lamp from you."
+      },
+      {
+        "id": "y1907",
+        "text": "I går föll den ner från taket.",
+        "marked": "I går föll den ner från taket.",
+        "en": "Yesterday it fell down from the ceiling."
+      },
+      {
+        "id": "y1908",
+        "text": "Det var mycket farligt, för den kunde ha fallit på någons huvud.",
+        "marked": "De<s class=\"sil\">t</s> var mycket farli<s class=\"sil\">g</s>t, för den kunde ha fallit på någons huvud.",
+        "en": "That was very dangerous, because it could have fallen on someone’s head."
+      },
+      {
+        "id": "y1909",
+        "text": "Jag vill ha pengarna tillbaka.",
+        "marked": "Ja<s class=\"sil\">g</s> vill ha pengarna tillbaka.",
+        "en": "I want my money back."
+      },
+      {
+        "id": "y1910",
+        "text": "Jag har kvittot och bilder på lampan.",
+        "marked": "Ja<s class=\"sil\">g</s> har kvittot o<s class=\"sil\">ch</s> bilder på lampan.",
+        "en": "I have the receipt and pictures of the lamp.",
+        "opt": true
+      }
+    ],
+    "titleEn": "Complain to Ikea",
+    "questionsEn": [
+      "A lamp you bought from IKEA has fallen from the ceiling. It could have been dangerous if it had landed on someone’s head. Complain to IKEA and demand compensation."
+    ]
+  },
+  {
+    "id": "r46",
+    "title": "Någon sover i sängen",
+    "questions": [
+      "Du är på Ikea och vill prova en säng. Någon sover i sängen och du kan inte prova den. Du kan inte heller se priset på sängen. Vad säger du?"
+    ],
+    "lines": [
+      {
+        "id": "y1911",
+        "text": "Ursäkta, jag vill gärna prova den här sängen.",
+        "marked": "Ursäkta, ja<s class=\"sil\">g</s> vill gärna prova den här sängen.",
+        "en": "Excuse me, I would like to try this bed."
+      },
+      {
+        "id": "y1912",
+        "text": "Men någon sover i den, och jag kan inte heller se priset.",
+        "marked": "Men nå<s class=\"sil\">go</s>n sover i den, o<s class=\"sil\">ch</s> ja<s class=\"sil\">g</s> kan inte heller se priset.",
+        "en": "But someone is sleeping in it, and I can’t see the price either."
+      },
+      {
+        "id": "y1913",
+        "text": "Kan du hjälpa mig? Vad kostar sängen?",
+        "marked": "Kan du <s class=\"sil\">h</s>jälpa mi<s class=\"sil\">g</s>? Va<s class=\"sil\">d</s> kostar sängen?",
+        "en": "Can you help me? How much is the bed?"
+      },
+      {
+        "id": "y1914",
+        "text": "Jag kan titta på andra sängar så länge.",
+        "marked": "Ja<s class=\"sil\">g</s> kan titta på andra sängar så länge.",
+        "en": "I can look at other beds in the meantime.",
+        "opt": true
+      }
+    ],
+    "titleEn": "No price, someone in the bed",
+    "questionsEn": [
+      "You’re at IKEA and want to try out a bed. Someone is sleeping in it, so you can’t try it. You can’t see the price either. What do you say?"
+    ]
+  },
+  {
+    "id": "r47",
+    "title": "Den sista stolen",
+    "questions": [
+      "Du vill köpa två identiska stolar. Det finns dock bara två stolar kvar och den andra stolen är hos en annan kund. Vad säger du för att få stolen?"
+    ],
+    "lines": [
+      {
+        "id": "y1915",
+        "text": "Ursäkta, ska du köpa den stolen?",
+        "marked": "Ursäkta, ska du köpa den stolen?",
+        "en": "Excuse me, are you going to buy that chair?"
+      },
+      {
+        "id": "y1916",
+        "text": "Jag behöver två stolar som är lika, och det finns bara en kvar här.",
+        "marked": "Ja<s class=\"sil\">g</s> behöver två stolar som är lika, o<s class=\"sil\">ch</s> de<s class=\"sil\">t</s> finns bara en kvar här.",
+        "en": "I need two chairs that are the same, and there is only one left here."
+      },
+      {
+        "id": "y1917",
+        "text": "Skulle jag kunna få den?",
+        "marked": "Skulle ja<s class=\"sil\">g</s> kunna få den?",
+        "en": "Could I have it?"
+      },
+      {
+        "id": "y1918",
+        "text": "Det skulle vara mycket snällt av dig.",
+        "marked": "De<s class=\"sil\">t</s> skulle vara mycket snällt a<s class=\"sil\">v</s> di<s class=\"sil\">g</s>.",
+        "en": "That would be very kind of you."
+      },
+      {
+        "id": "y1919",
+        "text": "Personalen sa att det kommer fler stolar nästa vecka.",
+        "marked": "Personalen sa att de<s class=\"sil\">t</s> kommer fler stolar nästa vecka.",
+        "en": "The staff said more chairs are coming next week.",
+        "opt": true
+      }
+    ],
+    "titleEn": "Get the last chair",
+    "questionsEn": [
+      "You want to buy two identical chairs. There are only two left and another customer has one of them. What do you say to get the chair?"
+    ]
+  },
+  {
+    "id": "r48",
+    "title": "Pruta på priset",
+    "questions": [
+      "Du ska köpa något dyrt (hitta själv på vad). Du vill pruta på produkten. Vad säger du och hur motiverar du det?"
+    ],
+    "lines": [
+      {
+        "id": "y1920",
+        "text": "Jag vill köpa den här soffan, men den är lite dyr.",
+        "marked": "Ja<s class=\"sil\">g</s> vill köpa den här soffan, men den är lite dyr.",
+        "en": "I want to buy this sofa, but it’s a bit expensive."
+      },
+      {
+        "id": "y1921",
+        "text": "Den är också lite smutsig här på sidan.",
+        "marked": "Den är också lite smutsi<s class=\"sil\">g</s> här på sidan.",
+        "en": "It’s also a little dirty here on the side."
+      },
+      {
+        "id": "y1922",
+        "text": "Kan du ge mig rabatt? Kanske tio procent?",
+        "marked": "Kan du ge mi<s class=\"sil\">g</s> rabatt? Kanske tio procent?",
+        "en": "Can you give me a discount? Maybe ten per cent?"
+      },
+      {
+        "id": "y1923",
+        "text": "Då köper jag den i dag.",
+        "marked": "Då köper ja<s class=\"sil\">g</s> den i da<s class=\"sil\">g</s>.",
+        "en": "Then I’ll buy it today.",
+        "opt": true
+      }
+    ],
+    "titleEn": "Haggle over the price",
+    "questionsEn": [
+      "You’re about to buy something expensive. Decide what it is. You want to negotiate the price. What do you say and what reasons do you give?"
+    ]
+  },
+  {
+    "id": "r49",
+    "title": "Barn som stör",
+    "questions": [
+      "Du sitter på en restaurang och vid bordet bredvid sitter en familj med barn som beter sig illa. Vad säger du till föräldrarna?"
+    ],
+    "lines": [
+      {
+        "id": "y1924",
+        "text": "Ursäkta, får jag säga en sak?",
+        "marked": "Ursäkta, får ja<s class=\"sil\">g</s> säga en sak?",
+        "en": "Excuse me, may I say something?"
+      },
+      {
+        "id": "y1925",
+        "text": "Era barn springer och skriker, och vi kan inte prata.",
+        "marked": "Era barn springer o<s class=\"sil\">ch</s> skriker, o<s class=\"sil\">ch</s> vi kan inte prata.",
+        "en": "Your children are running and shouting, and we can’t talk."
+      },
+      {
+        "id": "y1926",
+        "text": "Kan ni be dem att vara lite tystare?",
+        "marked": "Kan ni be dem att vara lite tystare?",
+        "en": "Could you ask them to be a little quieter?"
+      },
+      {
+        "id": "y1927",
+        "text": "Tack så mycket.",
+        "marked": "Tack så mycket.",
+        "en": "Thank you very much."
+      },
+      {
+        "id": "y1928",
+        "text": "Jag förstår att det inte är lätt med små barn.",
+        "marked": "Ja<s class=\"sil\">g</s> förstår att de<s class=\"sil\">t</s> inte är lätt me<s class=\"sil\">d</s> små barn.",
+        "en": "I understand that it isn’t easy with small children.",
+        "opt": true
+      }
+    ],
+    "titleEn": "Noisy children at a restaurant",
+    "questionsEn": [
+      "You’re in a restaurant. A family at the next table has children who are misbehaving. What do you say to the parents?"
+    ]
+  },
+  {
+    "id": "r50",
+    "title": "En hund i en varm bil",
+    "questions": [
+      "Det finns en hund i en varm bil på parkeringen till en affär. Berätta för hundägaren vad du tycker."
+    ],
+    "lines": [
+      {
+        "id": "y1929",
+        "text": "Ursäkta, är det din hund? Det är mycket varmt i bilen.",
+        "marked": "Ursäkta, är de<s class=\"sil\">t</s> din hund? De<s class=\"sil\">t</s> är mycket varmt i bilen.",
+        "en": "Excuse me, is that your dog? It’s very hot in the car."
+      },
+      {
+        "id": "y1930",
+        "text": "Hunden kan bli sjuk, och det är farligt.",
+        "marked": "Hunden kan bli sjuk, o<s class=\"sil\">ch</s> de<s class=\"sil\">t</s> är farli<s class=\"sil\">g</s>t.",
+        "en": "The dog can get ill, and that’s dangerous."
+      },
+      {
+        "id": "y1931",
+        "text": "Du får inte lämna den där, inte ens i fem minuter.",
+        "marked": "Du får inte lämna den där, inte ens i fem minuter.",
+        "en": "You mustn’t leave it there, not even for five minutes."
+      },
+      {
+        "id": "y1932",
+        "text": "Nästa gång kan hunden stanna hemma.",
+        "marked": "Nästa gång kan hunden stanna hemma.",
+        "en": "Next time the dog can stay at home.",
+        "opt": true
+      }
+    ],
+    "titleEn": "A dog in a hot car",
+    "questionsEn": [
+      "There’s a dog in a hot car in a shop car park. Tell the dog’s owner what you think."
+    ]
+  },
+  {
+    "id": "r51",
+    "title": "Sopor i skogen",
+    "questions": [
+      "Du hittar en soffa, ett kylskåp och massor av sopsäckar i skogen. Du ringer till soptippen och rapporterar situationen."
+    ],
+    "lines": [
+      {
+        "id": "y1933",
+        "text": "Hej, jag vill rapportera ett problem. Någon har lämnat sopor i skogen.",
+        "marked": "Hej, ja<s class=\"sil\">g</s> vill rapportera ett problem. Nå<s class=\"sil\">go</s>n har lämnat sopor i skogen.",
+        "en": "Hi, I want to report a problem. Someone has left rubbish in the forest."
+      },
+      {
+        "id": "y1934",
+        "text": "Det finns en soffa, ett kylskåp och många sopsäckar.",
+        "marked": "De<s class=\"sil\">t</s> finns en soffa, ett kylskåp o<s class=\"sil\">ch</s> många sopsäckar.",
+        "en": "There is a sofa, a fridge and lots of rubbish bags."
+      },
+      {
+        "id": "y1935",
+        "text": "Det är nära Esbo centrum, bredvid vägen.",
+        "marked": "De<s class=\"sil\">t</s> är nära Esbo centrum, bredvid vägen.",
+        "en": "It’s near Espoo centre, next to the road."
+      },
+      {
+        "id": "y1936",
+        "text": "Kan ni hämta sakerna?",
+        "marked": "Kan ni hämta sakerna?",
+        "en": "Can you collect the things?"
+      },
+      {
+        "id": "y1937",
+        "text": "Det är dåligt för naturen och för djuren i skogen.",
+        "marked": "De<s class=\"sil\">t</s> är dåli<s class=\"sil\">g</s>t för naturen o<s class=\"sil\">ch</s> för djuren i skogen.",
+        "en": "It’s bad for nature and for the animals in the forest.",
+        "opt": true
+      }
+    ],
+    "titleEn": "Report rubbish in the forest",
+    "questionsEn": [
+      "You find a sofa, a fridge and lots of rubbish bags in the forest. Call the waste disposal centre and report the situation."
+    ]
+  },
+  {
+    "id": "r52",
+    "title": "Mormor matar ankorna",
+    "questions": [
+      "Du befinner dig vid stranden av en sjö där det finns ankor. Mormor matar ankorna med choklad. Vad säger du till mormor?"
+    ],
+    "lines": [
+      {
+        "id": "y1938",
+        "text": "Mormor, vänta! Choklad är inte bra för ankor.",
+        "marked": "Mormor, vänta! Choklad är inte bra för ankor.",
+        "en": "Grandma, wait! Chocolate isn’t good for ducks."
+      },
+      {
+        "id": "y1939",
+        "text": "De kan bli sjuka, och det kan vara farligt för dem.",
+        "marked": "De kan bli sjuka, o<s class=\"sil\">ch</s> de<s class=\"sil\">t</s> kan vara farli<s class=\"sil\">g</s>t för dem.",
+        "en": "They can get ill, and it can be dangerous for them."
+      },
+      {
+        "id": "y1940",
+        "text": "Vi kan köpa mat för ankor i affären i stället.",
+        "marked": "Vi kan köpa mat för ankor i affären i stället.",
+        "en": "We can buy duck food in the shop instead."
+      },
+      {
+        "id": "y1941",
+        "text": "Du kan äta chokladen själv!",
+        "marked": "Du kan äta chokladen själv!",
+        "en": "You can eat the chocolate yourself!",
+        "opt": true
+      }
+    ],
+    "titleEn": "Grandma feeds the ducks",
+    "questionsEn": [
+      "You’re by a lake where there are ducks. Your grandmother is feeding the ducks chocolate. What do you say to her?"
+    ]
+  },
+  {
+    "id": "r53",
+    "title": "Skor för skogen",
+    "questions": [
+      "Du är i en butik och vill köpa bra skor för en skogspromenad. Du ber butiksbiträdet om hjälp."
+    ],
+    "lines": [
+      {
+        "id": "y1942",
+        "text": "Hej, kan du hjälpa mig? Jag letar efter skor för promenader i skogen.",
+        "marked": "Hej, kan du <s class=\"sil\">h</s>jälpa mi<s class=\"sil\">g</s>? Ja<s class=\"sil\">g</s> letar efter skor för promenader i skogen.",
+        "en": "Hi, can you help me? I’m looking for shoes for walks in the forest."
+      },
+      {
+        "id": "y1943",
+        "text": "De ska vara sköna och inte släppa in vatten.",
+        "marked": "De ska vara sköna o<s class=\"sil\">ch</s> inte släppa in vatten.",
+        "en": "They should be comfortable and not let in water."
+      },
+      {
+        "id": "y1944",
+        "text": "Jag har storlek fyrtiotvå. Kan jag prova de här?",
+        "marked": "Ja<s class=\"sil\">g</s> har storlek fyrtiotvå. Kan ja<s class=\"sil\">g</s> prova de här?",
+        "en": "I’m size forty-two. Can I try these?"
+      },
+      {
+        "id": "y1945",
+        "text": "Jag vill inte betala mer än hundra euro.",
+        "marked": "Ja<s class=\"sil\">g</s> vill inte betala mer än hundra euro.",
+        "en": "I don’t want to pay more than a hundred euros.",
+        "opt": true
+      }
+    ],
+    "titleEn": "Ask for help in a shoe shop",
+    "questionsEn": [
+      "You’re in a shop looking for good shoes for a walk in the forest. Ask the shop assistant for help."
+    ]
+  },
+  {
+    "id": "r54",
+    "title": "Ett kylskåp i skogen",
+    "questions": [
+      "Du är ute på en promenad. Du ser någon kasta ett begagnat kylskåp i skogen. Vad säger du?"
+    ],
+    "lines": [
+      {
+        "id": "y1946",
+        "text": "Ursäkta, vad gör du? Man får inte kasta saker i skogen.",
+        "marked": "Ursäkta, va<s class=\"sil\">d</s> gör du? Man får inte kasta saker i skogen.",
+        "en": "Excuse me, what are you doing? You’re not allowed to throw things in the forest."
+      },
+      {
+        "id": "y1947",
+        "text": "Det är dåligt för naturen och för djuren.",
+        "marked": "De<s class=\"sil\">t</s> är dåli<s class=\"sil\">g</s>t för naturen o<s class=\"sil\">ch</s> för djuren.",
+        "en": "It’s bad for nature and for the animals."
+      },
+      {
+        "id": "y1948",
+        "text": "Du kan ta det till soptippen, och det är gratis.",
+        "marked": "Du kan ta de<s class=\"sil\">t</s> till soptippen, o<s class=\"sil\">ch</s> de<s class=\"sil\">t</s> är gratis.",
+        "en": "You can take it to the dump, and it’s free."
+      },
+      {
+        "id": "y1949",
+        "text": "Annars måste jag ringa polisen.",
+        "marked": "Annars måste ja<s class=\"sil\">g</s> ringa polisen.",
+        "en": "Otherwise I have to call the police.",
+        "opt": true
+      }
+    ],
+    "titleEn": "Someone dumps a fridge",
+    "questionsEn": [
+      "You’re out for a walk and see someone dumping an old fridge in the forest. What do you say?"
+    ]
+  },
+  {
+    "id": "r55",
+    "title": "Ge bort gamla saker",
+    "questions": [
+      "Du flyttar till ett nytt hem. Du vill skänka några av dina gamla saker (hitta själv på vad) till en vän. Vad säger du?"
+    ],
+    "lines": [
+      {
+        "id": "y1950",
+        "text": "Jag flyttar till ett nytt hem nästa vecka.",
+        "marked": "Ja<s class=\"sil\">g</s> flyttar till ett nytt hem nästa vecka.",
+        "en": "I’m moving to a new home next week."
+      },
+      {
+        "id": "y1951",
+        "text": "Jag har en gammal soffa och ett bord, som jag inte behöver.",
+        "marked": "Ja<s class=\"sil\">g</s> har en gammal soffa o<s class=\"sil\">ch</s> ett bord, som ja<s class=\"sil\">g</s> inte behöver.",
+        "en": "I have an old sofa and a table that I don’t need."
+      },
+      {
+        "id": "y1952",
+        "text": "Vill du ha dem? De är gratis.",
+        "marked": "Vill du ha dem? De är gratis.",
+        "en": "Would you like them? They’re free."
+      },
+      {
+        "id": "y1953",
+        "text": "Du kan hämta dem på lördag.",
+        "marked": "Du kan hämta dem på lördag.",
+        "en": "You can pick them up on Saturday."
+      },
+      {
+        "id": "y1954",
+        "text": "Jag kan hjälpa dig att bära dem till bilen.",
+        "marked": "Ja<s class=\"sil\">g</s> kan <s class=\"sil\">h</s>jälpa di<s class=\"sil\">g</s> att bära dem till bilen.",
+        "en": "I can help you carry them to the car.",
+        "opt": true
+      }
+    ],
+    "titleEn": "Offer your old things",
+    "questionsEn": [
+      "You’re moving to a new home. You want to give a friend some of your old things. Decide what to give them. What do you say?"
+    ]
+  },
+  {
+    "id": "r56",
+    "title": "Vad är viktigt i mitt boende",
+    "questions": [
+      "Du letar efter en ny bostad. Mäklaren frågar dig vad som är viktigt för dig i din boendemiljö. Vad säger du?"
+    ],
+    "lines": [
+      {
+        "id": "y1955",
+        "text": "Det är viktigt att det är lugnt, eftersom jag vill sova bra.",
+        "marked": "De<s class=\"sil\">t</s> är vikti<s class=\"sil\">g</s>t att de<s class=\"sil\">t</s> är lugnt, eftersom ja<s class=\"sil\">g</s> vill sova bra.",
+        "en": "It’s important that it’s quiet, because I want to sleep well."
+      },
+      {
+        "id": "y1956",
+        "text": "Jag vill bo nära naturen, till exempel nära en skog.",
+        "marked": "Ja<s class=\"sil\">g</s> vill bo nära naturen, till exempel nära en skog.",
+        "en": "I want to live near nature, for example near a forest."
+      },
+      {
+        "id": "y1957",
+        "text": "Det ska vara nära till bussen.",
+        "marked": "De<s class=\"sil\">t</s> ska vara nära till bussen.",
+        "en": "It should be close to the bus."
+      },
+      {
+        "id": "y1958",
+        "text": "Och jag vill ha en balkong.",
+        "marked": "O<s class=\"sil\">ch</s> ja<s class=\"sil\">g</s> vill ha en balkong.",
+        "en": "And I want a balcony."
+      },
+      {
+        "id": "y1959",
+        "text": "Jag har ingen bil, så bussen är mycket viktig för mig.",
+        "marked": "Ja<s class=\"sil\">g</s> har ingen bil, så bussen är mycket vikti<s class=\"sil\">g</s> för mi<s class=\"sil\">g</s>.",
+        "en": "I don’t have a car, so the bus is very important to me.",
+        "opt": true
+      }
+    ],
+    "titleEn": "What matters in a new home",
+    "questionsEn": [
+      "You’re looking for a new home. The estate agent asks what’s important to you about the area you live in. What do you say?"
+    ]
+  },
+  {
+    "id": "r57",
+    "title": "Naturen i Finland",
+    "questions": [
+      "En vän som bor utomlands frågar dig hur naturen ser ut i Finland. Vad säger du?"
+    ],
+    "lines": [
+      {
+        "id": "y1960",
+        "text": "Naturen i Finland är mycket vacker. Det finns många skogar och sjöar.",
+        "marked": "Naturen i Finland är mycket vacker. De<s class=\"sil\">t</s> finns många skogar o<s class=\"sil\">ch</s> sjöar.",
+        "en": "Nature in Finland is very beautiful. There are many forests and lakes."
+      },
+      {
+        "id": "y1961",
+        "text": "På vintern är det snö överallt, och det är mörkt.",
+        "marked": "På vintern är de<s class=\"sil\">t</s> snö överallt, o<s class=\"sil\">ch</s> de<s class=\"sil\">t</s> är mörkt.",
+        "en": "In winter there is snow everywhere, and it’s dark."
+      },
+      {
+        "id": "y1962",
+        "text": "På sommaren är det ljust nästan hela natten.",
+        "marked": "På sommaren är de<s class=\"sil\">t</s> <s class=\"sil\">l</s>just nästan hela natten.",
+        "en": "In summer it’s light almost all night."
+      },
+      {
+        "id": "y1963",
+        "text": "Du måste komma hit!",
+        "marked": "Du måste komma hit!",
+        "en": "You must come here!"
+      },
+      {
+        "id": "y1964",
+        "text": "Jag kan visa dig en fin sjö nära mitt hem.",
+        "marked": "Ja<s class=\"sil\">g</s> kan visa di<s class=\"sil\">g</s> en fin sjö nära mitt hem.",
+        "en": "I can show you a nice lake near my home.",
+        "opt": true
+      }
+    ],
+    "titleEn": "Describe Finnish nature",
+    "questionsEn": [
+      "A friend living abroad asks you what nature is like in Finland. What do you say?"
+    ]
+  },
+  {
+    "id": "r58",
+    "title": "Någon sparkar en hund",
+    "questions": [
+      "Du ser en man på gatan som sparkar ett djur (vilket?). Vad säger du?"
+    ],
+    "lines": [
+      {
+        "id": "y1965",
+        "text": "Hallå, sluta! Du får inte sparka hunden.",
+        "marked": "Hallå, sluta! Du får inte sparka hunden.",
+        "en": "Hey, stop! You mustn’t kick the dog."
+      },
+      {
+        "id": "y1966",
+        "text": "Det gör ont för den, och den är rädd.",
+        "marked": "De<s class=\"sil\">t</s> gör ont för den, o<s class=\"sil\">ch</s> den är rädd.",
+        "en": "It hurts the dog, and it’s scared."
+      },
+      {
+        "id": "y1967",
+        "text": "Det är inte okej att göra så mot djur.",
+        "marked": "De<s class=\"sil\">t</s> är inte okej att göra så mot djur.",
+        "en": "It isn’t okay to do that to animals."
+      },
+      {
+        "id": "y1968",
+        "text": "Om du inte slutar, ringer jag polisen.",
+        "marked": "Om du inte slutar, ringer ja<s class=\"sil\">g</s> polisen.",
+        "en": "If you don’t stop, I’ll call the police."
+      },
+      {
+        "id": "y1969",
+        "text": "Hunden har inte gjort något fel.",
+        "marked": "Hunden har inte <s class=\"sil\">g</s>jort nå<s class=\"sil\">go</s>t fel.",
+        "en": "The dog hasn’t done anything wrong.",
+        "opt": true
+      }
+    ],
+    "titleEn": "Someone kicks a dog",
+    "questionsEn": [
+      "You see a man kicking an animal in the street. What kind of animal is it? What do you say?"
+    ]
+  },
+  {
+    "id": "r59",
+    "title": "En kvinna ligger på gatan",
+    "questions": [
+      "Du joggar och ser en ung kvinna som ligger på gatan. Vad säger du till henne?"
+    ],
+    "lines": [
+      {
+        "id": "y1970",
+        "text": "Hallå, hör du mig? Är du okej?",
+        "marked": "Hallå, hör du mi<s class=\"sil\">g</s>? Är du okej?",
+        "en": "Hello, can you hear me? Are you okay?"
+      },
+      {
+        "id": "y1971",
+        "text": "Har du ont? Kan du röra dig?",
+        "marked": "Har du ont? Kan du röra di<s class=\"sil\">g</s>?",
+        "en": "Are you in pain? Can you move?"
+      },
+      {
+        "id": "y1972",
+        "text": "Jag ringer ett-ett-två nu, och hjälpen kommer snart.",
+        "marked": "Ja<s class=\"sil\">g</s> ringer ett-ett-två nu, o<s class=\"sil\">ch</s> <s class=\"sil\">h</s>jälpen kommer snart.",
+        "en": "I’m calling one-one-two now, and help is coming soon."
+      },
+      {
+        "id": "y1973",
+        "text": "Jag stannar här hos dig.",
+        "marked": "Ja<s class=\"sil\">g</s> stannar här hos di<s class=\"sil\">g</s>.",
+        "en": "I’ll stay here with you."
+      },
+      {
+        "id": "y1974",
+        "text": "Försök att vara lugn och andas lugnt.",
+        "marked": "Försök att vara lugn o<s class=\"sil\">ch</s> andas lugnt.",
+        "en": "Try to stay calm and breathe calmly.",
+        "opt": true
+      }
+    ],
+    "titleEn": "A woman lying in the street",
+    "questionsEn": [
+      "You’re jogging and see a young woman lying in the street. What do you say to her?"
+    ]
+  },
+  {
+    "id": "r60",
+    "title": "En bil körde nästan på mig",
+    "questions": [
+      "Du står på ett övergångsställe och en bil kör nästan på dig. Vad säger du till föraren?"
+    ],
+    "lines": [
+      {
+        "id": "y1975",
+        "text": "Hallå! Du körde nästan på mig!",
+        "marked": "Hallå! Du körde nästan på mi<s class=\"sil\">g</s>!",
+        "en": "Hey! You almost hit me!"
+      },
+      {
+        "id": "y1976",
+        "text": "Det här är ett övergångsställe, och jag hade grönt ljus.",
+        "marked": "De<s class=\"sil\">t</s> här är ett övergångsställe, o<s class=\"sil\">ch</s> ja<s class=\"sil\">g</s> hade grönt <s class=\"sil\">l</s>jus.",
+        "en": "This is a pedestrian crossing, and I had a green light."
+      },
+      {
+        "id": "y1977",
+        "text": "Du måste köra långsammare och titta bättre.",
+        "marked": "Du måste köra långsammare o<s class=\"sil\">ch</s> titta bättre.",
+        "en": "You have to drive more slowly and look better."
+      },
+      {
+        "id": "y1978",
+        "text": "Det var mycket farligt!",
+        "marked": "De<s class=\"sil\">t</s> var mycket farli<s class=\"sil\">g</s>t!",
+        "en": "That was very dangerous!"
+      },
+      {
+        "id": "y1979",
+        "text": "Det kunde ha varit ett barn.",
+        "marked": "De<s class=\"sil\">t</s> kunde ha varit ett barn.",
+        "en": "It could have been a child.",
+        "opt": true
+      }
+    ],
+    "titleEn": "A car almost hit you",
+    "questionsEn": [
+      "You’re on a pedestrian crossing and a car nearly hits you. What do you say to the driver?"
+    ]
+  },
+  {
+    "id": "r61",
+    "title": "Rädd för sprutor",
+    "questions": [
+      "Du går till laboratoriet, men du är rädd för injektioner."
+    ],
+    "lines": [
+      {
+        "id": "y1980",
+        "text": "Hej, jag ska ta ett prov. Men jag är lite rädd för sprutor.",
+        "marked": "Hej, ja<s class=\"sil\">g</s> ska ta ett prov. Men ja<s class=\"sil\">g</s> är lite rädd för sprutor.",
+        "en": "Hi, I’m going to have a test. But I’m a bit afraid of needles."
+      },
+      {
+        "id": "y1981",
+        "text": "Kan jag ligga ner? Då mår jag bättre.",
+        "marked": "Kan ja<s class=\"sil\">g</s> ligga ner? Då mår ja<s class=\"sil\">g</s> bättre.",
+        "en": "Can I lie down? Then I feel better."
+      },
+      {
+        "id": "y1982",
+        "text": "Kan du säga till innan du börjar?",
+        "marked": "Kan du säga till innan du börjar?",
+        "en": "Can you tell me before you start?"
+      },
+      {
+        "id": "y1983",
+        "text": "Tack, du är snäll.",
+        "marked": "Tack, du är snäll.",
+        "en": "Thanks, you’re kind."
+      },
+      {
+        "id": "y1984",
+        "text": "Förra gången mådde jag lite dåligt.",
+        "marked": "Förra gången mådde ja<s class=\"sil\">g</s> lite dåli<s class=\"sil\">g</s>t.",
+        "en": "Last time I felt a bit unwell.",
+        "opt": true
+      }
+    ],
+    "titleEn": "Afraid of needles",
+    "questionsEn": [
+      "You go to the lab, but you’re afraid of injections."
+    ]
+  },
+  {
+    "id": "r62",
+    "title": "En flicka röker",
+    "questions": [
+      "Du ser en flicka, kanske 10 år gammal, som röker en cigarett på gården. Vad säger du till henne?"
+    ],
+    "lines": [
+      {
+        "id": "y1985",
+        "text": "Hej, hur gammal är du? Du är för ung för att röka.",
+        "marked": "Hej, hur gammal är du? Du är för ung för att röka.",
+        "en": "Hi, how old are you? You are too young to smoke."
+      },
+      {
+        "id": "y1986",
+        "text": "Det är farligt för din kropp, och det är svårt att sluta sedan.",
+        "marked": "De<s class=\"sil\">t</s> är farli<s class=\"sil\">g</s>t för din kropp, o<s class=\"sil\">ch</s> de<s class=\"sil\">t</s> är svårt att sluta se<s class=\"sil\">da</s>n.",
+        "en": "It’s dangerous for your body, and it’s hard to stop later."
+      },
+      {
+        "id": "y1987",
+        "text": "Vet dina föräldrar om det?",
+        "marked": "Vet dina föräldrar om de<s class=\"sil\">t</s>?",
+        "en": "Do your parents know about it?"
+      },
+      {
+        "id": "y1988",
+        "text": "Snälla, sluta nu.",
+        "marked": "Snälla, sluta nu.",
+        "en": "Please stop now."
+      },
+      {
+        "id": "y1989",
+        "text": "Du kan prata med skolans sjuksköterska, om du vill.",
+        "marked": "Du kan prata me<s class=\"sil\">d</s> skolans sjuksköterska, om du vill.",
+        "en": "You can talk to the school nurse if you want.",
+        "opt": true
+      }
+    ],
+    "titleEn": "A young girl smoking",
+    "questionsEn": [
+      "You see a girl of about ten smoking a cigarette in the yard. What do you say to her?"
+    ]
+  },
+  {
+    "id": "r63",
+    "title": "En berusad förare",
+    "questions": [
+      "En berusad förare kommer in på parkeringen vid ditt hus. Du identifierar personen. Du ringer polisen."
+    ],
+    "lines": [
+      {
+        "id": "y1990",
+        "text": "Hej, jag vill anmäla en sak. En berusad man kör bil här.",
+        "marked": "Hej, ja<s class=\"sil\">g</s> vill anmäla en sak. En berusad man kör bil här.",
+        "en": "Hi, I want to report something. A drunk man is driving a car here."
+      },
+      {
+        "id": "y1991",
+        "text": "Han är på parkeringen vid mitt hus, Storgatan fem.",
+        "marked": "Han är på parkeringen vid mitt hus, Storgatan fem.",
+        "en": "He is in the car park by my house, Storgatan five."
+      },
+      {
+        "id": "y1992",
+        "text": "Jag vet vem han är, han bor bredvid.",
+        "marked": "Ja<s class=\"sil\">g</s> vet vem han är, han bor bredvid.",
+        "en": "I know who he is, he lives next door."
+      },
+      {
+        "id": "y1993",
+        "text": "Kan ni komma snabbt?",
+        "marked": "Kan ni komma snabbt?",
+        "en": "Can you come quickly?"
+      },
+      {
+        "id": "y1994",
+        "text": "Han har en röd bil, och nu kör han mot centrum.",
+        "marked": "Han har en röd bil, o<s class=\"sil\">ch</s> nu kör han mot centrum.",
+        "en": "He has a red car, and now he is driving towards the centre.",
+        "opt": true
+      }
+    ],
+    "titleEn": "Call the police about a drunk driver",
+    "questionsEn": [
+      "A drunk driver pulls into the car park by your home. You recognise the person. Call the police."
+    ]
+  },
+  {
+    "id": "r64",
+    "title": "Min vän har cancer",
+    "questions": [
+      "Du får veta att din vän har bröstcancer. Vad säger du till henne?"
+    ],
+    "lines": [
+      {
+        "id": "y1995",
+        "text": "Nej, vad tråkigt. Jag är så ledsen att höra det.",
+        "marked": "Nej, va<s class=\"sil\">d</s> tråki<s class=\"sil\">g</s>t. Ja<s class=\"sil\">g</s> är så ledsen att höra de<s class=\"sil\">t</s>.",
+        "en": "Oh no, how sad. I’m so sorry to hear that."
+      },
+      {
+        "id": "y1996",
+        "text": "Hur mår du nu? Jag finns här för dig.",
+        "marked": "Hur mår du nu? Ja<s class=\"sil\">g</s> finns här för di<s class=\"sil\">g</s>.",
+        "en": "How are you now? I’m here for you."
+      },
+      {
+        "id": "y1997",
+        "text": "Säg till om du behöver hjälp, till exempel med mat eller barnen.",
+        "marked": "Säg till om du behöver <s class=\"sil\">h</s>jälp, till exempel me<s class=\"sil\">d</s> mat eller barnen.",
+        "en": "Tell me if you need help, for example with food or the children."
+      },
+      {
+        "id": "y1998",
+        "text": "Jag kan följa med dig till sjukhuset, om du vill.",
+        "marked": "Ja<s class=\"sil\">g</s> kan följa me<s class=\"sil\">d</s> di<s class=\"sil\">g</s> till sjukhuset, om du vill.",
+        "en": "I can go with you to the hospital if you want.",
+        "opt": true
+      }
+    ],
+    "titleEn": "Your friend has cancer",
+    "questionsEn": [
+      "You find out that your friend has breast cancer. What do you say to her?"
+    ]
+  },
+  {
+    "id": "r65",
+    "title": "Problem med minnet",
+    "questions": [
+      "Du är rädd att du har problem med minnet. Du glömmer ofta saker. Fråga din sjuksköterska om mer information."
+    ],
+    "lines": [
+      {
+        "id": "y1999",
+        "text": "Hej, jag har en fråga. Jag glömmer ofta saker, till exempel möten och nycklar.",
+        "marked": "Hej, ja<s class=\"sil\">g</s> har en fråga. Ja<s class=\"sil\">g</s> glömmer ofta saker, till exempel möten o<s class=\"sil\">ch</s> nycklar.",
+        "en": "Hi, I have a question. I often forget things, for example meetings and keys."
+      },
+      {
+        "id": "y2000",
+        "text": "Jag är lite orolig.",
+        "marked": "Ja<s class=\"sil\">g</s> är lite orolig.",
+        "en": "I’m a little worried."
+      },
+      {
+        "id": "y2001",
+        "text": "Är det normalt? Vad kan jag göra?",
+        "marked": "Är de<s class=\"sil\">t</s> normalt? Va<s class=\"sil\">d</s> kan ja<s class=\"sil\">g</s> göra?",
+        "en": "Is it normal? What can I do?"
+      },
+      {
+        "id": "y2002",
+        "text": "Kan jag få en tid hos läkaren?",
+        "marked": "Kan ja<s class=\"sil\">g</s> få en tid hos läkaren?",
+        "en": "Can I get an appointment with the doctor?"
+      },
+      {
+        "id": "y2003",
+        "text": "Jag sover också dåligt, och jag har mycket stress.",
+        "marked": "Ja<s class=\"sil\">g</s> sover också dåli<s class=\"sil\">g</s>t, o<s class=\"sil\">ch</s> ja<s class=\"sil\">g</s> har mycket stress.",
+        "en": "I also sleep badly, and I have a lot of stress.",
+        "opt": true
+      }
+    ],
+    "titleEn": "Ask the nurse about memory",
+    "questionsEn": [
+      "You’re worried that you have memory problems. You often forget things. Ask your nurse for more information."
+    ]
+  },
+  {
+    "id": "r66",
+    "title": "Tio kilo mer",
+    "questions": [
+      "Du står på vågen och märker att din vikt har ökat med 10 kg."
+    ],
+    "lines": [
+      {
+        "id": "y2004",
+        "text": "Oj, tio kilo mer! Det är för mycket.",
+        "marked": "Oj, tio kilo mer! De<s class=\"sil\">t</s> är för mycket.",
+        "en": "Oh, ten kilos more! That’s too much."
+      },
+      {
+        "id": "y2005",
+        "text": "Jag äter för mycket godis, och jag rör mig för lite.",
+        "marked": "Ja<s class=\"sil\">g</s> äter för mycket godis, o<s class=\"sil\">ch</s> ja<s class=\"sil\">g</s> rör mi<s class=\"sil\">g</s> för lite.",
+        "en": "I eat too many sweets, and I move too little."
+      },
+      {
+        "id": "y2006",
+        "text": "Nu ska jag träna mer och promenera varje dag.",
+        "marked": "Nu ska ja<s class=\"sil\">g</s> träna mer o<s class=\"sil\">ch</s> promenera varje da<s class=\"sil\">g</s>.",
+        "en": "Now I’m going to exercise more and walk every day."
+      },
+      {
+        "id": "y2007",
+        "text": "Jag ska också äta mer grönsaker.",
+        "marked": "Ja<s class=\"sil\">g</s> ska också äta mer grönsaker.",
+        "en": "I’m also going to eat more vegetables."
+      },
+      {
+        "id": "y2008",
+        "text": "Kanske kan en vän träna med mig.",
+        "marked": "Kanske kan en vän träna me<s class=\"sil\">d</s> mi<s class=\"sil\">g</s>.",
+        "en": "Maybe a friend can exercise with me.",
+        "opt": true
+      }
+    ],
+    "titleEn": "You've gained 10 kg",
+    "questionsEn": [
+      "You step on the scales and notice that you’ve gained 10 kg."
+    ]
+  },
+  {
+    "id": "r67",
+    "title": "Röstmeddelande till en kollega",
+    "questions": [
+      "Du behöver tala med en kollega och du går till honom eller henne. Hen är dock inte på sin arbetsplats. Skicka ett röstmeddelande till honom/henne på WhatsApp och berätta vad du tänker på."
+    ],
+    "lines": [
+      {
+        "id": "y2009",
+        "text": "Hej Anna, det är Mubas. Du var inte vid ditt skrivbord.",
+        "marked": "Hej Anna, de<s class=\"sil\">t</s> är Mubas. Du var inte vid ditt skrivbord.",
+        "en": "Hi Anna, it’s Mubas. You weren’t at your desk."
+      },
+      {
+        "id": "y2010",
+        "text": "Jag har en fråga om mötet i morgon: börjar det klockan nio eller tio?",
+        "marked": "Ja<s class=\"sil\">g</s> har en fråga om mötet i morgon: börjar de<s class=\"sil\">t</s> klockan nio eller tio?",
+        "en": "I have a question about the meeting tomorrow: does it start at nine or ten?"
+      },
+      {
+        "id": "y2011",
+        "text": "Kan du ringa mig efter klockan tolv?",
+        "marked": "Kan du ringa mi<s class=\"sil\">g</s> efter klockan tolv?",
+        "en": "Can you call me after twelve?"
+      },
+      {
+        "id": "y2013",
+        "text": "Jag är på kontoret till klockan fyra.",
+        "marked": "Ja<s class=\"sil\">g</s> är på kontoret till klockan fyra.",
+        "en": "I’m at the office until four.",
+        "opt": true
+      },
+      {
+        "id": "y2012",
+        "text": "Tack, hej!",
+        "marked": "Tack, hej!",
+        "en": "Thanks, bye!"
+      }
+    ],
+    "titleEn": "Voice message to a colleague",
+    "questionsEn": [
+      "You need to speak to a colleague and go to see them, but they’re away from their desk. Send them a WhatsApp voice message explaining what’s on your mind."
+    ]
+  },
+  {
+    "id": "r68",
+    "title": "Frågor efter intervjun",
+    "questions": [
+      "Du har haft en anställningsintervju. Du ringer intervjuaren för att du fortfarande har några frågor som du vill ställa. (Hitta på frågorna själv.)"
+    ],
+    "lines": [
+      {
+        "id": "y2014",
+        "text": "Hej, jag heter Mubas, och jag var på intervju hos er i går.",
+        "marked": "Hej, ja<s class=\"sil\">g</s> heter Mubas, o<s class=\"sil\">ch</s> ja<s class=\"sil\">g</s> var på intervju hos er i går.",
+        "en": "Hi, my name is Mubas, and I had an interview with you yesterday."
+      },
+      {
+        "id": "y2015",
+        "text": "Jag har några frågor till.",
+        "marked": "Ja<s class=\"sil\">g</s> har nå<s class=\"sil\">g</s>ra frågor till.",
+        "en": "I have a few more questions."
+      },
+      {
+        "id": "y2016",
+        "text": "När börjar jobbet? Kan man jobba hemifrån ibland?",
+        "marked": "När börjar jobbet? Kan man jobba hemifrån ibland?",
+        "en": "When does the job start? Can you work from home sometimes?"
+      },
+      {
+        "id": "y2017",
+        "text": "När får jag svar?",
+        "marked": "När får ja<s class=\"sil\">g</s> svar?",
+        "en": "When will I get an answer?"
+      },
+      {
+        "id": "y2018",
+        "text": "Jag är fortfarande mycket intresserad av jobbet.",
+        "marked": "Ja<s class=\"sil\">g</s> är fortfarande mycket intresserad a<s class=\"sil\">v</s> jobbet.",
+        "en": "I’m still very interested in the job.",
+        "opt": true
+      }
+    ],
+    "titleEn": "Questions after the interview",
+    "questionsEn": [
+      "You’ve had a job interview. You call the interviewer because you still have a few questions. Come up with the questions yourself."
+    ]
+  },
+  {
+    "id": "r69",
+    "title": "Fel i lönen",
+    "questions": [
+      "Det finns fel i din lön (hitta själv på vad). Du ringer till löneadministratören."
+    ],
+    "lines": [
+      {
+        "id": "y2019",
+        "text": "Hej, jag ringer om min lön. Det är fel i lönen den här månaden.",
+        "marked": "Hej, ja<s class=\"sil\">g</s> ringer om min lön. De<s class=\"sil\">t</s> är fel i lönen den här månaden.",
+        "en": "Hi, I’m calling about my salary. There is a mistake in my salary this month."
+      },
+      {
+        "id": "y2020",
+        "text": "Jag fick för lite pengar.",
+        "marked": "Ja<s class=\"sil\">g</s> fick för lite pengar.",
+        "en": "I got too little money."
+      },
+      {
+        "id": "y2021",
+        "text": "Jag jobbade tio timmar mer förra månaden, men de finns inte med.",
+        "marked": "Ja<s class=\"sil\">g</s> jobbade tio timmar mer förra månaden, men de finns inte me<s class=\"sil\">d</s>.",
+        "en": "I worked ten hours more last month, but they aren’t included."
+      },
+      {
+        "id": "y2022",
+        "text": "Kan du kolla det?",
+        "marked": "Kan du kolla de<s class=\"sil\">t</s>?",
+        "en": "Can you check it?"
+      },
+      {
+        "id": "y2023",
+        "text": "Jag kan skicka listan över mina timmar.",
+        "marked": "Ja<s class=\"sil\">g</s> kan skicka listan över mina timmar.",
+        "en": "I can send the list of my hours.",
+        "opt": true
+      }
+    ],
+    "titleEn": "A mistake in your salary",
+    "questionsEn": [
+      "There’s a mistake in your pay. Decide what the mistake is and call the payroll administrator."
+    ]
+  },
+  {
+    "id": "r70",
+    "title": "Kollegan fyller 50",
+    "questions": [
+      "Din kollega är på väg att fylla 50 år. Du vill organisera program. Föreslå din kollega hur ni kan fira."
+    ],
+    "lines": [
+      {
+        "id": "y2024",
+        "text": "Hej Peter! Du fyller femtio nästa vecka, och vi vill fira dig.",
+        "marked": "Hej Peter! Du fyller femti<s class=\"sil\">o</s> nästa vecka, o<s class=\"sil\">ch</s> vi vill fira di<s class=\"sil\">g</s>.",
+        "en": "Hi Peter! You turn fifty next week, and we want to celebrate you."
+      },
+      {
+        "id": "y2025",
+        "text": "Vi kan äta kaka och dricka kaffe tillsammans på fredag.",
+        "marked": "Vi kan äta kaka o<s class=\"sil\">ch</s> dricka kaffe tillsammans på fredag.",
+        "en": "We can eat cake and drink coffee together on Friday."
+      },
+      {
+        "id": "y2026",
+        "text": "Eller vill du äta middag på en restaurang med alla?",
+        "marked": "Eller vill du äta middag på en restaurang me<s class=\"sil\">d</s> alla?",
+        "en": "Or do you want to have dinner at a restaurant with everyone?"
+      },
+      {
+        "id": "y2027",
+        "text": "Vad tycker du?",
+        "marked": "Va<s class=\"sil\">d</s> tycker du?",
+        "en": "What do you think?"
+      },
+      {
+        "id": "y2028",
+        "text": "Du gillar fotboll, så vi kan också se en match tillsammans.",
+        "marked": "Du gillar fotboll, så vi kan också se en match tillsammans.",
+        "en": "You like football, so we can also watch a match together.",
+        "opt": true
+      }
+    ],
+    "titleEn": "Plan a colleague's 50th",
+    "questionsEn": [
+      "Your colleague is about to turn 50. You want to organise some activities. Suggest to your colleague how you could celebrate."
+    ]
+  },
+  {
+    "id": "r71",
+    "title": "Jag säger upp mig",
+    "questions": [
+      "Du har fått ett nytt jobb och måste säga upp dig. Berätta om situationen för din chef."
+    ],
+    "lines": [
+      {
+        "id": "y2029",
+        "text": "Hej, har du tid en minut? Jag har fått ett nytt jobb.",
+        "marked": "Hej, har du tid en minut? Ja<s class=\"sil\">g</s> har fått ett nytt jobb.",
+        "en": "Hi, do you have a minute? I have got a new job."
+      },
+      {
+        "id": "y2030",
+        "text": "Därför säger jag upp mig. Min sista dag är den trettionde januari.",
+        "marked": "Därför säger ja<s class=\"sil\">g</s> upp mi<s class=\"sil\">g</s>. Min sista da<s class=\"sil\">g</s> är den trettionde januari.",
+        "en": "That’s why I’m resigning. My last day is the thirtieth of January."
+      },
+      {
+        "id": "y2031",
+        "text": "Jag har gillat att jobba här.",
+        "marked": "Ja<s class=\"sil\">g</s> har gillat att jobba här.",
+        "en": "I have liked working here."
+      },
+      {
+        "id": "y2032",
+        "text": "Tack för allt.",
+        "marked": "Tack för allt.",
+        "en": "Thank you for everything."
+      },
+      {
+        "id": "y2033",
+        "text": "Jag kan hjälpa den nya personen innan jag slutar.",
+        "marked": "Ja<s class=\"sil\">g</s> kan <s class=\"sil\">h</s>jälpa den nya personen innan ja<s class=\"sil\">g</s> slutar.",
+        "en": "I can help the new person before I leave.",
+        "opt": true
+      }
+    ],
+    "titleEn": "Tell the boss you are leaving",
+    "questionsEn": [
+      "You’ve got a new job and need to resign. Explain the situation to your manager."
+    ]
+  },
+  {
+    "id": "r72",
+    "title": "Rekommendera en kollega",
+    "questions": [
+      "Du vet en riktigt bra medarbetare för ditt projekt. Rekommendera honom/henne till din chef."
+    ],
+    "lines": [
+      {
+        "id": "y2034",
+        "text": "Jag vill rekommendera Sara till vårt projekt.",
+        "marked": "Ja<s class=\"sil\">g</s> vill rekommendera Sara till vårt projekt.",
+        "en": "I want to recommend Sara for our project."
+      },
+      {
+        "id": "y2035",
+        "text": "Hon är mycket duktig, och hon har jobbat med liknande projekt förut.",
+        "marked": "Hon är mycket duktig, o<s class=\"sil\">ch</s> hon har jobbat me<s class=\"sil\">d</s> liknande projekt förut.",
+        "en": "She is very good, and she has worked on similar projects before."
+      },
+      {
+        "id": "y2036",
+        "text": "Hon är lätt att jobba med, och hon är alltid i tid.",
+        "marked": "Hon är lätt att jobba me<s class=\"sil\">d</s>, o<s class=\"sil\">ch</s> hon är alltid i tid.",
+        "en": "She is easy to work with, and she is always on time."
+      },
+      {
+        "id": "y2037",
+        "text": "Jag jobbade med henne förra året, och det gick mycket bra.",
+        "marked": "Ja<s class=\"sil\">g</s> jobbade me<s class=\"sil\">d</s> henne förra året, o<s class=\"sil\">ch</s> de<s class=\"sil\">t</s> gick mycket bra.",
+        "en": "I worked with her last year, and it went very well.",
+        "opt": true
+      }
+    ],
+    "titleEn": "Recommend a co-worker",
+    "questionsEn": [
+      "You know someone who would be a great addition to your project. Recommend them to your manager."
+    ]
+  },
+  {
+    "id": "r73",
+    "title": "Kollegan gjorde inte sin del",
+    "questions": [
+      "Din kollega har inte gjort det överenskomna (hitta själv på vad). Du är arg på honom/henne. Förklara vad du tycker om det faktum att hen inte gjorde det som överenskommits."
+    ],
+    "lines": [
+      {
+        "id": "y2038",
+        "text": "Vi kom överens om att du skulle skriva rapporten till i dag.",
+        "marked": "Vi kom överens om att du skulle skriva rapporten till i da<s class=\"sil\">g</s>.",
+        "en": "We agreed that you would write the report by today."
+      },
+      {
+        "id": "y2039",
+        "text": "Men du har inte gjort det, och nu måste jag göra det.",
+        "marked": "Men du har inte <s class=\"sil\">g</s>jort de<s class=\"sil\">t</s>, o<s class=\"sil\">ch</s> nu måste ja<s class=\"sil\">g</s> göra de<s class=\"sil\">t</s>.",
+        "en": "But you haven’t done it, and now I have to do it."
+      },
+      {
+        "id": "y2040",
+        "text": "Jag är ganska arg. Nästa gång måste du säga till.",
+        "marked": "Ja<s class=\"sil\">g</s> är ganska arg. Nästa gång måste du säga till.",
+        "en": "I’m quite angry. Next time you have to tell me."
+      },
+      {
+        "id": "y2041",
+        "text": "Då kan vi hitta en lösning tillsammans.",
+        "marked": "Då kan vi hitta en lösning tillsammans.",
+        "en": "Then we can find a solution together.",
+        "opt": true
+      }
+    ],
+    "titleEn": "A colleague didn't do their part",
+    "questionsEn": [
+      "Your colleague hasn’t done what you agreed on. Decide what it was. You’re angry with them. Explain how you feel about them failing to do what they agreed to."
+    ]
+  },
+  {
+    "id": "r74",
+    "title": "För mycket jobb",
+    "questions": [
+      "Du har för mycket att göra och är riktigt trött. Föreslå din chef hur du kan underlätta din arbetsbörda."
+    ],
+    "lines": [
+      {
+        "id": "y2042",
+        "text": "Jag har för mycket att göra, och jag är mycket trött.",
+        "marked": "Ja<s class=\"sil\">g</s> har för mycket att göra, o<s class=\"sil\">ch</s> ja<s class=\"sil\">g</s> är mycket trött.",
+        "en": "I have too much to do, and I’m very tired."
+      },
+      {
+        "id": "y2043",
+        "text": "Kan någon hjälpa mig med det nya projektet?",
+        "marked": "Kan nå<s class=\"sil\">go</s>n <s class=\"sil\">h</s>jälpa mi<s class=\"sil\">g</s> me<s class=\"sil\">d</s> de<s class=\"sil\">t</s> nya projektet?",
+        "en": "Can someone help me with the new project?"
+      },
+      {
+        "id": "y2044",
+        "text": "Eller kan jag jobba hemifrån en dag i veckan?",
+        "marked": "Eller kan ja<s class=\"sil\">g</s> jobba hemifrån en da<s class=\"sil\">g</s> i veckan?",
+        "en": "Or can I work from home one day a week?"
+      },
+      {
+        "id": "y2045",
+        "text": "Då kan jag jobba lugnare.",
+        "marked": "Då kan ja<s class=\"sil\">g</s> jobba lugnare.",
+        "en": "Then I can work more calmly."
+      },
+      {
+        "id": "y2046",
+        "text": "Jag vill göra ett bra jobb, men jag behöver mer tid.",
+        "marked": "Ja<s class=\"sil\">g</s> vill göra ett bra jobb, men ja<s class=\"sil\">g</s> behöver mer tid.",
+        "en": "I want to do a good job, but I need more time.",
+        "opt": true
+      }
+    ],
+    "titleEn": "Suggest how to lighten your workload",
+    "questionsEn": [
+      "You have too much to do and you’re really tired. Suggest ways to lighten your workload to your manager."
+    ]
+  },
+  {
+    "id": "r75",
+    "title": "Många blir uppsagda",
+    "questions": [
+      "Din chef meddelar att det kommer att ske en stor förändring i organisationen och att 20 % av personalen kommer att sägas upp. Berätta för din kollega vad du tycker."
+    ],
+    "lines": [
+      {
+        "id": "y2047",
+        "text": "Har du hört nyheten? Många kommer att bli uppsagda.",
+        "marked": "Har du hört nyheten? Många kommer att bli uppsagda.",
+        "en": "Have you heard the news? Many people will be dismissed."
+      },
+      {
+        "id": "y2048",
+        "text": "Jag är orolig, för jag vet inte om jag får stanna.",
+        "marked": "Ja<s class=\"sil\">g</s> är orolig, för ja<s class=\"sil\">g</s> vet inte om ja<s class=\"sil\">g</s> får stanna.",
+        "en": "I’m worried, because I don’t know if I can stay."
+      },
+      {
+        "id": "y2049",
+        "text": "Jag tycker att det är fel, eftersom alla jobbar hårt.",
+        "marked": "Ja<s class=\"sil\">g</s> tycker att de<s class=\"sil\">t</s> är fel, eftersom alla jobbar hårt.",
+        "en": "I think it’s wrong, because everyone works hard."
+      },
+      {
+        "id": "y2050",
+        "text": "Vi måste hjälpa varandra.",
+        "marked": "Vi måste <s class=\"sil\">h</s>jälpa varandra.",
+        "en": "We must help each other."
+      },
+      {
+        "id": "y2051",
+        "text": "Vi kan fråga chefen om mer information.",
+        "marked": "Vi kan fråga chefen om mer information.",
+        "en": "We can ask the boss for more information.",
+        "opt": true
+      }
+    ],
+    "titleEn": "Layoffs at work",
+    "questionsEn": [
+      "Your manager announces a major change in the organisation and says that 20 per cent of staff will be laid off. Tell your colleague what you think."
+    ]
+  },
+  {
+    "id": "r76",
+    "title": "Jag vill ha högre lön",
+    "questions": [
+      "Du tycker att din lön är för låg. Förklara för din chef varför du behöver en löneförhöjning."
+    ],
+    "lines": [
+      {
+        "id": "y2052",
+        "text": "Jag vill prata om min lön. Jag har jobbat här i tre år.",
+        "marked": "Ja<s class=\"sil\">g</s> vill prata om min lön. Ja<s class=\"sil\">g</s> har jobbat här i tre år.",
+        "en": "I want to talk about my salary. I have worked here for three years."
+      },
+      {
+        "id": "y2053",
+        "text": "Jag gör ett bra arbete, och nu har jag mer ansvar.",
+        "marked": "Ja<s class=\"sil\">g</s> gör ett bra arbete, o<s class=\"sil\">ch</s> nu har ja<s class=\"sil\">g</s> mer ansvar.",
+        "en": "I do good work, and now I have more responsibility."
+      },
+      {
+        "id": "y2054",
+        "text": "Därför vill jag ha en högre lön.",
+        "marked": "Därför vill ja<s class=\"sil\">g</s> ha en högre lön.",
+        "en": "That’s why I would like a higher salary."
+      },
+      {
+        "id": "y2055",
+        "text": "Allt är också dyrare nu, till exempel hyran och maten.",
+        "marked": "Allt är också dyrare nu, till exempel hyran o<s class=\"sil\">ch</s> maten.",
+        "en": "Everything is also more expensive now, for example rent and food.",
+        "opt": true
+      }
+    ],
+    "titleEn": "Ask for a pay rise",
+    "questionsEn": [
+      "You think your pay is too low. Explain to your manager why you need a pay rise."
+    ]
+  },
+  {
+    "id": "r77",
+    "title": "En kurs",
+    "questions": [
+      "Du vill delta i utbildningen (hitta själv på vilken). Berätta för din chef hur utbildningen kommer att gynna dig."
+    ],
+    "lines": [
+      {
+        "id": "y2056",
+        "text": "Det finns en bra kurs i Excel, och jag vill gärna gå den.",
+        "marked": "De<s class=\"sil\">t</s> finns en bra kurs i Excel, o<s class=\"sil\">ch</s> ja<s class=\"sil\">g</s> vill gärna gå den.",
+        "en": "There is a good course in Excel, and I would like to take it."
+      },
+      {
+        "id": "y2057",
+        "text": "Då kan jag jobba snabbare och göra färre fel.",
+        "marked": "Då kan ja<s class=\"sil\">g</s> jobba snabbare o<s class=\"sil\">ch</s> göra färre fel.",
+        "en": "Then I can work faster and make fewer mistakes."
+      },
+      {
+        "id": "y2058",
+        "text": "Det är bra för mig och för företaget.",
+        "marked": "De<s class=\"sil\">t</s> är bra för mi<s class=\"sil\">g</s> o<s class=\"sil\">ch</s> för företaget.",
+        "en": "It’s good for me and for the company."
+      },
+      {
+        "id": "y2059",
+        "text": "Kursen är i februari.",
+        "marked": "Kursen är i februari.",
+        "en": "The course is in February."
+      },
+      {
+        "id": "y2060",
+        "text": "Efter kursen kan jag också hjälpa mina kollegor.",
+        "marked": "Efter kursen kan ja<s class=\"sil\">g</s> också <s class=\"sil\">h</s>jälpa mina kollegor.",
+        "en": "After the course I can also help my colleagues.",
+        "opt": true
+      }
+    ],
+    "titleEn": "Ask to join a training course",
+    "questionsEn": [
+      "You want to take a training course. Decide which one. Tell your manager how the training will benefit you."
+    ]
+  },
+  {
+    "id": "r78",
+    "title": "Mitt barn gråter",
+    "questions": [
+      "Ditt barn kommer hem och gråter. Något hemskt har hänt i skolan (hitta själv på vad). Förklara det för läraren."
+    ],
+    "lines": [
+      {
+        "id": "y2061",
+        "text": "Hej, det är Amirs pappa. Amir kom hem ledsen i dag.",
+        "marked": "Hej, de<s class=\"sil\">t</s> är Amirs pappa. Amir kom hem ledsen i da<s class=\"sil\">g</s>.",
+        "en": "Hi, it’s Amir’s dad. Amir came home sad today."
+      },
+      {
+        "id": "y2062",
+        "text": "Han sa att några barn tog hans väska och skrattade åt honom.",
+        "marked": "Han sa att nå<s class=\"sil\">g</s>ra barn tog hans väska o<s class=\"sil\">ch</s> skrattade åt honom.",
+        "en": "He said that some children took his bag and laughed at him."
+      },
+      {
+        "id": "y2063",
+        "text": "Nu vill han inte gå till skolan.",
+        "marked": "Nu vill han inte gå till skolan.",
+        "en": "Now he doesn’t want to go to school."
+      },
+      {
+        "id": "y2064",
+        "text": "Kan vi prata om det?",
+        "marked": "Kan vi prata om de<s class=\"sil\">t</s>?",
+        "en": "Can we talk about it?"
+      },
+      {
+        "id": "y2065",
+        "text": "Jag kan komma till skolan i morgon, om det passar.",
+        "marked": "Ja<s class=\"sil\">g</s> kan komma till skolan i morgon, om de<s class=\"sil\">t</s> passar.",
+        "en": "I can come to the school tomorrow, if that suits.",
+        "opt": true
+      }
+    ],
+    "titleEn": "Tell the teacher what happened",
+    "questionsEn": [
+      "Your child comes home crying. Something awful has happened at school. Decide what happened and explain it to the teacher."
+    ]
+  },
+  {
+    "id": "r79",
+    "title": "Mobbning på skolgården",
+    "questions": [
+      "Du såg ett barn mobba ett annat barn på skolgården. Du ringer skolans rektor och berättar om det."
+    ],
+    "lines": [
+      {
+        "id": "y2066",
+        "text": "Hej, jag vill berätta om en sak. I dag såg jag ett barn mobba ett annat barn.",
+        "marked": "Hej, ja<s class=\"sil\">g</s> vill berätta om en sak. I da<s class=\"sil\">g</s> såg ja<s class=\"sil\">g</s> ett barn mobba ett annat barn.",
+        "en": "Hi, I want to tell you about something. Today I saw a child bully another child."
+      },
+      {
+        "id": "y2067",
+        "text": "Det hände på skolgården klockan tolv.",
+        "marked": "De<s class=\"sil\">t</s> hände på skolgården klockan tolv.",
+        "en": "It happened in the school yard at twelve."
+      },
+      {
+        "id": "y2068",
+        "text": "Barnet var mycket ledset.",
+        "marked": "Barnet var mycket ledset.",
+        "en": "The child was very sad."
+      },
+      {
+        "id": "y2069",
+        "text": "Kan ni prata med barnen?",
+        "marked": "Kan ni prata me<s class=\"sil\">d</s> barnen?",
+        "en": "Can you talk with the children?"
+      },
+      {
+        "id": "y2070",
+        "text": "Jag tror att det inte var första gången.",
+        "marked": "Ja<s class=\"sil\">g</s> tror att de<s class=\"sil\">t</s> inte var första gången.",
+        "en": "I think it wasn’t the first time.",
+        "opt": true
+      }
+    ],
+    "titleEn": "Report bullying to the head teacher",
+    "questionsEn": [
+      "You saw a child bullying another child in the school playground. Call the headteacher and tell them about it."
+    ]
+  },
+  {
+    "id": "r80",
+    "title": "Någon pratar högt",
+    "questions": [
+      "Du läser en bok på biblioteket när någon talar högt i telefon. Påpeka det för dem."
+    ],
+    "lines": [
+      {
+        "id": "y2071",
+        "text": "Ursäkta, det här är ett bibliotek, och folk läser här.",
+        "marked": "Ursäkta, de<s class=\"sil\">t</s> här är ett bibliotek, o<s class=\"sil\">ch</s> folk läser här.",
+        "en": "Excuse me, this is a library, and people are reading here."
+      },
+      {
+        "id": "y2072",
+        "text": "Kan du prata lite tystare?",
+        "marked": "Kan du prata lite tystare?",
+        "en": "Can you talk a little more quietly?"
+      },
+      {
+        "id": "y2073",
+        "text": "Eller kan du gå ut och prata?",
+        "marked": "Eller kan du gå ut o<s class=\"sil\">ch</s> prata?",
+        "en": "Or can you go out and talk?"
+      },
+      {
+        "id": "y2074",
+        "text": "Tack så mycket.",
+        "marked": "Tack så mycket.",
+        "en": "Thank you very much."
+      },
+      {
+        "id": "y2075",
+        "text": "Det är svårt att läsa, när någon pratar högt.",
+        "marked": "De<s class=\"sil\">t</s> är svårt att läsa, när nå<s class=\"sil\">go</s>n pratar högt.",
+        "en": "It’s hard to read when someone talks loudly.",
+        "opt": true
+      }
+    ],
+    "titleEn": "Loud phone call in the library",
+    "questionsEn": [
+      "You’re reading a book in the library when someone starts talking loudly on the phone. Point it out to them."
+    ]
+  },
+  {
+    "id": "r81",
+    "title": "Han fick service före mig",
+    "questions": [
+      "Du har väntat länge på service i baren. En man kommer upp bredvid dig och får omedelbart servering. Vad säger du till bartendern?"
+    ],
+    "lines": [
+      {
+        "id": "y2076",
+        "text": "Ursäkta, jag var här först. Jag har väntat i tio minuter.",
+        "marked": "Ursäkta, ja<s class=\"sil\">g</s> var här först. Ja<s class=\"sil\">g</s> har väntat i tio minuter.",
+        "en": "Excuse me, I was here first. I have been waiting for ten minutes."
+      },
+      {
+        "id": "y2077",
+        "text": "Mannen kom precis, men han fick något att dricka direkt.",
+        "marked": "Mannen kom precis, men han fick nå<s class=\"sil\">go</s>t att dricka direkt.",
+        "en": "The man has just come, but he got something to drink right away."
+      },
+      {
+        "id": "y2078",
+        "text": "Kan jag få beställa nu? Tack.",
+        "marked": "Kan ja<s class=\"sil\">g</s> få beställa nu? Tack.",
+        "en": "Can I order now? Thanks."
+      },
+      {
+        "id": "y2079",
+        "text": "Det är inte så trevligt att vänta så länge.",
+        "marked": "De<s class=\"sil\">t</s> är inte så trevli<s class=\"sil\">g</s>t att vänta så länge.",
+        "en": "It isn’t very nice to wait so long.",
+        "opt": true
+      }
+    ],
+    "titleEn": "Someone was served before you",
+    "questionsEn": [
+      "You’ve been waiting a long time to be served at the bar. A man comes up beside you and is served immediately. What do you say to the bartender?"
+    ]
+  },
+  {
+    "id": "r82",
+    "title": "Jag är inte minderårig",
+    "questions": [
+      "Dörrvakten släpper inte in dig och säger att du ser minderårig ut. Vad säger du?"
+    ],
+    "lines": [
+      {
+        "id": "y2080",
+        "text": "Jag är inte minderårig. Jag är trettio år gammal.",
+        "marked": "Ja<s class=\"sil\">g</s> är inte minderårig. Ja<s class=\"sil\">g</s> är tretti<s class=\"sil\">o</s> år gammal.",
+        "en": "I’m not under age. I’m thirty years old."
+      },
+      {
+        "id": "y2081",
+        "text": "Här är mitt id-kort, så du kan se att det stämmer.",
+        "marked": "Här är mitt id-kort, så du kan se att de<s class=\"sil\">t</s> stämmer.",
+        "en": "Here is my ID card, so you can see that it’s right."
+      },
+      {
+        "id": "y2082",
+        "text": "Får jag komma in nu? Mina vänner väntar inne.",
+        "marked": "Får ja<s class=\"sil\">g</s> komma in nu? Mina vänner väntar inne.",
+        "en": "May I come in now? My friends are waiting inside."
+      },
+      {
+        "id": "y2083",
+        "text": "Det är roligt att jag ser så ung ut!",
+        "marked": "De<s class=\"sil\">t</s> är roli<s class=\"sil\">g</s>t att ja<s class=\"sil\">g</s> ser så ung ut!",
+        "en": "It’s nice that I look so young!",
+        "opt": true
+      }
+    ],
+    "titleEn": "The doorman won't let you in",
+    "questionsEn": [
+      "The doorman won’t let you in because you look underage. What do you say?"
+    ]
+  },
+  {
+    "id": "r83",
+    "title": "En ny sport",
+    "questions": [
+      "Din vän vill börja med en ny sport. Föreslå en lämplig sport för honom/henne."
+    ],
+    "lines": [
+      {
+        "id": "y2084",
+        "text": "Du kan prova att simma, eftersom det är bra för hela kroppen.",
+        "marked": "Du kan prova att simma, eftersom de<s class=\"sil\">t</s> är bra för hela kroppen.",
+        "en": "You can try swimming, because it’s good for the whole body."
+      },
+      {
+        "id": "y2085",
+        "text": "Det är inte så dyrt, och det är bra för ryggen.",
+        "marked": "De<s class=\"sil\">t</s> är inte så dyrt, o<s class=\"sil\">ch</s> de<s class=\"sil\">t</s> är bra för ryggen.",
+        "en": "It isn’t very expensive, and it’s good for the back."
+      },
+      {
+        "id": "y2086",
+        "text": "Vi kan gå tillsammans på lördag!",
+        "marked": "Vi kan gå tillsammans på lördag!",
+        "en": "We can go together on Saturday!"
+      },
+      {
+        "id": "y2087",
+        "text": "Sedan kan vi gå i bastu.",
+        "marked": "Se<s class=\"sil\">da</s>n kan vi gå i bastu.",
+        "en": "Then we can go to the sauna.",
+        "opt": true
+      }
+    ],
+    "titleEn": "Suggest a sport to a friend",
+    "questionsEn": [
+      "Your friend wants to take up a new sport. Suggest a sport that would suit them."
+    ]
+  },
+  {
+    "id": "r84",
+    "title": "Jag glömde något på gymmet",
+    "questions": [
+      "Du glömde något på gymmet. Berätta vad du glömde och när du glömde det."
+    ],
+    "lines": [
+      {
+        "id": "y2088",
+        "text": "Hej, jag glömde min jacka här.",
+        "marked": "Hej, ja<s class=\"sil\">g</s> glömde min jacka här.",
+        "en": "Hi, I forgot my jacket here."
+      },
+      {
+        "id": "y2089",
+        "text": "Det var i går kväll, ungefär klockan sju, efter träningen.",
+        "marked": "De<s class=\"sil\">t</s> var i går kväll, ungefär klockan sju, efter träningen.",
+        "en": "It was yesterday evening, around seven, after training."
+      },
+      {
+        "id": "y2090",
+        "text": "Den är svart och ganska stor, och mina nycklar är i fickan.",
+        "marked": "Den är svart o<s class=\"sil\">ch</s> ganska stor, o<s class=\"sil\">ch</s> mina nycklar är i fickan.",
+        "en": "It’s black and quite big, and my keys are in the pocket."
+      },
+      {
+        "id": "y2091",
+        "text": "Har någon hittat den?",
+        "marked": "Har nå<s class=\"sil\">go</s>n hittat den?",
+        "en": "Has anyone found it?"
+      },
+      {
+        "id": "y2092",
+        "text": "Jag kan komma och hämta den i dag.",
+        "marked": "Ja<s class=\"sil\">g</s> kan komma o<s class=\"sil\">ch</s> hämta den i da<s class=\"sil\">g</s>.",
+        "en": "I can come and pick it up today.",
+        "opt": true
+      }
+    ],
+    "titleEn": "You left something at the gym",
+    "questionsEn": [
+      "You left something at the gym. Say what you left behind and when."
+    ]
+  },
+  {
+    "id": "r85",
+    "title": "En gåva till 50-årsdagen",
+    "questions": [
+      "Din vän fyller 50 år. Du ger honom/henne en konstgåva (hitta själv på vad). Vad säger du när du ger gåvan?"
+    ],
+    "lines": [
+      {
+        "id": "y2093",
+        "text": "Grattis på födelsedagen! Femtio år, vad roligt!",
+        "marked": "Grattis på födelsedagen! Femti<s class=\"sil\">o</s> år, va<s class=\"sil\">d</s> roli<s class=\"sil\">g</s>t!",
+        "en": "Happy birthday! Fifty years, how lovely!"
+      },
+      {
+        "id": "y2094",
+        "text": "Här är en present till dig. Det är en tavla med havet.",
+        "marked": "Här är en present till di<s class=\"sil\">g</s>. De<s class=\"sil\">t</s> är en tavla me<s class=\"sil\">d</s> havet.",
+        "en": "Here is a present for you. It’s a painting of the sea."
+      },
+      {
+        "id": "y2095",
+        "text": "Jag vet att du älskar havet.",
+        "marked": "Ja<s class=\"sil\">g</s> vet att du älskar havet.",
+        "en": "I know that you love the sea."
+      },
+      {
+        "id": "y2096",
+        "text": "Jag hoppas att du gillar den.",
+        "marked": "Ja<s class=\"sil\">g</s> hoppas att du gillar den.",
+        "en": "I hope you like it."
+      },
+      {
+        "id": "y2097",
+        "text": "En konstnär i Esbo har gjort den.",
+        "marked": "En konstnär i Esbo har <s class=\"sil\">g</s>jort den.",
+        "en": "An artist in Espoo has made it.",
+        "opt": true
+      }
+    ],
+    "titleEn": "Give a birthday gift",
+    "questionsEn": [
+      "Your friend is turning 50. You give them a work of art as a present. Decide what it is. What do you say as you give them the gift?"
+    ]
+  },
+  {
+    "id": "r86",
+    "title": "Popcorn på bion",
+    "questions": [
+      "Du är på en biograf och personen bredvid dig äter popcorn högljutt."
+    ],
+    "lines": [
+      {
+        "id": "y2098",
+        "text": "Ursäkta, kan du äta lite tystare?",
+        "marked": "Ursäkta, kan du äta lite tystare?",
+        "en": "Excuse me, can you eat a little more quietly?"
+      },
+      {
+        "id": "y2099",
+        "text": "Jag hör inte filmen, och det är svårt att följa med.",
+        "marked": "Ja<s class=\"sil\">g</s> hör inte filmen, o<s class=\"sil\">ch</s> de<s class=\"sil\">t</s> är svårt att följa me<s class=\"sil\">d</s>.",
+        "en": "I can’t hear the film, and it’s hard to follow."
+      },
+      {
+        "id": "y2100",
+        "text": "Det är en bra film, och jag vill gärna höra allt.",
+        "marked": "De<s class=\"sil\">t</s> är en bra film, o<s class=\"sil\">ch</s> ja<s class=\"sil\">g</s> vill gärna höra allt.",
+        "en": "It’s a good film, and I would like to hear everything."
+      },
+      {
+        "id": "y2101",
+        "text": "Tack så mycket.",
+        "marked": "Tack så mycket.",
+        "en": "Thank you very much."
+      },
+      {
+        "id": "y2102",
+        "text": "Du kan kanske äta mer i pausen.",
+        "marked": "Du kan kanske äta mer i pausen.",
+        "en": "Maybe you can eat more in the break.",
+        "opt": true
+      }
+    ],
+    "titleEn": "Loud popcorn at the cinema",
+    "questionsEn": [
+      "You’re at the cinema and the person next to you is eating popcorn loudly."
+    ]
+  },
+  {
+    "id": "r87",
+    "title": "Be grannen om skjuts",
+    "questions": [
+      "Din bil går sönder och du vet att din granne är på väg till samma ställe som du. Be om skjuts."
+    ],
+    "lines": [
+      {
+        "id": "y2103",
+        "text": "Hej, min bil har gått sönder. Ska du till stan i dag?",
+        "marked": "Hej, min bil har gått sönder. Ska du till stan i da<s class=\"sil\">g</s>?",
+        "en": "Hi, my car has broken down. Are you going to town today?"
+      },
+      {
+        "id": "y2104",
+        "text": "Kan jag åka med dig? Jag ska också till centrum.",
+        "marked": "Kan ja<s class=\"sil\">g</s> åka me<s class=\"sil\">d</s> di<s class=\"sil\">g</s>? Ja<s class=\"sil\">g</s> ska också till centrum.",
+        "en": "Can I ride with you? I’m also going to the centre."
+      },
+      {
+        "id": "y2105",
+        "text": "Jag måste vara där klockan tio.",
+        "marked": "Ja<s class=\"sil\">g</s> måste vara där klockan tio.",
+        "en": "I have to be there at ten."
+      },
+      {
+        "id": "y2106",
+        "text": "Jag kan betala för bensinen.",
+        "marked": "Ja<s class=\"sil\">g</s> kan betala för bensinen.",
+        "en": "I can pay for the petrol."
+      },
+      {
+        "id": "y2107",
+        "text": "Det skulle vara mycket snällt, annars måste jag ta en taxi.",
+        "marked": "De<s class=\"sil\">t</s> skulle vara mycket snällt, annars måste ja<s class=\"sil\">g</s> ta en taxi.",
+        "en": "That would be very kind, otherwise I have to take a taxi.",
+        "opt": true
+      }
+    ],
+    "titleEn": "Ask the neighbour for a lift",
+    "questionsEn": [
+      "Your car breaks down and you know your neighbour is going to the same place as you. Ask for a lift."
+    ]
+  },
+  {
+    "id": "r88",
+    "title": "Ett barn tittar på ett dåligt program",
+    "questions": [
+      "Du ser ett litet skolbarn i cafeterian. Skolbarnet tittar på ett program som inte passar barn på en surfplatta. Berätta för honom/henne varför programmet är dåligt och varför hen inte ska titta på det."
+    ],
+    "lines": [
+      {
+        "id": "y2108",
+        "text": "Hej, vad tittar du på? Det programmet är inte för barn.",
+        "marked": "Hej, va<s class=\"sil\">d</s> tittar du på? De<s class=\"sil\">t</s> programmet är inte för barn.",
+        "en": "Hi, what are you watching? That programme isn’t for children."
+      },
+      {
+        "id": "y2109",
+        "text": "Det är våldsamt, och du kan bli rädd och sova dåligt.",
+        "marked": "De<s class=\"sil\">t</s> är våldsamt, o<s class=\"sil\">ch</s> du kan bli rädd o<s class=\"sil\">ch</s> sova dåli<s class=\"sil\">g</s>t.",
+        "en": "It’s violent, and you can get scared and sleep badly."
+      },
+      {
+        "id": "y2110",
+        "text": "Titta på något roligt i stället, till exempel en film för barn.",
+        "marked": "Titta på nå<s class=\"sil\">go</s>t roli<s class=\"sil\">g</s>t i stället, till exempel en film för barn.",
+        "en": "Watch something fun instead, for example a children’s film."
+      },
+      {
+        "id": "y2111",
+        "text": "Vet dina föräldrar vad du tittar på?",
+        "marked": "Vet dina föräldrar va<s class=\"sil\">d</s> du tittar på?",
+        "en": "Do your parents know what you are watching?",
+        "opt": true
+      }
+    ],
+    "titleEn": "A child watching an unsuitable show",
+    "questionsEn": [
+      "You see a young schoolchild in the cafeteria watching a programme on a tablet that isn’t suitable for children. Explain what’s wrong with the programme and why they shouldn’t watch it."
+    ]
+  },
+  {
+    "id": "r89",
+    "title": "Lämna tillbaka en produkt",
+    "questions": [
+      "Du har köpt en produkt i en sportbutik (hitta själv på vilken). Det är något fel på produkten. Återlämna produkten till butiken och förklara varför du vill återlämna den."
+    ],
+    "lines": [
+      {
+        "id": "y2112",
+        "text": "Hej, jag köpte de här skorna hos er förra veckan.",
+        "marked": "Hej, ja<s class=\"sil\">g</s> köpte de här skorna hos er förra veckan.",
+        "en": "Hi, I bought these shoes from you last week."
+      },
+      {
+        "id": "y2113",
+        "text": "Men de är redan trasiga, och jag har bara använt dem tre gånger.",
+        "marked": "Men de är redan trasiga, o<s class=\"sil\">ch</s> ja<s class=\"sil\">g</s> har bara använt dem tre gånger.",
+        "en": "But they are already broken, and I have only used them three times."
+      },
+      {
+        "id": "y2114",
+        "text": "Jag vill lämna tillbaka dem och få pengarna tillbaka.",
+        "marked": "Ja<s class=\"sil\">g</s> vill lämna tillbaka dem o<s class=\"sil\">ch</s> få pengarna tillbaka.",
+        "en": "I want to return them and get my money back."
+      },
+      {
+        "id": "y2115",
+        "text": "Här är kvittot.",
+        "marked": "Här är kvittot.",
+        "en": "Here is the receipt."
+      },
+      {
+        "id": "y2116",
+        "text": "Jag vill inte ha ett par nya likadana skor.",
+        "marked": "Ja<s class=\"sil\">g</s> vill inte ha ett par nya likadana skor.",
+        "en": "I don’t want a new pair of the same shoes.",
+        "opt": true
+      }
+    ],
+    "titleEn": "Return a faulty product",
+    "questionsEn": [
+      "You bought something from a sports shop. Decide what it was. Something is wrong with it. Take it back to the shop and explain why you want to return it."
+    ]
+  },
+  {
+    "id": "r90",
+    "title": "Vad tycker du om din hemstad?",
+    "questions": [
+      "Du promenerar på stan när en journalist frågar dig vad du tycker om din hemstad. Vad säger du till honom/henne?"
+    ],
+    "lines": [
+      {
+        "id": "y2117",
+        "text": "Jag tycker om Esbo, eftersom det är lugnt och grönt.",
+        "marked": "Ja<s class=\"sil\">g</s> tycker om Esbo, eftersom de<s class=\"sil\">t</s> är lugnt o<s class=\"sil\">ch</s> grönt.",
+        "en": "I like Espoo, because it’s calm and green."
+      },
+      {
+        "id": "y2118",
+        "text": "Det finns mycket natur, till exempel havet och skogen.",
+        "marked": "De<s class=\"sil\">t</s> finns mycket natur, till exempel havet o<s class=\"sil\">ch</s> skogen.",
+        "en": "There is a lot of nature, for example the sea and the forest."
+      },
+      {
+        "id": "y2119",
+        "text": "Det är också lätt att åka till Helsingfors med metro.",
+        "marked": "De<s class=\"sil\">t</s> är också lätt att åka till Helsingfors me<s class=\"sil\">d</s> metro.",
+        "en": "It’s also easy to get to Helsinki by metro."
+      },
+      {
+        "id": "y2120",
+        "text": "Men bussarna kunde gå oftare.",
+        "marked": "Men bussarna kunde gå oftare.",
+        "en": "But the buses could go more often."
+      },
+      {
+        "id": "y2121",
+        "text": "Jag har bott här i några år, och jag gillar det.",
+        "marked": "Ja<s class=\"sil\">g</s> har bott här i nå<s class=\"sil\">g</s>ra år, o<s class=\"sil\">ch</s> ja<s class=\"sil\">g</s> gillar de<s class=\"sil\">t</s>.",
+        "en": "I have lived here for a few years, and I like it.",
+        "opt": true
+      }
+    ],
+    "titleEn": "A journalist asks about your town",
+    "questionsEn": [
+      "You’re walking through town when a journalist asks what you think of your home town. What do you say?"
+    ]
+  },
+  {
+    "id": "r91",
+    "title": "Ungdomar i parken",
+    "questions": [
+      "Du ser ungdomar i din lokala park som är där varje dag efter skolan. Ungdomar skräpar ner i parken och gör mycket oväsen. Föreslå ungdomarna vad de skulle kunna göra utöver att vara i parken."
+    ],
+    "lines": [
+      {
+        "id": "y2122",
+        "text": "Hej, får jag säga en sak? Ni skräpar ner i parken.",
+        "marked": "Hej, får ja<s class=\"sil\">g</s> säga en sak? Ni skräpar ner i parken.",
+        "en": "Hi, may I say something? You’re littering in the park."
+      },
+      {
+        "id": "y2123",
+        "text": "Snälla, städa efter er.",
+        "marked": "Snälla, städa efter er.",
+        "en": "Please clean up after yourselves."
+      },
+      {
+        "id": "y2124",
+        "text": "Ni kan spela fotboll eller träffas på biblioteket efter skolan.",
+        "marked": "Ni kan spela fotboll eller träffas på biblioteket efter skolan.",
+        "en": "You can play football or meet at the library after school."
+      },
+      {
+        "id": "y2125",
+        "text": "Där kan ni vara med vänner, och det stör ingen.",
+        "marked": "Där kan ni vara me<s class=\"sil\">d</s> vänner, o<s class=\"sil\">ch</s> de<s class=\"sil\">t</s> stör ingen.",
+        "en": "There you can be with friends, and it doesn’t disturb anyone."
+      },
+      {
+        "id": "y2126",
+        "text": "Det finns också en plats för fotboll bakom skolan.",
+        "marked": "De<s class=\"sil\">t</s> finns också en plats för fotboll bakom skolan.",
+        "en": "There is also a place for football behind the school.",
+        "opt": true
+      }
+    ],
+    "titleEn": "Teenagers littering in the park",
+    "questionsEn": [
+      "You see a group of young people in your local park. They go there every day after school, drop litter and make a lot of noise. Suggest some things they could do besides hanging out in the park."
+    ]
+  },
+  {
+    "id": "r92",
+    "title": "Uppehållstillståndet",
+    "questions": [
+      "Du har problem med ditt uppehållstillstånd (hitta själv på hur). Ring invandrarmyndigheten."
+    ],
+    "lines": [
+      {
+        "id": "y2127",
+        "text": "Hej, jag har en fråga om mitt uppehållstillstånd.",
+        "marked": "Hej, ja<s class=\"sil\">g</s> har en fråga om mitt uppehållstillstånd.",
+        "en": "Hi, I have a question about my residence permit."
+      },
+      {
+        "id": "y2128",
+        "text": "Det går ut nästa månad, och jag vill stanna i Finland.",
+        "marked": "De<s class=\"sil\">t</s> går ut nästa månad, o<s class=\"sil\">ch</s> ja<s class=\"sil\">g</s> vill stanna i Finland.",
+        "en": "It expires next month, and I want to stay in Finland."
+      },
+      {
+        "id": "y2129",
+        "text": "Hur kan jag få ett nytt? Vilka papper behöver jag?",
+        "marked": "Hur kan ja<s class=\"sil\">g</s> få ett nytt? Vilka papper behöver ja<s class=\"sil\">g</s>?",
+        "en": "How can I get a new one? Which papers do I need?"
+      },
+      {
+        "id": "y2130",
+        "text": "Kan jag göra det på nätet, eller måste jag komma till er?",
+        "marked": "Kan ja<s class=\"sil\">g</s> göra de<s class=\"sil\">t</s> på nätet, eller måste ja<s class=\"sil\">g</s> komma till er?",
+        "en": "Can I do it online, or do I have to come to you?",
+        "opt": true
+      }
+    ],
+    "titleEn": "Call Migri about your permit",
+    "questionsEn": [
+      "You have a problem with your residence permit. Decide what the problem is and call the immigration authorities."
+    ]
+  },
+  {
+    "id": "r93",
+    "title": "Ansöka om medborgarskap",
+    "questions": [
+      "Du har fått resultaten av YKI-testet. Du vill ansöka om medborgarskap, men du har frågor. Ring invandrarmyndigheten."
+    ],
+    "lines": [
+      {
+        "id": "y2131",
+        "text": "Hej, jag har klarat YKI-testet, och nu vill jag ansöka om medborgarskap.",
+        "marked": "Hej, ja<s class=\"sil\">g</s> har klarat YKI-testet, o<s class=\"sil\">ch</s> nu vill ja<s class=\"sil\">g</s> ansöka om medborgarskap.",
+        "en": "Hi, I have passed the YKI test, and now I want to apply for citizenship."
+      },
+      {
+        "id": "y2132",
+        "text": "Hur gör jag det? Kan jag ansöka på nätet?",
+        "marked": "Hur gör ja<s class=\"sil\">g</s> de<s class=\"sil\">t</s>? Kan ja<s class=\"sil\">g</s> ansöka på nätet?",
+        "en": "How do I do that? Can I apply online?"
+      },
+      {
+        "id": "y2133",
+        "text": "Och hur lång tid tar det?",
+        "marked": "O<s class=\"sil\">ch</s> hur lång tid tar de<s class=\"sil\">t</s>?",
+        "en": "And how long does it take?"
+      },
+      {
+        "id": "y2134",
+        "text": "Vilka papper måste jag skicka med ansökan?",
+        "marked": "Vilka papper måste ja<s class=\"sil\">g</s> skicka me<s class=\"sil\">d</s> ansökan?",
+        "en": "Which papers do I have to send with the application?",
+        "opt": true
+      }
+    ],
+    "titleEn": "Ask about citizenship",
+    "questionsEn": [
+      "You’ve received your YKI test results. You want to apply for citizenship but have some questions. Call the immigration authorities."
+    ]
+  },
+  {
+    "id": "r94",
+    "title": "Ett nytt pass",
+    "questions": [
+      "Du har väntat i 16 månader på ett nytt pass. Du vill ställa fler frågor. Ring invandrarmyndigheten."
+    ],
+    "lines": [
+      {
+        "id": "y2135",
+        "text": "Hej, jag väntar på ett nytt pass. Jag har väntat i sexton månader.",
+        "marked": "Hej, ja<s class=\"sil\">g</s> väntar på ett nytt pass. Ja<s class=\"sil\">g</s> har väntat i sexton månader.",
+        "en": "Hi, I’m waiting for a new passport. I have waited for sixteen months."
+      },
+      {
+        "id": "y2136",
+        "text": "Det är väldigt länge, och jag behöver passet för att resa.",
+        "marked": "De<s class=\"sil\">t</s> är väldi<s class=\"sil\">g</s>t länge, o<s class=\"sil\">ch</s> ja<s class=\"sil\">g</s> behöver passet för att resa.",
+        "en": "That’s a very long time, and I need the passport to travel."
+      },
+      {
+        "id": "y2137",
+        "text": "När kommer passet? Kan ni kolla det?",
+        "marked": "När kommer passet? Kan ni kolla de<s class=\"sil\">t</s>?",
+        "en": "When will the passport come? Can you check it?"
+      },
+      {
+        "id": "y2138",
+        "text": "Min mamma är sjuk, och jag vill besöka henne.",
+        "marked": "Min mamma är sjuk, o<s class=\"sil\">ch</s> ja<s class=\"sil\">g</s> vill besöka henne.",
+        "en": "My mother is ill, and I want to visit her.",
+        "opt": true
+      }
+    ],
+    "titleEn": "Ask about your passport",
+    "questionsEn": [
+      "You’ve been waiting 16 months for a new passport. You have some more questions. Call the immigration authorities."
+    ]
+  },
+  {
+    "id": "r95",
+    "title": "Inbjudan till självständighetsdagen",
+    "questions": [
+      "Presidentens kansli ringer dig och bjuder in dig till firandet av självständighetsdagen den 6 december eftersom du har varit en mycket flitig studerande i finska. Din lärare har rekommenderat dig. Vad säger du?"
+    ],
+    "lines": [
+      {
+        "id": "y2139",
+        "text": "Oj, vad roligt! Tack så mycket för inbjudan.",
+        "marked": "Oj, va<s class=\"sil\">d</s> roli<s class=\"sil\">g</s>t! Tack så mycket för inbjudan.",
+        "en": "Oh, how wonderful! Thank you very much for the invitation."
+      },
+      {
+        "id": "y2140",
+        "text": "Det är en stor ära för mig.",
+        "marked": "De<s class=\"sil\">t</s> är en stor ära för mi<s class=\"sil\">g</s>.",
+        "en": "It’s a great honour for me."
+      },
+      {
+        "id": "y2141",
+        "text": "Jag kommer gärna, och jag vill tacka min lärare.",
+        "marked": "Ja<s class=\"sil\">g</s> kommer gärna, o<s class=\"sil\">ch</s> ja<s class=\"sil\">g</s> vill tacka min lärare.",
+        "en": "I’d love to come, and I want to thank my teacher."
+      },
+      {
+        "id": "y2142",
+        "text": "Vad ska jag ha på mig?",
+        "marked": "Va<s class=\"sil\">d</s> ska ja<s class=\"sil\">g</s> ha på mi<s class=\"sil\">g</s>?",
+        "en": "What should I wear?"
+      },
+      {
+        "id": "y2143",
+        "text": "Min familj kommer att bli så glad, när jag berättar det.",
+        "marked": "Min familj kommer att bli så glad, när ja<s class=\"sil\">g</s> berättar de<s class=\"sil\">t</s>.",
+        "en": "My family will be so happy when I tell them.",
+        "opt": true
+      }
+    ],
+    "titleEn": "An invitation to Independence Day",
+    "questionsEn": [
+      "The President’s Office calls to invite you to the Independence Day celebrations on 6 December because you’ve been very diligent in your Finnish studies. Your teacher recommended you. What do you say?"
+    ]
+  },
+  {
+    "id": "r96",
+    "title": "Täcker försäkringen?",
+    "questions": [
+      "Din mobiltelefon har gått sönder (hitta själv på hur). Du frågar om din hemförsäkring täcker det."
+    ],
+    "lines": [
+      {
+        "id": "y2144",
+        "text": "Hej, jag har en hemförsäkring hos er.",
+        "marked": "Hej, ja<s class=\"sil\">g</s> har en hemförsäkring hos er.",
+        "en": "Hi, I have home insurance with you."
+      },
+      {
+        "id": "y2145",
+        "text": "Min telefon föll i vattnet i går, och nu fungerar den inte alls.",
+        "marked": "Min telefon föll i vattnet i går, o<s class=\"sil\">ch</s> nu fungerar den inte alls.",
+        "en": "My phone fell in the water yesterday, and now it doesn’t work at all."
+      },
+      {
+        "id": "y2146",
+        "text": "Täcker försäkringen det?",
+        "marked": "Täcker försäkringen de<s class=\"sil\">t</s>?",
+        "en": "Does the insurance cover it?"
+      },
+      {
+        "id": "y2147",
+        "text": "Vad ska jag göra nu?",
+        "marked": "Va<s class=\"sil\">d</s> ska ja<s class=\"sil\">g</s> göra nu?",
+        "en": "What should I do now?"
+      },
+      {
+        "id": "y2148",
+        "text": "Telefonen var ny, och den kostade sexhundra euro.",
+        "marked": "Telefonen var ny, o<s class=\"sil\">ch</s> den kostade sexhundra euro.",
+        "en": "The phone was new, and it cost six hundred euros.",
+        "opt": true
+      }
+    ],
+    "titleEn": "Ask if insurance covers your phone",
+    "questionsEn": [
+      "Your mobile phone has broken. Decide how it happened. Ask whether your home insurance covers it."
+    ]
+  },
+  {
+    "id": "r97",
+    "title": "Ändra skatten",
+    "questions": [
+      "Din arbetssituation har förändrats (hitta själv på hur) och du behöver ändra din skattesats. Ring skattekontoret."
+    ],
+    "lines": [
+      {
+        "id": "y2149",
+        "text": "Hej, jag har fått ett nytt jobb, och nu tjänar jag mer pengar.",
+        "marked": "Hej, ja<s class=\"sil\">g</s> har fått ett nytt jobb, o<s class=\"sil\">ch</s> nu tjänar ja<s class=\"sil\">g</s> mer pengar.",
+        "en": "Hi, I have got a new job, and now I earn more money."
+      },
+      {
+        "id": "y2150",
+        "text": "Jag behöver ändra min skattesats.",
+        "marked": "Ja<s class=\"sil\">g</s> behöver ändra min skattesats.",
+        "en": "I need to change my tax rate."
+      },
+      {
+        "id": "y2151",
+        "text": "Hur gör jag det? Kan jag göra det på nätet?",
+        "marked": "Hur gör ja<s class=\"sil\">g</s> de<s class=\"sil\">t</s>? Kan ja<s class=\"sil\">g</s> göra de<s class=\"sil\">t</s> på nätet?",
+        "en": "How do I do that? Can I do it online?"
+      },
+      {
+        "id": "y2152",
+        "text": "Jag började på det nya jobbet den första december.",
+        "marked": "Ja<s class=\"sil\">g</s> började på de<s class=\"sil\">t</s> nya jobbet den första december.",
+        "en": "I started the new job on the first of December.",
+        "opt": true
+      }
+    ],
+    "titleEn": "Call the tax office",
+    "questionsEn": [
+      "Your work situation has changed and you need to change your tax rate. Decide what changed and call the tax office."
+    ]
+  },
+  {
+    "id": "r98",
+    "title": "Ett problem med FPA",
+    "questions": [
+      "Du har ett problem med socialförsäkringssystemet (hitta själv på vad). Ring FPA."
+    ],
+    "lines": [
+      {
+        "id": "y2153",
+        "text": "Hej, jag ringer om mitt bostadsbidrag.",
+        "marked": "Hej, ja<s class=\"sil\">g</s> ringer om mitt bostadsbidrag.",
+        "en": "Hi, I’m calling about my housing allowance."
+      },
+      {
+        "id": "y2154",
+        "text": "Jag har inte fått pengarna den här månaden.",
+        "marked": "Ja<s class=\"sil\">g</s> har inte fått pengarna den här månaden.",
+        "en": "I haven’t received the money this month."
+      },
+      {
+        "id": "y2155",
+        "text": "Jag måste betala hyran snart.",
+        "marked": "Ja<s class=\"sil\">g</s> måste betala hyran snart.",
+        "en": "I have to pay the rent soon."
+      },
+      {
+        "id": "y2156",
+        "text": "Kan du kolla vad som har hänt? Tack för hjälpen.",
+        "marked": "Kan du kolla va<s class=\"sil\">d</s> som har hänt? Tack för <s class=\"sil\">h</s>jälpen.",
+        "en": "Can you check what has happened? Thanks for the help."
+      },
+      {
+        "id": "y2157",
+        "text": "Jag skickade alla papper till er i november.",
+        "marked": "Ja<s class=\"sil\">g</s> skickade alla papper till er i november.",
+        "en": "I sent all the papers to you in November.",
+        "opt": true
+      }
+    ],
+    "titleEn": "Call Kela (FPA)",
+    "questionsEn": [
+      "You have a problem with the social security system. Decide what the problem is and call Kela."
+    ]
+  },
+  {
+    "id": "r99",
+    "title": "Anmäla ett brott",
+    "questions": [
+      "Du har blivit utsatt för ett brott (hitta själv på vad som har hänt). Anmäl det till polisen."
+    ],
+    "lines": [
+      {
+        "id": "y2158",
+        "text": "Hej, jag vill anmäla ett brott. Någon har stulit min cykel.",
+        "marked": "Hej, ja<s class=\"sil\">g</s> vill anmäla ett brott. Nå<s class=\"sil\">go</s>n har stulit min cykel.",
+        "en": "Hi, I want to report a crime. Someone has stolen my bike."
+      },
+      {
+        "id": "y2159",
+        "text": "Det hände i går kväll vid bussen i Esbo centrum.",
+        "marked": "De<s class=\"sil\">t</s> hände i går kväll vid bussen i Esbo centrum.",
+        "en": "It happened yesterday evening by the bus stop in Espoo centre."
+      },
+      {
+        "id": "y2160",
+        "text": "Cykeln är svart och ny.",
+        "marked": "Cykeln är svart o<s class=\"sil\">ch</s> ny.",
+        "en": "The bike is black and new."
+      },
+      {
+        "id": "y2161",
+        "text": "Vad ska jag göra nu?",
+        "marked": "Va<s class=\"sil\">d</s> ska ja<s class=\"sil\">g</s> göra nu?",
+        "en": "What should I do now?"
+      },
+      {
+        "id": "y2162",
+        "text": "Jag har kvittot och en bild på cykeln.",
+        "marked": "Ja<s class=\"sil\">g</s> har kvittot o<s class=\"sil\">ch</s> en bild på cykeln.",
+        "en": "I have the receipt and a picture of the bike.",
+        "opt": true
+      }
+    ],
+    "titleEn": "Report a crime to the police",
+    "questionsEn": [
+      "You’ve been the victim of a crime. Decide what happened and report it to the police."
+    ]
+  },
+  {
     "id": "a01",
     "title": "Cykel eller bil?",
     "questions": [
@@ -3666,5 +16893,2203 @@ const TASKS = [
       "id": "a10_q",
       "text": "Vad tycker du? I framtiden kommer robotar att göra människans arbete. Tror du att robotar kommer att ta över människors jobb? Varför eller varför inte? Vilka är fördelarna och nackdelarna med automatisering i arbetet? Hur kan artificiell intelligens (AI) hjälpa oss? Vilka är riskerna?"
     }
+  },
+  {
+    "id": "a11",
+    "title": "Svenska fester är tråkiga.",
+    "questions": [
+      "Vad tycker du om svenska/finländska fester?",
+      "Vad gör man på svenska/finländska fester?",
+      "Varför är de tråkiga/inte tråkiga?"
+    ],
+    "lines": [
+      {
+        "id": "y2164",
+        "text": "Jag håller inte med, jag tycker att fester i Finland är trevliga.",
+        "marked": "Ja<s class=\"sil\">g</s> håller inte me<s class=\"sil\">d</s>, ja<s class=\"sil\">g</s> tycker att fester i Finland är trevliga.",
+        "en": "I disagree, I think parties in Finland are nice."
+      },
+      {
+        "id": "y2165",
+        "text": "På en finländsk fest äter man god mat, dricker kaffe och pratar med varandra.",
+        "marked": "På en finländsk fest äter man go<s class=\"sil\">d</s> mat, dricker kaffe o<s class=\"sil\">ch</s> pratar me<s class=\"sil\">d</s> varandra.",
+        "en": "At a Finnish party you eat good food, drink coffee and talk to each other."
+      },
+      {
+        "id": "y2166",
+        "text": "På sommaren grillar man ofta, och ibland går man i bastu tillsammans.",
+        "marked": "På sommaren grillar man ofta, o<s class=\"sil\">ch</s> ibland går man i bastu tillsammans.",
+        "en": "In summer people often have a barbecue, and sometimes they go to the sauna together."
+      },
+      {
+        "id": "y2167",
+        "text": "För det första är fester här lugna, så man kan prata och lära känna nya människor.",
+        "marked": "För de<s class=\"sil\">t</s> första är fester här lugna, så man kan prata o<s class=\"sil\">ch</s> lära känna nya människor.",
+        "en": "Firstly, parties here are calm, so you can talk and get to know new people."
+      },
+      {
+        "id": "y2168",
+        "text": "För det andra är folk tysta i början, men efter en stund blir det roligt.",
+        "marked": "För de<s class=\"sil\">t</s> andra är folk tysta i början, men efter en stund blir de<s class=\"sil\">t</s> roli<s class=\"sil\">g</s>t.",
+        "en": "Secondly, people are quiet at the start, but after a while it gets fun."
+      },
+      {
+        "id": "y2169",
+        "text": "Till exempel var jag på en fest hos en kollega förra sommaren.",
+        "marked": "Till exempel var ja<s class=\"sil\">g</s> på en fest hos en kollega förra sommaren.",
+        "en": "For example, I was at a party at a colleague’s place last summer."
+      },
+      {
+        "id": "y2170",
+        "text": "Vi grillade, spelade spel och gick i bastu vid sjön, och det var mycket trevligt.",
+        "marked": "Vi grillade, spelade spel o<s class=\"sil\">ch</s> gick i bastu vid sjön, o<s class=\"sil\">ch</s> de<s class=\"sil\">t</s> var mycket trevli<s class=\"sil\">g</s>t.",
+        "en": "We had a barbecue, played games and went to the sauna by the lake, and it was very nice."
+      },
+      {
+        "id": "y2171",
+        "text": "Men i mitt hemland dansar man mer, och musiken är högre.",
+        "marked": "Men i mitt hemland dansar man mer, o<s class=\"sil\">ch</s> musiken är högre.",
+        "en": "But in my home country people dance more, and the music is louder."
+      },
+      {
+        "id": "y2172",
+        "text": "Därför tycker jag att finländska fester inte är tråkiga, de är bara lugnare.",
+        "marked": "Därför tycker ja<s class=\"sil\">g</s> att finländska fester inte är tråki<s class=\"sil\">g</s>a, de är bara lugnare.",
+        "en": "That’s why I think Finnish parties aren’t boring, they’re just calmer."
+      },
+      {
+        "id": "y2173",
+        "text": "Jag tycker om båda sätten att fira.",
+        "marked": "Ja<s class=\"sil\">g</s> tycker om båda sätten att fira.",
+        "en": "I like both ways of celebrating.",
+        "opt": true
+      }
+    ],
+    "titleEn": "Swedish parties are boring.",
+    "questionsEn": [
+      "What do you think of Swedish or Finnish parties?",
+      "What do people do at Swedish or Finnish parties?",
+      "Why are they boring or interesting?"
+    ]
+  },
+  {
+    "id": "a12",
+    "title": "Man får inte glömma födelsedagar.",
+    "questions": [
+      "Tycker du att födelsedagar är viktiga? Varför/varför inte?",
+      "Vems födelsedag kommer du definitivt inte att glömma?",
+      "Vilken typ av present köper du till dina nära och kära?"
+    ],
+    "lines": [
+      {
+        "id": "y2174",
+        "text": "Jag håller med, födelsedagar är viktiga för mig.",
+        "marked": "Ja<s class=\"sil\">g</s> håller me<s class=\"sil\">d</s>, födelsedagar är vikti<s class=\"sil\">g</s>a för mi<s class=\"sil\">g</s>.",
+        "en": "I agree, birthdays are important to me."
+      },
+      {
+        "id": "y2175",
+        "text": "För det första visar man att man tänker på människor som man tycker om.",
+        "marked": "För de<s class=\"sil\">t</s> första visar man att man tänker på människor som man tycker om.",
+        "en": "Firstly, you show that you think about people you like."
+      },
+      {
+        "id": "y2176",
+        "text": "För det andra blir alla glada, när någon kommer ihåg deras dag.",
+        "marked": "För de<s class=\"sil\">t</s> andra blir alla glada, när nå<s class=\"sil\">go</s>n kommer ihåg deras da<s class=\"sil\">g</s>.",
+        "en": "Secondly, everyone becomes happy when someone remembers their day."
+      },
+      {
+        "id": "y2177",
+        "text": "Jag glömmer aldrig min mammas födelsedag, eftersom hon är den viktigaste personen i mitt liv.",
+        "marked": "Ja<s class=\"sil\">g</s> glömmer aldri<s class=\"sil\">g</s> min mammas födelsedag, eftersom hon är den viktigaste personen i mitt liv.",
+        "en": "I never forget my mother’s birthday, because she is the most important person in my life."
+      },
+      {
+        "id": "y2178",
+        "text": "Till exempel ringer jag henne alltid tidigt på morgonen och sjunger för henne.",
+        "marked": "Till exempel ringer ja<s class=\"sil\">g</s> henne alltid tidi<s class=\"sil\">g</s>t på morgonen o<s class=\"sil\">ch</s> sjunger för henne.",
+        "en": "For example, I always call her early in the morning and sing for her."
+      },
+      {
+        "id": "y2179",
+        "text": "Till mina nära och kära köper jag ofta blommor, choklad eller en bra bok.",
+        "marked": "Till mina nära o<s class=\"sil\">ch</s> kära köper ja<s class=\"sil\">g</s> ofta blommor, choklad eller en bra bok.",
+        "en": "For my loved ones I often buy flowers, chocolate or a good book."
+      },
+      {
+        "id": "y2180",
+        "text": "Ibland lagar jag en god middag i stället för att köpa något.",
+        "marked": "Ibland lagar ja<s class=\"sil\">g</s> en go<s class=\"sil\">d</s> middag i stället för att köpa nå<s class=\"sil\">go</s>t.",
+        "en": "Sometimes I cook a nice dinner instead of buying something."
+      },
+      {
+        "id": "y2181",
+        "text": "Men presenten behöver inte vara dyr.",
+        "marked": "Men presenten behöver inte vara dyr.",
+        "en": "But the present doesn’t need to be expensive."
+      },
+      {
+        "id": "y2182",
+        "text": "Därför tycker jag att det viktigaste är att man kommer ihåg dagen och visar att man bryr sig.",
+        "marked": "Därför tycker ja<s class=\"sil\">g</s> att de<s class=\"sil\">t</s> viktigaste är att man kommer ihåg dagen o<s class=\"sil\">ch</s> visar att man bryr si<s class=\"sil\">g</s>.",
+        "en": "That’s why I think the most important thing is that you remember the day and show that you care."
+      },
+      {
+        "id": "y2183",
+        "text": "Jag har alla födelsedagar i kalendern i telefonen.",
+        "marked": "Ja<s class=\"sil\">g</s> har alla födelsedagar i kalendern i telefonen.",
+        "en": "I have all the birthdays in the calendar on my phone.",
+        "opt": true
+      }
+    ],
+    "titleEn": "You mustn't forget birthdays.",
+    "questionsEn": [
+      "Do you think birthdays are important? Why or why not?",
+      "Whose birthday would you definitely never forget?",
+      "What kind of present do you buy for your loved ones?"
+    ]
+  },
+  {
+    "id": "a13",
+    "title": "Ett bra förhållande kräver arbete.",
+    "questions": [
+      "Vad är ett bra förhållande? Hur kan du ta hand om ditt förhållande?",
+      "Hur ser den ideala partnern ut?",
+      "Vad är det du älskar / önskar / vill ha hos din partner?"
+    ],
+    "lines": [
+      {
+        "id": "y2184",
+        "text": "Jag håller med, ett bra förhållande kräver arbete varje dag.",
+        "marked": "Ja<s class=\"sil\">g</s> håller me<s class=\"sil\">d</s>, ett bra förhållande kräver arbete varje da<s class=\"sil\">g</s>.",
+        "en": "I agree, a good relationship needs work every day."
+      },
+      {
+        "id": "y2185",
+        "text": "Ett bra förhållande är när två personer litar på varandra och kan prata om allt.",
+        "marked": "Ett bra förhållande är när två personer litar på varandra o<s class=\"sil\">ch</s> kan prata om allt.",
+        "en": "A good relationship is when two people trust each other and can talk about everything."
+      },
+      {
+        "id": "y2186",
+        "text": "För det första måste man lyssna och vara ärlig, även när det är svårt.",
+        "marked": "För de<s class=\"sil\">t</s> första måste man lyssna o<s class=\"sil\">ch</s> vara ärlig, även när de<s class=\"sil\">t</s> är svårt.",
+        "en": "Firstly, you have to listen and be honest, even when it’s difficult."
+      },
+      {
+        "id": "y2187",
+        "text": "För det andra är det viktigt att göra saker tillsammans, till exempel laga mat eller resa.",
+        "marked": "För de<s class=\"sil\">t</s> andra är de<s class=\"sil\">t</s> vikti<s class=\"sil\">g</s>t att göra saker tillsammans, till exempel laga mat eller resa.",
+        "en": "Secondly, it’s important to do things together, for example cook or travel."
+      },
+      {
+        "id": "y2188",
+        "text": "Man måste också säga förlåt, när man har gjort fel.",
+        "marked": "Man måste också säga förlåt, när man har <s class=\"sil\">g</s>jort fel.",
+        "en": "You also have to say sorry when you have done something wrong."
+      },
+      {
+        "id": "y2189",
+        "text": "Den ideala partnern är snäll, rolig och lugn.",
+        "marked": "Den ideala partnern är snäll, rolig o<s class=\"sil\">ch</s> lugn.",
+        "en": "The ideal partner is kind, funny and calm."
+      },
+      {
+        "id": "y2190",
+        "text": "Jag önskar att min partner lyssnar på mig och hjälper mig med mina drömmar.",
+        "marked": "Ja<s class=\"sil\">g</s> önskar att min partner lyssnar på mi<s class=\"sil\">g</s> o<s class=\"sil\">ch</s> <s class=\"sil\">h</s>jälper mi<s class=\"sil\">g</s> me<s class=\"sil\">d</s> mina drömmar.",
+        "en": "I wish that my partner listens to me and helps me with my dreams."
+      },
+      {
+        "id": "y2191",
+        "text": "Till exempel har mina föräldrar varit gifta i trettio år, och de pratar fortfarande varje kväll.",
+        "marked": "Till exempel har mina föräldrar varit gifta i tretti<s class=\"sil\">o</s> år, o<s class=\"sil\">ch</s> de pratar fortfarande varje kväll.",
+        "en": "For example, my parents have been married for thirty years, and they still talk every evening."
+      },
+      {
+        "id": "y2192",
+        "text": "Därför tycker jag att kärlek inte är nog, man måste också jobba för förhållandet.",
+        "marked": "Därför tycker ja<s class=\"sil\">g</s> att kärlek inte är nog, man måste också jobba för förhållandet.",
+        "en": "That’s why I think love isn’t enough, you also have to work for the relationship."
+      },
+      {
+        "id": "y2193",
+        "text": "Små saker, som en kopp kaffe på morgonen, är också viktiga.",
+        "marked": "Små saker, som en kopp kaffe på morgonen, är också vikti<s class=\"sil\">g</s>a.",
+        "en": "Small things, like a cup of coffee in the morning, are also important.",
+        "opt": true
+      }
+    ],
+    "titleEn": "A good relationship takes work.",
+    "questionsEn": [
+      "What makes a good relationship? How can you look after your relationship?",
+      "What is the ideal partner like?",
+      "What do you love, wish for or want in a partner?"
+    ]
+  },
+  {
+    "id": "a14",
+    "title": "Lycka är ett personligt val.",
+    "questions": [
+      "Hur mycket kan en person påverka om hen är lycklig eller inte?",
+      "Vilka saker kan en person inte ändra?",
+      "Kan positivt tänkande förändra en person? Hur?"
+    ],
+    "lines": [
+      {
+        "id": "y2194",
+        "text": "Jag håller delvis med, man kan påverka sin lycka ganska mycket själv.",
+        "marked": "Ja<s class=\"sil\">g</s> håller delvis me<s class=\"sil\">d</s>, man kan påverka sin lycka ganska mycket själv.",
+        "en": "I partly agree, you can influence your happiness quite a lot yourself."
+      },
+      {
+        "id": "y2195",
+        "text": "För det första kan man välja hur man tänker, och man kan träffa vänner och träna.",
+        "marked": "För de<s class=\"sil\">t</s> första kan man välja hur man tänker, o<s class=\"sil\">ch</s> man kan träffa vänner o<s class=\"sil\">ch</s> träna.",
+        "en": "Firstly, you can choose how you think, and you can meet friends and exercise."
+      },
+      {
+        "id": "y2196",
+        "text": "För det andra kan man göra saker som man tycker om, till exempel en hobby.",
+        "marked": "För de<s class=\"sil\">t</s> andra kan man göra saker som man tycker om, till exempel en hobby.",
+        "en": "Secondly, you can do things you like, for example a hobby."
+      },
+      {
+        "id": "y2197",
+        "text": "Men man kan inte ändra allt, till exempel en sjukdom eller dålig ekonomi.",
+        "marked": "Men man kan inte ändra allt, till exempel en sjukdom eller dåli<s class=\"sil\">g</s> ekonomi.",
+        "en": "But you can’t change everything, for example an illness or bad finances."
+      },
+      {
+        "id": "y2198",
+        "text": "Det är också svårt, när någon i familjen dör.",
+        "marked": "De<s class=\"sil\">t</s> är också svårt, när nå<s class=\"sil\">go</s>n i familjen dör.",
+        "en": "It’s also hard when someone in the family dies."
+      },
+      {
+        "id": "y2199",
+        "text": "Jag tror att positivt tänkande kan förändra en person, eftersom man blir gladare och starkare.",
+        "marked": "Ja<s class=\"sil\">g</s> tror att positivt tänkande kan förändra en person, eftersom man blir gladare o<s class=\"sil\">ch</s> starkare.",
+        "en": "I believe positive thinking can change a person, because you become happier and stronger."
+      },
+      {
+        "id": "y2200",
+        "text": "Till exempel var min första vinter i Finland mörk och svår.",
+        "marked": "Till exempel var min första vinter i Finland mörk o<s class=\"sil\">ch</s> svår.",
+        "en": "For example, my first winter in Finland was dark and hard."
+      },
+      {
+        "id": "y2201",
+        "text": "Då började jag tänka på tre bra saker varje kväll, och jag mådde bättre.",
+        "marked": "Då började ja<s class=\"sil\">g</s> tänka på tre bra saker varje kväll, o<s class=\"sil\">ch</s> ja<s class=\"sil\">g</s> mådde bättre.",
+        "en": "Then I started thinking about three good things every evening, and I felt better."
+      },
+      {
+        "id": "y2202",
+        "text": "Därför tycker jag att lycka delvis är ett val, men inte helt.",
+        "marked": "Därför tycker ja<s class=\"sil\">g</s> att lycka delvis är ett val, men inte helt.",
+        "en": "That’s why I think happiness is partly a choice, but not completely."
+      },
+      {
+        "id": "y2203",
+        "text": "Ibland behöver man hjälp från andra, och det är okej.",
+        "marked": "Ibland behöver man <s class=\"sil\">h</s>jälp från andra, o<s class=\"sil\">ch</s> de<s class=\"sil\">t</s> är okej.",
+        "en": "Sometimes you need help from others, and that’s okay.",
+        "opt": true
+      }
+    ],
+    "titleEn": "Happiness is a personal choice.",
+    "questionsEn": [
+      "How much control does a person have over their happiness?",
+      "What things can’t a person change?",
+      "Can positive thinking change a person? How?"
+    ]
+  },
+  {
+    "id": "a15",
+    "title": "Funktionalitet är viktigare än mode.",
+    "questions": [
+      "Vad är viktigast för dig: stil eller komfort? Varför?",
+      "Vad är viktigt för dig när du köper nya kläder?",
+      "Kan man se bra ut på vintern? Hur?"
+    ],
+    "lines": [
+      {
+        "id": "y2204",
+        "text": "Jag håller med, för mig är komfort viktigare än stil.",
+        "marked": "Ja<s class=\"sil\">g</s> håller me<s class=\"sil\">d</s>, för mi<s class=\"sil\">g</s> är komfort viktigare än stil.",
+        "en": "I agree, for me comfort is more important than style."
+      },
+      {
+        "id": "y2205",
+        "text": "För det första är vintern i Finland lång och kall, så kläderna måste vara varma.",
+        "marked": "För de<s class=\"sil\">t</s> första är vintern i Finland lång o<s class=\"sil\">ch</s> kall, så kläderna måste vara varma.",
+        "en": "Firstly, the winter in Finland is long and cold, so clothes must be warm."
+      },
+      {
+        "id": "y2206",
+        "text": "För det andra cyklar och går jag mycket, och då vill jag ha sköna kläder.",
+        "marked": "För de<s class=\"sil\">t</s> andra cyklar o<s class=\"sil\">ch</s> går ja<s class=\"sil\">g</s> mycket, o<s class=\"sil\">ch</s> då vill ja<s class=\"sil\">g</s> ha sköna kläder.",
+        "en": "Secondly, I cycle and walk a lot, and then I want comfortable clothes."
+      },
+      {
+        "id": "y2207",
+        "text": "När jag köper nya kläder, tittar jag på hur bra de är och på priset.",
+        "marked": "När ja<s class=\"sil\">g</s> köper nya kläder, tittar ja<s class=\"sil\">g</s> på hur bra de är o<s class=\"sil\">ch</s> på priset.",
+        "en": "When I buy new clothes, I look at how good they are and at the price."
+      },
+      {
+        "id": "y2208",
+        "text": "Kläderna ska hålla länge, och de ska vara lätta att ta hand om.",
+        "marked": "Kläderna ska hålla länge, o<s class=\"sil\">ch</s> de ska vara lätta att ta hand om.",
+        "en": "The clothes should last a long time, and they should be easy to take care of."
+      },
+      {
+        "id": "y2209",
+        "text": "Men man kan också se bra ut på vintern.",
+        "marked": "Men man kan också se bra ut på vintern.",
+        "en": "But you can also look good in winter."
+      },
+      {
+        "id": "y2210",
+        "text": "Till exempel har jag en fin svart jacka, en varm mössa och bra skor.",
+        "marked": "Till exempel har ja<s class=\"sil\">g</s> en fin svart jacka, en varm mössa o<s class=\"sil\">ch</s> bra skor.",
+        "en": "For example, I have a nice black jacket, a warm hat and good shoes."
+      },
+      {
+        "id": "y2211",
+        "text": "Med en mössa och en jacka i samma färg ser man snygg ut.",
+        "marked": "Me<s class=\"sil\">d</s> en mössa o<s class=\"sil\">ch</s> en jacka i samma färg ser man snygg ut.",
+        "en": "With a hat and a jacket in the same colour you look smart."
+      },
+      {
+        "id": "y2212",
+        "text": "Därför tycker jag att kläderna ska vara sköna först, och sedan snygga.",
+        "marked": "Därför tycker ja<s class=\"sil\">g</s> att kläderna ska vara sköna först, o<s class=\"sil\">ch</s> se<s class=\"sil\">da</s>n snygga.",
+        "en": "That’s why I think clothes should be comfortable first, and then nice-looking."
+      },
+      {
+        "id": "y2213",
+        "text": "Jag köper gärna en dyr jacka, om den håller i tio år.",
+        "marked": "Ja<s class=\"sil\">g</s> köper gärna en dyr jacka, om den håller i tio år.",
+        "en": "I’m happy to buy an expensive jacket if it lasts ten years.",
+        "opt": true
+      }
+    ],
+    "titleEn": "Function is more important than fashion.",
+    "questionsEn": [
+      "What matters more to you, style or comfort? Why?",
+      "What matters to you when buying new clothes?",
+      "Can you look good in winter? How?"
+    ]
+  },
+  {
+    "id": "a16",
+    "title": "Finländarna vet inte hur man klär sig.",
+    "questions": [
+      "Hur tror du att finländarna klär sig?",
+      "Hur klär sig finländarna jämfört med andra länder?",
+      "I vilket land tycker du att människor klär sig stiligast? Varför?"
+    ],
+    "lines": [
+      {
+        "id": "y2214",
+        "text": "Jag håller inte med, jag tycker att finländarna klär sig bra.",
+        "marked": "Ja<s class=\"sil\">g</s> håller inte me<s class=\"sil\">d</s>, ja<s class=\"sil\">g</s> tycker att finländarna klär si<s class=\"sil\">g</s> bra.",
+        "en": "I disagree, I think Finns dress well."
+      },
+      {
+        "id": "y2215",
+        "text": "Finländarna klär sig enkelt och varmt, och de har ofta mörka kläder.",
+        "marked": "Finländarna klär si<s class=\"sil\">g</s> enkelt o<s class=\"sil\">ch</s> varmt, o<s class=\"sil\">ch</s> de har ofta mörka kläder.",
+        "en": "Finns dress simply and warmly, and they often have dark clothes."
+      },
+      {
+        "id": "y2216",
+        "text": "För det första är det kallt här, så varma kläder är viktigare än mode.",
+        "marked": "För de<s class=\"sil\">t</s> första är de<s class=\"sil\">t</s> kallt här, så varma kläder är viktigare än mode.",
+        "en": "Firstly, it’s cold here, so warm clothes are more important than fashion."
+      },
+      {
+        "id": "y2217",
+        "text": "För det andra köper många finländare bra kläder som håller länge.",
+        "marked": "För de<s class=\"sil\">t</s> andra köper många finländare bra kläder som håller länge.",
+        "en": "Secondly, many Finns buy good clothes that last a long time."
+      },
+      {
+        "id": "y2218",
+        "text": "Jämfört med andra länder använder finländarna inte så många färger.",
+        "marked": "Jämfört me<s class=\"sil\">d</s> andra länder använder finländarna inte så många färger.",
+        "en": "Compared with other countries, Finns don’t use so many colours."
+      },
+      {
+        "id": "y2219",
+        "text": "Till exempel har folk i mitt hemland mer färg, och kvinnorna har ofta långa klänningar.",
+        "marked": "Till exempel har folk i mitt hemland mer färg, o<s class=\"sil\">ch</s> kvinnorna har ofta långa klänningar.",
+        "en": "For example, people in my home country have more colour, and the women often have long dresses."
+      },
+      {
+        "id": "y2220",
+        "text": "Jag tycker att italienare klär sig stiligast, eftersom de älskar mode och vackra skor.",
+        "marked": "Ja<s class=\"sil\">g</s> tycker att italienare klär si<s class=\"sil\">g</s> stiligast, eftersom de älskar mode o<s class=\"sil\">ch</s> vackra skor.",
+        "en": "I think Italians dress most stylishly, because they love fashion and beautiful shoes."
+      },
+      {
+        "id": "y2221",
+        "text": "Men finländarna är också snygga, de har bara en annan stil.",
+        "marked": "Men finländarna är också snygga, de har bara en annan stil.",
+        "en": "But Finns are also good-looking, they just have a different style."
+      },
+      {
+        "id": "y2222",
+        "text": "Därför tycker jag att finländarna vet hur man klär sig i sitt land.",
+        "marked": "Därför tycker ja<s class=\"sil\">g</s> att finländarna vet hur man klär si<s class=\"sil\">g</s> i sitt land.",
+        "en": "That’s why I think Finns know how to dress in their country."
+      },
+      {
+        "id": "y2223",
+        "text": "På sommaren ser man fler färger på gatorna i Helsingfors.",
+        "marked": "På sommaren ser man fler färger på gatorna i Helsingfors.",
+        "en": "In summer you see more colours on the streets of Helsinki.",
+        "opt": true
+      }
+    ],
+    "titleEn": "Finns don't know how to dress.",
+    "questionsEn": [
+      "How do you think people in Finland dress?",
+      "How do Finns dress compared with people in other countries?",
+      "Which country do you think has the most stylish dressers? Why?"
+    ]
+  },
+  {
+    "id": "a17",
+    "title": "Människor stressar över hur de ser ut.",
+    "questions": [
+      "Spelar det någon roll vad du har på dig eller hur du ser ut? Varför/varför inte?",
+      "Vilka problem kan uppstå om du tänker för mycket på hur du ser ut?"
+    ],
+    "lines": [
+      {
+        "id": "y2224",
+        "text": "Jag håller med, många människor stressar för mycket över hur de ser ut.",
+        "marked": "Ja<s class=\"sil\">g</s> håller me<s class=\"sil\">d</s>, många människor stressar för mycket över hur de ser ut.",
+        "en": "I agree, many people stress too much about how they look."
+      },
+      {
+        "id": "y2225",
+        "text": "För mig spelar det lite roll, eftersom kläderna visar vem man är.",
+        "marked": "För mi<s class=\"sil\">g</s> spelar de<s class=\"sil\">t</s> lite roll, eftersom kläderna visar vem man är.",
+        "en": "For me it matters a little, because clothes show who you are."
+      },
+      {
+        "id": "y2226",
+        "text": "Till exempel har jag en skjorta på mig på jobbet, men på helgen har jag sköna kläder.",
+        "marked": "Till exempel har ja<s class=\"sil\">g</s> en skjorta på mi<s class=\"sil\">g</s> på jobbet, men på helgen har ja<s class=\"sil\">g</s> sköna kläder.",
+        "en": "For example, I wear a shirt at work, but at the weekend I wear comfortable clothes."
+      },
+      {
+        "id": "y2227",
+        "text": "Men jag tycker inte att utseendet är det viktigaste.",
+        "marked": "Men ja<s class=\"sil\">g</s> tycker inte att utseendet är de<s class=\"sil\">t</s> viktigaste.",
+        "en": "But I don’t think appearance is the most important thing."
+      },
+      {
+        "id": "y2228",
+        "text": "För det första visar sociala medier bara fina bilder, och då blir många ledsna.",
+        "marked": "För de<s class=\"sil\">t</s> första visar sociala medier bara fina bilder, o<s class=\"sil\">ch</s> då blir många ledsna.",
+        "en": "Firstly, social media only shows perfect pictures, and then many people get sad."
+      },
+      {
+        "id": "y2229",
+        "text": "För det andra kan man spendera för mycket pengar på kläder och saker.",
+        "marked": "För de<s class=\"sil\">t</s> andra kan man spendera för mycket pengar på kläder o<s class=\"sil\">ch</s> saker.",
+        "en": "Secondly, you can spend too much money on clothes and things."
+      },
+      {
+        "id": "y2230",
+        "text": "Om man tänker för mycket på utseendet, kan man också må dåligt och sova sämre.",
+        "marked": "Om man tänker för mycket på utseendet, kan man också må dåli<s class=\"sil\">g</s>t o<s class=\"sil\">ch</s> sova sämre.",
+        "en": "If you think too much about your appearance, you can also feel bad and sleep worse."
+      },
+      {
+        "id": "y2231",
+        "text": "Unga människor har ofta de största problemen.",
+        "marked": "Unga människor har ofta de största problemen.",
+        "en": "Young people often have the biggest problems."
+      },
+      {
+        "id": "y2232",
+        "text": "Därför tycker jag att man ska vara ren och snygg, men det viktigaste är att må bra.",
+        "marked": "Därför tycker ja<s class=\"sil\">g</s> att man ska vara ren o<s class=\"sil\">ch</s> snygg, men de<s class=\"sil\">t</s> viktigaste är att må bra.",
+        "en": "That’s why I think you should be clean and neat, but the most important thing is to feel good."
+      },
+      {
+        "id": "y2233",
+        "text": "En person som är glad ser alltid bra ut.",
+        "marked": "En person som är glad ser alltid bra ut.",
+        "en": "A person who is happy always looks good.",
+        "opt": true
+      }
+    ],
+    "titleEn": "People stress about how they look.",
+    "questionsEn": [
+      "Does it matter what you wear or how you look? Why or why not?",
+      "What problems can arise if you think too much about your appearance?"
+    ]
+  },
+  {
+    "id": "a18",
+    "title": "Släktingar är viktigare än vänner.",
+    "questions": [
+      "På finska säger man att blod är tjockare än vatten. Det betyder att släktingar är viktigare än vänner. Vad tycker du?"
+    ],
+    "lines": [
+      {
+        "id": "y2234",
+        "text": "Jag håller delvis med, för familjen är mycket viktig för mig.",
+        "marked": "Ja<s class=\"sil\">g</s> håller delvis me<s class=\"sil\">d</s>, för familjen är mycket vikti<s class=\"sil\">g</s> för mi<s class=\"sil\">g</s>.",
+        "en": "I partly agree, because family is very important to me."
+      },
+      {
+        "id": "y2235",
+        "text": "För det första hjälper min familj mig alltid, även när jag gör fel.",
+        "marked": "För de<s class=\"sil\">t</s> första <s class=\"sil\">h</s>jälper min familj mi<s class=\"sil\">g</s> alltid, även när ja<s class=\"sil\">g</s> gör fel.",
+        "en": "Firstly, my family always helps me, even when I do something wrong."
+      },
+      {
+        "id": "y2236",
+        "text": "Släktingar är med oss hela livet, men vänner kan komma och gå.",
+        "marked": "Släktingar är me<s class=\"sil\">d</s> oss hela livet, men vänner kan komma o<s class=\"sil\">ch</s> gå.",
+        "en": "Relatives are with us all our lives, but friends can come and go."
+      },
+      {
+        "id": "y2237",
+        "text": "För det andra är vänner också mycket viktiga, särskilt när familjen bor långt borta.",
+        "marked": "För de<s class=\"sil\">t</s> andra är vänner också mycket vikti<s class=\"sil\">g</s>a, särskilt när familjen bor långt borta.",
+        "en": "Secondly, friends are also very important, especially when the family lives far away."
+      },
+      {
+        "id": "y2238",
+        "text": "Till exempel bor min familj i mitt hemland, och jag ser dem bara en gång om året.",
+        "marked": "Till exempel bor min familj i mitt hemland, o<s class=\"sil\">ch</s> ja<s class=\"sil\">g</s> ser dem bara en gång om året.",
+        "en": "For example, my family lives in my home country, and I only see them once a year."
+      },
+      {
+        "id": "y2239",
+        "text": "Här i Finland träffar jag mina vänner varje vecka.",
+        "marked": "Här i Finland träffar ja<s class=\"sil\">g</s> mina vänner varje vecka.",
+        "en": "Here in Finland I meet my friends every week."
+      },
+      {
+        "id": "y2240",
+        "text": "När jag var sjuk förra vintern köpte en vän mat åt mig och hämtade medicin på apoteket.",
+        "marked": "När ja<s class=\"sil\">g</s> var sjuk förra vintern köpte en vän mat åt mi<s class=\"sil\">g</s> o<s class=\"sil\">ch</s> hämtade medicin på apoteket.",
+        "en": "When I was ill last winter, a friend bought food for me and picked up medicine at the pharmacy."
+      },
+      {
+        "id": "y2241",
+        "text": "Men vänner kan bli som familj, när man har känt dem länge.",
+        "marked": "Men vänner kan bli som familj, när man har känt dem länge.",
+        "en": "But friends can become like family when you have known them for a long time."
+      },
+      {
+        "id": "y2242",
+        "text": "Därför tycker jag att både släktingar och vänner är viktiga, på olika sätt.",
+        "marked": "Därför tycker ja<s class=\"sil\">g</s> att både släktingar o<s class=\"sil\">ch</s> vänner är vikti<s class=\"sil\">g</s>a, på olika sätt.",
+        "en": "That’s why I think both relatives and friends are important, in different ways."
+      },
+      {
+        "id": "y2243",
+        "text": "Jag ringer min familj och mina vänner varje helg.",
+        "marked": "Ja<s class=\"sil\">g</s> ringer min familj o<s class=\"sil\">ch</s> mina vänner varje helg.",
+        "en": "I call my family and my friends every weekend.",
+        "opt": true
+      }
+    ],
+    "titleEn": "Relatives are more important than friends.",
+    "questionsEn": [
+      "There’s a Finnish saying that blood is thicker than water. It means relatives are more important than friends. What do you think?"
+    ]
+  },
+  {
+    "id": "a19",
+    "title": "Skilsmässa – bra eller dåligt?",
+    "questions": [
+      "I Finland slutar nästan 50 procent av äktenskapen med skilsmässa. Varför?",
+      "Vad borde göras? Eller borde man göra något?",
+      "Hur växer ett barn upp om det har två hem?"
+    ],
+    "lines": [
+      {
+        "id": "y2244",
+        "text": "Jag tycker att skilsmässa är ett svårt ämne, men ibland är det det bästa.",
+        "marked": "Ja<s class=\"sil\">g</s> tycker att skilsmässa är ett svårt ämne, men ibland är de<s class=\"sil\">t</s> de<s class=\"sil\">t</s> bästa.",
+        "en": "I think divorce is a difficult topic, but sometimes it’s the best thing."
+      },
+      {
+        "id": "y2245",
+        "text": "Jag tror att många skiljer sig, eftersom folk har lite tid för varandra.",
+        "marked": "Ja<s class=\"sil\">g</s> tror att många skiljer si<s class=\"sil\">g</s>, eftersom folk har lite tid för varandra.",
+        "en": "I believe many people divorce because people have little time for each other."
+      },
+      {
+        "id": "y2246",
+        "text": "Det är också lättare att skilja sig i dag, för kvinnor och män har egna pengar.",
+        "marked": "De<s class=\"sil\">t</s> är också lättare att skilja si<s class=\"sil\">g</s> i da<s class=\"sil\">g</s>, för kvinnor o<s class=\"sil\">ch</s> män har egna pengar.",
+        "en": "It’s also easier to divorce today, because women and men have their own money."
+      },
+      {
+        "id": "y2247",
+        "text": "För det första tycker jag att par borde prata mer, innan de skiljer sig.",
+        "marked": "För de<s class=\"sil\">t</s> första tycker ja<s class=\"sil\">g</s> att par borde prata mer, innan de skiljer si<s class=\"sil\">g</s>.",
+        "en": "Firstly, I think couples should talk more before they divorce."
+      },
+      {
+        "id": "y2248",
+        "text": "För det andra är det bättre att skilja sig än att bråka varje dag.",
+        "marked": "För de<s class=\"sil\">t</s> andra är de<s class=\"sil\">t</s> bättre att skilja si<s class=\"sil\">g</s> än att bråka varje da<s class=\"sil\">g</s>.",
+        "en": "Secondly, it’s better to divorce than to argue every day."
+      },
+      {
+        "id": "y2249",
+        "text": "Ett barn med två hem kan växa upp bra, om föräldrarna samarbetar.",
+        "marked": "Ett barn me<s class=\"sil\">d</s> två hem kan växa upp bra, om föräldrarna samarbetar.",
+        "en": "A child with two homes can grow up well if the parents cooperate."
+      },
+      {
+        "id": "y2250",
+        "text": "Till exempel har min kollegas barn två hem, och de bor en vecka hos varje förälder.",
+        "marked": "Till exempel har min kollegas barn två hem, o<s class=\"sil\">ch</s> de bor en vecka hos varje förälder.",
+        "en": "For example, my colleague’s children have two homes, and they live one week with each parent."
+      },
+      {
+        "id": "y2251",
+        "text": "De är glada, eftersom föräldrarna är vänner.",
+        "marked": "De är glada, eftersom föräldrarna är vänner.",
+        "en": "They are happy, because the parents are friends."
+      },
+      {
+        "id": "y2252",
+        "text": "Därför tycker jag att skilsmässa kan vara okej, men barnen måste komma först.",
+        "marked": "Därför tycker ja<s class=\"sil\">g</s> att skilsmässa kan vara okej, men barnen måste komma först.",
+        "en": "That’s why I think divorce can be okay, but the children must come first."
+      },
+      {
+        "id": "y2253",
+        "text": "Samhället kan också hjälpa, till exempel med billig hjälp för par.",
+        "marked": "Samhället kan också <s class=\"sil\">h</s>jälpa, till exempel me<s class=\"sil\">d</s> billi<s class=\"sil\">g</s> <s class=\"sil\">h</s>jälp för par.",
+        "en": "Society can also help, for example with cheap help for couples.",
+        "opt": true
+      }
+    ],
+    "titleEn": "Divorce – good or bad?",
+    "questionsEn": [
+      "In Finland, nearly 50 per cent of marriages end in divorce. Why?",
+      "What should be done? Should anything be done at all?",
+      "What is it like for a child to grow up with two homes?"
+    ]
+  },
+  {
+    "id": "a20",
+    "title": "För- och nackdelar med kedjeföretag",
+    "questions": [
+      "Vilka är fördelarna och nackdelarna med kedjor av butiker och restauranger?",
+      "Föredrar du att köpa från en kedja eller från en företagare? Varför?",
+      "Finns det risker i globala kedjor? Vilka?"
+    ],
+    "lines": [
+      {
+        "id": "y2254",
+        "text": "Jag tycker att kedjor har både fördelar och nackdelar.",
+        "marked": "Ja<s class=\"sil\">g</s> tycker att kedjor har både fördelar o<s class=\"sil\">ch</s> nackdelar.",
+        "en": "I think chains have both advantages and disadvantages."
+      },
+      {
+        "id": "y2255",
+        "text": "Fördelen med kedjor är att de ofta är billiga, och man vet vad man får.",
+        "marked": "Fördelen me<s class=\"sil\">d</s> kedjor är att de ofta är billi<s class=\"sil\">g</s>a, o<s class=\"sil\">ch</s> man vet va<s class=\"sil\">d</s> man får.",
+        "en": "The advantage of chains is that they are often cheap, and you know what you get."
+      },
+      {
+        "id": "y2256",
+        "text": "Nackdelen är att alla städer ser lika ut, och små butiker kan försvinna.",
+        "marked": "Nackdelen är att alla städer ser lika ut, o<s class=\"sil\">ch</s> små butiker kan försvinna.",
+        "en": "The disadvantage is that all towns look the same, and small shops can disappear."
+      },
+      {
+        "id": "y2257",
+        "text": "Jag handlar helst i stora kedjor, eftersom de är billigare.",
+        "marked": "Ja<s class=\"sil\">g</s> handlar helst i stora kedjor, eftersom de är billigare.",
+        "en": "I prefer to shop in big chains, because they are cheaper."
+      },
+      {
+        "id": "y2258",
+        "text": "Men ibland köper jag från små företagare, eftersom de är personliga.",
+        "marked": "Men ibland köper ja<s class=\"sil\">g</s> från små företagare, eftersom de är personliga.",
+        "en": "But sometimes I buy from small business owners, because they are personal."
+      },
+      {
+        "id": "y2259",
+        "text": "Till exempel köper jag kaffe på ett litet kafé nära mitt jobb varje fredag.",
+        "marked": "Till exempel köper ja<s class=\"sil\">g</s> kaffe på ett litet kafé nära mitt jobb varje fredag.",
+        "en": "For example, I buy coffee at a small café near my work every Friday."
+      },
+      {
+        "id": "y2260",
+        "text": "Han som har kaféet är trevlig, och pengarna stannar i staden.",
+        "marked": "Han som har kaféet är trevli<s class=\"sil\">g</s>, o<s class=\"sil\">ch</s> pengarna stannar i staden.",
+        "en": "The man who runs the café is nice, and the money stays in the town."
+      },
+      {
+        "id": "y2261",
+        "text": "Det finns också risker med globala kedjor, eftersom de kan betala dåliga löner.",
+        "marked": "De<s class=\"sil\">t</s> finns också risker me<s class=\"sil\">d</s> globala kedjor, eftersom de kan betala dåliga löner.",
+        "en": "There are also risks with global chains, because they can pay bad wages."
+      },
+      {
+        "id": "y2262",
+        "text": "De kan också vara dåliga för miljön, när de skickar saker långt.",
+        "marked": "De kan också vara dåliga för miljön, när de skickar saker långt.",
+        "en": "They can also be bad for the environment when they send things far."
+      },
+      {
+        "id": "y2263",
+        "text": "Därför tycker jag att vi behöver både kedjor och små företag.",
+        "marked": "Därför tycker ja<s class=\"sil\">g</s> att vi behöver både kedjor o<s class=\"sil\">ch</s> små företag.",
+        "en": "That’s why I think we need both chains and small businesses."
+      },
+      {
+        "id": "y2264",
+        "text": "Små butiker gör staden mer levande.",
+        "marked": "Små butiker gör staden mer levande.",
+        "en": "Small shops make the town more lively.",
+        "opt": true
+      }
+    ],
+    "titleEn": "Pros and cons of chain stores",
+    "questionsEn": [
+      "What are the advantages and disadvantages of chain stores and restaurants?",
+      "Do you prefer buying from a chain or an independent business owner? Why?",
+      "Are there risks associated with global chains? What are they?"
+    ]
+  },
+  {
+    "id": "a21",
+    "title": "Det är roligt att förhandla.",
+    "questions": [
+      "Gillar du att pruta på priserna eller gillar du fasta priser? Varför?",
+      "Hur känns det att pruta?",
+      "Vad tycker du om att pruta i Finland? Vilka saker kan man förhandla om?"
+    ],
+    "lines": [
+      {
+        "id": "y2265",
+        "text": "Jag håller delvis med, ibland är det roligt att pruta, men jag gillar fasta priser.",
+        "marked": "Ja<s class=\"sil\">g</s> håller delvis me<s class=\"sil\">d</s>, ibland är de<s class=\"sil\">t</s> roli<s class=\"sil\">g</s>t att pruta, men ja<s class=\"sil\">g</s> gillar fasta priser.",
+        "en": "I partly agree, sometimes it’s fun to haggle, but I like fixed prices."
+      },
+      {
+        "id": "y2266",
+        "text": "För det första är fasta priser enkla, och man behöver inte stressa.",
+        "marked": "För de<s class=\"sil\">t</s> första är fasta priser enkla, o<s class=\"sil\">ch</s> man behöver inte stressa.",
+        "en": "Firstly, fixed prices are simple, and you don’t need to stress."
+      },
+      {
+        "id": "y2267",
+        "text": "För det andra vet alla vad saker kostar, så alla betalar samma pris.",
+        "marked": "För de<s class=\"sil\">t</s> andra vet alla va<s class=\"sil\">d</s> saker kostar, så alla betalar samma pris.",
+        "en": "Secondly, everyone knows what things cost, so everyone pays the same price."
+      },
+      {
+        "id": "y2268",
+        "text": "I mitt hemland prutar man i små butiker, och där är det roligt och normalt.",
+        "marked": "I mitt hemland prutar man i små butiker, o<s class=\"sil\">ch</s> där är de<s class=\"sil\">t</s> roli<s class=\"sil\">g</s>t o<s class=\"sil\">ch</s> normalt.",
+        "en": "In my home country people haggle in small shops, and there it’s fun and normal."
+      },
+      {
+        "id": "y2269",
+        "text": "Till exempel brukade min mamma och jag pruta, när vi köpte frukt och kläder.",
+        "marked": "Till exempel brukade min mamma o<s class=\"sil\">ch</s> ja<s class=\"sil\">g</s> pruta, när vi köpte frukt o<s class=\"sil\">ch</s> kläder.",
+        "en": "For example, my mother and I used to haggle when we bought fruit and clothes."
+      },
+      {
+        "id": "y2270",
+        "text": "När jag prutar, känns det spännande, men också lite pinsamt.",
+        "marked": "När ja<s class=\"sil\">g</s> prutar, känns de<s class=\"sil\">t</s> spännande, men också lite pinsamt.",
+        "en": "When I haggle, it feels exciting, but also a little embarrassing."
+      },
+      {
+        "id": "y2271",
+        "text": "I Finland prutar man nästan aldrig i butikerna.",
+        "marked": "I Finland prutar man nästan aldri<s class=\"sil\">g</s> i butikerna.",
+        "en": "In Finland people almost never haggle in shops."
+      },
+      {
+        "id": "y2272",
+        "text": "Men man kan förhandla om en bil, en lägenhet eller en lön.",
+        "marked": "Men man kan förhandla om en bil, en lägenhet eller en lön.",
+        "en": "But you can negotiate about a car, a flat or a salary."
+      },
+      {
+        "id": "y2273",
+        "text": "Därför tycker jag att fasta priser är bäst i vardagen, men att pruta ibland är roligt.",
+        "marked": "Därför tycker ja<s class=\"sil\">g</s> att fasta priser är bäst i vardagen, men att pruta ibland är roli<s class=\"sil\">g</s>t.",
+        "en": "That’s why I think fixed prices are best in everyday life, but haggling sometimes is fun."
+      },
+      {
+        "id": "y2274",
+        "text": "Man kan också fråga om rabatt, om man köper mycket.",
+        "marked": "Man kan också fråga om rabatt, om man köper mycket.",
+        "en": "You can also ask for a discount if you buy a lot.",
+        "opt": true
+      }
+    ],
+    "titleEn": "Haggling is fun.",
+    "questionsEn": [
+      "Do you like to haggle over prices or do you prefer fixed prices? Why?",
+      "How does it feel to haggle?",
+      "What do you think about haggling in Finland? What can you negotiate over?"
+    ]
+  },
+  {
+    "id": "a22",
+    "title": "Fysisk hälsa är viktig för den psykiska hälsan.",
+    "questions": [
+      "Tycker du att fysisk och psykisk hälsa är lika viktiga? Varför?",
+      "Hur tar du hand om din fysiska och psykiska hälsa?",
+      "Varför tror du att många i Finland har depression?"
+    ],
+    "lines": [
+      {
+        "id": "y2275",
+        "text": "Jag håller med, och jag tycker att fysisk och psykisk hälsa är lika viktiga.",
+        "marked": "Ja<s class=\"sil\">g</s> håller me<s class=\"sil\">d</s>, o<s class=\"sil\">ch</s> ja<s class=\"sil\">g</s> tycker att fysisk o<s class=\"sil\">ch</s> psykisk hälsa är lika vikti<s class=\"sil\">g</s>a.",
+        "en": "I agree, and I think physical and mental health are equally important."
+      },
+      {
+        "id": "y2276",
+        "text": "För det första arbetar kroppen och huvudet tillsammans.",
+        "marked": "För de<s class=\"sil\">t</s> första arbetar kroppen o<s class=\"sil\">ch</s> huvudet tillsammans.",
+        "en": "Firstly, the body and the mind work together."
+      },
+      {
+        "id": "y2277",
+        "text": "När jag tränar, mår jag bättre och sover bättre.",
+        "marked": "När ja<s class=\"sil\">g</s> tränar, mår ja<s class=\"sil\">g</s> bättre o<s class=\"sil\">ch</s> sover bättre.",
+        "en": "When I exercise, I feel better and sleep better."
+      },
+      {
+        "id": "y2278",
+        "text": "För det andra är det svårt att träna, om man mår dåligt psykiskt.",
+        "marked": "För de<s class=\"sil\">t</s> andra är de<s class=\"sil\">t</s> svårt att träna, om man mår dåli<s class=\"sil\">g</s>t psykiskt.",
+        "en": "Secondly, it’s hard to exercise if you feel bad mentally."
+      },
+      {
+        "id": "y2279",
+        "text": "Jag tar hand om min kropp genom att promenera varje dag och äta bra mat.",
+        "marked": "Ja<s class=\"sil\">g</s> tar hand om min kropp genom att promenera varje da<s class=\"sil\">g</s> o<s class=\"sil\">ch</s> äta bra mat.",
+        "en": "I take care of my body by walking every day and eating good food."
+      },
+      {
+        "id": "y2280",
+        "text": "För min psykiska hälsa träffar jag vänner och vilar på helgen.",
+        "marked": "För min psykiska hälsa träffar ja<s class=\"sil\">g</s> vänner o<s class=\"sil\">ch</s> vilar på helgen.",
+        "en": "For my mental health I meet friends and rest at the weekend."
+      },
+      {
+        "id": "y2281",
+        "text": "Till exempel gick jag på en lång promenad i skogen i söndags, och sedan var jag mycket lugnare.",
+        "marked": "Till exempel gick ja<s class=\"sil\">g</s> på en lång promenad i skogen i söndags, o<s class=\"sil\">ch</s> se<s class=\"sil\">da</s>n var ja<s class=\"sil\">g</s> mycket lugnare.",
+        "en": "For example, I went for a long walk in the forest last Sunday, and afterwards I was much calmer."
+      },
+      {
+        "id": "y2282",
+        "text": "Jag tror att många i Finland har depression, eftersom vintern är mörk och lång.",
+        "marked": "Ja<s class=\"sil\">g</s> tror att många i Finland har depression, eftersom vintern är mörk o<s class=\"sil\">ch</s> lång.",
+        "en": "I believe many people in Finland have depression because the winter is dark and long."
+      },
+      {
+        "id": "y2283",
+        "text": "Många bor också ensamma.",
+        "marked": "Många bor också ensamma.",
+        "en": "Many people also live alone."
+      },
+      {
+        "id": "y2284",
+        "text": "Därför tycker jag att vi måste ta hand om både kroppen och huvudet.",
+        "marked": "Därför tycker ja<s class=\"sil\">g</s> att vi måste ta hand om både kroppen o<s class=\"sil\">ch</s> huvudet.",
+        "en": "That’s why I think we must take care of both the body and the mind."
+      },
+      {
+        "id": "y2285",
+        "text": "Det är viktigt att prata med någon, om man mår dåligt.",
+        "marked": "De<s class=\"sil\">t</s> är vikti<s class=\"sil\">g</s>t att prata me<s class=\"sil\">d</s> nå<s class=\"sil\">go</s>n, om man mår dåli<s class=\"sil\">g</s>t.",
+        "en": "It’s important to talk to someone if you feel bad.",
+        "opt": true
+      }
+    ],
+    "titleEn": "Physical health matters for mental health.",
+    "questionsEn": [
+      "Do you think physical and mental health are equally important? Why?",
+      "How do you take care of your physical and mental health?",
+      "Why do you think so many people in Finland have depression?"
+    ]
+  },
+  {
+    "id": "a23",
+    "title": "Idrott och doping",
+    "questions": [
+      "Vad tycker du om doping?",
+      "Kan en toppidrottare klara sig utan doping? Varför/varför inte?"
+    ],
+    "lines": [
+      {
+        "id": "y2286",
+        "text": "Jag tycker att doping är fel, och det borde inte finnas i idrott.",
+        "marked": "Ja<s class=\"sil\">g</s> tycker att doping är fel, o<s class=\"sil\">ch</s> de<s class=\"sil\">t</s> borde inte finnas i idrott.",
+        "en": "I think doping is wrong, and it shouldn’t exist in sport."
+      },
+      {
+        "id": "y2287",
+        "text": "För det första är doping orättvist mot andra idrottare.",
+        "marked": "För de<s class=\"sil\">t</s> första är doping orättvist mot andra idrottare.",
+        "en": "Firstly, doping is unfair to other athletes."
+      },
+      {
+        "id": "y2288",
+        "text": "För det andra är det farligt för hälsan, särskilt för unga idrottare.",
+        "marked": "För de<s class=\"sil\">t</s> andra är de<s class=\"sil\">t</s> farli<s class=\"sil\">g</s>t för hälsan, särskilt för unga idrottare.",
+        "en": "Secondly, it’s dangerous for your health, especially for young athletes."
+      },
+      {
+        "id": "y2289",
+        "text": "Jag tror att en toppidrottare kan klara sig utan doping.",
+        "marked": "Ja<s class=\"sil\">g</s> tror att en toppidrottare kan klara si<s class=\"sil\">g</s> utan doping.",
+        "en": "I believe a top athlete can manage without doping."
+      },
+      {
+        "id": "y2290",
+        "text": "Man måste träna hårt, äta bra och sova mycket.",
+        "marked": "Man måste träna hårt, äta bra o<s class=\"sil\">ch</s> sova mycket.",
+        "en": "You have to train hard, eat well and sleep a lot."
+      },
+      {
+        "id": "y2291",
+        "text": "Det tar lång tid, men det är det ärliga sättet.",
+        "marked": "De<s class=\"sil\">t</s> tar lång tid, men de<s class=\"sil\">t</s> är de<s class=\"sil\">t</s> ärliga sättet.",
+        "en": "It takes a long time, but it’s the honest way."
+      },
+      {
+        "id": "y2292",
+        "text": "Till exempel tittar jag ofta på idrott på tv, och många idrottare vinner utan doping.",
+        "marked": "Till exempel tittar ja<s class=\"sil\">g</s> ofta på idrott på tv, o<s class=\"sil\">ch</s> många idrottare vinner utan doping.",
+        "en": "For example, I often watch sport on TV, and many athletes win without doping."
+      },
+      {
+        "id": "y2293",
+        "text": "Barn ser upp till idrottare, så det är viktigt att idrottarna är ärliga.",
+        "marked": "Barn ser upp till idrottare, så de<s class=\"sil\">t</s> är vikti<s class=\"sil\">g</s>t att idrottarna är ärliga.",
+        "en": "Children look up to athletes, so it’s important that athletes are honest."
+      },
+      {
+        "id": "y2294",
+        "text": "Därför tycker jag att straffet för doping ska vara hårt.",
+        "marked": "Därför tycker ja<s class=\"sil\">g</s> att straffet för doping ska vara hårt.",
+        "en": "That’s why I think the punishment for doping should be hard."
+      },
+      {
+        "id": "y2295",
+        "text": "Jag vill se ärliga idrottare, även om de förlorar.",
+        "marked": "Ja<s class=\"sil\">g</s> vill se ärliga idrottare, även om de förlorar.",
+        "en": "I want to see honest athletes, even if they lose.",
+        "opt": true
+      }
+    ],
+    "titleEn": "Sport and doping",
+    "questionsEn": [
+      "What do you think of doping?",
+      "Can a top athlete succeed without doping? Why or why not?"
+    ]
+  },
+  {
+    "id": "a24",
+    "title": "Hälsovården i Finland",
+    "questions": [
+      "Vad tycker du om sjukvården i Finland?",
+      "Vilka är för- och nackdelarna med den finska sjukvården?",
+      "Vad är annorlunda i ditt hemland?"
+    ],
+    "lines": [
+      {
+        "id": "y2296",
+        "text": "Jag tycker att sjukvården i Finland är bra, men den har också problem.",
+        "marked": "Ja<s class=\"sil\">g</s> tycker att sjukvården i Finland är bra, men den har också problem.",
+        "en": "I think healthcare in Finland is good, but it also has problems."
+      },
+      {
+        "id": "y2297",
+        "text": "Fördelen med den finska sjukvården är att läkarna är duktiga och att den är ganska billig.",
+        "marked": "Fördelen me<s class=\"sil\">d</s> den finska sjukvården är att läkarna är duktiga o<s class=\"sil\">ch</s> att den är ganska billi<s class=\"sil\">g</s>.",
+        "en": "The advantage of Finnish healthcare is that the doctors are skilled and that it’s quite cheap."
+      },
+      {
+        "id": "y2298",
+        "text": "Alla kan få hjälp, även om de inte har mycket pengar.",
+        "marked": "Alla kan få <s class=\"sil\">h</s>jälp, även om de inte har mycket pengar.",
+        "en": "Everyone can get help, even if they don’t have much money."
+      },
+      {
+        "id": "y2299",
+        "text": "Nackdelen är att man ofta måste vänta länge på en tid.",
+        "marked": "Nackdelen är att man ofta måste vänta länge på en tid.",
+        "en": "The disadvantage is that you often have to wait a long time for an appointment."
+      },
+      {
+        "id": "y2300",
+        "text": "Till exempel hade jag ont i ryggen förra året, och jag fick vänta tre veckor på en läkare.",
+        "marked": "Till exempel hade ja<s class=\"sil\">g</s> ont i ryggen förra året, o<s class=\"sil\">ch</s> ja<s class=\"sil\">g</s> fick vänta tre veckor på en läkare.",
+        "en": "For example, I had back pain last year, and I had to wait three weeks for a doctor."
+      },
+      {
+        "id": "y2301",
+        "text": "I mitt hemland är det annorlunda.",
+        "marked": "I mitt hemland är de<s class=\"sil\">t</s> annorlunda.",
+        "en": "In my home country it’s different."
+      },
+      {
+        "id": "y2302",
+        "text": "Där kan man träffa en läkare samma dag, men det är mycket dyrare.",
+        "marked": "Där kan man träffa en läkare samma da<s class=\"sil\">g</s>, men de<s class=\"sil\">t</s> är mycket dyrare.",
+        "en": "There you can see a doctor the same day, but it’s much more expensive."
+      },
+      {
+        "id": "y2303",
+        "text": "Många familjer betalar allt själva.",
+        "marked": "Många familjer betalar allt själva.",
+        "en": "Many families pay for everything themselves."
+      },
+      {
+        "id": "y2304",
+        "text": "Därför tycker jag att sjukvården i Finland är bättre, men den borde vara snabbare.",
+        "marked": "Därför tycker ja<s class=\"sil\">g</s> att sjukvården i Finland är bättre, men den borde vara snabbare.",
+        "en": "That’s why I think healthcare in Finland is better, but it should be faster."
+      },
+      {
+        "id": "y2305",
+        "text": "Det är också lätt att boka en tid på nätet här.",
+        "marked": "De<s class=\"sil\">t</s> är också lätt att boka en tid på nätet här.",
+        "en": "It’s also easy to book an appointment online here.",
+        "opt": true
+      }
+    ],
+    "titleEn": "Healthcare in Finland",
+    "questionsEn": [
+      "What do you think of healthcare in Finland?",
+      "What are the strengths and weaknesses of Finnish healthcare?",
+      "What’s different in your home country?"
+    ]
+  },
+  {
+    "id": "a25",
+    "title": "Droger i Finland",
+    "questions": [
+      "Vad tycker du om missbruk i Finland (alkohol, tobak, droger)?",
+      "Vilka problem kan missbruk orsaka?",
+      "Vad tycker du om att minderåriga använder droger?"
+    ],
+    "lines": [
+      {
+        "id": "y2306",
+        "text": "Jag tycker att missbruk är ett stort problem i Finland.",
+        "marked": "Ja<s class=\"sil\">g</s> tycker att missbruk är ett stort problem i Finland.",
+        "en": "I think substance abuse is a big problem in Finland."
+      },
+      {
+        "id": "y2307",
+        "text": "Många dricker för mycket alkohol, särskilt på helgen, och en del röker också.",
+        "marked": "Många dricker för mycket alkohol, särskilt på helgen, o<s class=\"sil\">ch</s> en del röker också.",
+        "en": "Many people drink too much alcohol, especially at the weekend, and some also smoke."
+      },
+      {
+        "id": "y2308",
+        "text": "För det första är missbruk dåligt för hälsan, både för kroppen och för huvudet.",
+        "marked": "För de<s class=\"sil\">t</s> första är missbruk dåli<s class=\"sil\">g</s>t för hälsan, både för kroppen o<s class=\"sil\">ch</s> för huvudet.",
+        "en": "Firstly, abuse is bad for your health, both for the body and for the mind."
+      },
+      {
+        "id": "y2309",
+        "text": "För det andra kan det förstöra familjer, och folk kan förlora sitt jobb.",
+        "marked": "För de<s class=\"sil\">t</s> andra kan de<s class=\"sil\">t</s> förstöra familjer, o<s class=\"sil\">ch</s> folk kan förlora sitt jobb.",
+        "en": "Secondly, it can destroy families, and people can lose their job."
+      },
+      {
+        "id": "y2310",
+        "text": "Det kan också orsaka olyckor, till exempel i trafiken.",
+        "marked": "De<s class=\"sil\">t</s> kan också orsaka olyckor, till exempel i trafiken.",
+        "en": "It can also cause accidents, for example in traffic."
+      },
+      {
+        "id": "y2311",
+        "text": "Jag tycker att det är mycket farligt, när minderåriga använder droger.",
+        "marked": "Ja<s class=\"sil\">g</s> tycker att de<s class=\"sil\">t</s> är mycket farli<s class=\"sil\">g</s>t, när minderåriga använder droger.",
+        "en": "I think it’s very dangerous when minors use drugs."
+      },
+      {
+        "id": "y2312",
+        "text": "Unga människor kan få problem snabbt, och det påverkar skolan.",
+        "marked": "Unga människor kan få problem snabbt, o<s class=\"sil\">ch</s> de<s class=\"sil\">t</s> påverkar skolan.",
+        "en": "Young people can get problems quickly, and it affects school."
+      },
+      {
+        "id": "y2313",
+        "text": "Till exempel läste jag i tidningen om unga som köper droger på nätet.",
+        "marked": "Till exempel läste ja<s class=\"sil\">g</s> i tidningen om unga som köper droger på nätet.",
+        "en": "For example, I read in the newspaper about young people who buy drugs online."
+      },
+      {
+        "id": "y2314",
+        "text": "Därför tycker jag att föräldrar och skolor måste prata mer med unga om det.",
+        "marked": "Därför tycker ja<s class=\"sil\">g</s> att föräldrar o<s class=\"sil\">ch</s> skolor måste prata mer me<s class=\"sil\">d</s> unga om de<s class=\"sil\">t</s>.",
+        "en": "That’s why I think parents and schools must talk more with young people about it."
+      },
+      {
+        "id": "y2315",
+        "text": "Det borde också finnas mer hjälp för dem som har problem.",
+        "marked": "De<s class=\"sil\">t</s> borde också finnas mer <s class=\"sil\">h</s>jälp för dem som har problem.",
+        "en": "There should also be more help for those who have problems.",
+        "opt": true
+      }
+    ],
+    "titleEn": "Drugs and alcohol in Finland",
+    "questionsEn": [
+      "What do you think about substance abuse in Finland, including alcohol, tobacco and drugs?",
+      "What problems can substance abuse cause?",
+      "What do you think about minors using drugs?"
+    ]
+  },
+  {
+    "id": "a26",
+    "title": "Det är alltid värt att studera.",
+    "questions": [
+      "Varför är det viktigt att studera?",
+      "Vilka saker är bra att studera?",
+      "Världen förändras. Kommer skolan att förändras?"
+    ],
+    "lines": [
+      {
+        "id": "y2316",
+        "text": "Jag håller med, det är alltid värt att studera, även när man är vuxen.",
+        "marked": "Ja<s class=\"sil\">g</s> håller me<s class=\"sil\">d</s>, de<s class=\"sil\">t</s> är alltid värt att studera, även när man är vuxen.",
+        "en": "I agree, it’s always worth studying, even when you are an adult."
+      },
+      {
+        "id": "y2317",
+        "text": "För det första får man ett bättre jobb och en bättre lön.",
+        "marked": "För de<s class=\"sil\">t</s> första får man ett bättre jobb o<s class=\"sil\">ch</s> en bättre lön.",
+        "en": "Firstly, you get a better job and a better salary."
+      },
+      {
+        "id": "y2318",
+        "text": "För det andra förstår man världen och andra människor bättre.",
+        "marked": "För de<s class=\"sil\">t</s> andra förstår man världen o<s class=\"sil\">ch</s> andra människor bättre.",
+        "en": "Secondly, you understand the world and other people better."
+      },
+      {
+        "id": "y2319",
+        "text": "Till exempel studerar jag svenska nu, eftersom jag vill bli finsk medborgare.",
+        "marked": "Till exempel studerar ja<s class=\"sil\">g</s> svenska nu, eftersom ja<s class=\"sil\">g</s> vill bli finsk medborgare.",
+        "en": "For example, I’m studying Swedish now, because I want to become a Finnish citizen."
+      },
+      {
+        "id": "y2320",
+        "text": "Det är svårt, men jag kan redan prata med kollegor och läsa nyheter.",
+        "marked": "De<s class=\"sil\">t</s> är svårt, men ja<s class=\"sil\">g</s> kan redan prata me<s class=\"sil\">d</s> kollegor o<s class=\"sil\">ch</s> läsa nyheter.",
+        "en": "It’s hard, but I can already talk with colleagues and read the news."
+      },
+      {
+        "id": "y2321",
+        "text": "Jag tycker att språk, datorer och ekonomi är bra att studera.",
+        "marked": "Ja<s class=\"sil\">g</s> tycker att språk, datorer o<s class=\"sil\">ch</s> ekonomi är bra att studera.",
+        "en": "I think languages, computers and economics are good to study."
+      },
+      {
+        "id": "y2322",
+        "text": "Världen förändras snabbt, så skolan kommer också att förändras.",
+        "marked": "Världen förändras snabbt, så skolan kommer också att förändras.",
+        "en": "The world changes quickly, so school will also change."
+      },
+      {
+        "id": "y2323",
+        "text": "Eleverna kommer att använda datorer oftare och lära sig mer på nätet.",
+        "marked": "Eleverna kommer att använda datorer oftare o<s class=\"sil\">ch</s> lära si<s class=\"sil\">g</s> mer på nätet.",
+        "en": "Pupils will use computers more often and learn more online."
+      },
+      {
+        "id": "y2324",
+        "text": "Men läraren kommer fortfarande att vara viktig.",
+        "marked": "Men läraren kommer fortfarande att vara vikti<s class=\"sil\">g</s>.",
+        "en": "But the teacher will still be important."
+      },
+      {
+        "id": "y2325",
+        "text": "Därför tycker jag att det aldrig är för sent att studera.",
+        "marked": "Därför tycker ja<s class=\"sil\">g</s> att de<s class=\"sil\">t</s> aldri<s class=\"sil\">g</s> är för sent att studera.",
+        "en": "That’s why I think it’s never too late to study."
+      },
+      {
+        "id": "y2326",
+        "text": "Min pappa började plugga ett nytt språk, när han var sextio år.",
+        "marked": "Min pappa började plugga ett nytt språk, när han var sextio år.",
+        "en": "My dad started studying a new language when he was sixty.",
+        "opt": true
+      }
+    ],
+    "titleEn": "It's always worth studying.",
+    "questionsEn": [
+      "Why is it important to study?",
+      "What subjects are worth studying?",
+      "The world is changing. Will schools change too?"
+    ]
+  },
+  {
+    "id": "a27",
+    "title": "Numera har alla alltid bråttom.",
+    "questions": [
+      "Har människors användning av tiden förändrats? Hur?",
+      "Varför verkar det som om alla har bråttom?",
+      "Vad är nackdelen och fördelen med att ha fullt upp?"
+    ],
+    "lines": [
+      {
+        "id": "y2327",
+        "text": "Jag håller med, i dag har nästan alla bråttom.",
+        "marked": "Ja<s class=\"sil\">g</s> håller me<s class=\"sil\">d</s>, i da<s class=\"sil\">g</s> har nästan alla bråttom.",
+        "en": "I agree, today almost everyone is in a hurry."
+      },
+      {
+        "id": "y2328",
+        "text": "Jag tror att vi använder tiden på ett annat sätt än förr.",
+        "marked": "Ja<s class=\"sil\">g</s> tror att vi använder tiden på ett annat sätt än förr.",
+        "en": "I believe we use our time differently than before."
+      },
+      {
+        "id": "y2329",
+        "text": "Förr hade folk mer tid för familjen, men i dag jobbar vi mycket och har många hobbyer.",
+        "marked": "Förr hade folk mer tid för familjen, men i da<s class=\"sil\">g</s> jobbar vi mycket o<s class=\"sil\">ch</s> har många hobbyer.",
+        "en": "Before, people had more time for the family, but today we work a lot and have many hobbies."
+      },
+      {
+        "id": "y2330",
+        "text": "Det verkar som om alla har bråttom, eftersom telefonen tar mycket tid.",
+        "marked": "De<s class=\"sil\">t</s> verkar som om alla har bråttom, eftersom telefonen tar mycket tid.",
+        "en": "It seems as if everyone is in a hurry, because the phone takes a lot of time."
+      },
+      {
+        "id": "y2331",
+        "text": "Vi vill också göra många saker på en gång.",
+        "marked": "Vi vill också göra många saker på en gång.",
+        "en": "We also want to do many things at once."
+      },
+      {
+        "id": "y2332",
+        "text": "Fördelen med att ha fullt upp är att livet blir spännande, och man lär sig mycket.",
+        "marked": "Fördelen me<s class=\"sil\">d</s> att ha fullt upp är att livet blir spännande, o<s class=\"sil\">ch</s> man lär si<s class=\"sil\">g</s> mycket.",
+        "en": "The advantage of being busy is that life becomes exciting, and you learn a lot."
+      },
+      {
+        "id": "y2333",
+        "text": "Nackdelen är att man blir trött och stressad.",
+        "marked": "Nackdelen är att man blir trött o<s class=\"sil\">ch</s> stressad.",
+        "en": "The disadvantage is that you get tired and stressed."
+      },
+      {
+        "id": "y2334",
+        "text": "Till exempel jobbar jag, pluggar svenska och tränar, så jag har nästan aldrig en ledig kväll.",
+        "marked": "Till exempel jobbar ja<s class=\"sil\">g</s>, pluggar svenska o<s class=\"sil\">ch</s> tränar, så ja<s class=\"sil\">g</s> har nästan aldri<s class=\"sil\">g</s> en ledi<s class=\"sil\">g</s> kväll.",
+        "en": "For example, I work, study Swedish and exercise, so I almost never have a free evening."
+      },
+      {
+        "id": "y2335",
+        "text": "Därför tycker jag att man ibland måste vila och göra ingenting.",
+        "marked": "Därför tycker ja<s class=\"sil\">g</s> att man ibland måste vila o<s class=\"sil\">ch</s> göra ingenting.",
+        "en": "That’s why I think you sometimes have to rest and do nothing."
+      },
+      {
+        "id": "y2336",
+        "text": "På söndagar stänger jag av telefonen i några timmar.",
+        "marked": "På söndagar stänger ja<s class=\"sil\">g</s> a<s class=\"sil\">v</s> telefonen i nå<s class=\"sil\">g</s>ra timmar.",
+        "en": "On Sundays I turn off my phone for a few hours.",
+        "opt": true
+      }
+    ],
+    "titleEn": "Nowadays everyone is always in a hurry.",
+    "questionsEn": [
+      "Has the way people spend their time changed? How?",
+      "Why does everyone seem to be in a hurry?",
+      "What’s the downside and the upside of being busy?"
+    ]
+  },
+  {
+    "id": "a28",
+    "title": "Skoluniformer är bra.",
+    "questions": [
+      "Har ni skoluniform i ditt hemland?",
+      "Vilka är nackdelarna och fördelarna?",
+      "Vilken typ av kläder passar i skolan?"
+    ],
+    "lines": [
+      {
+        "id": "y2337",
+        "text": "Jag håller med, jag tycker att skoluniformer är bra.",
+        "marked": "Ja<s class=\"sil\">g</s> håller me<s class=\"sil\">d</s>, ja<s class=\"sil\">g</s> tycker att skoluniformer är bra.",
+        "en": "I agree, I think school uniforms are good."
+      },
+      {
+        "id": "y2338",
+        "text": "I mitt hemland har nästan alla barn skoluniform, och jag hade också uniform i skolan.",
+        "marked": "I mitt hemland har nästan alla barn skoluniform, o<s class=\"sil\">ch</s> ja<s class=\"sil\">g</s> hade också uniform i skolan.",
+        "en": "In my home country almost all children have a school uniform, and I also had a uniform at school."
+      },
+      {
+        "id": "y2339",
+        "text": "För det första ser alla lika ut, så ingen blir mobbad för sina kläder.",
+        "marked": "För de<s class=\"sil\">t</s> första ser alla lika ut, så ingen blir mobbad för sina kläder.",
+        "en": "Firstly, everyone looks the same, so nobody is bullied for their clothes."
+      },
+      {
+        "id": "y2340",
+        "text": "För det andra är det enkelt på morgonen, eftersom man inte behöver välja kläder.",
+        "marked": "För de<s class=\"sil\">t</s> andra är de<s class=\"sil\">t</s> enkelt på morgonen, eftersom man inte behöver välja kläder.",
+        "en": "Secondly, it’s easy in the morning, because you don’t need to choose clothes."
+      },
+      {
+        "id": "y2341",
+        "text": "Det är också billigare för familjer med lite pengar.",
+        "marked": "De<s class=\"sil\">t</s> är också billigare för familjer me<s class=\"sil\">d</s> lite pengar.",
+        "en": "It’s also cheaper for families with little money."
+      },
+      {
+        "id": "y2342",
+        "text": "Nackdelen är att barnen inte kan visa sin egen stil.",
+        "marked": "Nackdelen är att barnen inte kan visa sin egen stil.",
+        "en": "The disadvantage is that the children can’t show their own style."
+      },
+      {
+        "id": "y2343",
+        "text": "Till exempel ville jag ha egna kläder, när jag var femton år, men jag fick inte.",
+        "marked": "Till exempel ville ja<s class=\"sil\">g</s> ha egna kläder, när ja<s class=\"sil\">g</s> var femton år, men ja<s class=\"sil\">g</s> fick inte.",
+        "en": "For example, I wanted my own clothes when I was fifteen, but I wasn’t allowed."
+      },
+      {
+        "id": "y2344",
+        "text": "I skolan passar enkla och sköna kläder, som man kan leka och sitta i.",
+        "marked": "I skolan passar enkla o<s class=\"sil\">ch</s> sköna kläder, som man kan leka o<s class=\"sil\">ch</s> sitta i.",
+        "en": "At school simple and comfortable clothes fit, ones you can play and sit in."
+      },
+      {
+        "id": "y2345",
+        "text": "Därför tycker jag att fördelarna är större än nackdelarna.",
+        "marked": "Därför tycker ja<s class=\"sil\">g</s> att fördelarna är större än nackdelarna.",
+        "en": "That’s why I think the advantages are bigger than the disadvantages."
+      },
+      {
+        "id": "y2346",
+        "text": "I Finland har barnen egna kläder, och det fungerar också bra.",
+        "marked": "I Finland har barnen egna kläder, o<s class=\"sil\">ch</s> de<s class=\"sil\">t</s> fungerar också bra.",
+        "en": "In Finland children wear their own clothes, and that also works well.",
+        "opt": true
+      }
+    ],
+    "titleEn": "School uniforms are good.",
+    "questionsEn": [
+      "Do you have school uniforms in your home country?",
+      "What are the disadvantages and advantages?",
+      "What kind of clothing is suitable for school?"
+    ]
+  },
+  {
+    "id": "a29",
+    "title": "Barnuppfostran i de nordiska länderna",
+    "questions": [
+      "Finns det skillnader mellan hur barn uppfostras i ditt nuvarande hemland och i ditt förra hemland?",
+      "Vilka är för- och nackdelarna med båda?"
+    ],
+    "lines": [
+      {
+        "id": "y2347",
+        "text": "Jag tycker att det finns stora skillnader mellan Finland och mitt hemland.",
+        "marked": "Ja<s class=\"sil\">g</s> tycker att de<s class=\"sil\">t</s> finns stora skillnader mellan Finland o<s class=\"sil\">ch</s> mitt hemland.",
+        "en": "I think there are big differences between Finland and my home country."
+      },
+      {
+        "id": "y2348",
+        "text": "I Finland är barnen mycket fria, och de går ofta själva till skolan.",
+        "marked": "I Finland är barnen mycket fria, o<s class=\"sil\">ch</s> de går ofta själva till skolan.",
+        "en": "In Finland children are very free, and they often go to school by themselves."
+      },
+      {
+        "id": "y2349",
+        "text": "Fördelen med det är att barnen lär sig att klara sig själva.",
+        "marked": "Fördelen me<s class=\"sil\">d</s> de<s class=\"sil\">t</s> är att barnen lär si<s class=\"sil\">g</s> att klara si<s class=\"sil\">g</s> själva.",
+        "en": "The advantage of that is that children learn to manage by themselves."
+      },
+      {
+        "id": "y2350",
+        "text": "Nackdelen är att en del barn är ensamma mycket, när föräldrarna jobbar.",
+        "marked": "Nackdelen är att en del barn är ensamma mycket, när föräldrarna jobbar.",
+        "en": "The disadvantage is that some children are alone a lot when the parents work."
+      },
+      {
+        "id": "y2351",
+        "text": "I mitt hemland är föräldrarna strängare, och barnen bor hemma länge.",
+        "marked": "I mitt hemland är föräldrarna strängare, o<s class=\"sil\">ch</s> barnen bor hemma länge.",
+        "en": "In my home country parents are stricter, and children live at home for a long time."
+      },
+      {
+        "id": "y2352",
+        "text": "Fördelen är att familjen är nära, och de äldre i familjen hjälper till.",
+        "marked": "Fördelen är att familjen är nära, o<s class=\"sil\">ch</s> de äldre i familjen <s class=\"sil\">h</s>jälper till.",
+        "en": "The advantage is that the family is close, and the older people in the family help out."
+      },
+      {
+        "id": "y2353",
+        "text": "Nackdelen är att barnen inte är så fria.",
+        "marked": "Nackdelen är att barnen inte är så fria.",
+        "en": "The disadvantage is that the children aren’t so free."
+      },
+      {
+        "id": "y2354",
+        "text": "Till exempel cyklade min kollegas son ensam till skolan, när han var sju år.",
+        "marked": "Till exempel cyklade min kollegas son ensam till skolan, när han var sju år.",
+        "en": "For example, my colleague’s son cycled alone to school when he was seven."
+      },
+      {
+        "id": "y2355",
+        "text": "I mitt hemland skulle det vara ovanligt.",
+        "marked": "I mitt hemland skulle de<s class=\"sil\">t</s> vara ovanligt.",
+        "en": "In my home country that would be unusual."
+      },
+      {
+        "id": "y2356",
+        "text": "Därför tycker jag att lite av båda sätten är bäst.",
+        "marked": "Därför tycker ja<s class=\"sil\">g</s> att lite a<s class=\"sil\">v</s> båda sätten är bäst.",
+        "en": "That’s why I think a bit of both ways is best."
+      },
+      {
+        "id": "y2357",
+        "text": "Jag vill att mina barn är fria, men att de har en nära familj.",
+        "marked": "Ja<s class=\"sil\">g</s> vill att mina barn är fria, men att de har en nära familj.",
+        "en": "I want my children to be free, but to have a close family.",
+        "opt": true
+      }
+    ],
+    "titleEn": "Raising children in the Nordic countries",
+    "questionsEn": [
+      "Are there differences in how children are brought up in the country where you live now and the one where you used to live?",
+      "What are the advantages and disadvantages of each approach?"
+    ]
+  },
+  {
+    "id": "a30",
+    "title": "Finland behöver mer arbetskraft från utlandet.",
+    "questions": [
+      "Hur kan Finland locka fler människor att arbeta här?",
+      "Vilken typ av jobb behöver Finland fler människor för?",
+      "Vilka är problemen med att anställa personer direkt från utlandet?"
+    ],
+    "lines": [
+      {
+        "id": "y2358",
+        "text": "Jag håller med, Finland behöver fler arbetare från utlandet.",
+        "marked": "Ja<s class=\"sil\">g</s> håller me<s class=\"sil\">d</s>, Finland behöver fler arbetare från utlandet.",
+        "en": "I agree, Finland needs more workers from abroad."
+      },
+      {
+        "id": "y2359",
+        "text": "För det första blir många finländare gamla, och många slutar snart jobba.",
+        "marked": "För de<s class=\"sil\">t</s> första blir många finländare gamla, o<s class=\"sil\">ch</s> många slutar snart jobba.",
+        "en": "Firstly, many Finns are getting old, and many will soon stop working."
+      },
+      {
+        "id": "y2360",
+        "text": "För det andra behövs fler människor i vården, i restauranger och inom IT.",
+        "marked": "För de<s class=\"sil\">t</s> andra behövs fler människor i vården, i restauranger o<s class=\"sil\">ch</s> inom IT.",
+        "en": "Secondly, more people are needed in healthcare, in restaurants and in IT."
+      },
+      {
+        "id": "y2361",
+        "text": "Finland kan locka fler människor med bra löner, gratis språkkurser och hjälp med bostad.",
+        "marked": "Finland kan locka fler människor me<s class=\"sil\">d</s> bra löner, gratis språkkurser o<s class=\"sil\">ch</s> <s class=\"sil\">h</s>jälp me<s class=\"sil\">d</s> bostad.",
+        "en": "Finland can attract more people with good salaries, free language courses and help with housing."
+      },
+      {
+        "id": "y2362",
+        "text": "Det är också viktigt att familjen kan komma med.",
+        "marked": "De<s class=\"sil\">t</s> är också vikti<s class=\"sil\">g</s>t att familjen kan komma me<s class=\"sil\">d</s>.",
+        "en": "It’s also important that the family can come too."
+      },
+      {
+        "id": "y2363",
+        "text": "Ett problem är språket, eftersom finska och svenska är svåra språk.",
+        "marked": "Ett problem är språket, eftersom finska o<s class=\"sil\">ch</s> svenska är svåra språk.",
+        "en": "One problem is the language, because Finnish and Swedish are difficult languages."
+      },
+      {
+        "id": "y2364",
+        "text": "Ett annat problem är att papper och examen från utlandet inte alltid gäller här.",
+        "marked": "Ett annat problem är att papper o<s class=\"sil\">ch</s> examen från utlandet inte alltid gäller här.",
+        "en": "Another problem is that papers and degrees from abroad aren’t always valid here."
+      },
+      {
+        "id": "y2365",
+        "text": "Till exempel har min vän en examen som sjuksköterska, men han fick inte jobba som det i Finland.",
+        "marked": "Till exempel har min vän en examen som sjuksköterska, men han fick inte jobba som de<s class=\"sil\">t</s> i Finland.",
+        "en": "For example, my friend has a nursing degree, but he wasn’t allowed to work as one in Finland."
+      },
+      {
+        "id": "y2366",
+        "text": "Därför tycker jag att arbetsgivarna och staten måste hjälpa mer.",
+        "marked": "Därför tycker ja<s class=\"sil\">g</s> att arbetsgivarna o<s class=\"sil\">ch</s> staten måste <s class=\"sil\">h</s>jälpa mer.",
+        "en": "That’s why I think employers and the state must help more."
+      },
+      {
+        "id": "y2367",
+        "text": "Om man trivs här, stannar man också längre.",
+        "marked": "Om man trivs här, stannar man också längre.",
+        "en": "If you’re happy here, you also stay longer.",
+        "opt": true
+      }
+    ],
+    "titleEn": "Finland needs more workers from abroad.",
+    "questionsEn": [
+      "How can Finland attract more people to work here?",
+      "What kinds of jobs does Finland need more people for?",
+      "What problems come with hiring people directly from abroad?"
+    ]
+  },
+  {
+    "id": "a31",
+    "title": "De nordiska länderna är bra turistmål.",
+    "questions": [
+      "Vad finns det att se i de nordiska länderna för turister?",
+      "Till vem skulle du rekommendera de nordiska länderna? Varför?",
+      "Finns det tillräckligt många turister här? Varför/varför inte?"
+    ],
+    "lines": [
+      {
+        "id": "y2368",
+        "text": "Jag håller med, de nordiska länderna är bra turistmål.",
+        "marked": "Ja<s class=\"sil\">g</s> håller me<s class=\"sil\">d</s>, de nordiska länderna är bra turistmål.",
+        "en": "I agree, the Nordic countries are good tourist destinations."
+      },
+      {
+        "id": "y2369",
+        "text": "Turister kan se fantastisk natur, till exempel skogar, sjöar, havet och norrsken.",
+        "marked": "Turister kan se fantastisk natur, till exempel skogar, sjöar, havet o<s class=\"sil\">ch</s> norrsken.",
+        "en": "Tourists can see fantastic nature, for example forests, lakes, the sea and the northern lights."
+      },
+      {
+        "id": "y2370",
+        "text": "Det finns också fina städer, som Helsingfors, Stockholm och Köpenhamn.",
+        "marked": "De<s class=\"sil\">t</s> finns också fina städer, som Helsingfors, Stockholm o<s class=\"sil\">ch</s> Köpenhamn.",
+        "en": "There are also nice cities, like Helsinki, Stockholm and Copenhagen."
+      },
+      {
+        "id": "y2371",
+        "text": "Jag skulle rekommendera Norden till familjer och till människor som älskar natur.",
+        "marked": "Ja<s class=\"sil\">g</s> skulle rekommendera Norden till familjer o<s class=\"sil\">ch</s> till människor som älskar natur.",
+        "en": "I would recommend the Nordic countries to families and to people who love nature."
+      },
+      {
+        "id": "y2372",
+        "text": "För det första är det lugnt och säkert här.",
+        "marked": "För de<s class=\"sil\">t</s> första är de<s class=\"sil\">t</s> lugnt o<s class=\"sil\">ch</s> säkert här.",
+        "en": "Firstly, it’s calm and safe here."
+      },
+      {
+        "id": "y2373",
+        "text": "För det andra är det ljust nästan hela natten på sommaren.",
+        "marked": "För de<s class=\"sil\">t</s> andra är de<s class=\"sil\">t</s> <s class=\"sil\">l</s>just nästan hela natten på sommaren.",
+        "en": "Secondly, it’s light almost all night in summer."
+      },
+      {
+        "id": "y2374",
+        "text": "Till exempel besökte min bror Lappland förra vintern, och han såg norrsken för första gången.",
+        "marked": "Till exempel besökte min bror Lappland förra vintern, o<s class=\"sil\">ch</s> han såg norrsken för första gången.",
+        "en": "For example, my brother visited Lapland last winter, and he saw the northern lights for the first time."
+      },
+      {
+        "id": "y2375",
+        "text": "Men jag tror inte att det finns tillräckligt många turister här, eftersom resan och hotellen är dyra.",
+        "marked": "Men ja<s class=\"sil\">g</s> tror inte att de<s class=\"sil\">t</s> finns tillräckligt många turister här, eftersom resan o<s class=\"sil\">ch</s> hotellen är dyra.",
+        "en": "But I don’t think there are enough tourists here, because the trip and the hotels are expensive."
+      },
+      {
+        "id": "y2376",
+        "text": "Därför tycker jag att resor till Norden borde vara billigare.",
+        "marked": "Därför tycker ja<s class=\"sil\">g</s> att resor till Norden borde vara billigare.",
+        "en": "That’s why I think trips to the Nordic countries should be cheaper."
+      },
+      {
+        "id": "y2377",
+        "text": "Många vet inte heller hur vackert det är här.",
+        "marked": "Många vet inte heller hur vackert de<s class=\"sil\">t</s> är här.",
+        "en": "Many people also don’t know how beautiful it is here.",
+        "opt": true
+      }
+    ],
+    "titleEn": "The Nordic countries are good destinations.",
+    "questionsEn": [
+      "What is there for tourists to see in the Nordic countries?",
+      "Who would you recommend the Nordic countries to? Why?",
+      "Are there enough tourists here? Why or why not?"
+    ]
+  },
+  {
+    "id": "a32",
+    "title": "Föräldrarna måste kontrollera barnens internet.",
+    "questions": [
+      "Vad kan barn göra på internet?",
+      "Kan internet vara farligt för barn? På vilket sätt?",
+      "Vilka är fördelarna och nackdelarna med internet för barn?"
+    ],
+    "lines": [
+      {
+        "id": "y2378",
+        "text": "Jag håller med, föräldrarna måste kontrollera barnens internet.",
+        "marked": "Ja<s class=\"sil\">g</s> håller me<s class=\"sil\">d</s>, föräldrarna måste kontrollera barnens internet.",
+        "en": "I agree, parents must control their children’s internet."
+      },
+      {
+        "id": "y2379",
+        "text": "Barn kan spela spel, titta på filmer, prata med vänner och lära sig nya saker.",
+        "marked": "Barn kan spela spel, titta på filmer, prata me<s class=\"sil\">d</s> vänner o<s class=\"sil\">ch</s> lära si<s class=\"sil\">g</s> nya saker.",
+        "en": "Children can play games, watch films, talk to friends and learn new things."
+      },
+      {
+        "id": "y2380",
+        "text": "Fördelen med internet är att barn kan hitta information till skolan.",
+        "marked": "Fördelen me<s class=\"sil\">d</s> internet är att barn kan hitta information till skolan.",
+        "en": "The advantage of the internet is that children can find information for school."
+      },
+      {
+        "id": "y2381",
+        "text": "De kan också lära sig språk och spela spel som tränar huvudet.",
+        "marked": "De kan också lära si<s class=\"sil\">g</s> språk o<s class=\"sil\">ch</s> spela spel som tränar huvudet.",
+        "en": "They can also learn languages and play games that train the brain."
+      },
+      {
+        "id": "y2382",
+        "text": "Men internet kan vara farligt för barn på flera sätt.",
+        "marked": "Men internet kan vara farli<s class=\"sil\">g</s>t för barn på flera sätt.",
+        "en": "But the internet can be dangerous for children in several ways."
+      },
+      {
+        "id": "y2383",
+        "text": "Till exempel kan en främling fråga ett barn var det bor.",
+        "marked": "Till exempel kan en främling fråga ett barn var de<s class=\"sil\">t</s> bor.",
+        "en": "For example, a stranger can ask a child where it lives."
+      },
+      {
+        "id": "y2384",
+        "text": "Nackdelen är att barn sitter för mycket vid datorn och är för lite ute.",
+        "marked": "Nackdelen är att barn sitter för mycket vid datorn o<s class=\"sil\">ch</s> är för lite ute.",
+        "en": "The disadvantage is that children sit too much at the computer and are outside too little."
+      },
+      {
+        "id": "y2385",
+        "text": "Min väns son spelar på datorn i fem timmar varje dag.",
+        "marked": "Min väns son spelar på datorn i fem timmar varje da<s class=\"sil\">g</s>.",
+        "en": "My friend’s son plays on the computer for five hours every day."
+      },
+      {
+        "id": "y2386",
+        "text": "Därför tycker jag att föräldrar ska prata med barnen och bestämma regler.",
+        "marked": "Därför tycker ja<s class=\"sil\">g</s> att föräldrar ska prata me<s class=\"sil\">d</s> barnen o<s class=\"sil\">ch</s> bestämma regler.",
+        "en": "That’s why I think parents should talk with their children and decide on rules."
+      },
+      {
+        "id": "y2387",
+        "text": "Kanske är två timmar om dagen lagom.",
+        "marked": "Kanske är två timmar om dagen lagom.",
+        "en": "Maybe two hours a day is about right."
+      },
+      {
+        "id": "y2388",
+        "text": "Föräldrarna kan också använda internet tillsammans med barnen.",
+        "marked": "Föräldrarna kan också använda internet tillsammans me<s class=\"sil\">d</s> barnen.",
+        "en": "Parents can also use the internet together with their children.",
+        "opt": true
+      }
+    ],
+    "titleEn": "Parents must control children's internet use.",
+    "questionsEn": [
+      "What can children do online?",
+      "Can the internet be dangerous for children? In what ways?",
+      "What are the advantages and disadvantages of the internet for children?"
+    ]
+  },
+  {
+    "id": "a33",
+    "title": "Konsten i mitt nya land",
+    "questions": [
+      "Vilken typ av konst gillar du? Varför?",
+      "Följer du aktivt konstvärlden?",
+      "Hur skiljer sig finsk konst från konsten i ditt hemland?"
+    ],
+    "lines": [
+      {
+        "id": "y2389",
+        "text": "Jag gillar musik och film mest, eftersom de gör mig glad och lugn.",
+        "marked": "Ja<s class=\"sil\">g</s> gillar musik o<s class=\"sil\">ch</s> film mest, eftersom de gör mi<s class=\"sil\">g</s> glad o<s class=\"sil\">ch</s> lugn.",
+        "en": "I like music and film most, because they make me happy and calm."
+      },
+      {
+        "id": "y2390",
+        "text": "För det första kan jag lyssna på musik överallt, till exempel på bussen.",
+        "marked": "För de<s class=\"sil\">t</s> första kan ja<s class=\"sil\">g</s> lyssna på musik överallt, till exempel på bussen.",
+        "en": "Firstly, I can listen to music everywhere, for example on the bus."
+      },
+      {
+        "id": "y2391",
+        "text": "För det andra lär jag mig svenska, när jag tittar på svenska filmer.",
+        "marked": "För de<s class=\"sil\">t</s> andra lär ja<s class=\"sil\">g</s> mi<s class=\"sil\">g</s> svenska, när ja<s class=\"sil\">g</s> tittar på svenska filmer.",
+        "en": "Secondly, I learn Swedish when I watch Swedish films."
+      },
+      {
+        "id": "y2392",
+        "text": "Jag följer inte konstvärlden så aktivt, men ibland går jag på museum.",
+        "marked": "Ja<s class=\"sil\">g</s> följer inte konstvärlden så aktivt, men ibland går ja<s class=\"sil\">g</s> på museum.",
+        "en": "I don’t follow the art world very actively, but sometimes I go to a museum."
+      },
+      {
+        "id": "y2393",
+        "text": "Till exempel var jag på Ateneum i Helsingfors förra året med en kollega.",
+        "marked": "Till exempel var ja<s class=\"sil\">g</s> på Ateneum i Helsingfors förra året me<s class=\"sil\">d</s> en kollega.",
+        "en": "For example, I was at the Ateneum in Helsinki last year with a colleague."
+      },
+      {
+        "id": "y2394",
+        "text": "Finsk konst visar ofta naturen, till exempel skogar, sjöar och snö.",
+        "marked": "Finsk konst visar ofta naturen, till exempel skogar, sjöar o<s class=\"sil\">ch</s> snö.",
+        "en": "Finnish art often shows nature, for example forests, lakes and snow."
+      },
+      {
+        "id": "y2395",
+        "text": "Färgerna är ofta lugna, och tavlorna är enkla.",
+        "marked": "Färgerna är ofta lugna, o<s class=\"sil\">ch</s> tavlorna är enkla.",
+        "en": "The colours are often calm, and the paintings are simple."
+      },
+      {
+        "id": "y2396",
+        "text": "I mitt hemland har konsten fler färger, och den handlar ofta om tro och historia.",
+        "marked": "I mitt hemland har konsten fler färger, o<s class=\"sil\">ch</s> den handlar ofta om tro o<s class=\"sil\">ch</s> historia.",
+        "en": "In my home country art has more colours, and it’s often about faith and history."
+      },
+      {
+        "id": "y2397",
+        "text": "Därför tycker jag att båda är vackra, men på olika sätt.",
+        "marked": "Därför tycker ja<s class=\"sil\">g</s> att båda är vackra, men på olika sätt.",
+        "en": "That’s why I think both are beautiful, but in different ways."
+      },
+      {
+        "id": "y2398",
+        "text": "Jag vill gärna gå på en konsert i Helsingfors i vår.",
+        "marked": "Ja<s class=\"sil\">g</s> vill gärna gå på en konsert i Helsingfors i vår.",
+        "en": "I’d like to go to a concert in Helsinki this spring.",
+        "opt": true
+      }
+    ],
+    "titleEn": "Art in my new country",
+    "questionsEn": [
+      "What kind of art do you like? Why?",
+      "Do you actively follow the art world?",
+      "How does Finnish art differ from art in your home country?"
+    ]
+  },
+  {
+    "id": "a34",
+    "title": "Barnet ska själv bestämma vad det gör.",
+    "questions": [
+      "Tror du att ditt barn kan göra vad det vill? Varför/varför inte?",
+      "Vad tycker du är en bra hobby för ett barn? Varför?",
+      "Kan en hobby vara skadlig?"
+    ],
+    "lines": [
+      {
+        "id": "y2399",
+        "text": "Jag håller delvis med, barnet ska få välja mycket själv, men inte allt.",
+        "marked": "Ja<s class=\"sil\">g</s> håller delvis me<s class=\"sil\">d</s>, barnet ska få välja mycket själv, men inte allt.",
+        "en": "I partly agree, the child should be allowed to choose a lot itself, but not everything."
+      },
+      {
+        "id": "y2400",
+        "text": "Mitt barn kan inte göra vad det vill, eftersom barn inte alltid vet vad som är bra.",
+        "marked": "Mitt barn kan inte göra va<s class=\"sil\">d</s> de<s class=\"sil\">t</s> vill, eftersom barn inte alltid vet va<s class=\"sil\">d</s> som är bra.",
+        "en": "My child can’t do whatever it wants, because children don’t always know what’s good."
+      },
+      {
+        "id": "y2401",
+        "text": "För det första måste föräldrarna bestämma om sömn, mat och skola.",
+        "marked": "För de<s class=\"sil\">t</s> första måste föräldrarna bestämma om sömn, mat o<s class=\"sil\">ch</s> skola.",
+        "en": "Firstly, parents must decide about sleep, food and school."
+      },
+      {
+        "id": "y2402",
+        "text": "För det andra blir en hobby roligare, om barnet själv får välja den.",
+        "marked": "För de<s class=\"sil\">t</s> andra blir en hobby roligare, om barnet själv får välja den.",
+        "en": "Secondly, a hobby becomes more fun if the child gets to choose it."
+      },
+      {
+        "id": "y2403",
+        "text": "Jag tycker att fotboll eller musik är bra hobbyer för ett barn.",
+        "marked": "Ja<s class=\"sil\">g</s> tycker att fotboll eller musik är bra hobbyer för ett barn.",
+        "en": "I think football or music are good hobbies for a child."
+      },
+      {
+        "id": "y2404",
+        "text": "Barnet tränar, träffar vänner och lär sig att samarbeta.",
+        "marked": "Barnet tränar, träffar vänner o<s class=\"sil\">ch</s> lär si<s class=\"sil\">g</s> att samarbeta.",
+        "en": "The child exercises, meets friends and learns to cooperate."
+      },
+      {
+        "id": "y2405",
+        "text": "Men en hobby kan också vara skadlig, till exempel för mycket spel på datorn eller för hård träning.",
+        "marked": "Men en hobby kan också vara skadlig, till exempel för mycket spel på datorn eller för hård träning.",
+        "en": "But a hobby can also be harmful, for example too much gaming on the computer or too hard training."
+      },
+      {
+        "id": "y2406",
+        "text": "Till exempel spelade jag fotboll varje dag, när jag var liten, och jag fick många vänner.",
+        "marked": "Till exempel spelade ja<s class=\"sil\">g</s> fotboll varje da<s class=\"sil\">g</s>, när ja<s class=\"sil\">g</s> var liten, o<s class=\"sil\">ch</s> ja<s class=\"sil\">g</s> fick många vänner.",
+        "en": "For example, I played football every day when I was little, and I made many friends."
+      },
+      {
+        "id": "y2407",
+        "text": "Därför tycker jag att barnet bestämmer, men föräldrarna hjälper till.",
+        "marked": "Därför tycker ja<s class=\"sil\">g</s> att barnet bestämmer, men föräldrarna <s class=\"sil\">h</s>jälper till.",
+        "en": "That’s why I think the child decides, but the parents help."
+      },
+      {
+        "id": "y2408",
+        "text": "Det är också viktigt att barnet har tid att vila.",
+        "marked": "De<s class=\"sil\">t</s> är också vikti<s class=\"sil\">g</s>t att barnet har tid att vila.",
+        "en": "It’s also important that the child has time to rest.",
+        "opt": true
+      }
+    ],
+    "titleEn": "Children should decide what they do.",
+    "questionsEn": [
+      "Do you think your child can do whatever they want? Why or why not?",
+      "What do you think is a good hobby for a child? Why?",
+      "Can a hobby be harmful?"
+    ]
+  },
+  {
+    "id": "a35",
+    "title": "Mitt nuvarande hemland är inte jämställt.",
+    "questions": [
+      "Hur märks jämlikhet och ojämlikhet i Finland?",
+      "Vilka är jämlika?",
+      "På vilket sätt är landet inte jämställt?"
+    ],
+    "lines": [
+      {
+        "id": "y2409",
+        "text": "Jag håller inte med, jag tycker att Finland är ett ganska jämställt land.",
+        "marked": "Ja<s class=\"sil\">g</s> håller inte me<s class=\"sil\">d</s>, ja<s class=\"sil\">g</s> tycker att Finland är ett ganska jämställt land.",
+        "en": "I disagree, I think Finland is quite an equal country."
+      },
+      {
+        "id": "y2410",
+        "text": "För det första jobbar både kvinnor och män, och pappor tar också hand om barnen.",
+        "marked": "För de<s class=\"sil\">t</s> första jobbar både kvinnor o<s class=\"sil\">ch</s> män, o<s class=\"sil\">ch</s> pappor tar också hand om barnen.",
+        "en": "Firstly, both women and men work, and fathers also take care of the children."
+      },
+      {
+        "id": "y2411",
+        "text": "För det andra är många politiker kvinnor, och flickor och pojkar går i samma skolor.",
+        "marked": "För de<s class=\"sil\">t</s> andra är många politiker kvinnor, o<s class=\"sil\">ch</s> flickor o<s class=\"sil\">ch</s> pojkar går i samma skolor.",
+        "en": "Secondly, many politicians are women, and girls and boys go to the same schools."
+      },
+      {
+        "id": "y2412",
+        "text": "Jämlikhet märks också i vardagen, eftersom män lagar mat och städar hemma.",
+        "marked": "Jämlikhet märks också i vardagen, eftersom män lagar mat o<s class=\"sil\">ch</s> städar hemma.",
+        "en": "Equality is also visible in everyday life, because men cook and clean at home."
+      },
+      {
+        "id": "y2413",
+        "text": "Till exempel är min chef en kvinna, och på mitt kontor får alla samma lön för samma jobb.",
+        "marked": "Till exempel är min chef en kvinna, o<s class=\"sil\">ch</s> på mitt kontor får alla samma lön för samma jobb.",
+        "en": "For example, my boss is a woman, and at my office everyone gets the same salary for the same job."
+      },
+      {
+        "id": "y2414",
+        "text": "Men Finland är inte helt jämställt.",
+        "marked": "Men Finland är inte helt jämställt.",
+        "en": "But Finland isn’t completely equal."
+      },
+      {
+        "id": "y2415",
+        "text": "Kvinnor tjänar ofta lite mindre än män, och det finns få kvinnor i vissa jobb.",
+        "marked": "Kvinnor tjänar ofta lite mindre än män, o<s class=\"sil\">ch</s> de<s class=\"sil\">t</s> finns få kvinnor i vissa jobb.",
+        "en": "Women often earn a little less than men, and there are few women in some jobs."
+      },
+      {
+        "id": "y2416",
+        "text": "Invandrare har också svårare att hitta jobb.",
+        "marked": "Invandrare har också svårare att hitta jobb.",
+        "en": "Immigrants also find it harder to find a job."
+      },
+      {
+        "id": "y2417",
+        "text": "Därför tycker jag att Finland är jämställt, men det finns problem kvar.",
+        "marked": "Därför tycker ja<s class=\"sil\">g</s> att Finland är jämställt, men de<s class=\"sil\">t</s> finns problem kvar.",
+        "en": "That’s why I think Finland is equal, but there are problems left."
+      },
+      {
+        "id": "y2418",
+        "text": "Jag tror att det blir bättre i framtiden.",
+        "marked": "Ja<s class=\"sil\">g</s> tror att de<s class=\"sil\">t</s> blir bättre i framtiden.",
+        "en": "I think it will get better in the future.",
+        "opt": true
+      }
+    ],
+    "titleEn": "My current home country isn't equal.",
+    "questionsEn": [
+      "How do equality and inequality show up in Finland?",
+      "Who is treated equally?",
+      "In what ways is there gender inequality in the country?"
+    ]
+  },
+  {
+    "id": "a36",
+    "title": "Människor bryr sig inte om varandra nuförtiden.",
+    "questions": [
+      "Hjälper människor varandra i dag? Varför/varför inte?",
+      "Var det annorlunda förr?"
+    ],
+    "lines": [
+      {
+        "id": "y2419",
+        "text": "Jag håller inte med, jag tycker att många människor fortfarande hjälper varandra.",
+        "marked": "Ja<s class=\"sil\">g</s> håller inte me<s class=\"sil\">d</s>, ja<s class=\"sil\">g</s> tycker att många människor fortfarande <s class=\"sil\">h</s>jälper varandra.",
+        "en": "I disagree, I think many people still help each other."
+      },
+      {
+        "id": "y2420",
+        "text": "För det första hjälper folk ofta till, när någon har problem på gatan.",
+        "marked": "För de<s class=\"sil\">t</s> första <s class=\"sil\">h</s>jälper folk ofta till, när nå<s class=\"sil\">go</s>n har problem på gatan.",
+        "en": "Firstly, people often help when someone has a problem on the street."
+      },
+      {
+        "id": "y2421",
+        "text": "För det andra hjälper många till på nätet, till exempel med pengar eller råd.",
+        "marked": "För de<s class=\"sil\">t</s> andra <s class=\"sil\">h</s>jälper många till på nätet, till exempel me<s class=\"sil\">d</s> pengar eller råd.",
+        "en": "Secondly, many people help online, for example with money or advice."
+      },
+      {
+        "id": "y2449",
+        "text": "Jag tror att folk hjälper andra för att de vet hur det känns att behöva hjälp.",
+        "marked": "Ja<s class=\"sil\">g</s> tror att folk <s class=\"sil\">h</s>jälper andra för att de vet hur de<s class=\"sil\">t</s> känns att behöva <s class=\"sil\">h</s>jälp.",
+        "en": "I think people help others because they know how it feels to need help."
+      },
+      {
+        "id": "y2422",
+        "text": "Till exempel föll jag med cykeln förra vintern, och tre personer stannade och hjälpte mig.",
+        "marked": "Till exempel föll ja<s class=\"sil\">g</s> me<s class=\"sil\">d</s> cykeln förra vintern, o<s class=\"sil\">ch</s> tre personer stannade o<s class=\"sil\">ch</s> <s class=\"sil\">h</s>jälpte mi<s class=\"sil\">g</s>.",
+        "en": "For example, I fell off my bike last winter, and three people stopped and helped me."
+      },
+      {
+        "id": "y2423",
+        "text": "Men folk är ofta upptagna, och vi tittar mycket på våra telefoner.",
+        "marked": "Men folk är ofta upptagna, o<s class=\"sil\">ch</s> vi tittar mycket på våra telefoner.",
+        "en": "But people are often busy, and we look at our phones a lot."
+      },
+      {
+        "id": "y2424",
+        "text": "Då ser vi inte alltid, när någon behöver hjälp.",
+        "marked": "Då ser vi inte alltid, när nå<s class=\"sil\">go</s>n behöver <s class=\"sil\">h</s>jälp.",
+        "en": "Then we don’t always see when someone needs help."
+      },
+      {
+        "id": "y2425",
+        "text": "Förr var det lite annorlunda, för man pratade mer med grannarna.",
+        "marked": "Förr var de<s class=\"sil\">t</s> lite annorlunda, för man pratade mer me<s class=\"sil\">d</s> grannarna.",
+        "en": "In the past it was a bit different, because people talked more with their neighbours."
+      },
+      {
+        "id": "y2427",
+        "text": "Därför tycker jag att folk bryr sig, men de har mindre tid.",
+        "marked": "Därför tycker ja<s class=\"sil\">g</s> att folk bryr si<s class=\"sil\">g</s>, men de har mindre tid.",
+        "en": "That’s why I think people care, but they have less time."
+      },
+      {
+        "id": "y2428",
+        "text": "Jag försöker alltid säga hej till mina grannar.",
+        "marked": "Ja<s class=\"sil\">g</s> försöker alltid säga hej till mina grannar.",
+        "en": "I always try to say hello to my neighbours.",
+        "opt": true
+      }
+    ],
+    "titleEn": "People don't care about each other nowadays.",
+    "questionsEn": [
+      "Do people help each other today? Why or why not?",
+      "Was it different in the past?"
+    ]
+  },
+  {
+    "id": "a37",
+    "title": "För få invandrare i politiken",
+    "questions": [
+      "Vilka frågor kan invandrare hjälpa till med i politiken?",
+      "Varför bör invandrare delta mer aktivt i politiken?"
+    ],
+    "lines": [
+      {
+        "id": "y2429",
+        "text": "Jag håller med, det finns för få invandrare i politiken i Finland.",
+        "marked": "Ja<s class=\"sil\">g</s> håller me<s class=\"sil\">d</s>, de<s class=\"sil\">t</s> finns för få invandrare i politiken i Finland.",
+        "en": "I agree, there are too few immigrants in politics in Finland."
+      },
+      {
+        "id": "y2430",
+        "text": "Invandrare kan hjälpa till med frågor om jobb, språkkurser och skola.",
+        "marked": "Invandrare kan <s class=\"sil\">h</s>jälpa till me<s class=\"sil\">d</s> frågor om jobb, språkkurser o<s class=\"sil\">ch</s> skola.",
+        "en": "Immigrants can help with issues about jobs, language courses and school."
+      },
+      {
+        "id": "y2431",
+        "text": "De kan också hjälpa till med frågor om lägenheter och familjer.",
+        "marked": "De kan också <s class=\"sil\">h</s>jälpa till me<s class=\"sil\">d</s> frågor om lägenheter o<s class=\"sil\">ch</s> familjer.",
+        "en": "They can also help with issues about flats and families."
+      },
+      {
+        "id": "y2432",
+        "text": "För det första förstår invandrare andra invandrare och deras problem.",
+        "marked": "För de<s class=\"sil\">t</s> första förstår invandrare andra invandrare o<s class=\"sil\">ch</s> deras problem.",
+        "en": "Firstly, immigrants understand other immigrants and their problems."
+      },
+      {
+        "id": "y2433",
+        "text": "För det andra är det viktigt att alla röster hörs i ett land.",
+        "marked": "För de<s class=\"sil\">t</s> andra är de<s class=\"sil\">t</s> vikti<s class=\"sil\">g</s>t att alla röster hörs i ett land.",
+        "en": "Secondly, it’s important that all voices are heard in a country."
+      },
+      {
+        "id": "y2434",
+        "text": "Om invandrare är med i politiken, känner de sig mer hemma i samhället.",
+        "marked": "Om invandrare är me<s class=\"sil\">d</s> i politiken, känner de si<s class=\"sil\">g</s> mer hemma i samhället.",
+        "en": "If immigrants take part in politics, they feel more at home in society."
+      },
+      {
+        "id": "y2435",
+        "text": "Många vet inte hur politiken fungerar här.",
+        "marked": "Många vet inte hur politiken fungerar här.",
+        "en": "Many don’t know how politics works here."
+      },
+      {
+        "id": "y2436",
+        "text": "Till exempel röstade jag för första gången i Esbo, och det kändes viktigt.",
+        "marked": "Till exempel röstade ja<s class=\"sil\">g</s> för första gången i Esbo, o<s class=\"sil\">ch</s> de<s class=\"sil\">t</s> kändes vikti<s class=\"sil\">g</s>t.",
+        "en": "For example, I voted for the first time in Espoo, and it felt important."
+      },
+      {
+        "id": "y2437",
+        "text": "Därför tycker jag att fler invandrare borde rösta, och några kan bli politiker.",
+        "marked": "Därför tycker ja<s class=\"sil\">g</s> att fler invandrare borde rösta, o<s class=\"sil\">ch</s> nå<s class=\"sil\">g</s>ra kan bli politiker.",
+        "en": "That’s why I think more immigrants should vote, and some can become politicians."
+      },
+      {
+        "id": "y2438",
+        "text": "Jag vill själv lära mig mer om politiken i Finland.",
+        "marked": "Ja<s class=\"sil\">g</s> vill själv lära mi<s class=\"sil\">g</s> mer om politiken i Finland.",
+        "en": "I want to learn more about politics in Finland myself.",
+        "opt": true
+      }
+    ],
+    "titleEn": "Too few immigrants in politics",
+    "questionsEn": [
+      "What political issues can immigrants help with?",
+      "Why should immigrants take a more active part in politics?"
+    ]
+  },
+  {
+    "id": "a38",
+    "title": "Skatterna är för höga.",
+    "questions": [
+      "Vad tycker du om skatterna i Finland?",
+      "Hur är skatterna i Finland jämfört med i ditt gamla hemland?"
+    ],
+    "lines": [
+      {
+        "id": "y2439",
+        "text": "Jag håller delvis med, skatterna i Finland är höga, men de är inte för höga.",
+        "marked": "Ja<s class=\"sil\">g</s> håller delvis me<s class=\"sil\">d</s>, skatterna i Finland är höga, men de är inte för höga.",
+        "en": "I partly agree, taxes in Finland are high, but they aren’t too high."
+      },
+      {
+        "id": "y2440",
+        "text": "För det första får vi mycket tillbaka för skatterna.",
+        "marked": "För de<s class=\"sil\">t</s> första får vi mycket tillbaka för skatterna.",
+        "en": "Firstly, we get a lot back for our taxes."
+      },
+      {
+        "id": "y2441",
+        "text": "Skolan är gratis, sjukvården är billig, och vägarna och bussarna är bra.",
+        "marked": "Skolan är gratis, sjukvården är billi<s class=\"sil\">g</s>, o<s class=\"sil\">ch</s> vägarna o<s class=\"sil\">ch</s> bussarna är bra.",
+        "en": "School is free, healthcare is cheap, and the roads and buses are good."
+      },
+      {
+        "id": "y2442",
+        "text": "För det andra hjälper skatterna människor som är sjuka eller inte har jobb.",
+        "marked": "För de<s class=\"sil\">t</s> andra <s class=\"sil\">h</s>jälper skatterna människor som är sjuka eller inte har jobb.",
+        "en": "Secondly, taxes help people who are ill or don’t have a job."
+      },
+      {
+        "id": "y2443",
+        "text": "Till exempel betalar jag mycket skatt på min lön, men jag vet vad pengarna går till.",
+        "marked": "Till exempel betalar ja<s class=\"sil\">g</s> mycket skatt på min lön, men ja<s class=\"sil\">g</s> vet va<s class=\"sil\">d</s> pengarna går till.",
+        "en": "For example, I pay a lot of tax on my salary, but I know what the money goes to."
+      },
+      {
+        "id": "y2444",
+        "text": "I mitt hemland är skatterna lägre, men där får man mindre hjälp av staten.",
+        "marked": "I mitt hemland är skatterna lägre, men där får man mindre <s class=\"sil\">h</s>jälp a<s class=\"sil\">v</s> staten.",
+        "en": "In my home country taxes are lower, but there you get less help from the state."
+      },
+      {
+        "id": "y2445",
+        "text": "Man måste ofta betala själv för skola och läkare.",
+        "marked": "Man måste ofta betala själv för skola o<s class=\"sil\">ch</s> läkare.",
+        "en": "You often have to pay yourself for school and doctors."
+      },
+      {
+        "id": "y2446",
+        "text": "Många människor betalar inte heller skatt.",
+        "marked": "Många människor betalar inte heller skatt.",
+        "en": "Many people don’t pay tax either."
+      },
+      {
+        "id": "y2447",
+        "text": "Därför tycker jag att skatterna är okej, men staten måste använda pengarna på ett bra sätt.",
+        "marked": "Därför tycker ja<s class=\"sil\">g</s> att skatterna är okej, men staten måste använda pengarna på ett bra sätt.",
+        "en": "That’s why I think taxes are okay, but the state must use the money well."
+      },
+      {
+        "id": "y2448",
+        "text": "Ibland tycker jag att skatten på mat och alkohol är för hög.",
+        "marked": "Ibland tycker ja<s class=\"sil\">g</s> att skatten på mat o<s class=\"sil\">ch</s> alkohol är för hög.",
+        "en": "Sometimes I think the tax on food and alcohol is too high.",
+        "opt": true
+      }
+    ],
+    "titleEn": "Taxes are too high.",
+    "questionsEn": [
+      "What do you think of taxes in Finland?",
+      "How do taxes in Finland compare with those in your former home country?"
+    ]
   }
 ];

@@ -17,7 +17,7 @@ class TalaPlayer {
       }
       if (task.prompt) add(task.prompt,0,'prompt',0);
       task.lines.forEach((line,position)=>{
-        if (line.speaker && line.speaker!=='Du') turn++;
+        if (line.speaker && (position===0 || line.speaker!=='Du')) turn++;
         const index=line.speaker ? turn : position;
         add(line,index,'main',position);
         for (const alt of line.alternatives || []) add(alt,index,'alternative',position);

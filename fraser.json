@@ -4229,74 +4229,75 @@
    "en": "Swedish parties are boring.",
    "items": [
     {
-     "id": "y912",
-     "no": 692,
-     "sv": "Nej, jag håller inte med.",
-     "h": "Nej, ja<s class=\"sil\">g</s> håller inte me<s class=\"sil\">d</s>.",
-     "en": "No, I don't agree."
+     "id": "y2164",
+     "no": 1,
+     "sv": "Jag håller inte med, jag tycker att fester i Finland är trevliga.",
+     "h": "Ja<s class=\"sil\">g</s> håller inte me<s class=\"sil\">d</s>, ja<s class=\"sil\">g</s> tycker att fester i Finland är trevliga.",
+     "en": "I disagree, I think parties in Finland are nice."
     },
     {
-     "id": "y913",
-     "no": 693,
-     "sv": "Jag tycker att fester i Finland är trevliga.",
-     "h": "Ja<s class=\"sil\">g</s> tycker att fester i Finland är trevliga.",
-     "en": "I think parties in Finland are nice."
+     "id": "y2165",
+     "no": 2,
+     "sv": "På en finländsk fest äter man god mat, dricker kaffe och pratar med varandra.",
+     "h": "På en finländsk fest äter man go<s class=\"sil\">d</s> mat, dricker kaffe o<s class=\"sil\">ch</s> pratar me<s class=\"sil\">d</s> varandra.",
+     "en": "At a Finnish party you eat good food, drink coffee and talk to each other."
     },
     {
-     "id": "y914",
-     "no": 694,
-     "sv": "Man äter god mat och pratar.",
-     "h": "Man äter go<s class=\"sil\">d</s> mat o<s class=\"sil\">ch</s> pratar.",
-     "en": "You eat good food and talk."
+     "id": "y2166",
+     "no": 3,
+     "sv": "På sommaren grillar man ofta, och ibland går man i bastu tillsammans.",
+     "h": "På sommaren grillar man ofta, o<s class=\"sil\">ch</s> ibland går man i bastu tillsammans.",
+     "en": "In summer people often have a barbecue, and sometimes they go to the sauna together."
     },
     {
-     "id": "y915",
-     "no": 695,
-     "sv": "Ibland bastar man också.",
-     "h": "Ibland bastar man också.",
-     "en": "Sometimes you have a sauna too."
+     "id": "y2167",
+     "no": 4,
+     "sv": "För det första är fester här lugna, så man kan prata och lära känna nya människor.",
+     "h": "För de<s class=\"sil\">t</s> första är fester här lugna, så man kan prata o<s class=\"sil\">ch</s> lära känna nya människor.",
+     "en": "Firstly, parties here are calm, so you can talk and get to know new people."
     },
     {
-     "id": "y916",
-     "no": 696,
-     "sv": "I början är folk lite tysta.",
-     "h": "I början är folk lite tysta.",
-     "en": "At first people are a bit quiet."
+     "id": "y2168",
+     "no": 5,
+     "sv": "För det andra är folk tysta i början, men efter en stund blir det roligt.",
+     "h": "För de<s class=\"sil\">t</s> andra är folk tysta i början, men efter en stund blir de<s class=\"sil\">t</s> roli<s class=\"sil\">g</s>t.",
+     "en": "Secondly, people are quiet at the start, but after a while it gets fun."
     },
     {
-     "id": "y917",
-     "no": 697,
-     "sv": "Men sedan blir det roligt.",
-     "h": "Men se<s class=\"sil\">da</s>n blir de<s class=\"sil\">t</s> roli<s class=\"sil\">g</s>t.",
-     "en": "But then it gets fun."
+     "id": "y2169",
+     "no": 6,
+     "sv": "Till exempel var jag på en fest hos en kollega förra sommaren.",
+     "h": "Till exempel var ja<s class=\"sil\">g</s> på en fest hos en kollega förra sommaren.",
+     "en": "For example, I was at a party at a colleague’s place last summer."
     },
     {
-     "id": "y918",
-     "no": 698,
-     "sv": "I mitt hemland dansar man mer.",
-     "h": "I mitt hemland dansar man mer.",
-     "en": "In my home country people dance more."
+     "id": "y2170",
+     "no": 7,
+     "sv": "Vi grillade, spelade spel och gick i bastu vid sjön, och det var mycket trevligt.",
+     "h": "Vi grillade, spelade spel o<s class=\"sil\">ch</s> gick i bastu vid sjön, o<s class=\"sil\">ch</s> de<s class=\"sil\">t</s> var mycket trevli<s class=\"sil\">g</s>t.",
+     "en": "We had a barbecue, played games and went to the sauna by the lake, and it was very nice."
     },
     {
-     "id": "y919",
-     "no": 699,
-     "sv": "Båda sätten är bra.",
-     "h": "Båda sätten är bra.",
-     "en": "Both ways are good."
+     "id": "y2171",
+     "no": 8,
+     "sv": "Men i mitt hemland dansar man mer, och musiken är högre.",
+     "h": "Men i mitt hemland dansar man mer, o<s class=\"sil\">ch</s> musiken är högre.",
+     "en": "But in my home country people dance more, and the music is louder."
     },
     {
-     "id": "y920",
-     "no": 700,
-     "sv": "Så jag tycker inte att de är tråkiga.",
-     "h": "Så ja<s class=\"sil\">g</s> tycker inte att de är tråki<s class=\"sil\">g</s>a.",
-     "en": "So I don't think they are boring."
+     "id": "y2172",
+     "no": 9,
+     "sv": "Därför tycker jag att finländska fester inte är tråkiga, de är bara lugnare.",
+     "h": "Därför tycker ja<s class=\"sil\">g</s> att finländska fester inte är tråki<s class=\"sil\">g</s>a, de är bara lugnare.",
+     "en": "That’s why I think Finnish parties aren’t boring, they’re just calmer."
     },
     {
-     "id": "y921",
-     "no": 701,
-     "sv": "Det var min åsikt.",
-     "h": "De<s class=\"sil\">t</s> var min åsikt.",
-     "en": "That was my opinion."
+     "id": "y2173",
+     "no": 10,
+     "sv": "Jag tycker om båda sätten att fira.",
+     "h": "Ja<s class=\"sil\">g</s> tycker om båda sätten att fira.",
+     "en": "I like both ways of celebrating.",
+     "opt": true
     }
    ],
    "q": [
@@ -4312,74 +4313,75 @@
    "en": "You mustn't forget birthdays.",
    "items": [
     {
-     "id": "y922",
-     "no": 702,
-     "sv": "Ja, jag håller med.",
-     "h": "Ja, ja<s class=\"sil\">g</s> håller me<s class=\"sil\">d</s>.",
-     "en": "Yes, I agree."
+     "id": "y2174",
+     "no": 1,
+     "sv": "Jag håller med, födelsedagar är viktiga för mig.",
+     "h": "Ja<s class=\"sil\">g</s> håller me<s class=\"sil\">d</s>, födelsedagar är vikti<s class=\"sil\">g</s>a för mi<s class=\"sil\">g</s>.",
+     "en": "I agree, birthdays are important to me."
     },
     {
-     "id": "y923",
-     "no": 703,
-     "sv": "Födelsedagar är viktiga för mig.",
-     "h": "Födelsedagar är vikti<s class=\"sil\">g</s>a för mi<s class=\"sil\">g</s>.",
-     "en": "Birthdays are important to me."
+     "id": "y2175",
+     "no": 2,
+     "sv": "För det första visar man att man tänker på människor som man tycker om.",
+     "h": "För de<s class=\"sil\">t</s> första visar man att man tänker på människor som man tycker om.",
+     "en": "Firstly, you show that you think about people you like."
     },
     {
-     "id": "y924",
-     "no": 704,
-     "sv": "Då visar man att man bryr sig.",
-     "h": "Då visar man att man bryr si<s class=\"sil\">g</s>.",
-     "en": "Then you show that you care."
+     "id": "y2176",
+     "no": 3,
+     "sv": "För det andra blir alla glada, när någon kommer ihåg deras dag.",
+     "h": "För de<s class=\"sil\">t</s> andra blir alla glada, när nå<s class=\"sil\">go</s>n kommer ihåg deras da<s class=\"sil\">g</s>.",
+     "en": "Secondly, everyone becomes happy when someone remembers their day."
     },
     {
-     "id": "y925",
-     "no": 705,
-     "sv": "Jag glömmer aldrig min mammas födelsedag.",
-     "h": "Ja<s class=\"sil\">g</s> glömmer aldri<s class=\"sil\">g</s> min mammas födelsedag.",
-     "en": "I never forget my mum's birthday."
+     "id": "y2177",
+     "no": 4,
+     "sv": "Jag glömmer aldrig min mammas födelsedag, eftersom hon är den viktigaste personen i mitt liv.",
+     "h": "Ja<s class=\"sil\">g</s> glömmer aldri<s class=\"sil\">g</s> min mammas födelsedag, eftersom hon är den viktigaste personen i mitt liv.",
+     "en": "I never forget my mother’s birthday, because she is the most important person in my life."
     },
     {
-     "id": "y926",
-     "no": 706,
-     "sv": "Jag ringer henne alltid på morgonen.",
-     "h": "Ja<s class=\"sil\">g</s> ringer henne alltid på morgonen.",
-     "en": "I always call her in the morning."
+     "id": "y2178",
+     "no": 5,
+     "sv": "Till exempel ringer jag henne alltid tidigt på morgonen och sjunger för henne.",
+     "h": "Till exempel ringer ja<s class=\"sil\">g</s> henne alltid tidi<s class=\"sil\">g</s>t på morgonen o<s class=\"sil\">ch</s> sjunger för henne.",
+     "en": "For example, I always call her early in the morning and sing for her."
     },
     {
-     "id": "y927",
-     "no": 707,
-     "sv": "Jag köper ofta blommor eller choklad.",
-     "h": "Ja<s class=\"sil\">g</s> köper ofta blommor eller choklad.",
-     "en": "I often buy flowers or chocolate."
+     "id": "y2179",
+     "no": 6,
+     "sv": "Till mina nära och kära köper jag ofta blommor, choklad eller en bra bok.",
+     "h": "Till mina nära o<s class=\"sil\">ch</s> kära köper ja<s class=\"sil\">g</s> ofta blommor, choklad eller en bra bok.",
+     "en": "For my loved ones I often buy flowers, chocolate or a good book."
     },
     {
-     "id": "y928",
-     "no": 708,
-     "sv": "Ibland lagar jag en god middag.",
-     "h": "Ibland lagar ja<s class=\"sil\">g</s> en go<s class=\"sil\">d</s> middag.",
-     "en": "Sometimes I cook a nice dinner."
+     "id": "y2180",
+     "no": 7,
+     "sv": "Ibland lagar jag en god middag i stället för att köpa något.",
+     "h": "Ibland lagar ja<s class=\"sil\">g</s> en go<s class=\"sil\">d</s> middag i stället för att köpa nå<s class=\"sil\">go</s>t.",
+     "en": "Sometimes I cook a nice dinner instead of buying something."
     },
     {
-     "id": "y929",
-     "no": 709,
-     "sv": "Presenten behöver inte vara dyr.",
-     "h": "Presenten behöver inte vara dyr.",
-     "en": "The present doesn't have to be expensive."
+     "id": "y2181",
+     "no": 8,
+     "sv": "Men presenten behöver inte vara dyr.",
+     "h": "Men presenten behöver inte vara dyr.",
+     "en": "But the present doesn’t need to be expensive."
     },
     {
-     "id": "y930",
-     "no": 710,
-     "sv": "Det viktigaste är att man kommer ihåg.",
-     "h": "De<s class=\"sil\">t</s> viktigaste är att man kommer ihåg.",
-     "en": "The most important thing is to remember."
+     "id": "y2182",
+     "no": 9,
+     "sv": "Därför tycker jag att det viktigaste är att man kommer ihåg dagen och visar att man bryr sig.",
+     "h": "Därför tycker ja<s class=\"sil\">g</s> att de<s class=\"sil\">t</s> viktigaste är att man kommer ihåg dagen o<s class=\"sil\">ch</s> visar att man bryr si<s class=\"sil\">g</s>.",
+     "en": "That’s why I think the most important thing is that you remember the day and show that you care."
     },
     {
-     "id": "y931",
-     "no": 711,
-     "sv": "Det var min åsikt.",
-     "h": "De<s class=\"sil\">t</s> var min åsikt.",
-     "en": "That was my opinion."
+     "id": "y2183",
+     "no": 10,
+     "sv": "Jag har alla födelsedagar i kalendern i telefonen.",
+     "h": "Ja<s class=\"sil\">g</s> har alla födelsedagar i kalendern i telefonen.",
+     "en": "I have all the birthdays in the calendar on my phone.",
+     "opt": true
     }
    ],
    "q": [
@@ -4395,74 +4397,75 @@
    "en": "A good relationship takes work.",
    "items": [
     {
-     "id": "y932",
-     "no": 712,
-     "sv": "Ja, jag håller med.",
-     "h": "Ja, ja<s class=\"sil\">g</s> håller me<s class=\"sil\">d</s>.",
-     "en": "Yes, I agree."
+     "id": "y2184",
+     "no": 1,
+     "sv": "Jag håller med, ett bra förhållande kräver arbete varje dag.",
+     "h": "Ja<s class=\"sil\">g</s> håller me<s class=\"sil\">d</s>, ett bra förhållande kräver arbete varje da<s class=\"sil\">g</s>.",
+     "en": "I agree, a good relationship needs work every day."
     },
     {
-     "id": "y933",
-     "no": 713,
-     "sv": "Ett bra förhållande kräver mycket arbete.",
-     "h": "Ett bra förhållande kräver mycket arbete.",
-     "en": "A good relationship takes a lot of work."
+     "id": "y2185",
+     "no": 2,
+     "sv": "Ett bra förhållande är när två personer litar på varandra och kan prata om allt.",
+     "h": "Ett bra förhållande är när två personer litar på varandra o<s class=\"sil\">ch</s> kan prata om allt.",
+     "en": "A good relationship is when two people trust each other and can talk about everything."
     },
     {
-     "id": "y934",
-     "no": 714,
-     "sv": "Man måste prata och lyssna.",
-     "h": "Man måste prata o<s class=\"sil\">ch</s> lyssna.",
-     "en": "You have to talk and listen."
+     "id": "y2186",
+     "no": 3,
+     "sv": "För det första måste man lyssna och vara ärlig, även när det är svårt.",
+     "h": "För de<s class=\"sil\">t</s> första måste man lyssna o<s class=\"sil\">ch</s> vara ärlig, även när de<s class=\"sil\">t</s> är svårt.",
+     "en": "Firstly, you have to listen and be honest, even when it’s difficult."
     },
     {
-     "id": "y935",
-     "no": 715,
-     "sv": "Man måste också vara ärlig.",
-     "h": "Man måste också vara ärlig.",
-     "en": "You also have to be honest."
+     "id": "y2187",
+     "no": 4,
+     "sv": "För det andra är det viktigt att göra saker tillsammans, till exempel laga mat eller resa.",
+     "h": "För de<s class=\"sil\">t</s> andra är de<s class=\"sil\">t</s> vikti<s class=\"sil\">g</s>t att göra saker tillsammans, till exempel laga mat eller resa.",
+     "en": "Secondly, it’s important to do things together, for example cook or travel."
     },
     {
-     "id": "y936",
-     "no": 716,
-     "sv": "Det är viktigt att göra saker tillsammans.",
-     "h": "De<s class=\"sil\">t</s> är vikti<s class=\"sil\">g</s>t att göra saker tillsammans.",
-     "en": "It's important to do things together."
+     "id": "y2188",
+     "no": 5,
+     "sv": "Man måste också säga förlåt, när man har gjort fel.",
+     "h": "Man måste också säga förlåt, när man har <s class=\"sil\">g</s>jort fel.",
+     "en": "You also have to say sorry when you have done something wrong."
     },
     {
-     "id": "y937",
-     "no": 717,
-     "sv": "Till exempel laga mat eller resa.",
-     "h": "Till exempel laga mat eller resa.",
-     "en": "For example cooking or travelling."
+     "id": "y2189",
+     "no": 6,
+     "sv": "Den ideala partnern är snäll, rolig och lugn.",
+     "h": "Den ideala partnern är snäll, rolig o<s class=\"sil\">ch</s> lugn.",
+     "en": "The ideal partner is kind, funny and calm."
     },
     {
-     "id": "y938",
-     "no": 718,
-     "sv": "En bra partner är snäll och rolig.",
-     "h": "En bra partner är snäll o<s class=\"sil\">ch</s> rolig.",
-     "en": "A good partner is kind and funny."
+     "id": "y2190",
+     "no": 7,
+     "sv": "Jag önskar att min partner lyssnar på mig och hjälper mig med mina drömmar.",
+     "h": "Ja<s class=\"sil\">g</s> önskar att min partner lyssnar på mi<s class=\"sil\">g</s> o<s class=\"sil\">ch</s> <s class=\"sil\">h</s>jälper mi<s class=\"sil\">g</s> me<s class=\"sil\">d</s> mina drömmar.",
+     "en": "I wish that my partner listens to me and helps me with my dreams."
     },
     {
-     "id": "y939",
-     "no": 719,
-     "sv": "Jag vill ha en partner som respekterar mig.",
-     "h": "Ja<s class=\"sil\">g</s> vill ha en partner som respekterar mi<s class=\"sil\">g</s>.",
-     "en": "I want a partner who respects me."
+     "id": "y2191",
+     "no": 8,
+     "sv": "Till exempel har mina föräldrar varit gifta i trettio år, och de pratar fortfarande varje kväll.",
+     "h": "Till exempel har mina föräldrar varit gifta i tretti<s class=\"sil\">o</s> år, o<s class=\"sil\">ch</s> de pratar fortfarande varje kväll.",
+     "en": "For example, my parents have been married for thirty years, and they still talk every evening."
     },
     {
-     "id": "y940",
-     "no": 720,
-     "sv": "Så ja, man måste jobba med förhållandet.",
-     "h": "Så ja, man måste jobba me<s class=\"sil\">d</s> förhållandet.",
-     "en": "So yes, you have to work on the relationship."
+     "id": "y2192",
+     "no": 9,
+     "sv": "Därför tycker jag att kärlek inte är nog, man måste också jobba för förhållandet.",
+     "h": "Därför tycker ja<s class=\"sil\">g</s> att kärlek inte är nog, man måste också jobba för förhållandet.",
+     "en": "That’s why I think love isn’t enough, you also have to work for the relationship."
     },
     {
-     "id": "y941",
-     "no": 721,
-     "sv": "Det var min åsikt.",
-     "h": "De<s class=\"sil\">t</s> var min åsikt.",
-     "en": "That was my opinion."
+     "id": "y2193",
+     "no": 10,
+     "sv": "Små saker, som en kopp kaffe på morgonen, är också viktiga.",
+     "h": "Små saker, som en kopp kaffe på morgonen, är också vikti<s class=\"sil\">g</s>a.",
+     "en": "Small things, like a cup of coffee in the morning, are also important.",
+     "opt": true
     }
    ],
    "q": [
@@ -4478,74 +4481,75 @@
    "en": "Happiness is a personal choice.",
    "items": [
     {
-     "id": "y942",
-     "no": 722,
-     "sv": "Jag håller delvis med.",
-     "h": "Ja<s class=\"sil\">g</s> håller delvis me<s class=\"sil\">d</s>.",
-     "en": "I partly agree."
+     "id": "y2194",
+     "no": 1,
+     "sv": "Jag håller delvis med, man kan påverka sin lycka ganska mycket själv.",
+     "h": "Ja<s class=\"sil\">g</s> håller delvis me<s class=\"sil\">d</s>, man kan påverka sin lycka ganska mycket själv.",
+     "en": "I partly agree, you can influence your happiness quite a lot yourself."
     },
     {
-     "id": "y943",
-     "no": 723,
-     "sv": "Man kan påverka mycket själv.",
-     "h": "Man kan påverka mycket själv.",
-     "en": "You can influence a lot yourself."
+     "id": "y2195",
+     "no": 2,
+     "sv": "För det första kan man välja hur man tänker, och man kan träffa vänner och träna.",
+     "h": "För de<s class=\"sil\">t</s> första kan man välja hur man tänker, o<s class=\"sil\">ch</s> man kan träffa vänner o<s class=\"sil\">ch</s> träna.",
+     "en": "Firstly, you can choose how you think, and you can meet friends and exercise."
     },
     {
-     "id": "y944",
-     "no": 724,
-     "sv": "Till exempel kan man tänka positivt.",
-     "h": "Till exempel kan man tänka positivt.",
-     "en": "For example you can think positively."
+     "id": "y2196",
+     "no": 3,
+     "sv": "För det andra kan man göra saker som man tycker om, till exempel en hobby.",
+     "h": "För de<s class=\"sil\">t</s> andra kan man göra saker som man tycker om, till exempel en hobby.",
+     "en": "Secondly, you can do things you like, for example a hobby."
     },
     {
-     "id": "y945",
-     "no": 725,
-     "sv": "Man kan träffa vänner och röra på sig.",
-     "h": "Man kan träffa vänner o<s class=\"sil\">ch</s> röra på si<s class=\"sil\">g</s>.",
-     "en": "You can meet friends and move about."
+     "id": "y2197",
+     "no": 4,
+     "sv": "Men man kan inte ändra allt, till exempel en sjukdom eller dålig ekonomi.",
+     "h": "Men man kan inte ändra allt, till exempel en sjukdom eller dåli<s class=\"sil\">g</s> ekonomi.",
+     "en": "But you can’t change everything, for example an illness or bad finances."
     },
     {
-     "id": "y946",
-     "no": 726,
-     "sv": "Men man kan inte ändra allt.",
-     "h": "Men man kan inte ändra allt.",
-     "en": "But you can't change everything."
+     "id": "y2198",
+     "no": 5,
+     "sv": "Det är också svårt, när någon i familjen dör.",
+     "h": "De<s class=\"sil\">t</s> är också svårt, när nå<s class=\"sil\">go</s>n i familjen dör.",
+     "en": "It’s also hard when someone in the family dies."
     },
     {
-     "id": "y947",
-     "no": 727,
-     "sv": "Sjukdom eller dålig ekonomi är svårt.",
-     "h": "Sjukdom eller dåli<s class=\"sil\">g</s> ekonomi är svårt.",
-     "en": "Illness or bad finances are hard."
+     "id": "y2199",
+     "no": 6,
+     "sv": "Jag tror att positivt tänkande kan förändra en person, eftersom man blir gladare och starkare.",
+     "h": "Ja<s class=\"sil\">g</s> tror att positivt tänkande kan förändra en person, eftersom man blir gladare o<s class=\"sil\">ch</s> starkare.",
+     "en": "I believe positive thinking can change a person, because you become happier and stronger."
     },
     {
-     "id": "y948",
-     "no": 728,
-     "sv": "Jag tror att positivt tänkande hjälper.",
-     "h": "Ja<s class=\"sil\">g</s> tror att positivt tänkande <s class=\"sil\">h</s>jälper.",
-     "en": "I believe positive thinking helps."
+     "id": "y2200",
+     "no": 7,
+     "sv": "Till exempel var min första vinter i Finland mörk och svår.",
+     "h": "Till exempel var min första vinter i Finland mörk o<s class=\"sil\">ch</s> svår.",
+     "en": "For example, my first winter in Finland was dark and hard."
     },
     {
-     "id": "y949",
-     "no": 729,
-     "sv": "Man blir gladare och starkare.",
-     "h": "Man blir gladare o<s class=\"sil\">ch</s> starkare.",
-     "en": "You become happier and stronger."
+     "id": "y2201",
+     "no": 8,
+     "sv": "Då började jag tänka på tre bra saker varje kväll, och jag mådde bättre.",
+     "h": "Då började ja<s class=\"sil\">g</s> tänka på tre bra saker varje kväll, o<s class=\"sil\">ch</s> ja<s class=\"sil\">g</s> mådde bättre.",
+     "en": "Then I started thinking about three good things every evening, and I felt better."
     },
     {
-     "id": "y950",
-     "no": 730,
-     "sv": "Så lycka är delvis ett val.",
-     "h": "Så lycka är delvis ett val.",
-     "en": "So happiness is partly a choice."
+     "id": "y2202",
+     "no": 9,
+     "sv": "Därför tycker jag att lycka delvis är ett val, men inte helt.",
+     "h": "Därför tycker ja<s class=\"sil\">g</s> att lycka delvis är ett val, men inte helt.",
+     "en": "That’s why I think happiness is partly a choice, but not completely."
     },
     {
-     "id": "y951",
-     "no": 731,
-     "sv": "Det var min åsikt.",
-     "h": "De<s class=\"sil\">t</s> var min åsikt.",
-     "en": "That was my opinion."
+     "id": "y2203",
+     "no": 10,
+     "sv": "Ibland behöver man hjälp från andra, och det är okej.",
+     "h": "Ibland behöver man <s class=\"sil\">h</s>jälp från andra, o<s class=\"sil\">ch</s> de<s class=\"sil\">t</s> är okej.",
+     "en": "Sometimes you need help from others, and that’s okay.",
+     "opt": true
     }
    ],
    "q": [
@@ -4561,74 +4565,75 @@
    "en": "Function is more important than fashion.",
    "items": [
     {
-     "id": "y952",
-     "no": 732,
-     "sv": "Ja, jag håller med.",
-     "h": "Ja, ja<s class=\"sil\">g</s> håller me<s class=\"sil\">d</s>.",
-     "en": "Yes, I agree."
+     "id": "y2204",
+     "no": 1,
+     "sv": "Jag håller med, för mig är komfort viktigare än stil.",
+     "h": "Ja<s class=\"sil\">g</s> håller me<s class=\"sil\">d</s>, för mi<s class=\"sil\">g</s> är komfort viktigare än stil.",
+     "en": "I agree, for me comfort is more important than style."
     },
     {
-     "id": "y953",
-     "no": 733,
-     "sv": "För mig är komfort viktigast.",
-     "h": "För mi<s class=\"sil\">g</s> är komfort viktigast.",
-     "en": "For me comfort is the most important."
+     "id": "y2205",
+     "no": 2,
+     "sv": "För det första är vintern i Finland lång och kall, så kläderna måste vara varma.",
+     "h": "För de<s class=\"sil\">t</s> första är vintern i Finland lång o<s class=\"sil\">ch</s> kall, så kläderna måste vara varma.",
+     "en": "Firstly, the winter in Finland is long and cold, so clothes must be warm."
     },
     {
-     "id": "y954",
-     "no": 734,
-     "sv": "Kläderna ska vara sköna och varma.",
-     "h": "Kläderna ska vara sköna o<s class=\"sil\">ch</s> varma.",
-     "en": "Clothes should be comfortable and warm."
+     "id": "y2206",
+     "no": 3,
+     "sv": "För det andra cyklar och går jag mycket, och då vill jag ha sköna kläder.",
+     "h": "För de<s class=\"sil\">t</s> andra cyklar o<s class=\"sil\">ch</s> går ja<s class=\"sil\">g</s> mycket, o<s class=\"sil\">ch</s> då vill ja<s class=\"sil\">g</s> ha sköna kläder.",
+     "en": "Secondly, I cycle and walk a lot, and then I want comfortable clothes."
     },
     {
-     "id": "y955",
-     "no": 735,
-     "sv": "I Finland är vintern lång och kall.",
-     "h": "I Finland är vintern lång o<s class=\"sil\">ch</s> kall.",
-     "en": "In Finland winter is long and cold."
+     "id": "y2207",
+     "no": 4,
+     "sv": "När jag köper nya kläder, tittar jag på hur bra de är och på priset.",
+     "h": "När ja<s class=\"sil\">g</s> köper nya kläder, tittar ja<s class=\"sil\">g</s> på hur bra de är o<s class=\"sil\">ch</s> på priset.",
+     "en": "When I buy new clothes, I look at how good they are and at the price."
     },
     {
-     "id": "y956",
-     "no": 736,
-     "sv": "När jag köper kläder tittar jag på kvaliteten.",
-     "h": "När ja<s class=\"sil\">g</s> köper kläder tittar ja<s class=\"sil\">g</s> på kvaliteten.",
-     "en": "When I buy clothes I look at the quality."
+     "id": "y2208",
+     "no": 5,
+     "sv": "Kläderna ska hålla länge, och de ska vara lätta att ta hand om.",
+     "h": "Kläderna ska hålla länge, o<s class=\"sil\">ch</s> de ska vara lätta att ta hand om.",
+     "en": "The clothes should last a long time, and they should be easy to take care of."
     },
     {
-     "id": "y957",
-     "no": 737,
-     "sv": "Priset är också viktigt.",
-     "h": "Priset är också vikti<s class=\"sil\">g</s>t.",
-     "en": "The price is also important."
+     "id": "y2209",
+     "no": 6,
+     "sv": "Men man kan också se bra ut på vintern.",
+     "h": "Men man kan också se bra ut på vintern.",
+     "en": "But you can also look good in winter."
     },
     {
-     "id": "y958",
-     "no": 738,
-     "sv": "Men man kan se bra ut på vintern.",
-     "h": "Men man kan se bra ut på vintern.",
-     "en": "But you can look good in winter."
+     "id": "y2210",
+     "no": 7,
+     "sv": "Till exempel har jag en fin svart jacka, en varm mössa och bra skor.",
+     "h": "Till exempel har ja<s class=\"sil\">g</s> en fin svart jacka, en varm mössa o<s class=\"sil\">ch</s> bra skor.",
+     "en": "For example, I have a nice black jacket, a warm hat and good shoes."
     },
     {
-     "id": "y959",
-     "no": 739,
-     "sv": "Till exempel med en fin jacka och en mössa.",
-     "h": "Till exempel me<s class=\"sil\">d</s> en fin jacka o<s class=\"sil\">ch</s> en mössa.",
-     "en": "For example with a nice jacket and a hat."
+     "id": "y2211",
+     "no": 8,
+     "sv": "Med en mössa och en jacka i samma färg ser man snygg ut.",
+     "h": "Me<s class=\"sil\">d</s> en mössa o<s class=\"sil\">ch</s> en jacka i samma färg ser man snygg ut.",
+     "en": "With a hat and a jacket in the same colour you look smart."
     },
     {
-     "id": "y960",
-     "no": 740,
-     "sv": "Så funktion först, och sedan stil.",
-     "h": "Så funktion först, o<s class=\"sil\">ch</s> se<s class=\"sil\">da</s>n stil.",
-     "en": "So function first, and then style."
+     "id": "y2212",
+     "no": 9,
+     "sv": "Därför tycker jag att kläderna ska vara sköna först, och sedan snygga.",
+     "h": "Därför tycker ja<s class=\"sil\">g</s> att kläderna ska vara sköna först, o<s class=\"sil\">ch</s> se<s class=\"sil\">da</s>n snygga.",
+     "en": "That’s why I think clothes should be comfortable first, and then nice-looking."
     },
     {
-     "id": "y961",
-     "no": 741,
-     "sv": "Det var min åsikt.",
-     "h": "De<s class=\"sil\">t</s> var min åsikt.",
-     "en": "That was my opinion."
+     "id": "y2213",
+     "no": 10,
+     "sv": "Jag köper gärna en dyr jacka, om den håller i tio år.",
+     "h": "Ja<s class=\"sil\">g</s> köper gärna en dyr jacka, om den håller i tio år.",
+     "en": "I’m happy to buy an expensive jacket if it lasts ten years.",
+     "opt": true
     }
    ],
    "q": [
@@ -4644,74 +4649,75 @@
    "en": "Finns don't know how to dress.",
    "items": [
     {
-     "id": "y962",
-     "no": 742,
-     "sv": "Nej, jag håller inte med.",
-     "h": "Nej, ja<s class=\"sil\">g</s> håller inte me<s class=\"sil\">d</s>.",
-     "en": "No, I don't agree."
+     "id": "y2214",
+     "no": 1,
+     "sv": "Jag håller inte med, jag tycker att finländarna klär sig bra.",
+     "h": "Ja<s class=\"sil\">g</s> håller inte me<s class=\"sil\">d</s>, ja<s class=\"sil\">g</s> tycker att finländarna klär si<s class=\"sil\">g</s> bra.",
+     "en": "I disagree, I think Finns dress well."
     },
     {
-     "id": "y963",
-     "no": 743,
-     "sv": "Finländarna klär sig praktiskt.",
-     "h": "Finländarna klär si<s class=\"sil\">g</s> praktiskt.",
-     "en": "Finns dress practically."
+     "id": "y2215",
+     "no": 2,
+     "sv": "Finländarna klär sig enkelt och varmt, och de har ofta mörka kläder.",
+     "h": "Finländarna klär si<s class=\"sil\">g</s> enkelt o<s class=\"sil\">ch</s> varmt, o<s class=\"sil\">ch</s> de har ofta mörka kläder.",
+     "en": "Finns dress simply and warmly, and they often have dark clothes."
     },
     {
-     "id": "y964",
-     "no": 744,
-     "sv": "De har ofta mörka och enkla kläder.",
-     "h": "De har ofta mörka o<s class=\"sil\">ch</s> enkla kläder.",
-     "en": "They often have dark and simple clothes."
+     "id": "y2216",
+     "no": 3,
+     "sv": "För det första är det kallt här, så varma kläder är viktigare än mode.",
+     "h": "För de<s class=\"sil\">t</s> första är de<s class=\"sil\">t</s> kallt här, så varma kläder är viktigare än mode.",
+     "en": "Firstly, it’s cold here, so warm clothes are more important than fashion."
     },
     {
-     "id": "y965",
-     "no": 745,
-     "sv": "Det är bra när det är kallt.",
-     "h": "De<s class=\"sil\">t</s> är bra när de<s class=\"sil\">t</s> är kallt.",
-     "en": "That's good when it's cold."
+     "id": "y2217",
+     "no": 4,
+     "sv": "För det andra köper många finländare bra kläder som håller länge.",
+     "h": "För de<s class=\"sil\">t</s> andra köper många finländare bra kläder som håller länge.",
+     "en": "Secondly, many Finns buy good clothes that last a long time."
     },
     {
-     "id": "y966",
-     "no": 746,
-     "sv": "I mitt hemland har man fler färger.",
-     "h": "I mitt hemland har man fler färger.",
-     "en": "In my home country people have more colours."
+     "id": "y2218",
+     "no": 5,
+     "sv": "Jämfört med andra länder använder finländarna inte så många färger.",
+     "h": "Jämfört me<s class=\"sil\">d</s> andra länder använder finländarna inte så många färger.",
+     "en": "Compared with other countries, Finns don’t use so many colours."
     },
     {
-     "id": "y967",
-     "no": 747,
-     "sv": "Jag tycker att italienare klär sig stiligast.",
-     "h": "Ja<s class=\"sil\">g</s> tycker att italienare klär si<s class=\"sil\">g</s> stiligast.",
-     "en": "I think Italians dress the most stylishly."
+     "id": "y2219",
+     "no": 6,
+     "sv": "Till exempel har folk i mitt hemland mer färg, och kvinnorna har ofta långa klänningar.",
+     "h": "Till exempel har folk i mitt hemland mer färg, o<s class=\"sil\">ch</s> kvinnorna har ofta långa klänningar.",
+     "en": "For example, people in my home country have more colour, and the women often have long dresses."
     },
     {
-     "id": "y968",
-     "no": 748,
-     "sv": "De älskar mode.",
-     "h": "De älskar mode.",
-     "en": "They love fashion."
+     "id": "y2220",
+     "no": 7,
+     "sv": "Jag tycker att italienare klär sig stiligast, eftersom de älskar mode och vackra skor.",
+     "h": "Ja<s class=\"sil\">g</s> tycker att italienare klär si<s class=\"sil\">g</s> stiligast, eftersom de älskar mode o<s class=\"sil\">ch</s> vackra skor.",
+     "en": "I think Italians dress most stylishly, because they love fashion and beautiful shoes."
     },
     {
-     "id": "y969",
-     "no": 749,
-     "sv": "Men finländarna är också snygga.",
-     "h": "Men finländarna är också snygga.",
-     "en": "But Finns are also good-looking."
+     "id": "y2221",
+     "no": 8,
+     "sv": "Men finländarna är också snygga, de har bara en annan stil.",
+     "h": "Men finländarna är också snygga, de har bara en annan stil.",
+     "en": "But Finns are also good-looking, they just have a different style."
     },
     {
-     "id": "y970",
-     "no": 750,
-     "sv": "De har bara en annan stil.",
-     "h": "De har bara en annan stil.",
-     "en": "They just have a different style."
+     "id": "y2222",
+     "no": 9,
+     "sv": "Därför tycker jag att finländarna vet hur man klär sig i sitt land.",
+     "h": "Därför tycker ja<s class=\"sil\">g</s> att finländarna vet hur man klär si<s class=\"sil\">g</s> i sitt land.",
+     "en": "That’s why I think Finns know how to dress in their country."
     },
     {
-     "id": "y971",
-     "no": 751,
-     "sv": "Det var min åsikt.",
-     "h": "De<s class=\"sil\">t</s> var min åsikt.",
-     "en": "That was my opinion."
+     "id": "y2223",
+     "no": 10,
+     "sv": "På sommaren ser man fler färger på gatorna i Helsingfors.",
+     "h": "På sommaren ser man fler färger på gatorna i Helsingfors.",
+     "en": "In summer you see more colours on the streets of Helsinki.",
+     "opt": true
     }
    ],
    "q": [
@@ -4727,74 +4733,75 @@
    "en": "People stress about how they look.",
    "items": [
     {
-     "id": "y972",
-     "no": 752,
-     "sv": "Ja, jag håller med.",
-     "h": "Ja, ja<s class=\"sil\">g</s> håller me<s class=\"sil\">d</s>.",
-     "en": "Yes, I agree."
+     "id": "y2224",
+     "no": 1,
+     "sv": "Jag håller med, många människor stressar för mycket över hur de ser ut.",
+     "h": "Ja<s class=\"sil\">g</s> håller me<s class=\"sil\">d</s>, många människor stressar för mycket över hur de ser ut.",
+     "en": "I agree, many people stress too much about how they look."
     },
     {
-     "id": "y973",
-     "no": 753,
-     "sv": "Många stressar för mycket över utseendet.",
-     "h": "Många stressar för mycket över utseendet.",
-     "en": "Many people stress too much about appearance."
+     "id": "y2225",
+     "no": 2,
+     "sv": "För mig spelar det lite roll, eftersom kläderna visar vem man är.",
+     "h": "För mi<s class=\"sil\">g</s> spelar de<s class=\"sil\">t</s> lite roll, eftersom kläderna visar vem man är.",
+     "en": "For me it matters a little, because clothes show who you are."
     },
     {
-     "id": "y974",
-     "no": 754,
-     "sv": "Det är på grund av sociala medier.",
-     "h": "De<s class=\"sil\">t</s> är på grund a<s class=\"sil\">v</s> sociala medier.",
-     "en": "It's because of social media."
+     "id": "y2226",
+     "no": 3,
+     "sv": "Till exempel har jag en skjorta på mig på jobbet, men på helgen har jag sköna kläder.",
+     "h": "Till exempel har ja<s class=\"sil\">g</s> en skjorta på mi<s class=\"sil\">g</s> på jobbet, men på helgen har ja<s class=\"sil\">g</s> sköna kläder.",
+     "en": "For example, I wear a shirt at work, but at the weekend I wear comfortable clothes."
     },
     {
-     "id": "y975",
-     "no": 755,
-     "sv": "Alla vill se perfekta ut.",
-     "h": "Alla vill se perfekta ut.",
-     "en": "Everyone wants to look perfect."
+     "id": "y2227",
+     "no": 4,
+     "sv": "Men jag tycker inte att utseendet är det viktigaste.",
+     "h": "Men ja<s class=\"sil\">g</s> tycker inte att utseendet är de<s class=\"sil\">t</s> viktigaste.",
+     "en": "But I don’t think appearance is the most important thing."
     },
     {
-     "id": "y976",
-     "no": 756,
-     "sv": "Men det kan ge problem.",
-     "h": "Men de<s class=\"sil\">t</s> kan ge problem.",
-     "en": "But it can cause problems."
+     "id": "y2228",
+     "no": 5,
+     "sv": "För det första visar sociala medier bara fina bilder, och då blir många ledsna.",
+     "h": "För de<s class=\"sil\">t</s> första visar sociala medier bara fina bilder, o<s class=\"sil\">ch</s> då blir många ledsna.",
+     "en": "Firstly, social media only shows perfect pictures, and then many people get sad."
     },
     {
-     "id": "y977",
-     "no": 757,
-     "sv": "Man kan må dåligt.",
-     "h": "Man kan må dåli<s class=\"sil\">g</s>t.",
-     "en": "You can feel bad."
+     "id": "y2229",
+     "no": 6,
+     "sv": "För det andra kan man spendera för mycket pengar på kläder och saker.",
+     "h": "För de<s class=\"sil\">t</s> andra kan man spendera för mycket pengar på kläder o<s class=\"sil\">ch</s> saker.",
+     "en": "Secondly, you can spend too much money on clothes and things."
     },
     {
-     "id": "y978",
-     "no": 758,
-     "sv": "Man kan också spendera för mycket pengar.",
-     "h": "Man kan också spendera för mycket pengar.",
-     "en": "You can also spend too much money."
+     "id": "y2230",
+     "no": 7,
+     "sv": "Om man tänker för mycket på utseendet, kan man också må dåligt och sova sämre.",
+     "h": "Om man tänker för mycket på utseendet, kan man också må dåli<s class=\"sil\">g</s>t o<s class=\"sil\">ch</s> sova sämre.",
+     "en": "If you think too much about your appearance, you can also feel bad and sleep worse."
     },
     {
-     "id": "y979",
-     "no": 759,
-     "sv": "Jag tycker att det är viktigt att vara ren och prydlig.",
-     "h": "Ja<s class=\"sil\">g</s> tycker att de<s class=\"sil\">t</s> är vikti<s class=\"sil\">g</s>t att vara ren o<s class=\"sil\">ch</s> prydlig.",
-     "en": "I think it's important to be clean and neat."
+     "id": "y2231",
+     "no": 8,
+     "sv": "Unga människor har ofta de största problemen.",
+     "h": "Unga människor har ofta de största problemen.",
+     "en": "Young people often have the biggest problems."
     },
     {
-     "id": "y980",
-     "no": 760,
-     "sv": "Men det viktigaste är att må bra.",
-     "h": "Men de<s class=\"sil\">t</s> viktigaste är att må bra.",
-     "en": "But the most important thing is to feel good."
+     "id": "y2232",
+     "no": 9,
+     "sv": "Därför tycker jag att man ska vara ren och snygg, men det viktigaste är att må bra.",
+     "h": "Därför tycker ja<s class=\"sil\">g</s> att man ska vara ren o<s class=\"sil\">ch</s> snygg, men de<s class=\"sil\">t</s> viktigaste är att må bra.",
+     "en": "That’s why I think you should be clean and neat, but the most important thing is to feel good."
     },
     {
-     "id": "y981",
-     "no": 761,
-     "sv": "Det var min åsikt.",
-     "h": "De<s class=\"sil\">t</s> var min åsikt.",
-     "en": "That was my opinion."
+     "id": "y2233",
+     "no": 10,
+     "sv": "En person som är glad ser alltid bra ut.",
+     "h": "En person som är glad ser alltid bra ut.",
+     "en": "A person who is happy always looks good.",
+     "opt": true
     }
    ],
    "q": [
@@ -4809,67 +4816,75 @@
    "en": "Relatives are more important than friends.",
    "items": [
     {
-     "id": "y982",
-     "no": 762,
-     "sv": "Jag håller delvis med.",
-     "h": "Ja<s class=\"sil\">g</s> håller delvis me<s class=\"sil\">d</s>.",
-     "en": "I partly agree."
+     "id": "y2234",
+     "no": 1,
+     "sv": "Jag håller delvis med, för familjen är mycket viktig för mig.",
+     "h": "Ja<s class=\"sil\">g</s> håller delvis me<s class=\"sil\">d</s>, för familjen är mycket vikti<s class=\"sil\">g</s> för mi<s class=\"sil\">g</s>.",
+     "en": "I partly agree, because family is very important to me."
     },
     {
-     "id": "y983",
-     "no": 763,
-     "sv": "Min familj är mycket viktig för mig.",
-     "h": "Min familj är mycket vikti<s class=\"sil\">g</s> för mi<s class=\"sil\">g</s>.",
-     "en": "My family is very important to me."
+     "id": "y2235",
+     "no": 2,
+     "sv": "För det första hjälper min familj mig alltid, även när jag gör fel.",
+     "h": "För de<s class=\"sil\">t</s> första <s class=\"sil\">h</s>jälper min familj mi<s class=\"sil\">g</s> alltid, även när ja<s class=\"sil\">g</s> gör fel.",
+     "en": "Firstly, my family always helps me, even when I do something wrong."
     },
     {
-     "id": "y984",
-     "no": 764,
-     "sv": "De hjälper mig alltid.",
-     "h": "De <s class=\"sil\">h</s>jälper mi<s class=\"sil\">g</s> alltid.",
-     "en": "They always help me."
+     "id": "y2236",
+     "no": 3,
+     "sv": "Släktingar är med oss hela livet, men vänner kan komma och gå.",
+     "h": "Släktingar är me<s class=\"sil\">d</s> oss hela livet, men vänner kan komma o<s class=\"sil\">ch</s> gå.",
+     "en": "Relatives are with us all our lives, but friends can come and go."
     },
     {
-     "id": "y985",
-     "no": 765,
-     "sv": "Men mina vänner är också viktiga.",
-     "h": "Men mina vänner är också vikti<s class=\"sil\">g</s>a.",
-     "en": "But my friends are important too."
+     "id": "y2237",
+     "no": 4,
+     "sv": "För det andra är vänner också mycket viktiga, särskilt när familjen bor långt borta.",
+     "h": "För de<s class=\"sil\">t</s> andra är vänner också mycket vikti<s class=\"sil\">g</s>a, särskilt när familjen bor långt borta.",
+     "en": "Secondly, friends are also very important, especially when the family lives far away."
     },
     {
-     "id": "y986",
-     "no": 766,
-     "sv": "Min familj bor långt borta.",
-     "h": "Min familj bor långt borta.",
-     "en": "My family lives far away."
+     "id": "y2238",
+     "no": 5,
+     "sv": "Till exempel bor min familj i mitt hemland, och jag ser dem bara en gång om året.",
+     "h": "Till exempel bor min familj i mitt hemland, o<s class=\"sil\">ch</s> ja<s class=\"sil\">g</s> ser dem bara en gång om året.",
+     "en": "For example, my family lives in my home country, and I only see them once a year."
     },
     {
-     "id": "y987",
-     "no": 767,
+     "id": "y2239",
+     "no": 6,
      "sv": "Här i Finland träffar jag mina vänner varje vecka.",
      "h": "Här i Finland träffar ja<s class=\"sil\">g</s> mina vänner varje vecka.",
      "en": "Here in Finland I meet my friends every week."
     },
     {
-     "id": "y988",
-     "no": 768,
-     "sv": "Vänner kan bli som familj.",
-     "h": "Vänner kan bli som familj.",
-     "en": "Friends can become like family."
+     "id": "y2240",
+     "no": 7,
+     "sv": "När jag var sjuk förra vintern köpte en vän mat åt mig och hämtade medicin på apoteket.",
+     "h": "När ja<s class=\"sil\">g</s> var sjuk förra vintern köpte en vän mat åt mi<s class=\"sil\">g</s> o<s class=\"sil\">ch</s> hämtade medicin på apoteket.",
+     "en": "When I was ill last winter, a friend bought food for me and picked up medicine at the pharmacy."
     },
     {
-     "id": "y989",
-     "no": 769,
-     "sv": "Så jag tycker att båda är viktiga.",
-     "h": "Så ja<s class=\"sil\">g</s> tycker att båda är vikti<s class=\"sil\">g</s>a.",
-     "en": "So I think both are important."
+     "id": "y2241",
+     "no": 8,
+     "sv": "Men vänner kan bli som familj, när man har känt dem länge.",
+     "h": "Men vänner kan bli som familj, när man har känt dem länge.",
+     "en": "But friends can become like family when you have known them for a long time."
     },
     {
-     "id": "y990",
-     "no": 770,
-     "sv": "Det var min åsikt.",
-     "h": "De<s class=\"sil\">t</s> var min åsikt.",
-     "en": "That was my opinion."
+     "id": "y2242",
+     "no": 9,
+     "sv": "Därför tycker jag att både släktingar och vänner är viktiga, på olika sätt.",
+     "h": "Därför tycker ja<s class=\"sil\">g</s> att både släktingar o<s class=\"sil\">ch</s> vänner är vikti<s class=\"sil\">g</s>a, på olika sätt.",
+     "en": "That’s why I think both relatives and friends are important, in different ways."
+    },
+    {
+     "id": "y2243",
+     "no": 10,
+     "sv": "Jag ringer min familj och mina vänner varje helg.",
+     "h": "Ja<s class=\"sil\">g</s> ringer min familj o<s class=\"sil\">ch</s> mina vänner varje helg.",
+     "en": "I call my family and my friends every weekend.",
+     "opt": true
     }
    ],
    "q": [
@@ -4883,74 +4898,75 @@
    "en": "Divorce – good or bad?",
    "items": [
     {
-     "id": "y991",
-     "no": 771,
-     "sv": "Jag tycker att det är ett svårt ämne.",
-     "h": "Ja<s class=\"sil\">g</s> tycker att de<s class=\"sil\">t</s> är ett svårt ämne.",
-     "en": "I think it's a difficult topic."
+     "id": "y2244",
+     "no": 1,
+     "sv": "Jag tycker att skilsmässa är ett svårt ämne, men ibland är det det bästa.",
+     "h": "Ja<s class=\"sil\">g</s> tycker att skilsmässa är ett svårt ämne, men ibland är de<s class=\"sil\">t</s> de<s class=\"sil\">t</s> bästa.",
+     "en": "I think divorce is a difficult topic, but sometimes it’s the best thing."
     },
     {
-     "id": "y992",
-     "no": 772,
-     "sv": "Många skiljer sig i dag.",
-     "h": "Många skiljer si<s class=\"sil\">g</s> i da<s class=\"sil\">g</s>.",
-     "en": "Many people divorce today."
+     "id": "y2245",
+     "no": 2,
+     "sv": "Jag tror att många skiljer sig, eftersom folk har lite tid för varandra.",
+     "h": "Ja<s class=\"sil\">g</s> tror att många skiljer si<s class=\"sil\">g</s>, eftersom folk har lite tid för varandra.",
+     "en": "I believe many people divorce because people have little time for each other."
     },
     {
-     "id": "y993",
-     "no": 773,
-     "sv": "Kanske har folk för lite tid för varandra.",
-     "h": "Kanske har folk för lite tid för varandra.",
-     "en": "Maybe people have too little time for each other."
+     "id": "y2246",
+     "no": 3,
+     "sv": "Det är också lättare att skilja sig i dag, för kvinnor och män har egna pengar.",
+     "h": "De<s class=\"sil\">t</s> är också lättare att skilja si<s class=\"sil\">g</s> i da<s class=\"sil\">g</s>, för kvinnor o<s class=\"sil\">ch</s> män har egna pengar.",
+     "en": "It’s also easier to divorce today, because women and men have their own money."
     },
     {
-     "id": "y994",
-     "no": 774,
-     "sv": "Kanske är livet mycket stressigt.",
-     "h": "Kanske är livet mycket stressigt.",
-     "en": "Maybe life is very stressful."
+     "id": "y2247",
+     "no": 4,
+     "sv": "För det första tycker jag att par borde prata mer, innan de skiljer sig.",
+     "h": "För de<s class=\"sil\">t</s> första tycker ja<s class=\"sil\">g</s> att par borde prata mer, innan de skiljer si<s class=\"sil\">g</s>.",
+     "en": "Firstly, I think couples should talk more before they divorce."
     },
     {
-     "id": "y995",
-     "no": 775,
-     "sv": "Ibland är skilsmässa det bästa.",
-     "h": "Ibland är skilsmässa de<s class=\"sil\">t</s> bästa.",
-     "en": "Sometimes divorce is the best thing."
+     "id": "y2248",
+     "no": 5,
+     "sv": "För det andra är det bättre att skilja sig än att bråka varje dag.",
+     "h": "För de<s class=\"sil\">t</s> andra är de<s class=\"sil\">t</s> bättre att skilja si<s class=\"sil\">g</s> än att bråka varje da<s class=\"sil\">g</s>.",
+     "en": "Secondly, it’s better to divorce than to argue every day."
     },
     {
-     "id": "y996",
-     "no": 776,
-     "sv": "Det är bättre än att bråka varje dag.",
-     "h": "De<s class=\"sil\">t</s> är bättre än att bråka varje da<s class=\"sil\">g</s>.",
-     "en": "It's better than arguing every day."
+     "id": "y2249",
+     "no": 6,
+     "sv": "Ett barn med två hem kan växa upp bra, om föräldrarna samarbetar.",
+     "h": "Ett barn me<s class=\"sil\">d</s> två hem kan växa upp bra, om föräldrarna samarbetar.",
+     "en": "A child with two homes can grow up well if the parents cooperate."
     },
     {
-     "id": "y997",
-     "no": 777,
-     "sv": "Men det är svårt för barnen.",
-     "h": "Men de<s class=\"sil\">t</s> är svårt för barnen.",
-     "en": "But it's hard for the children."
+     "id": "y2250",
+     "no": 7,
+     "sv": "Till exempel har min kollegas barn två hem, och de bor en vecka hos varje förälder.",
+     "h": "Till exempel har min kollegas barn två hem, o<s class=\"sil\">ch</s> de bor en vecka hos varje förälder.",
+     "en": "For example, my colleague’s children have two homes, and they live one week with each parent."
     },
     {
-     "id": "y998",
-     "no": 778,
-     "sv": "Barnen behöver båda föräldrarna.",
-     "h": "Barnen behöver båda föräldrarna.",
-     "en": "The children need both parents."
+     "id": "y2251",
+     "no": 8,
+     "sv": "De är glada, eftersom föräldrarna är vänner.",
+     "h": "De är glada, eftersom föräldrarna är vänner.",
+     "en": "They are happy, because the parents are friends."
     },
     {
-     "id": "y999",
-     "no": 779,
-     "sv": "Föräldrarna borde prata och samarbeta.",
-     "h": "Föräldrarna borde prata o<s class=\"sil\">ch</s> samarbeta.",
-     "en": "The parents should talk and cooperate."
+     "id": "y2252",
+     "no": 9,
+     "sv": "Därför tycker jag att skilsmässa kan vara okej, men barnen måste komma först.",
+     "h": "Därför tycker ja<s class=\"sil\">g</s> att skilsmässa kan vara okej, men barnen måste komma först.",
+     "en": "That’s why I think divorce can be okay, but the children must come first."
     },
     {
-     "id": "y1000",
-     "no": 780,
-     "sv": "Det var min åsikt.",
-     "h": "De<s class=\"sil\">t</s> var min åsikt.",
-     "en": "That was my opinion."
+     "id": "y2253",
+     "no": 10,
+     "sv": "Samhället kan också hjälpa, till exempel med billig hjälp för par.",
+     "h": "Samhället kan också <s class=\"sil\">h</s>jälpa, till exempel me<s class=\"sil\">d</s> billi<s class=\"sil\">g</s> <s class=\"sil\">h</s>jälp för par.",
+     "en": "Society can also help, for example with cheap help for couples.",
+     "opt": true
     }
    ],
    "q": [
@@ -4966,74 +4982,82 @@
    "en": "Pros and cons of chain stores",
    "items": [
     {
-     "id": "y1001",
-     "no": 781,
-     "sv": "Kedjor har både fördelar och nackdelar.",
-     "h": "Kedjor har både fördelar o<s class=\"sil\">ch</s> nackdelar.",
-     "en": "Chains have both advantages and disadvantages."
+     "id": "y2254",
+     "no": 1,
+     "sv": "Jag tycker att kedjor har både fördelar och nackdelar.",
+     "h": "Ja<s class=\"sil\">g</s> tycker att kedjor har både fördelar o<s class=\"sil\">ch</s> nackdelar.",
+     "en": "I think chains have both advantages and disadvantages."
     },
     {
-     "id": "y1002",
-     "no": 782,
-     "sv": "En fördel är att de är billiga.",
-     "h": "En fördel är att de är billi<s class=\"sil\">g</s>a.",
-     "en": "One advantage is that they are cheap."
+     "id": "y2255",
+     "no": 2,
+     "sv": "Fördelen med kedjor är att de ofta är billiga, och man vet vad man får.",
+     "h": "Fördelen me<s class=\"sil\">d</s> kedjor är att de ofta är billi<s class=\"sil\">g</s>a, o<s class=\"sil\">ch</s> man vet va<s class=\"sil\">d</s> man får.",
+     "en": "The advantage of chains is that they are often cheap, and you know what you get."
     },
     {
-     "id": "y1003",
-     "no": 783,
-     "sv": "Man vet också vad man får.",
-     "h": "Man vet också va<s class=\"sil\">d</s> man får.",
-     "en": "You also know what you get."
+     "id": "y2256",
+     "no": 3,
+     "sv": "Nackdelen är att alla städer ser lika ut, och små butiker kan försvinna.",
+     "h": "Nackdelen är att alla städer ser lika ut, o<s class=\"sil\">ch</s> små butiker kan försvinna.",
+     "en": "The disadvantage is that all towns look the same, and small shops can disappear."
     },
     {
-     "id": "y1004",
-     "no": 784,
-     "sv": "En nackdel är att allt ser likadant ut.",
-     "h": "En nackdel är att allt ser likadant ut.",
-     "en": "A disadvantage is that everything looks the same."
+     "id": "y2257",
+     "no": 4,
+     "sv": "Jag handlar helst i stora kedjor, eftersom de är billigare.",
+     "h": "Ja<s class=\"sil\">g</s> handlar helst i stora kedjor, eftersom de är billigare.",
+     "en": "I prefer to shop in big chains, because they are cheaper."
     },
     {
-     "id": "y1005",
-     "no": 785,
-     "sv": "Små butiker kan försvinna.",
-     "h": "Små butiker kan försvinna.",
-     "en": "Small shops can disappear."
+     "id": "y2258",
+     "no": 5,
+     "sv": "Men ibland köper jag från små företagare, eftersom de är personliga.",
+     "h": "Men ibland köper ja<s class=\"sil\">g</s> från små företagare, eftersom de är personliga.",
+     "en": "But sometimes I buy from small business owners, because they are personal."
     },
     {
-     "id": "y1006",
-     "no": 786,
-     "sv": "Jag handlar mest i stora kedjor.",
-     "h": "Ja<s class=\"sil\">g</s> handlar mest i stora kedjor.",
-     "en": "I mostly shop in big chains."
+     "id": "y2259",
+     "no": 6,
+     "sv": "Till exempel köper jag kaffe på ett litet kafé nära mitt jobb varje fredag.",
+     "h": "Till exempel köper ja<s class=\"sil\">g</s> kaffe på ett litet kafé nära mitt jobb varje fredag.",
+     "en": "For example, I buy coffee at a small café near my work every Friday."
     },
     {
-     "id": "y1007",
-     "no": 787,
-     "sv": "Men ibland köper jag från små företag.",
-     "h": "Men ibland köper ja<s class=\"sil\">g</s> från små företag.",
-     "en": "But sometimes I buy from small businesses."
+     "id": "y2260",
+     "no": 7,
+     "sv": "Han som har kaféet är trevlig, och pengarna stannar i staden.",
+     "h": "Han som har kaféet är trevli<s class=\"sil\">g</s>, o<s class=\"sil\">ch</s> pengarna stannar i staden.",
+     "en": "The man who runs the café is nice, and the money stays in the town."
     },
     {
-     "id": "y1008",
-     "no": 788,
-     "sv": "Det är bra för staden.",
-     "h": "De<s class=\"sil\">t</s> är bra för staden.",
-     "en": "It's good for the town."
+     "id": "y2261",
+     "no": 8,
+     "sv": "Det finns också risker med globala kedjor, eftersom de kan betala dåliga löner.",
+     "h": "De<s class=\"sil\">t</s> finns också risker me<s class=\"sil\">d</s> globala kedjor, eftersom de kan betala dåliga löner.",
+     "en": "There are also risks with global chains, because they can pay bad wages."
     },
     {
-     "id": "y1009",
-     "no": 789,
-     "sv": "Så jag tycker att vi behöver båda.",
-     "h": "Så ja<s class=\"sil\">g</s> tycker att vi behöver båda.",
-     "en": "So I think we need both."
+     "id": "y2262",
+     "no": 9,
+     "sv": "De kan också vara dåliga för miljön, när de skickar saker långt.",
+     "h": "De kan också vara dåliga för miljön, när de skickar saker långt.",
+     "en": "They can also be bad for the environment when they send things far."
     },
     {
-     "id": "y1010",
-     "no": 790,
-     "sv": "Det var min åsikt.",
-     "h": "De<s class=\"sil\">t</s> var min åsikt.",
-     "en": "That was my opinion."
+     "id": "y2263",
+     "no": 10,
+     "sv": "Därför tycker jag att vi behöver både kedjor och små företag.",
+     "h": "Därför tycker ja<s class=\"sil\">g</s> att vi behöver både kedjor o<s class=\"sil\">ch</s> små företag.",
+     "en": "That’s why I think we need both chains and small businesses."
+    },
+    {
+     "id": "y2264",
+     "no": 11,
+     "sv": "Små butiker gör staden mer levande.",
+     "h": "Små butiker gör staden mer levande.",
+     "en": "Small shops make the town more lively.",
+     "opt": true
     }
    ],
    "q": [
@@ -5049,74 +5073,75 @@
    "en": "Haggling is fun.",
    "items": [
     {
-     "id": "y1011",
-     "no": 791,
-     "sv": "Jag håller delvis med.",
-     "h": "Ja<s class=\"sil\">g</s> håller delvis me<s class=\"sil\">d</s>.",
-     "en": "I partly agree."
+     "id": "y2265",
+     "no": 1,
+     "sv": "Jag håller delvis med, ibland är det roligt att pruta, men jag gillar fasta priser.",
+     "h": "Ja<s class=\"sil\">g</s> håller delvis me<s class=\"sil\">d</s>, ibland är de<s class=\"sil\">t</s> roli<s class=\"sil\">g</s>t att pruta, men ja<s class=\"sil\">g</s> gillar fasta priser.",
+     "en": "I partly agree, sometimes it’s fun to haggle, but I like fixed prices."
     },
     {
-     "id": "y1012",
-     "no": 792,
-     "sv": "I mitt hemland prutar man mycket.",
-     "h": "I mitt hemland prutar man mycket.",
-     "en": "In my home country people haggle a lot."
+     "id": "y2266",
+     "no": 2,
+     "sv": "För det första är fasta priser enkla, och man behöver inte stressa.",
+     "h": "För de<s class=\"sil\">t</s> första är fasta priser enkla, o<s class=\"sil\">ch</s> man behöver inte stressa.",
+     "en": "Firstly, fixed prices are simple, and you don’t need to stress."
     },
     {
-     "id": "y1013",
-     "no": 793,
-     "sv": "Där är det roligt och normalt.",
-     "h": "Där är de<s class=\"sil\">t</s> roli<s class=\"sil\">g</s>t o<s class=\"sil\">ch</s> normalt.",
-     "en": "There it's fun and normal."
+     "id": "y2267",
+     "no": 3,
+     "sv": "För det andra vet alla vad saker kostar, så alla betalar samma pris.",
+     "h": "För de<s class=\"sil\">t</s> andra vet alla va<s class=\"sil\">d</s> saker kostar, så alla betalar samma pris.",
+     "en": "Secondly, everyone knows what things cost, so everyone pays the same price."
     },
     {
-     "id": "y1014",
-     "no": 794,
-     "sv": "I Finland är priserna fasta.",
-     "h": "I Finland är priserna fasta.",
-     "en": "In Finland prices are fixed."
+     "id": "y2268",
+     "no": 4,
+     "sv": "I mitt hemland prutar man i små butiker, och där är det roligt och normalt.",
+     "h": "I mitt hemland prutar man i små butiker, o<s class=\"sil\">ch</s> där är de<s class=\"sil\">t</s> roli<s class=\"sil\">g</s>t o<s class=\"sil\">ch</s> normalt.",
+     "en": "In my home country people haggle in small shops, and there it’s fun and normal."
     },
     {
-     "id": "y1015",
-     "no": 795,
-     "sv": "Det är enkelt och lugnt.",
-     "h": "De<s class=\"sil\">t</s> är enkelt o<s class=\"sil\">ch</s> lugnt.",
-     "en": "It's easy and calm."
+     "id": "y2269",
+     "no": 5,
+     "sv": "Till exempel brukade min mamma och jag pruta, när vi köpte frukt och kläder.",
+     "h": "Till exempel brukade min mamma o<s class=\"sil\">ch</s> ja<s class=\"sil\">g</s> pruta, när vi köpte frukt o<s class=\"sil\">ch</s> kläder.",
+     "en": "For example, my mother and I used to haggle when we bought fruit and clothes."
     },
     {
-     "id": "y1016",
-     "no": 796,
-     "sv": "Det känns lite pinsamt att pruta här.",
-     "h": "De<s class=\"sil\">t</s> känns lite pinsamt att pruta här.",
-     "en": "It feels a bit embarrassing to haggle here."
+     "id": "y2270",
+     "no": 6,
+     "sv": "När jag prutar, känns det spännande, men också lite pinsamt.",
+     "h": "När ja<s class=\"sil\">g</s> prutar, känns de<s class=\"sil\">t</s> spännande, men också lite pinsamt.",
+     "en": "When I haggle, it feels exciting, but also a little embarrassing."
     },
     {
-     "id": "y1017",
-     "no": 797,
-     "sv": "Men man kan förhandla om en bil eller en lägenhet.",
-     "h": "Men man kan förhandla om en bil eller en lägenhet.",
-     "en": "But you can negotiate over a car or a flat."
+     "id": "y2271",
+     "no": 7,
+     "sv": "I Finland prutar man nästan aldrig i butikerna.",
+     "h": "I Finland prutar man nästan aldri<s class=\"sil\">g</s> i butikerna.",
+     "en": "In Finland people almost never haggle in shops."
     },
     {
-     "id": "y1018",
-     "no": 798,
-     "sv": "Man kan också fråga om rabatt.",
-     "h": "Man kan också fråga om rabatt.",
-     "en": "You can also ask for a discount."
+     "id": "y2272",
+     "no": 8,
+     "sv": "Men man kan förhandla om en bil, en lägenhet eller en lön.",
+     "h": "Men man kan förhandla om en bil, en lägenhet eller en lön.",
+     "en": "But you can negotiate about a car, a flat or a salary."
     },
     {
-     "id": "y1019",
-     "no": 799,
-     "sv": "Så ibland är det roligt, men inte alltid.",
-     "h": "Så ibland är de<s class=\"sil\">t</s> roli<s class=\"sil\">g</s>t, men inte alltid.",
-     "en": "So sometimes it's fun, but not always."
+     "id": "y2273",
+     "no": 9,
+     "sv": "Därför tycker jag att fasta priser är bäst i vardagen, men att pruta ibland är roligt.",
+     "h": "Därför tycker ja<s class=\"sil\">g</s> att fasta priser är bäst i vardagen, men att pruta ibland är roli<s class=\"sil\">g</s>t.",
+     "en": "That’s why I think fixed prices are best in everyday life, but haggling sometimes is fun."
     },
     {
-     "id": "y1020",
-     "no": 800,
-     "sv": "Det var min åsikt.",
-     "h": "De<s class=\"sil\">t</s> var min åsikt.",
-     "en": "That was my opinion."
+     "id": "y2274",
+     "no": 10,
+     "sv": "Man kan också fråga om rabatt, om man köper mycket.",
+     "h": "Man kan också fråga om rabatt, om man köper mycket.",
+     "en": "You can also ask for a discount if you buy a lot.",
+     "opt": true
     }
    ],
    "q": [
@@ -5132,74 +5157,82 @@
    "en": "Physical health matters for mental health.",
    "items": [
     {
-     "id": "y1021",
-     "no": 801,
-     "sv": "Ja, jag håller med.",
-     "h": "Ja, ja<s class=\"sil\">g</s> håller me<s class=\"sil\">d</s>.",
-     "en": "Yes, I agree."
+     "id": "y2275",
+     "no": 1,
+     "sv": "Jag håller med, och jag tycker att fysisk och psykisk hälsa är lika viktiga.",
+     "h": "Ja<s class=\"sil\">g</s> håller me<s class=\"sil\">d</s>, o<s class=\"sil\">ch</s> ja<s class=\"sil\">g</s> tycker att fysisk o<s class=\"sil\">ch</s> psykisk hälsa är lika vikti<s class=\"sil\">g</s>a.",
+     "en": "I agree, and I think physical and mental health are equally important."
     },
     {
-     "id": "y1022",
-     "no": 802,
-     "sv": "Kroppen och huvudet hänger ihop.",
-     "h": "Kroppen o<s class=\"sil\">ch</s> huvudet hänger ihop.",
-     "en": "The body and the mind are connected."
+     "id": "y2276",
+     "no": 2,
+     "sv": "För det första arbetar kroppen och huvudet tillsammans.",
+     "h": "För de<s class=\"sil\">t</s> första arbetar kroppen o<s class=\"sil\">ch</s> huvudet tillsammans.",
+     "en": "Firstly, the body and the mind work together."
     },
     {
-     "id": "y1023",
-     "no": 803,
-     "sv": "När jag tränar mår jag bättre.",
-     "h": "När ja<s class=\"sil\">g</s> tränar mår ja<s class=\"sil\">g</s> bättre.",
-     "en": "When I exercise I feel better."
+     "id": "y2277",
+     "no": 3,
+     "sv": "När jag tränar, mår jag bättre och sover bättre.",
+     "h": "När ja<s class=\"sil\">g</s> tränar, mår ja<s class=\"sil\">g</s> bättre o<s class=\"sil\">ch</s> sover bättre.",
+     "en": "When I exercise, I feel better and sleep better."
     },
     {
-     "id": "y1024",
-     "no": 804,
-     "sv": "Jag sover också bättre.",
-     "h": "Ja<s class=\"sil\">g</s> sover också bättre.",
-     "en": "I also sleep better."
+     "id": "y2278",
+     "no": 4,
+     "sv": "För det andra är det svårt att träna, om man mår dåligt psykiskt.",
+     "h": "För de<s class=\"sil\">t</s> andra är de<s class=\"sil\">t</s> svårt att träna, om man mår dåli<s class=\"sil\">g</s>t psykiskt.",
+     "en": "Secondly, it’s hard to exercise if you feel bad mentally."
     },
     {
-     "id": "y1025",
-     "no": 805,
-     "sv": "Jag promenerar varje dag.",
-     "h": "Ja<s class=\"sil\">g</s> promenerar varje da<s class=\"sil\">g</s>.",
-     "en": "I walk every day."
+     "id": "y2279",
+     "no": 5,
+     "sv": "Jag tar hand om min kropp genom att promenera varje dag och äta bra mat.",
+     "h": "Ja<s class=\"sil\">g</s> tar hand om min kropp genom att promenera varje da<s class=\"sil\">g</s> o<s class=\"sil\">ch</s> äta bra mat.",
+     "en": "I take care of my body by walking every day and eating good food."
     },
     {
-     "id": "y1026",
-     "no": 806,
-     "sv": "Och jag träffar mina vänner.",
-     "h": "O<s class=\"sil\">ch</s> ja<s class=\"sil\">g</s> träffar mina vänner.",
-     "en": "And I meet my friends."
+     "id": "y2280",
+     "no": 6,
+     "sv": "För min psykiska hälsa träffar jag vänner och vilar på helgen.",
+     "h": "För min psykiska hälsa träffar ja<s class=\"sil\">g</s> vänner o<s class=\"sil\">ch</s> vilar på helgen.",
+     "en": "For my mental health I meet friends and rest at the weekend."
     },
     {
-     "id": "y1027",
-     "no": 807,
-     "sv": "I Finland är vintern mörk och lång.",
-     "h": "I Finland är vintern mörk o<s class=\"sil\">ch</s> lång.",
-     "en": "In Finland the winter is dark and long."
+     "id": "y2281",
+     "no": 7,
+     "sv": "Till exempel gick jag på en lång promenad i skogen i söndags, och sedan var jag mycket lugnare.",
+     "h": "Till exempel gick ja<s class=\"sil\">g</s> på en lång promenad i skogen i söndags, o<s class=\"sil\">ch</s> se<s class=\"sil\">da</s>n var ja<s class=\"sil\">g</s> mycket lugnare.",
+     "en": "For example, I went for a long walk in the forest last Sunday, and afterwards I was much calmer."
     },
     {
-     "id": "y1028",
-     "no": 808,
-     "sv": "Det kan göra folk ledsna.",
-     "h": "De<s class=\"sil\">t</s> kan göra folk ledsna.",
-     "en": "It can make people sad."
+     "id": "y2282",
+     "no": 8,
+     "sv": "Jag tror att många i Finland har depression, eftersom vintern är mörk och lång.",
+     "h": "Ja<s class=\"sil\">g</s> tror att många i Finland har depression, eftersom vintern är mörk o<s class=\"sil\">ch</s> lång.",
+     "en": "I believe many people in Finland have depression because the winter is dark and long."
     },
     {
-     "id": "y1029",
-     "no": 809,
-     "sv": "Så båda är lika viktiga.",
-     "h": "Så båda är lika vikti<s class=\"sil\">g</s>a.",
-     "en": "So both are equally important."
+     "id": "y2283",
+     "no": 9,
+     "sv": "Många bor också ensamma.",
+     "h": "Många bor också ensamma.",
+     "en": "Many people also live alone."
     },
     {
-     "id": "y1030",
-     "no": 810,
-     "sv": "Det var min åsikt.",
-     "h": "De<s class=\"sil\">t</s> var min åsikt.",
-     "en": "That was my opinion."
+     "id": "y2284",
+     "no": 10,
+     "sv": "Därför tycker jag att vi måste ta hand om både kroppen och huvudet.",
+     "h": "Därför tycker ja<s class=\"sil\">g</s> att vi måste ta hand om både kroppen o<s class=\"sil\">ch</s> huvudet.",
+     "en": "That’s why I think we must take care of both the body and the mind."
+    },
+    {
+     "id": "y2285",
+     "no": 11,
+     "sv": "Det är viktigt att prata med någon, om man mår dåligt.",
+     "h": "De<s class=\"sil\">t</s> är vikti<s class=\"sil\">g</s>t att prata me<s class=\"sil\">d</s> nå<s class=\"sil\">go</s>n, om man mår dåli<s class=\"sil\">g</s>t.",
+     "en": "It’s important to talk to someone if you feel bad.",
+     "opt": true
     }
    ],
    "q": [
@@ -5215,74 +5248,75 @@
    "en": "Sport and doping",
    "items": [
     {
-     "id": "y1031",
-     "no": 811,
-     "sv": "Jag tycker att doping är fel.",
-     "h": "Ja<s class=\"sil\">g</s> tycker att doping är fel.",
-     "en": "I think doping is wrong."
+     "id": "y2286",
+     "no": 1,
+     "sv": "Jag tycker att doping är fel, och det borde inte finnas i idrott.",
+     "h": "Ja<s class=\"sil\">g</s> tycker att doping är fel, o<s class=\"sil\">ch</s> de<s class=\"sil\">t</s> borde inte finnas i idrott.",
+     "en": "I think doping is wrong, and it shouldn’t exist in sport."
     },
     {
-     "id": "y1032",
-     "no": 812,
-     "sv": "Det är fusk.",
-     "h": "De<s class=\"sil\">t</s> är fusk.",
-     "en": "It's cheating."
+     "id": "y2287",
+     "no": 2,
+     "sv": "För det första är doping orättvist mot andra idrottare.",
+     "h": "För de<s class=\"sil\">t</s> första är doping orättvist mot andra idrottare.",
+     "en": "Firstly, doping is unfair to other athletes."
     },
     {
-     "id": "y1033",
-     "no": 813,
-     "sv": "Det är inte rättvist mot andra idrottare.",
-     "h": "De<s class=\"sil\">t</s> är inte rättvist mot andra idrottare.",
-     "en": "It's not fair to other athletes."
+     "id": "y2288",
+     "no": 3,
+     "sv": "För det andra är det farligt för hälsan, särskilt för unga idrottare.",
+     "h": "För de<s class=\"sil\">t</s> andra är de<s class=\"sil\">t</s> farli<s class=\"sil\">g</s>t för hälsan, särskilt för unga idrottare.",
+     "en": "Secondly, it’s dangerous for your health, especially for young athletes."
     },
     {
-     "id": "y1034",
-     "no": 814,
-     "sv": "Det är också farligt för hälsan.",
-     "h": "De<s class=\"sil\">t</s> är också farli<s class=\"sil\">g</s>t för hälsan.",
-     "en": "It's also dangerous for your health."
+     "id": "y2289",
+     "no": 4,
+     "sv": "Jag tror att en toppidrottare kan klara sig utan doping.",
+     "h": "Ja<s class=\"sil\">g</s> tror att en toppidrottare kan klara si<s class=\"sil\">g</s> utan doping.",
+     "en": "I believe a top athlete can manage without doping."
     },
     {
-     "id": "y1035",
-     "no": 815,
-     "sv": "Jag tror att man kan vinna utan doping.",
-     "h": "Ja<s class=\"sil\">g</s> tror att man kan vinna utan doping.",
-     "en": "I believe you can win without doping."
+     "id": "y2290",
+     "no": 5,
+     "sv": "Man måste träna hårt, äta bra och sova mycket.",
+     "h": "Man måste träna hårt, äta bra o<s class=\"sil\">ch</s> sova mycket.",
+     "en": "You have to train hard, eat well and sleep a lot."
     },
     {
-     "id": "y1036",
-     "no": 816,
-     "sv": "Man måste träna hårt och äta bra.",
-     "h": "Man måste träna hårt o<s class=\"sil\">ch</s> äta bra.",
-     "en": "You have to train hard and eat well."
+     "id": "y2291",
+     "no": 6,
+     "sv": "Det tar lång tid, men det är det ärliga sättet.",
+     "h": "De<s class=\"sil\">t</s> tar lång tid, men de<s class=\"sil\">t</s> är de<s class=\"sil\">t</s> ärliga sättet.",
+     "en": "It takes a long time, but it’s the honest way."
     },
     {
-     "id": "y1037",
-     "no": 817,
-     "sv": "Barn ser upp till idrottare.",
-     "h": "Barn ser upp till idrottare.",
-     "en": "Children look up to athletes."
+     "id": "y2292",
+     "no": 7,
+     "sv": "Till exempel tittar jag ofta på idrott på tv, och många idrottare vinner utan doping.",
+     "h": "Till exempel tittar ja<s class=\"sil\">g</s> ofta på idrott på tv, o<s class=\"sil\">ch</s> många idrottare vinner utan doping.",
+     "en": "For example, I often watch sport on TV, and many athletes win without doping."
     },
     {
-     "id": "y1038",
-     "no": 818,
-     "sv": "Därför är det viktigt att de är ärliga.",
-     "h": "Därför är de<s class=\"sil\">t</s> vikti<s class=\"sil\">g</s>t att de är ärliga.",
-     "en": "That's why it's important that they are honest."
+     "id": "y2293",
+     "no": 8,
+     "sv": "Barn ser upp till idrottare, så det är viktigt att idrottarna är ärliga.",
+     "h": "Barn ser upp till idrottare, så de<s class=\"sil\">t</s> är vikti<s class=\"sil\">g</s>t att idrottarna är ärliga.",
+     "en": "Children look up to athletes, so it’s important that athletes are honest."
     },
     {
-     "id": "y1039",
-     "no": 819,
-     "sv": "Så nej till doping.",
-     "h": "Så nej till doping.",
-     "en": "So no to doping."
+     "id": "y2294",
+     "no": 9,
+     "sv": "Därför tycker jag att straffet för doping ska vara hårt.",
+     "h": "Därför tycker ja<s class=\"sil\">g</s> att straffet för doping ska vara hårt.",
+     "en": "That’s why I think the punishment for doping should be hard."
     },
     {
-     "id": "y1040",
-     "no": 820,
-     "sv": "Det var min åsikt.",
-     "h": "De<s class=\"sil\">t</s> var min åsikt.",
-     "en": "That was my opinion."
+     "id": "y2295",
+     "no": 10,
+     "sv": "Jag vill se ärliga idrottare, även om de förlorar.",
+     "h": "Ja<s class=\"sil\">g</s> vill se ärliga idrottare, även om de förlorar.",
+     "en": "I want to see honest athletes, even if they lose.",
+     "opt": true
     }
    ],
    "q": [
@@ -5297,67 +5331,75 @@
    "en": "Healthcare in Finland",
    "items": [
     {
-     "id": "y1041",
-     "no": 821,
-     "sv": "Jag tycker att sjukvården i Finland är bra.",
-     "h": "Ja<s class=\"sil\">g</s> tycker att sjukvården i Finland är bra.",
-     "en": "I think healthcare in Finland is good."
+     "id": "y2296",
+     "no": 1,
+     "sv": "Jag tycker att sjukvården i Finland är bra, men den har också problem.",
+     "h": "Ja<s class=\"sil\">g</s> tycker att sjukvården i Finland är bra, men den har också problem.",
+     "en": "I think healthcare in Finland is good, but it also has problems."
     },
     {
-     "id": "y1042",
-     "no": 822,
-     "sv": "Läkarna är duktiga.",
-     "h": "Läkarna är duktiga.",
-     "en": "The doctors are skilled."
+     "id": "y2297",
+     "no": 2,
+     "sv": "Fördelen med den finska sjukvården är att läkarna är duktiga och att den är ganska billig.",
+     "h": "Fördelen me<s class=\"sil\">d</s> den finska sjukvården är att läkarna är duktiga o<s class=\"sil\">ch</s> att den är ganska billi<s class=\"sil\">g</s>.",
+     "en": "The advantage of Finnish healthcare is that the doctors are skilled and that it’s quite cheap."
     },
     {
-     "id": "y1043",
-     "no": 823,
-     "sv": "Det är ganska billigt.",
-     "h": "De<s class=\"sil\">t</s> är ganska billi<s class=\"sil\">g</s>t.",
-     "en": "It's quite cheap."
+     "id": "y2298",
+     "no": 3,
+     "sv": "Alla kan få hjälp, även om de inte har mycket pengar.",
+     "h": "Alla kan få <s class=\"sil\">h</s>jälp, även om de inte har mycket pengar.",
+     "en": "Everyone can get help, even if they don’t have much money."
     },
     {
-     "id": "y1044",
-     "no": 824,
-     "sv": "Men man måste ofta vänta länge.",
-     "h": "Men man måste ofta vänta länge.",
-     "en": "But you often have to wait a long time."
+     "id": "y2299",
+     "no": 4,
+     "sv": "Nackdelen är att man ofta måste vänta länge på en tid.",
+     "h": "Nackdelen är att man ofta måste vänta länge på en tid.",
+     "en": "The disadvantage is that you often have to wait a long time for an appointment."
     },
     {
-     "id": "y1045",
-     "no": 825,
-     "sv": "Det är svårt att få en tid.",
-     "h": "De<s class=\"sil\">t</s> är svårt att få en tid.",
-     "en": "It's hard to get an appointment."
+     "id": "y2300",
+     "no": 5,
+     "sv": "Till exempel hade jag ont i ryggen förra året, och jag fick vänta tre veckor på en läkare.",
+     "h": "Till exempel hade ja<s class=\"sil\">g</s> ont i ryggen förra året, o<s class=\"sil\">ch</s> ja<s class=\"sil\">g</s> fick vänta tre veckor på en läkare.",
+     "en": "For example, I had back pain last year, and I had to wait three weeks for a doctor."
     },
     {
-     "id": "y1046",
-     "no": 826,
-     "sv": "I mitt hemland är det snabbare.",
-     "h": "I mitt hemland är de<s class=\"sil\">t</s> snabbare.",
-     "en": "In my home country it's faster."
+     "id": "y2301",
+     "no": 6,
+     "sv": "I mitt hemland är det annorlunda.",
+     "h": "I mitt hemland är de<s class=\"sil\">t</s> annorlunda.",
+     "en": "In my home country it’s different."
     },
     {
-     "id": "y1047",
-     "no": 827,
-     "sv": "Men där är det mycket dyrare.",
-     "h": "Men där är de<s class=\"sil\">t</s> mycket dyrare.",
-     "en": "But there it's much more expensive."
+     "id": "y2302",
+     "no": 7,
+     "sv": "Där kan man träffa en läkare samma dag, men det är mycket dyrare.",
+     "h": "Där kan man träffa en läkare samma da<s class=\"sil\">g</s>, men de<s class=\"sil\">t</s> är mycket dyrare.",
+     "en": "There you can see a doctor the same day, but it’s much more expensive."
     },
     {
-     "id": "y1048",
-     "no": 828,
-     "sv": "Så det finns för- och nackdelar.",
-     "h": "Så de<s class=\"sil\">t</s> finns för- o<s class=\"sil\">ch</s> nackdelar.",
-     "en": "So there are pros and cons."
+     "id": "y2303",
+     "no": 8,
+     "sv": "Många familjer betalar allt själva.",
+     "h": "Många familjer betalar allt själva.",
+     "en": "Many families pay for everything themselves."
     },
     {
-     "id": "y1049",
-     "no": 829,
-     "sv": "Det var min åsikt.",
-     "h": "De<s class=\"sil\">t</s> var min åsikt.",
-     "en": "That was my opinion."
+     "id": "y2304",
+     "no": 9,
+     "sv": "Därför tycker jag att sjukvården i Finland är bättre, men den borde vara snabbare.",
+     "h": "Därför tycker ja<s class=\"sil\">g</s> att sjukvården i Finland är bättre, men den borde vara snabbare.",
+     "en": "That’s why I think healthcare in Finland is better, but it should be faster."
+    },
+    {
+     "id": "y2305",
+     "no": 10,
+     "sv": "Det är också lätt att boka en tid på nätet här.",
+     "h": "De<s class=\"sil\">t</s> är också lätt att boka en tid på nätet här.",
+     "en": "It’s also easy to book an appointment online here.",
+     "opt": true
     }
    ],
    "q": [
@@ -5373,67 +5415,75 @@
    "en": "Drugs and alcohol in Finland",
    "items": [
     {
-     "id": "y1050",
-     "no": 830,
-     "sv": "Jag tycker att missbruk är ett stort problem.",
-     "h": "Ja<s class=\"sil\">g</s> tycker att missbruk är ett stort problem.",
-     "en": "I think substance abuse is a big problem."
+     "id": "y2306",
+     "no": 1,
+     "sv": "Jag tycker att missbruk är ett stort problem i Finland.",
+     "h": "Ja<s class=\"sil\">g</s> tycker att missbruk är ett stort problem i Finland.",
+     "en": "I think substance abuse is a big problem in Finland."
     },
     {
-     "id": "y1051",
-     "no": 831,
-     "sv": "I Finland dricker många för mycket alkohol.",
-     "h": "I Finland dricker många för mycket alkohol.",
-     "en": "In Finland many people drink too much alcohol."
+     "id": "y2307",
+     "no": 2,
+     "sv": "Många dricker för mycket alkohol, särskilt på helgen, och en del röker också.",
+     "h": "Många dricker för mycket alkohol, särskilt på helgen, o<s class=\"sil\">ch</s> en del röker också.",
+     "en": "Many people drink too much alcohol, especially at the weekend, and some also smoke."
     },
     {
-     "id": "y1052",
-     "no": 832,
-     "sv": "Det är dåligt för hälsan.",
-     "h": "De<s class=\"sil\">t</s> är dåli<s class=\"sil\">g</s>t för hälsan.",
-     "en": "It's bad for your health."
+     "id": "y2308",
+     "no": 3,
+     "sv": "För det första är missbruk dåligt för hälsan, både för kroppen och för huvudet.",
+     "h": "För de<s class=\"sil\">t</s> första är missbruk dåli<s class=\"sil\">g</s>t för hälsan, både för kroppen o<s class=\"sil\">ch</s> för huvudet.",
+     "en": "Firstly, abuse is bad for your health, both for the body and for the mind."
     },
     {
-     "id": "y1053",
-     "no": 833,
-     "sv": "Det kan också förstöra familjer.",
-     "h": "De<s class=\"sil\">t</s> kan också förstöra familjer.",
-     "en": "It can also destroy families."
+     "id": "y2309",
+     "no": 4,
+     "sv": "För det andra kan det förstöra familjer, och folk kan förlora sitt jobb.",
+     "h": "För de<s class=\"sil\">t</s> andra kan de<s class=\"sil\">t</s> förstöra familjer, o<s class=\"sil\">ch</s> folk kan förlora sitt jobb.",
+     "en": "Secondly, it can destroy families, and people can lose their job."
     },
     {
-     "id": "y1054",
-     "no": 834,
-     "sv": "Folk kan förlora sitt jobb.",
-     "h": "Folk kan förlora sitt jobb.",
-     "en": "People can lose their job."
+     "id": "y2310",
+     "no": 5,
+     "sv": "Det kan också orsaka olyckor, till exempel i trafiken.",
+     "h": "De<s class=\"sil\">t</s> kan också orsaka olyckor, till exempel i trafiken.",
+     "en": "It can also cause accidents, for example in traffic."
     },
     {
-     "id": "y1055",
-     "no": 835,
-     "sv": "Minderåriga ska inte använda droger.",
-     "h": "Minderåriga ska inte använda droger.",
-     "en": "Minors shouldn't use drugs."
+     "id": "y2311",
+     "no": 6,
+     "sv": "Jag tycker att det är mycket farligt, när minderåriga använder droger.",
+     "h": "Ja<s class=\"sil\">g</s> tycker att de<s class=\"sil\">t</s> är mycket farli<s class=\"sil\">g</s>t, när minderåriga använder droger.",
+     "en": "I think it’s very dangerous when minors use drugs."
     },
     {
-     "id": "y1056",
-     "no": 836,
-     "sv": "Det är mycket farligt för unga.",
-     "h": "De<s class=\"sil\">t</s> är mycket farli<s class=\"sil\">g</s>t för unga.",
-     "en": "It's very dangerous for young people."
+     "id": "y2312",
+     "no": 7,
+     "sv": "Unga människor kan få problem snabbt, och det påverkar skolan.",
+     "h": "Unga människor kan få problem snabbt, o<s class=\"sil\">ch</s> de<s class=\"sil\">t</s> påverkar skolan.",
+     "en": "Young people can get problems quickly, and it affects school."
     },
     {
-     "id": "y1057",
-     "no": 837,
-     "sv": "Föräldrar och skolor måste prata om det.",
-     "h": "FÖRÄLDRAR o<s class=\"sil\">ch</s> skolor måste prata om de<s class=\"sil\">t</s>.",
-     "en": "Parents and schools have to talk about it."
+     "id": "y2313",
+     "no": 8,
+     "sv": "Till exempel läste jag i tidningen om unga som köper droger på nätet.",
+     "h": "Till exempel läste ja<s class=\"sil\">g</s> i tidningen om unga som köper droger på nätet.",
+     "en": "For example, I read in the newspaper about young people who buy drugs online."
     },
     {
-     "id": "y1058",
-     "no": 838,
-     "sv": "Det var min åsikt.",
-     "h": "De<s class=\"sil\">t</s> var min åsikt.",
-     "en": "That was my opinion."
+     "id": "y2314",
+     "no": 9,
+     "sv": "Därför tycker jag att föräldrar och skolor måste prata mer med unga om det.",
+     "h": "Därför tycker ja<s class=\"sil\">g</s> att föräldrar o<s class=\"sil\">ch</s> skolor måste prata mer me<s class=\"sil\">d</s> unga om de<s class=\"sil\">t</s>.",
+     "en": "That’s why I think parents and schools must talk more with young people about it."
+    },
+    {
+     "id": "y2315",
+     "no": 10,
+     "sv": "Det borde också finnas mer hjälp för dem som har problem.",
+     "h": "De<s class=\"sil\">t</s> borde också finnas mer <s class=\"sil\">h</s>jälp för dem som har problem.",
+     "en": "There should also be more help for those who have problems.",
+     "opt": true
     }
    ],
    "q": [
@@ -5449,74 +5499,82 @@
    "en": "It's always worth studying.",
    "items": [
     {
-     "id": "y1059",
-     "no": 839,
-     "sv": "Ja, jag håller med.",
-     "h": "Ja, ja<s class=\"sil\">g</s> håller me<s class=\"sil\">d</s>.",
-     "en": "Yes, I agree."
+     "id": "y2316",
+     "no": 1,
+     "sv": "Jag håller med, det är alltid värt att studera, även när man är vuxen.",
+     "h": "Ja<s class=\"sil\">g</s> håller me<s class=\"sil\">d</s>, de<s class=\"sil\">t</s> är alltid värt att studera, även när man är vuxen.",
+     "en": "I agree, it’s always worth studying, even when you are an adult."
     },
     {
-     "id": "y1060",
-     "no": 840,
-     "sv": "Det är alltid bra att lära sig nya saker.",
-     "h": "De<s class=\"sil\">t</s> är alltid bra att lära si<s class=\"sil\">g</s> nya saker.",
-     "en": "It's always good to learn new things."
+     "id": "y2317",
+     "no": 2,
+     "sv": "För det första får man ett bättre jobb och en bättre lön.",
+     "h": "För de<s class=\"sil\">t</s> första får man ett bättre jobb o<s class=\"sil\">ch</s> en bättre lön.",
+     "en": "Firstly, you get a better job and a better salary."
     },
     {
-     "id": "y1061",
-     "no": 841,
-     "sv": "Man får ett bättre jobb.",
-     "h": "Man får ett bättre jobb.",
-     "en": "You get a better job."
+     "id": "y2318",
+     "no": 3,
+     "sv": "För det andra förstår man världen och andra människor bättre.",
+     "h": "För de<s class=\"sil\">t</s> andra förstår man världen o<s class=\"sil\">ch</s> andra människor bättre.",
+     "en": "Secondly, you understand the world and other people better."
     },
     {
-     "id": "y1062",
-     "no": 842,
-     "sv": "Man förstår världen bättre.",
-     "h": "Man förstår världen bättre.",
-     "en": "You understand the world better."
+     "id": "y2319",
+     "no": 4,
+     "sv": "Till exempel studerar jag svenska nu, eftersom jag vill bli finsk medborgare.",
+     "h": "Till exempel studerar ja<s class=\"sil\">g</s> svenska nu, eftersom ja<s class=\"sil\">g</s> vill bli finsk medborgare.",
+     "en": "For example, I’m studying Swedish now, because I want to become a Finnish citizen."
     },
     {
-     "id": "y1063",
-     "no": 843,
-     "sv": "Jag studerar svenska nu.",
-     "h": "Ja<s class=\"sil\">g</s> studerar svenska nu.",
-     "en": "I'm studying Swedish now."
+     "id": "y2320",
+     "no": 5,
+     "sv": "Det är svårt, men jag kan redan prata med kollegor och läsa nyheter.",
+     "h": "De<s class=\"sil\">t</s> är svårt, men ja<s class=\"sil\">g</s> kan redan prata me<s class=\"sil\">d</s> kollegor o<s class=\"sil\">ch</s> läsa nyheter.",
+     "en": "It’s hard, but I can already talk with colleagues and read the news."
     },
     {
-     "id": "y1064",
-     "no": 844,
-     "sv": "Det är svårt, men det hjälper mig mycket.",
-     "h": "De<s class=\"sil\">t</s> är svårt, men de<s class=\"sil\">t</s> <s class=\"sil\">h</s>jälper mi<s class=\"sil\">g</s> mycket.",
-     "en": "It's hard, but it helps me a lot."
+     "id": "y2321",
+     "no": 6,
+     "sv": "Jag tycker att språk, datorer och ekonomi är bra att studera.",
+     "h": "Ja<s class=\"sil\">g</s> tycker att språk, datorer o<s class=\"sil\">ch</s> ekonomi är bra att studera.",
+     "en": "I think languages, computers and economics are good to study."
     },
     {
-     "id": "y1065",
-     "no": 845,
-     "sv": "Språk och datorer är bra att studera.",
-     "h": "Språk o<s class=\"sil\">ch</s> datorer är bra att studera.",
-     "en": "Languages and computers are good to study."
+     "id": "y2322",
+     "no": 7,
+     "sv": "Världen förändras snabbt, så skolan kommer också att förändras.",
+     "h": "Världen förändras snabbt, så skolan kommer också att förändras.",
+     "en": "The world changes quickly, so school will also change."
     },
     {
-     "id": "y1066",
-     "no": 846,
-     "sv": "Skolan kommer att bli mer digital.",
-     "h": "Skolan kommer att bli mer digital.",
-     "en": "School will become more digital."
+     "id": "y2323",
+     "no": 8,
+     "sv": "Eleverna kommer att använda datorer oftare och lära sig mer på nätet.",
+     "h": "Eleverna kommer att använda datorer oftare o<s class=\"sil\">ch</s> lära si<s class=\"sil\">g</s> mer på nätet.",
+     "en": "Pupils will use computers more often and learn more online."
     },
     {
-     "id": "y1067",
-     "no": 847,
-     "sv": "Så det är aldrig för sent att studera.",
-     "h": "Så de<s class=\"sil\">t</s> är aldri<s class=\"sil\">g</s> för sent att studera.",
-     "en": "So it's never too late to study."
+     "id": "y2324",
+     "no": 9,
+     "sv": "Men läraren kommer fortfarande att vara viktig.",
+     "h": "Men läraren kommer fortfarande att vara vikti<s class=\"sil\">g</s>.",
+     "en": "But the teacher will still be important."
     },
     {
-     "id": "y1068",
-     "no": 848,
-     "sv": "Det var min åsikt.",
-     "h": "De<s class=\"sil\">t</s> var min åsikt.",
-     "en": "That was my opinion."
+     "id": "y2325",
+     "no": 10,
+     "sv": "Därför tycker jag att det aldrig är för sent att studera.",
+     "h": "Därför tycker ja<s class=\"sil\">g</s> att de<s class=\"sil\">t</s> aldri<s class=\"sil\">g</s> är för sent att studera.",
+     "en": "That’s why I think it’s never too late to study."
+    },
+    {
+     "id": "y2326",
+     "no": 11,
+     "sv": "Min pappa började plugga ett nytt språk, när han var sextio år.",
+     "h": "Min pappa började plugga ett nytt språk, när han var sextio år.",
+     "en": "My dad started studying a new language when he was sixty.",
+     "opt": true
     }
    ],
    "q": [
@@ -5532,67 +5590,75 @@
    "en": "Nowadays everyone is always in a hurry.",
    "items": [
     {
-     "id": "y1069",
-     "no": 849,
-     "sv": "Ja, jag håller med.",
-     "h": "Ja, ja<s class=\"sil\">g</s> håller me<s class=\"sil\">d</s>.",
-     "en": "Yes, I agree."
+     "id": "y2327",
+     "no": 1,
+     "sv": "Jag håller med, i dag har nästan alla bråttom.",
+     "h": "Ja<s class=\"sil\">g</s> håller me<s class=\"sil\">d</s>, i da<s class=\"sil\">g</s> har nästan alla bråttom.",
+     "en": "I agree, today almost everyone is in a hurry."
     },
     {
-     "id": "y1070",
-     "no": 850,
-     "sv": "I dag har alla bråttom.",
-     "h": "I da<s class=\"sil\">g</s> har alla bråttom.",
-     "en": "Today everyone is in a hurry."
+     "id": "y2328",
+     "no": 2,
+     "sv": "Jag tror att vi använder tiden på ett annat sätt än förr.",
+     "h": "Ja<s class=\"sil\">g</s> tror att vi använder tiden på ett annat sätt än förr.",
+     "en": "I believe we use our time differently than before."
     },
     {
-     "id": "y1071",
-     "no": 851,
-     "sv": "Vi jobbar mycket och har många hobbyer.",
-     "h": "Vi jobbar mycket o<s class=\"sil\">ch</s> har många hobbyer.",
-     "en": "We work a lot and have many hobbies."
+     "id": "y2329",
+     "no": 3,
+     "sv": "Förr hade folk mer tid för familjen, men i dag jobbar vi mycket och har många hobbyer.",
+     "h": "Förr hade folk mer tid för familjen, men i da<s class=\"sil\">g</s> jobbar vi mycket o<s class=\"sil\">ch</s> har många hobbyer.",
+     "en": "Before, people had more time for the family, but today we work a lot and have many hobbies."
     },
     {
-     "id": "y1072",
-     "no": 852,
-     "sv": "Telefonen tar också mycket tid.",
-     "h": "Telefonen tar också mycket tid.",
-     "en": "The phone also takes a lot of time."
+     "id": "y2330",
+     "no": 4,
+     "sv": "Det verkar som om alla har bråttom, eftersom telefonen tar mycket tid.",
+     "h": "De<s class=\"sil\">t</s> verkar som om alla har bråttom, eftersom telefonen tar mycket tid.",
+     "en": "It seems as if everyone is in a hurry, because the phone takes a lot of time."
     },
     {
-     "id": "y1073",
-     "no": 853,
-     "sv": "Förr hade folk mer tid.",
-     "h": "Förr hade folk mer tid.",
-     "en": "In the past people had more time."
+     "id": "y2331",
+     "no": 5,
+     "sv": "Vi vill också göra många saker på en gång.",
+     "h": "Vi vill också göra många saker på en gång.",
+     "en": "We also want to do many things at once."
     },
     {
-     "id": "y1074",
-     "no": 854,
-     "sv": "En fördel är att livet är spännande.",
-     "h": "En fördel är att livet är spännande.",
-     "en": "One advantage is that life is exciting."
+     "id": "y2332",
+     "no": 6,
+     "sv": "Fördelen med att ha fullt upp är att livet blir spännande, och man lär sig mycket.",
+     "h": "Fördelen me<s class=\"sil\">d</s> att ha fullt upp är att livet blir spännande, o<s class=\"sil\">ch</s> man lär si<s class=\"sil\">g</s> mycket.",
+     "en": "The advantage of being busy is that life becomes exciting, and you learn a lot."
     },
     {
-     "id": "y1075",
-     "no": 855,
-     "sv": "En nackdel är att man blir stressad.",
-     "h": "En nackdel är att man blir stressad.",
-     "en": "A disadvantage is that you get stressed."
+     "id": "y2333",
+     "no": 7,
+     "sv": "Nackdelen är att man blir trött och stressad.",
+     "h": "Nackdelen är att man blir trött o<s class=\"sil\">ch</s> stressad.",
+     "en": "The disadvantage is that you get tired and stressed."
     },
     {
-     "id": "y1076",
-     "no": 856,
-     "sv": "Man måste ibland vila och göra ingenting.",
-     "h": "Man måste ibland vila o<s class=\"sil\">ch</s> göra ingenting.",
-     "en": "Sometimes you have to rest and do nothing."
+     "id": "y2334",
+     "no": 8,
+     "sv": "Till exempel jobbar jag, pluggar svenska och tränar, så jag har nästan aldrig en ledig kväll.",
+     "h": "Till exempel jobbar ja<s class=\"sil\">g</s>, pluggar svenska o<s class=\"sil\">ch</s> tränar, så ja<s class=\"sil\">g</s> har nästan aldri<s class=\"sil\">g</s> en ledi<s class=\"sil\">g</s> kväll.",
+     "en": "For example, I work, study Swedish and exercise, so I almost never have a free evening."
     },
     {
-     "id": "y1077",
-     "no": 857,
-     "sv": "Det var min åsikt.",
-     "h": "De<s class=\"sil\">t</s> var min åsikt.",
-     "en": "That was my opinion."
+     "id": "y2335",
+     "no": 9,
+     "sv": "Därför tycker jag att man ibland måste vila och göra ingenting.",
+     "h": "Därför tycker ja<s class=\"sil\">g</s> att man ibland måste vila o<s class=\"sil\">ch</s> göra ingenting.",
+     "en": "That’s why I think you sometimes have to rest and do nothing."
+    },
+    {
+     "id": "y2336",
+     "no": 10,
+     "sv": "På söndagar stänger jag av telefonen i några timmar.",
+     "h": "På söndagar stänger ja<s class=\"sil\">g</s> a<s class=\"sil\">v</s> telefonen i nå<s class=\"sil\">g</s>ra timmar.",
+     "en": "On Sundays I turn off my phone for a few hours.",
+     "opt": true
     }
    ],
    "q": [
@@ -5608,67 +5674,75 @@
    "en": "School uniforms are good.",
    "items": [
     {
-     "id": "y1078",
-     "no": 858,
-     "sv": "Ja, jag håller med.",
-     "h": "Ja, ja<s class=\"sil\">g</s> håller me<s class=\"sil\">d</s>.",
-     "en": "Yes, I agree."
+     "id": "y2337",
+     "no": 1,
+     "sv": "Jag håller med, jag tycker att skoluniformer är bra.",
+     "h": "Ja<s class=\"sil\">g</s> håller me<s class=\"sil\">d</s>, ja<s class=\"sil\">g</s> tycker att skoluniformer är bra.",
+     "en": "I agree, I think school uniforms are good."
     },
     {
-     "id": "y1079",
-     "no": 859,
-     "sv": "I mitt hemland har barnen skoluniform.",
-     "h": "I mitt hemland har barnen skoluniform.",
-     "en": "In my home country children have school uniforms."
+     "id": "y2338",
+     "no": 2,
+     "sv": "I mitt hemland har nästan alla barn skoluniform, och jag hade också uniform i skolan.",
+     "h": "I mitt hemland har nästan alla barn skoluniform, o<s class=\"sil\">ch</s> ja<s class=\"sil\">g</s> hade också uniform i skolan.",
+     "en": "In my home country almost all children have a school uniform, and I also had a uniform at school."
     },
     {
-     "id": "y1080",
-     "no": 860,
-     "sv": "Jag hade också uniform i skolan.",
-     "h": "Ja<s class=\"sil\">g</s> hade också uniform i skolan.",
-     "en": "I also had a uniform at school."
+     "id": "y2339",
+     "no": 3,
+     "sv": "För det första ser alla lika ut, så ingen blir mobbad för sina kläder.",
+     "h": "För de<s class=\"sil\">t</s> första ser alla lika ut, så ingen blir mobbad för sina kläder.",
+     "en": "Firstly, everyone looks the same, so nobody is bullied for their clothes."
     },
     {
-     "id": "y1081",
-     "no": 861,
-     "sv": "En fördel är att alla ser likadana ut.",
-     "h": "En fördel är att alla ser likadana ut.",
-     "en": "One advantage is that everyone looks the same."
+     "id": "y2340",
+     "no": 4,
+     "sv": "För det andra är det enkelt på morgonen, eftersom man inte behöver välja kläder.",
+     "h": "För de<s class=\"sil\">t</s> andra är de<s class=\"sil\">t</s> enkelt på morgonen, eftersom man inte behöver välja kläder.",
+     "en": "Secondly, it’s easy in the morning, because you don’t need to choose clothes."
     },
     {
-     "id": "y1082",
-     "no": 862,
-     "sv": "Ingen blir mobbad för sina kläder.",
-     "h": "Ingen blir mobbad för sina kläder.",
-     "en": "Nobody is bullied for their clothes."
+     "id": "y2341",
+     "no": 5,
+     "sv": "Det är också billigare för familjer med lite pengar.",
+     "h": "De<s class=\"sil\">t</s> är också billigare för familjer me<s class=\"sil\">d</s> lite pengar.",
+     "en": "It’s also cheaper for families with little money."
     },
     {
-     "id": "y1083",
-     "no": 863,
-     "sv": "Det är också enkelt på morgonen.",
-     "h": "De<s class=\"sil\">t</s> är också enkelt på morgonen.",
-     "en": "It's also easy in the morning."
+     "id": "y2342",
+     "no": 6,
+     "sv": "Nackdelen är att barnen inte kan visa sin egen stil.",
+     "h": "Nackdelen är att barnen inte kan visa sin egen stil.",
+     "en": "The disadvantage is that the children can’t show their own style."
     },
     {
-     "id": "y1084",
-     "no": 864,
-     "sv": "En nackdel är att barnen inte kan visa sin stil.",
-     "h": "En nackdel är att barnen inte kan visa sin stil.",
-     "en": "A disadvantage is that children can't show their style."
+     "id": "y2343",
+     "no": 7,
+     "sv": "Till exempel ville jag ha egna kläder, när jag var femton år, men jag fick inte.",
+     "h": "Till exempel ville ja<s class=\"sil\">g</s> ha egna kläder, när ja<s class=\"sil\">g</s> var femton år, men ja<s class=\"sil\">g</s> fick inte.",
+     "en": "For example, I wanted my own clothes when I was fifteen, but I wasn’t allowed."
     },
     {
-     "id": "y1085",
-     "no": 865,
-     "sv": "Men jag tycker att fördelarna är större.",
-     "h": "Men ja<s class=\"sil\">g</s> tycker att fördelarna är större.",
-     "en": "But I think the advantages are bigger."
+     "id": "y2344",
+     "no": 8,
+     "sv": "I skolan passar enkla och sköna kläder, som man kan leka och sitta i.",
+     "h": "I skolan passar enkla o<s class=\"sil\">ch</s> sköna kläder, som man kan leka o<s class=\"sil\">ch</s> sitta i.",
+     "en": "At school simple and comfortable clothes fit, ones you can play and sit in."
     },
     {
-     "id": "y1086",
-     "no": 866,
-     "sv": "Det var min åsikt.",
-     "h": "De<s class=\"sil\">t</s> var min åsikt.",
-     "en": "That was my opinion."
+     "id": "y2345",
+     "no": 9,
+     "sv": "Därför tycker jag att fördelarna är större än nackdelarna.",
+     "h": "Därför tycker ja<s class=\"sil\">g</s> att fördelarna är större än nackdelarna.",
+     "en": "That’s why I think the advantages are bigger than the disadvantages."
+    },
+    {
+     "id": "y2346",
+     "no": 10,
+     "sv": "I Finland har barnen egna kläder, och det fungerar också bra.",
+     "h": "I Finland har barnen egna kläder, o<s class=\"sil\">ch</s> de<s class=\"sil\">t</s> fungerar också bra.",
+     "en": "In Finland children wear their own clothes, and that also works well.",
+     "opt": true
     }
    ],
    "q": [
@@ -5684,74 +5758,82 @@
    "en": "Raising children in the Nordic countries",
    "items": [
     {
-     "id": "y1087",
-     "no": 867,
-     "sv": "Det finns stora skillnader.",
-     "h": "De<s class=\"sil\">t</s> finns stora skillnader.",
-     "en": "There are big differences."
+     "id": "y2347",
+     "no": 1,
+     "sv": "Jag tycker att det finns stora skillnader mellan Finland och mitt hemland.",
+     "h": "Ja<s class=\"sil\">g</s> tycker att de<s class=\"sil\">t</s> finns stora skillnader mellan Finland o<s class=\"sil\">ch</s> mitt hemland.",
+     "en": "I think there are big differences between Finland and my home country."
     },
     {
-     "id": "y1088",
-     "no": 868,
-     "sv": "I Finland är barnen mycket fria.",
-     "h": "I Finland är barnen mycket fria.",
-     "en": "In Finland children are very free."
+     "id": "y2348",
+     "no": 2,
+     "sv": "I Finland är barnen mycket fria, och de går ofta själva till skolan.",
+     "h": "I Finland är barnen mycket fria, o<s class=\"sil\">ch</s> de går ofta själva till skolan.",
+     "en": "In Finland children are very free, and they often go to school by themselves."
     },
     {
-     "id": "y1089",
-     "no": 869,
-     "sv": "De går själva till skolan.",
-     "h": "De går själva till skolan.",
-     "en": "They walk to school on their own."
+     "id": "y2349",
+     "no": 3,
+     "sv": "Fördelen med det är att barnen lär sig att klara sig själva.",
+     "h": "Fördelen me<s class=\"sil\">d</s> de<s class=\"sil\">t</s> är att barnen lär si<s class=\"sil\">g</s> att klara si<s class=\"sil\">g</s> själva.",
+     "en": "The advantage of that is that children learn to manage by themselves."
     },
     {
-     "id": "y1090",
-     "no": 870,
-     "sv": "De lär sig att klara sig själva.",
-     "h": "De lär si<s class=\"sil\">g</s> att klara si<s class=\"sil\">g</s> själva.",
-     "en": "They learn to manage on their own."
+     "id": "y2350",
+     "no": 4,
+     "sv": "Nackdelen är att en del barn är ensamma mycket, när föräldrarna jobbar.",
+     "h": "Nackdelen är att en del barn är ensamma mycket, när föräldrarna jobbar.",
+     "en": "The disadvantage is that some children are alone a lot when the parents work."
     },
     {
-     "id": "y1091",
-     "no": 871,
-     "sv": "I mitt hemland är föräldrarna strängare.",
-     "h": "I mitt hemland är föräldrarna strängare.",
-     "en": "In my home country parents are stricter."
+     "id": "y2351",
+     "no": 5,
+     "sv": "I mitt hemland är föräldrarna strängare, och barnen bor hemma länge.",
+     "h": "I mitt hemland är föräldrarna strängare, o<s class=\"sil\">ch</s> barnen bor hemma länge.",
+     "en": "In my home country parents are stricter, and children live at home for a long time."
     },
     {
-     "id": "y1092",
-     "no": 872,
-     "sv": "Barnen bor ofta hemma länge.",
-     "h": "Barnen bor ofta hemma länge.",
-     "en": "Children often live at home for a long time."
+     "id": "y2352",
+     "no": 6,
+     "sv": "Fördelen är att familjen är nära, och de äldre i familjen hjälper till.",
+     "h": "Fördelen är att familjen är nära, o<s class=\"sil\">ch</s> de äldre i familjen <s class=\"sil\">h</s>jälper till.",
+     "en": "The advantage is that the family is close, and the older people in the family help out."
     },
     {
-     "id": "y1093",
-     "no": 873,
-     "sv": "Familjen är mycket viktig.",
-     "h": "Familjen är mycket vikti<s class=\"sil\">g</s>.",
-     "en": "Family is very important."
+     "id": "y2353",
+     "no": 7,
+     "sv": "Nackdelen är att barnen inte är så fria.",
+     "h": "Nackdelen är att barnen inte är så fria.",
+     "en": "The disadvantage is that the children aren’t so free."
     },
     {
-     "id": "y1094",
-     "no": 874,
-     "sv": "Båda sätten har fördelar.",
-     "h": "Båda sätten har fördelar.",
-     "en": "Both ways have advantages."
+     "id": "y2354",
+     "no": 8,
+     "sv": "Till exempel cyklade min kollegas son ensam till skolan, när han var sju år.",
+     "h": "Till exempel cyklade min kollegas son ensam till skolan, när han var sju år.",
+     "en": "For example, my colleague’s son cycled alone to school when he was seven."
     },
     {
-     "id": "y1095",
-     "no": 875,
-     "sv": "Jag gillar en mix av båda.",
-     "h": "Ja<s class=\"sil\">g</s> gillar en mix a<s class=\"sil\">v</s> båda.",
-     "en": "I like a mix of both."
+     "id": "y2355",
+     "no": 9,
+     "sv": "I mitt hemland skulle det vara ovanligt.",
+     "h": "I mitt hemland skulle de<s class=\"sil\">t</s> vara ovanligt.",
+     "en": "In my home country that would be unusual."
     },
     {
-     "id": "y1096",
-     "no": 876,
-     "sv": "Det var min åsikt.",
-     "h": "De<s class=\"sil\">t</s> var min åsikt.",
-     "en": "That was my opinion."
+     "id": "y2356",
+     "no": 10,
+     "sv": "Därför tycker jag att lite av båda sätten är bäst.",
+     "h": "Därför tycker ja<s class=\"sil\">g</s> att lite a<s class=\"sil\">v</s> båda sätten är bäst.",
+     "en": "That’s why I think a bit of both ways is best."
+    },
+    {
+     "id": "y2357",
+     "no": 11,
+     "sv": "Jag vill att mina barn är fria, men att de har en nära familj.",
+     "h": "Ja<s class=\"sil\">g</s> vill att mina barn är fria, men att de har en nära familj.",
+     "en": "I want my children to be free, but to have a close family.",
+     "opt": true
     }
    ],
    "q": [
@@ -5766,67 +5848,75 @@
    "en": "Finland needs more workers from abroad.",
    "items": [
     {
-     "id": "y1097",
-     "no": 877,
-     "sv": "Ja, jag håller med.",
-     "h": "Ja, ja<s class=\"sil\">g</s> håller me<s class=\"sil\">d</s>.",
-     "en": "Yes, I agree."
+     "id": "y2358",
+     "no": 1,
+     "sv": "Jag håller med, Finland behöver fler arbetare från utlandet.",
+     "h": "Ja<s class=\"sil\">g</s> håller me<s class=\"sil\">d</s>, Finland behöver fler arbetare från utlandet.",
+     "en": "I agree, Finland needs more workers from abroad."
     },
     {
-     "id": "y1098",
-     "no": 878,
-     "sv": "Finland har många gamla människor.",
-     "h": "Finland har många gamla människor.",
-     "en": "Finland has many old people."
+     "id": "y2359",
+     "no": 2,
+     "sv": "För det första blir många finländare gamla, och många slutar snart jobba.",
+     "h": "För de<s class=\"sil\">t</s> första blir många finländare gamla, o<s class=\"sil\">ch</s> många slutar snart jobba.",
+     "en": "Firstly, many Finns are getting old, and many will soon stop working."
     },
     {
-     "id": "y1099",
-     "no": 879,
-     "sv": "Därför behövs fler arbetare.",
-     "h": "Därför behövs fler arbetare.",
-     "en": "That's why more workers are needed."
+     "id": "y2360",
+     "no": 3,
+     "sv": "För det andra behövs fler människor i vården, i restauranger och inom IT.",
+     "h": "För de<s class=\"sil\">t</s> andra behövs fler människor i vården, i restauranger o<s class=\"sil\">ch</s> inom IT.",
+     "en": "Secondly, more people are needed in healthcare, in restaurants and in IT."
     },
     {
-     "id": "y1100",
-     "no": 880,
-     "sv": "Till exempel i vården och inom IT.",
-     "h": "Till exempel i vården o<s class=\"sil\">ch</s> inom IT.",
-     "en": "For example in care and in IT."
+     "id": "y2361",
+     "no": 4,
+     "sv": "Finland kan locka fler människor med bra löner, gratis språkkurser och hjälp med bostad.",
+     "h": "Finland kan locka fler människor me<s class=\"sil\">d</s> bra löner, gratis språkkurser o<s class=\"sil\">ch</s> <s class=\"sil\">h</s>jälp me<s class=\"sil\">d</s> bostad.",
+     "en": "Finland can attract more people with good salaries, free language courses and help with housing."
     },
     {
-     "id": "y1101",
-     "no": 881,
-     "sv": "Finland kan erbjuda bra löner och språkkurser.",
-     "h": "Finland kan erbjuda bra löner o<s class=\"sil\">ch</s> språkkurser.",
-     "en": "Finland can offer good salaries and language courses."
+     "id": "y2362",
+     "no": 5,
+     "sv": "Det är också viktigt att familjen kan komma med.",
+     "h": "De<s class=\"sil\">t</s> är också vikti<s class=\"sil\">g</s>t att familjen kan komma me<s class=\"sil\">d</s>.",
+     "en": "It’s also important that the family can come too."
     },
     {
-     "id": "y1102",
-     "no": 882,
-     "sv": "Ett problem är språket.",
-     "h": "Ett problem är språket.",
-     "en": "One problem is the language."
+     "id": "y2363",
+     "no": 6,
+     "sv": "Ett problem är språket, eftersom finska och svenska är svåra språk.",
+     "h": "Ett problem är språket, eftersom finska o<s class=\"sil\">ch</s> svenska är svåra språk.",
+     "en": "One problem is the language, because Finnish and Swedish are difficult languages."
     },
     {
-     "id": "y1103",
-     "no": 883,
-     "sv": "Det är svårt att lära sig finska och svenska.",
-     "h": "De<s class=\"sil\">t</s> är svårt att lära si<s class=\"sil\">g</s> finska o<s class=\"sil\">ch</s> svenska.",
-     "en": "It's hard to learn Finnish and Swedish."
+     "id": "y2364",
+     "no": 7,
+     "sv": "Ett annat problem är att papper och examen från utlandet inte alltid gäller här.",
+     "h": "Ett annat problem är att papper o<s class=\"sil\">ch</s> examen från utlandet inte alltid gäller här.",
+     "en": "Another problem is that papers and degrees from abroad aren’t always valid here."
     },
     {
-     "id": "y1104",
-     "no": 884,
-     "sv": "Arbetsgivare måste ge mer hjälp.",
-     "h": "Arbetsgivare måste ge mer <s class=\"sil\">h</s>jälp.",
-     "en": "Employers must give more help."
+     "id": "y2365",
+     "no": 8,
+     "sv": "Till exempel har min vän en examen som sjuksköterska, men han fick inte jobba som det i Finland.",
+     "h": "Till exempel har min vän en examen som sjuksköterska, men han fick inte jobba som de<s class=\"sil\">t</s> i Finland.",
+     "en": "For example, my friend has a nursing degree, but he wasn’t allowed to work as one in Finland."
     },
     {
-     "id": "y1105",
-     "no": 885,
-     "sv": "Det var min åsikt.",
-     "h": "De<s class=\"sil\">t</s> var min åsikt.",
-     "en": "That was my opinion."
+     "id": "y2366",
+     "no": 9,
+     "sv": "Därför tycker jag att arbetsgivarna och staten måste hjälpa mer.",
+     "h": "Därför tycker ja<s class=\"sil\">g</s> att arbetsgivarna o<s class=\"sil\">ch</s> staten måste <s class=\"sil\">h</s>jälpa mer.",
+     "en": "That’s why I think employers and the state must help more."
+    },
+    {
+     "id": "y2367",
+     "no": 10,
+     "sv": "Om man trivs här, stannar man också längre.",
+     "h": "Om man trivs här, stannar man också längre.",
+     "en": "If you’re happy here, you also stay longer.",
+     "opt": true
     }
    ],
    "q": [
@@ -5842,74 +5932,75 @@
    "en": "The Nordic countries are good destinations.",
    "items": [
     {
-     "id": "y1106",
-     "no": 886,
-     "sv": "Ja, jag håller med.",
-     "h": "Ja, ja<s class=\"sil\">g</s> håller me<s class=\"sil\">d</s>.",
-     "en": "Yes, I agree."
+     "id": "y2368",
+     "no": 1,
+     "sv": "Jag håller med, de nordiska länderna är bra turistmål.",
+     "h": "Ja<s class=\"sil\">g</s> håller me<s class=\"sil\">d</s>, de nordiska länderna är bra turistmål.",
+     "en": "I agree, the Nordic countries are good tourist destinations."
     },
     {
-     "id": "y1107",
-     "no": 887,
-     "sv": "Naturen är fantastisk.",
-     "h": "Naturen är fantastisk.",
-     "en": "The nature is fantastic."
+     "id": "y2369",
+     "no": 2,
+     "sv": "Turister kan se fantastisk natur, till exempel skogar, sjöar, havet och norrsken.",
+     "h": "Turister kan se fantastisk natur, till exempel skogar, sjöar, havet o<s class=\"sil\">ch</s> norrsken.",
+     "en": "Tourists can see fantastic nature, for example forests, lakes, the sea and the northern lights."
     },
     {
-     "id": "y1108",
-     "no": 888,
-     "sv": "Det finns skogar, sjöar och norrsken.",
-     "h": "De<s class=\"sil\">t</s> finns skogar, sjöar o<s class=\"sil\">ch</s> norrsken.",
-     "en": "There are forests, lakes and northern lights."
+     "id": "y2370",
+     "no": 3,
+     "sv": "Det finns också fina städer, som Helsingfors, Stockholm och Köpenhamn.",
+     "h": "De<s class=\"sil\">t</s> finns också fina städer, som Helsingfors, Stockholm o<s class=\"sil\">ch</s> Köpenhamn.",
+     "en": "There are also nice cities, like Helsinki, Stockholm and Copenhagen."
     },
     {
-     "id": "y1109",
-     "no": 889,
-     "sv": "På sommaren är det ljust hela natten.",
-     "h": "På sommaren är de<s class=\"sil\">t</s> <s class=\"sil\">l</s>just hela natten.",
-     "en": "In summer it's light all night."
+     "id": "y2371",
+     "no": 4,
+     "sv": "Jag skulle rekommendera Norden till familjer och till människor som älskar natur.",
+     "h": "Ja<s class=\"sil\">g</s> skulle rekommendera Norden till familjer o<s class=\"sil\">ch</s> till människor som älskar natur.",
+     "en": "I would recommend the Nordic countries to families and to people who love nature."
     },
     {
-     "id": "y1110",
-     "no": 890,
-     "sv": "Helsingfors och Stockholm är fina städer.",
-     "h": "Helsingfors o<s class=\"sil\">ch</s> Stockholm är fina städer.",
-     "en": "Helsinki and Stockholm are nice cities."
+     "id": "y2372",
+     "no": 5,
+     "sv": "För det första är det lugnt och säkert här.",
+     "h": "För de<s class=\"sil\">t</s> första är de<s class=\"sil\">t</s> lugnt o<s class=\"sil\">ch</s> säkert här.",
+     "en": "Firstly, it’s calm and safe here."
     },
     {
-     "id": "y1111",
-     "no": 891,
-     "sv": "Jag skulle rekommendera Finland till familjer.",
-     "h": "Ja<s class=\"sil\">g</s> skulle rekommendera Finland till familjer.",
-     "en": "I would recommend Finland to families."
+     "id": "y2373",
+     "no": 6,
+     "sv": "För det andra är det ljust nästan hela natten på sommaren.",
+     "h": "För de<s class=\"sil\">t</s> andra är de<s class=\"sil\">t</s> <s class=\"sil\">l</s>just nästan hela natten på sommaren.",
+     "en": "Secondly, it’s light almost all night in summer."
     },
     {
-     "id": "y1112",
-     "no": 892,
-     "sv": "Det är lugnt och säkert.",
-     "h": "De<s class=\"sil\">t</s> är lugnt o<s class=\"sil\">ch</s> säkert.",
-     "en": "It's calm and safe."
+     "id": "y2374",
+     "no": 7,
+     "sv": "Till exempel besökte min bror Lappland förra vintern, och han såg norrsken för första gången.",
+     "h": "Till exempel besökte min bror Lappland förra vintern, o<s class=\"sil\">ch</s> han såg norrsken för första gången.",
+     "en": "For example, my brother visited Lapland last winter, and he saw the northern lights for the first time."
     },
     {
-     "id": "y1113",
-     "no": 893,
-     "sv": "Men det är ganska dyrt.",
-     "h": "Men de<s class=\"sil\">t</s> är ganska dyrt.",
-     "en": "But it's quite expensive."
+     "id": "y2375",
+     "no": 8,
+     "sv": "Men jag tror inte att det finns tillräckligt många turister här, eftersom resan och hotellen är dyra.",
+     "h": "Men ja<s class=\"sil\">g</s> tror inte att de<s class=\"sil\">t</s> finns tillräckligt många turister här, eftersom resan o<s class=\"sil\">ch</s> hotellen är dyra.",
+     "en": "But I don’t think there are enough tourists here, because the trip and the hotels are expensive."
     },
     {
-     "id": "y1114",
-     "no": 894,
-     "sv": "Därför kommer inte så många turister.",
-     "h": "Därför kommer inte så många turister.",
-     "en": "That's why not so many tourists come."
+     "id": "y2376",
+     "no": 9,
+     "sv": "Därför tycker jag att resor till Norden borde vara billigare.",
+     "h": "Därför tycker ja<s class=\"sil\">g</s> att resor till Norden borde vara billigare.",
+     "en": "That’s why I think trips to the Nordic countries should be cheaper."
     },
     {
-     "id": "y1115",
-     "no": 895,
-     "sv": "Det var min åsikt.",
-     "h": "De<s class=\"sil\">t</s> var min åsikt.",
-     "en": "That was my opinion."
+     "id": "y2377",
+     "no": 10,
+     "sv": "Många vet inte heller hur vackert det är här.",
+     "h": "Många vet inte heller hur vackert de<s class=\"sil\">t</s> är här.",
+     "en": "Many people also don’t know how beautiful it is here.",
+     "opt": true
     }
    ],
    "q": [
@@ -5925,67 +6016,82 @@
    "en": "Parents must control children's internet use.",
    "items": [
     {
-     "id": "y1116",
-     "no": 896,
-     "sv": "Ja, jag håller med.",
-     "h": "Ja, ja<s class=\"sil\">g</s> håller me<s class=\"sil\">d</s>.",
-     "en": "Yes, I agree."
+     "id": "y2378",
+     "no": 1,
+     "sv": "Jag håller med, föräldrarna måste kontrollera barnens internet.",
+     "h": "Ja<s class=\"sil\">g</s> håller me<s class=\"sil\">d</s>, föräldrarna måste kontrollera barnens internet.",
+     "en": "I agree, parents must control their children’s internet."
     },
     {
-     "id": "y1117",
-     "no": 897,
-     "sv": "Barn kan lära sig mycket på internet.",
-     "h": "Barn kan lära si<s class=\"sil\">g</s> mycket på internet.",
-     "en": "Children can learn a lot on the internet."
+     "id": "y2379",
+     "no": 2,
+     "sv": "Barn kan spela spel, titta på filmer, prata med vänner och lära sig nya saker.",
+     "h": "Barn kan spela spel, titta på filmer, prata me<s class=\"sil\">d</s> vänner o<s class=\"sil\">ch</s> lära si<s class=\"sil\">g</s> nya saker.",
+     "en": "Children can play games, watch films, talk to friends and learn new things."
     },
     {
-     "id": "y1118",
-     "no": 898,
-     "sv": "De kan spela spel och titta på videor.",
-     "h": "De kan spela spel o<s class=\"sil\">ch</s> titta på videor.",
-     "en": "They can play games and watch videos."
+     "id": "y2380",
+     "no": 3,
+     "sv": "Fördelen med internet är att barn kan hitta information till skolan.",
+     "h": "Fördelen me<s class=\"sil\">d</s> internet är att barn kan hitta information till skolan.",
+     "en": "The advantage of the internet is that children can find information for school."
     },
     {
-     "id": "y1119",
-     "no": 899,
-     "sv": "Men internet kan vara farligt.",
-     "h": "Men internet kan vara farli<s class=\"sil\">g</s>t.",
-     "en": "But the internet can be dangerous."
+     "id": "y2381",
+     "no": 4,
+     "sv": "De kan också lära sig språk och spela spel som tränar huvudet.",
+     "h": "De kan också lära si<s class=\"sil\">g</s> språk o<s class=\"sil\">ch</s> spela spel som tränar huvudet.",
+     "en": "They can also learn languages and play games that train the brain."
     },
     {
-     "id": "y1120",
-     "no": 900,
-     "sv": "Det finns dåliga människor och dåliga program.",
-     "h": "De<s class=\"sil\">t</s> finns dåliga människor o<s class=\"sil\">ch</s> dåliga program.",
-     "en": "There are bad people and bad programmes."
+     "id": "y2382",
+     "no": 5,
+     "sv": "Men internet kan vara farligt för barn på flera sätt.",
+     "h": "Men internet kan vara farli<s class=\"sil\">g</s>t för barn på flera sätt.",
+     "en": "But the internet can be dangerous for children in several ways."
     },
     {
-     "id": "y1121",
-     "no": 901,
-     "sv": "Barn sitter också för mycket vid skärmen.",
-     "h": "Barn sitter också för mycket vid skärmen.",
-     "en": "Children also sit too much in front of the screen."
+     "id": "y2383",
+     "no": 6,
+     "sv": "Till exempel kan en främling fråga ett barn var det bor.",
+     "h": "Till exempel kan en främling fråga ett barn var de<s class=\"sil\">t</s> bor.",
+     "en": "For example, a stranger can ask a child where it lives."
     },
     {
-     "id": "y1122",
-     "no": 902,
-     "sv": "Därför måste föräldrarna kontrollera.",
-     "h": "Därför måste föräldrarna kontrollera.",
-     "en": "That's why parents have to check."
+     "id": "y2384",
+     "no": 7,
+     "sv": "Nackdelen är att barn sitter för mycket vid datorn och är för lite ute.",
+     "h": "Nackdelen är att barn sitter för mycket vid datorn o<s class=\"sil\">ch</s> är för lite ute.",
+     "en": "The disadvantage is that children sit too much at the computer and are outside too little."
     },
     {
-     "id": "y1123",
-     "no": 903,
-     "sv": "Kanske två timmar om dagen är lagom.",
-     "h": "Kanske två timmar om dagen är lagom.",
+     "id": "y2385",
+     "no": 8,
+     "sv": "Min väns son spelar på datorn i fem timmar varje dag.",
+     "h": "Min väns son spelar på datorn i fem timmar varje da<s class=\"sil\">g</s>.",
+     "en": "My friend’s son plays on the computer for five hours every day."
+    },
+    {
+     "id": "y2386",
+     "no": 9,
+     "sv": "Därför tycker jag att föräldrar ska prata med barnen och bestämma regler.",
+     "h": "Därför tycker ja<s class=\"sil\">g</s> att föräldrar ska prata me<s class=\"sil\">d</s> barnen o<s class=\"sil\">ch</s> bestämma regler.",
+     "en": "That’s why I think parents should talk with their children and decide on rules."
+    },
+    {
+     "id": "y2387",
+     "no": 10,
+     "sv": "Kanske är två timmar om dagen lagom.",
+     "h": "Kanske är två timmar om dagen lagom.",
      "en": "Maybe two hours a day is about right."
     },
     {
-     "id": "y1124",
-     "no": 904,
-     "sv": "Det var min åsikt.",
-     "h": "De<s class=\"sil\">t</s> var min åsikt.",
-     "en": "That was my opinion."
+     "id": "y2388",
+     "no": 11,
+     "sv": "Föräldrarna kan också använda internet tillsammans med barnen.",
+     "h": "Föräldrarna kan också använda internet tillsammans me<s class=\"sil\">d</s> barnen.",
+     "en": "Parents can also use the internet together with their children.",
+     "opt": true
     }
    ],
    "q": [
@@ -6001,67 +6107,75 @@
    "en": "Art in my new country",
    "items": [
     {
-     "id": "y1125",
-     "no": 905,
-     "sv": "Jag gillar musik och film mest.",
-     "h": "Ja<s class=\"sil\">g</s> gillar musik o<s class=\"sil\">ch</s> film mest.",
-     "en": "I like music and film most."
+     "id": "y2389",
+     "no": 1,
+     "sv": "Jag gillar musik och film mest, eftersom de gör mig glad och lugn.",
+     "h": "Ja<s class=\"sil\">g</s> gillar musik o<s class=\"sil\">ch</s> film mest, eftersom de gör mi<s class=\"sil\">g</s> glad o<s class=\"sil\">ch</s> lugn.",
+     "en": "I like music and film most, because they make me happy and calm."
     },
     {
-     "id": "y1126",
-     "no": 906,
-     "sv": "Jag går inte ofta på museum.",
-     "h": "Ja<s class=\"sil\">g</s> går inte ofta på museum.",
-     "en": "I don't often go to museums."
+     "id": "y2390",
+     "no": 2,
+     "sv": "För det första kan jag lyssna på musik överallt, till exempel på bussen.",
+     "h": "För de<s class=\"sil\">t</s> första kan ja<s class=\"sil\">g</s> lyssna på musik överallt, till exempel på bussen.",
+     "en": "Firstly, I can listen to music everywhere, for example on the bus."
     },
     {
-     "id": "y1127",
-     "no": 907,
-     "sv": "Men jag har varit på Ateneum.",
-     "h": "Men ja<s class=\"sil\">g</s> har varit på Ateneum.",
-     "en": "But I have been to Ateneum."
+     "id": "y2391",
+     "no": 3,
+     "sv": "För det andra lär jag mig svenska, när jag tittar på svenska filmer.",
+     "h": "För de<s class=\"sil\">t</s> andra lär ja<s class=\"sil\">g</s> mi<s class=\"sil\">g</s> svenska, när ja<s class=\"sil\">g</s> tittar på svenska filmer.",
+     "en": "Secondly, I learn Swedish when I watch Swedish films."
     },
     {
-     "id": "y1128",
-     "no": 908,
-     "sv": "Finsk konst visar ofta naturen.",
-     "h": "Finsk konst visar ofta naturen.",
-     "en": "Finnish art often shows nature."
+     "id": "y2392",
+     "no": 4,
+     "sv": "Jag följer inte konstvärlden så aktivt, men ibland går jag på museum.",
+     "h": "Ja<s class=\"sil\">g</s> följer inte konstvärlden så aktivt, men ibland går ja<s class=\"sil\">g</s> på museum.",
+     "en": "I don’t follow the art world very actively, but sometimes I go to a museum."
     },
     {
-     "id": "y1129",
-     "no": 909,
-     "sv": "Det finns skogar, sjöar och snö.",
-     "h": "De<s class=\"sil\">t</s> finns skogar, sjöar o<s class=\"sil\">ch</s> snö.",
-     "en": "There are forests, lakes and snow."
+     "id": "y2393",
+     "no": 5,
+     "sv": "Till exempel var jag på Ateneum i Helsingfors förra året med en kollega.",
+     "h": "Till exempel var ja<s class=\"sil\">g</s> på Ateneum i Helsingfors förra året me<s class=\"sil\">d</s> en kollega.",
+     "en": "For example, I was at the Ateneum in Helsinki last year with a colleague."
     },
     {
-     "id": "y1130",
-     "no": 910,
-     "sv": "I mitt hemland är konsten mer färgglad.",
-     "h": "I mitt hemland är konsten mer färgglad.",
-     "en": "In my home country art is more colourful."
+     "id": "y2394",
+     "no": 6,
+     "sv": "Finsk konst visar ofta naturen, till exempel skogar, sjöar och snö.",
+     "h": "Finsk konst visar ofta naturen, till exempel skogar, sjöar o<s class=\"sil\">ch</s> snö.",
+     "en": "Finnish art often shows nature, for example forests, lakes and snow."
     },
     {
-     "id": "y1131",
-     "no": 911,
-     "sv": "Den handlar ofta om religion och historia.",
-     "h": "Den handlar ofta om religion o<s class=\"sil\">ch</s> historia.",
-     "en": "It's often about religion and history."
+     "id": "y2395",
+     "no": 7,
+     "sv": "Färgerna är ofta lugna, och tavlorna är enkla.",
+     "h": "Färgerna är ofta lugna, o<s class=\"sil\">ch</s> tavlorna är enkla.",
+     "en": "The colours are often calm, and the paintings are simple."
     },
     {
-     "id": "y1132",
-     "no": 912,
-     "sv": "Båda är vackra på sina sätt.",
-     "h": "Båda är vackra på sina sätt.",
-     "en": "Both are beautiful in their own ways."
+     "id": "y2396",
+     "no": 8,
+     "sv": "I mitt hemland har konsten fler färger, och den handlar ofta om tro och historia.",
+     "h": "I mitt hemland har konsten fler färger, o<s class=\"sil\">ch</s> den handlar ofta om tro o<s class=\"sil\">ch</s> historia.",
+     "en": "In my home country art has more colours, and it’s often about faith and history."
     },
     {
-     "id": "y1133",
-     "no": 913,
-     "sv": "Det var min åsikt.",
-     "h": "De<s class=\"sil\">t</s> var min åsikt.",
-     "en": "That was my opinion."
+     "id": "y2397",
+     "no": 9,
+     "sv": "Därför tycker jag att båda är vackra, men på olika sätt.",
+     "h": "Därför tycker ja<s class=\"sil\">g</s> att båda är vackra, men på olika sätt.",
+     "en": "That’s why I think both are beautiful, but in different ways."
+    },
+    {
+     "id": "y2398",
+     "no": 10,
+     "sv": "Jag vill gärna gå på en konsert i Helsingfors i vår.",
+     "h": "Ja<s class=\"sil\">g</s> vill gärna gå på en konsert i Helsingfors i vår.",
+     "en": "I’d like to go to a concert in Helsinki this spring.",
+     "opt": true
     }
    ],
    "q": [
@@ -6077,67 +6191,75 @@
    "en": "Children should decide what they do.",
    "items": [
     {
-     "id": "y1134",
-     "no": 914,
-     "sv": "Jag håller delvis med.",
-     "h": "Ja<s class=\"sil\">g</s> håller delvis me<s class=\"sil\">d</s>.",
-     "en": "I partly agree."
+     "id": "y2399",
+     "no": 1,
+     "sv": "Jag håller delvis med, barnet ska få välja mycket själv, men inte allt.",
+     "h": "Ja<s class=\"sil\">g</s> håller delvis me<s class=\"sil\">d</s>, barnet ska få välja mycket själv, men inte allt.",
+     "en": "I partly agree, the child should be allowed to choose a lot itself, but not everything."
     },
     {
-     "id": "y1135",
-     "no": 915,
-     "sv": "Barnet ska få välja sin hobby.",
-     "h": "Barnet ska få välja sin hobby.",
-     "en": "The child should get to choose their hobby."
+     "id": "y2400",
+     "no": 2,
+     "sv": "Mitt barn kan inte göra vad det vill, eftersom barn inte alltid vet vad som är bra.",
+     "h": "Mitt barn kan inte göra va<s class=\"sil\">d</s> de<s class=\"sil\">t</s> vill, eftersom barn inte alltid vet va<s class=\"sil\">d</s> som är bra.",
+     "en": "My child can’t do whatever it wants, because children don’t always know what’s good."
     },
     {
-     "id": "y1136",
-     "no": 916,
-     "sv": "Då blir det roligt.",
-     "h": "Då blir de<s class=\"sil\">t</s> roli<s class=\"sil\">g</s>t.",
-     "en": "Then it becomes fun."
+     "id": "y2401",
+     "no": 3,
+     "sv": "För det första måste föräldrarna bestämma om sömn, mat och skola.",
+     "h": "För de<s class=\"sil\">t</s> första måste föräldrarna bestämma om sömn, mat o<s class=\"sil\">ch</s> skola.",
+     "en": "Firstly, parents must decide about sleep, food and school."
     },
     {
-     "id": "y1137",
-     "no": 917,
-     "sv": "Men föräldrarna måste också hjälpa till.",
-     "h": "Men föräldrarna måste också <s class=\"sil\">h</s>jälpa till.",
-     "en": "But the parents also have to help."
+     "id": "y2402",
+     "no": 4,
+     "sv": "För det andra blir en hobby roligare, om barnet själv får välja den.",
+     "h": "För de<s class=\"sil\">t</s> andra blir en hobby roligare, om barnet själv får välja den.",
+     "en": "Secondly, a hobby becomes more fun if the child gets to choose it."
     },
     {
-     "id": "y1138",
-     "no": 918,
-     "sv": "En bra hobby är till exempel fotboll eller musik.",
-     "h": "En bra hobby är till exempel fotboll eller musik.",
-     "en": "A good hobby is for example football or music."
+     "id": "y2403",
+     "no": 5,
+     "sv": "Jag tycker att fotboll eller musik är bra hobbyer för ett barn.",
+     "h": "Ja<s class=\"sil\">g</s> tycker att fotboll eller musik är bra hobbyer för ett barn.",
+     "en": "I think football or music are good hobbies for a child."
     },
     {
-     "id": "y1139",
-     "no": 919,
-     "sv": "Barnet rör sig och träffar vänner.",
-     "h": "Barnet rör si<s class=\"sil\">g</s> o<s class=\"sil\">ch</s> träffar vänner.",
-     "en": "The child moves and meets friends."
+     "id": "y2404",
+     "no": 6,
+     "sv": "Barnet tränar, träffar vänner och lär sig att samarbeta.",
+     "h": "Barnet tränar, träffar vänner o<s class=\"sil\">ch</s> lär si<s class=\"sil\">g</s> att samarbeta.",
+     "en": "The child exercises, meets friends and learns to cooperate."
     },
     {
-     "id": "y1140",
-     "no": 920,
-     "sv": "Men för mycket datorspel kan vara skadligt.",
-     "h": "Men för mycket datorspel kan vara skadli<s class=\"sil\">g</s>t.",
-     "en": "But too much gaming can be harmful."
+     "id": "y2405",
+     "no": 7,
+     "sv": "Men en hobby kan också vara skadlig, till exempel för mycket spel på datorn eller för hård träning.",
+     "h": "Men en hobby kan också vara skadlig, till exempel för mycket spel på datorn eller för hård träning.",
+     "en": "But a hobby can also be harmful, for example too much gaming on the computer or too hard training."
     },
     {
-     "id": "y1141",
-     "no": 921,
-     "sv": "Så barnet bestämmer, men inte allt.",
-     "h": "Så barnet bestämmer, men inte allt.",
-     "en": "So the child decides, but not everything."
+     "id": "y2406",
+     "no": 8,
+     "sv": "Till exempel spelade jag fotboll varje dag, när jag var liten, och jag fick många vänner.",
+     "h": "Till exempel spelade ja<s class=\"sil\">g</s> fotboll varje da<s class=\"sil\">g</s>, när ja<s class=\"sil\">g</s> var liten, o<s class=\"sil\">ch</s> ja<s class=\"sil\">g</s> fick många vänner.",
+     "en": "For example, I played football every day when I was little, and I made many friends."
     },
     {
-     "id": "y1142",
-     "no": 922,
-     "sv": "Det var min åsikt.",
-     "h": "De<s class=\"sil\">t</s> var min åsikt.",
-     "en": "That was my opinion."
+     "id": "y2407",
+     "no": 9,
+     "sv": "Därför tycker jag att barnet bestämmer, men föräldrarna hjälper till.",
+     "h": "Därför tycker ja<s class=\"sil\">g</s> att barnet bestämmer, men föräldrarna <s class=\"sil\">h</s>jälper till.",
+     "en": "That’s why I think the child decides, but the parents help."
+    },
+    {
+     "id": "y2408",
+     "no": 10,
+     "sv": "Det är också viktigt att barnet har tid att vila.",
+     "h": "De<s class=\"sil\">t</s> är också vikti<s class=\"sil\">g</s>t att barnet har tid att vila.",
+     "en": "It’s also important that the child has time to rest.",
+     "opt": true
     }
    ],
    "q": [
@@ -6153,67 +6275,75 @@
    "en": "My current home country isn't equal.",
    "items": [
     {
-     "id": "y1143",
-     "no": 923,
-     "sv": "Nej, jag håller inte med.",
-     "h": "Nej, ja<s class=\"sil\">g</s> håller inte me<s class=\"sil\">d</s>.",
-     "en": "No, I don't agree."
+     "id": "y2409",
+     "no": 1,
+     "sv": "Jag håller inte med, jag tycker att Finland är ett ganska jämställt land.",
+     "h": "Ja<s class=\"sil\">g</s> håller inte me<s class=\"sil\">d</s>, ja<s class=\"sil\">g</s> tycker att Finland är ett ganska jämställt land.",
+     "en": "I disagree, I think Finland is quite an equal country."
     },
     {
-     "id": "y1144",
-     "no": 924,
-     "sv": "Finland är ett ganska jämställt land.",
-     "h": "Finland är ett ganska jämställt land.",
-     "en": "Finland is a fairly equal country."
+     "id": "y2410",
+     "no": 2,
+     "sv": "För det första jobbar både kvinnor och män, och pappor tar också hand om barnen.",
+     "h": "För de<s class=\"sil\">t</s> första jobbar både kvinnor o<s class=\"sil\">ch</s> män, o<s class=\"sil\">ch</s> pappor tar också hand om barnen.",
+     "en": "Firstly, both women and men work, and fathers also take care of the children."
     },
     {
-     "id": "y1145",
-     "no": 925,
-     "sv": "Kvinnor och män jobbar båda.",
-     "h": "Kvinnor o<s class=\"sil\">ch</s> män jobbar båda.",
-     "en": "Women and men both work."
+     "id": "y2411",
+     "no": 3,
+     "sv": "För det andra är många politiker kvinnor, och flickor och pojkar går i samma skolor.",
+     "h": "För de<s class=\"sil\">t</s> andra är många politiker kvinnor, o<s class=\"sil\">ch</s> flickor o<s class=\"sil\">ch</s> pojkar går i samma skolor.",
+     "en": "Secondly, many politicians are women, and girls and boys go to the same schools."
     },
     {
-     "id": "y1146",
-     "no": 926,
-     "sv": "Pappor tar också hand om barnen.",
-     "h": "Pappor tar också hand om barnen.",
-     "en": "Fathers also take care of the children."
+     "id": "y2412",
+     "no": 4,
+     "sv": "Jämlikhet märks också i vardagen, eftersom män lagar mat och städar hemma.",
+     "h": "Jämlikhet märks också i vardagen, eftersom män lagar mat o<s class=\"sil\">ch</s> städar hemma.",
+     "en": "Equality is also visible in everyday life, because men cook and clean at home."
     },
     {
-     "id": "y1147",
-     "no": 927,
-     "sv": "Många politiker är kvinnor.",
-     "h": "Många politiker är kvinnor.",
-     "en": "Many politicians are women."
+     "id": "y2413",
+     "no": 5,
+     "sv": "Till exempel är min chef en kvinna, och på mitt kontor får alla samma lön för samma jobb.",
+     "h": "Till exempel är min chef en kvinna, o<s class=\"sil\">ch</s> på mitt kontor får alla samma lön för samma jobb.",
+     "en": "For example, my boss is a woman, and at my office everyone gets the same salary for the same job."
     },
     {
-     "id": "y1148",
-     "no": 928,
-     "sv": "Men det finns fortfarande problem.",
-     "h": "Men de<s class=\"sil\">t</s> finns fortfarande problem.",
-     "en": "But there are still problems."
+     "id": "y2414",
+     "no": 6,
+     "sv": "Men Finland är inte helt jämställt.",
+     "h": "Men Finland är inte helt jämställt.",
+     "en": "But Finland isn’t completely equal."
     },
     {
-     "id": "y1149",
-     "no": 929,
-     "sv": "Kvinnor tjänar ofta lite mindre.",
-     "h": "Kvinnor tjänar ofta lite mindre.",
-     "en": "Women often earn a little less."
+     "id": "y2415",
+     "no": 7,
+     "sv": "Kvinnor tjänar ofta lite mindre än män, och det finns få kvinnor i vissa jobb.",
+     "h": "Kvinnor tjänar ofta lite mindre än män, o<s class=\"sil\">ch</s> de<s class=\"sil\">t</s> finns få kvinnor i vissa jobb.",
+     "en": "Women often earn a little less than men, and there are few women in some jobs."
     },
     {
-     "id": "y1150",
-     "no": 930,
-     "sv": "Så Finland är jämställt, men inte perfekt.",
-     "h": "Så Finland är jämställt, men inte perfekt.",
-     "en": "So Finland is equal, but not perfect."
+     "id": "y2416",
+     "no": 8,
+     "sv": "Invandrare har också svårare att hitta jobb.",
+     "h": "Invandrare har också svårare att hitta jobb.",
+     "en": "Immigrants also find it harder to find a job."
     },
     {
-     "id": "y1151",
-     "no": 931,
-     "sv": "Det var min åsikt.",
-     "h": "De<s class=\"sil\">t</s> var min åsikt.",
-     "en": "That was my opinion."
+     "id": "y2417",
+     "no": 9,
+     "sv": "Därför tycker jag att Finland är jämställt, men det finns problem kvar.",
+     "h": "Därför tycker ja<s class=\"sil\">g</s> att Finland är jämställt, men de<s class=\"sil\">t</s> finns problem kvar.",
+     "en": "That’s why I think Finland is equal, but there are problems left."
+    },
+    {
+     "id": "y2418",
+     "no": 10,
+     "sv": "Jag tror att det blir bättre i framtiden.",
+     "h": "Ja<s class=\"sil\">g</s> tror att de<s class=\"sil\">t</s> blir bättre i framtiden.",
+     "en": "I think it will get better in the future.",
+     "opt": true
     }
    ],
    "q": [
@@ -6229,67 +6359,75 @@
    "en": "People don't care about each other nowadays.",
    "items": [
     {
-     "id": "y1152",
-     "no": 932,
-     "sv": "Nej, jag håller inte med.",
-     "h": "Nej, ja<s class=\"sil\">g</s> håller inte me<s class=\"sil\">d</s>.",
-     "en": "No, I don't agree."
+     "id": "y2419",
+     "no": 1,
+     "sv": "Jag håller inte med, jag tycker att många människor fortfarande hjälper varandra.",
+     "h": "Ja<s class=\"sil\">g</s> håller inte me<s class=\"sil\">d</s>, ja<s class=\"sil\">g</s> tycker att många människor fortfarande <s class=\"sil\">h</s>jälper varandra.",
+     "en": "I disagree, I think many people still help each other."
     },
     {
-     "id": "y1153",
-     "no": 933,
-     "sv": "Många hjälper varandra i dag.",
-     "h": "Många <s class=\"sil\">h</s>jälper varandra i da<s class=\"sil\">g</s>.",
-     "en": "Many people help each other today."
+     "id": "y2420",
+     "no": 2,
+     "sv": "För det första hjälper folk ofta till, när någon har problem på gatan.",
+     "h": "För de<s class=\"sil\">t</s> första <s class=\"sil\">h</s>jälper folk ofta till, när nå<s class=\"sil\">go</s>n har problem på gatan.",
+     "en": "Firstly, people often help when someone has a problem on the street."
     },
     {
-     "id": "y1154",
-     "no": 934,
-     "sv": "Till exempel när någon behöver hjälp på gatan.",
-     "h": "Till exempel när nå<s class=\"sil\">go</s>n behöver <s class=\"sil\">h</s>jälp på gatan.",
-     "en": "For example when someone needs help in the street."
+     "id": "y2421",
+     "no": 3,
+     "sv": "För det andra hjälper många till på nätet, till exempel med pengar eller råd.",
+     "h": "För de<s class=\"sil\">t</s> andra <s class=\"sil\">h</s>jälper många till på nätet, till exempel me<s class=\"sil\">d</s> pengar eller råd.",
+     "en": "Secondly, many people help online, for example with money or advice."
     },
     {
-     "id": "y1155",
-     "no": 935,
-     "sv": "Men folk är ofta upptagna.",
-     "h": "Men folk är ofta upptagna.",
-     "en": "But people are often busy."
+     "id": "y2449",
+     "no": 4,
+     "sv": "Jag tror att folk hjälper andra för att de vet hur det känns att behöva hjälp.",
+     "h": "Ja<s class=\"sil\">g</s> tror att folk <s class=\"sil\">h</s>jälper andra för att de vet hur de<s class=\"sil\">t</s> känns att behöva <s class=\"sil\">h</s>jälp.",
+     "en": "I think people help others because they know how it feels to need help."
     },
     {
-     "id": "y1156",
-     "no": 936,
-     "sv": "Vi tittar mycket på våra telefoner.",
-     "h": "Vi tittar mycket på våra telefoner.",
-     "en": "We look at our phones a lot."
+     "id": "y2422",
+     "no": 5,
+     "sv": "Till exempel föll jag med cykeln förra vintern, och tre personer stannade och hjälpte mig.",
+     "h": "Till exempel föll ja<s class=\"sil\">g</s> me<s class=\"sil\">d</s> cykeln förra vintern, o<s class=\"sil\">ch</s> tre personer stannade o<s class=\"sil\">ch</s> <s class=\"sil\">h</s>jälpte mi<s class=\"sil\">g</s>.",
+     "en": "For example, I fell off my bike last winter, and three people stopped and helped me."
     },
     {
-     "id": "y1157",
-     "no": 937,
-     "sv": "Förr pratade man mer med grannarna.",
-     "h": "Förr pratade man mer me<s class=\"sil\">d</s> grannarna.",
-     "en": "In the past people talked more with their neighbours."
+     "id": "y2423",
+     "no": 6,
+     "sv": "Men folk är ofta upptagna, och vi tittar mycket på våra telefoner.",
+     "h": "Men folk är ofta upptagna, o<s class=\"sil\">ch</s> vi tittar mycket på våra telefoner.",
+     "en": "But people are often busy, and we look at our phones a lot."
     },
     {
-     "id": "y1158",
-     "no": 938,
+     "id": "y2424",
+     "no": 7,
+     "sv": "Då ser vi inte alltid, när någon behöver hjälp.",
+     "h": "Då ser vi inte alltid, när nå<s class=\"sil\">go</s>n behöver <s class=\"sil\">h</s>jälp.",
+     "en": "Then we don’t always see when someone needs help."
+    },
+    {
+     "id": "y2425",
+     "no": 8,
+     "sv": "Förr var det lite annorlunda, för man pratade mer med grannarna.",
+     "h": "Förr var de<s class=\"sil\">t</s> lite annorlunda, för man pratade mer me<s class=\"sil\">d</s> grannarna.",
+     "en": "In the past it was a bit different, because people talked more with their neighbours."
+    },
+    {
+     "id": "y2427",
+     "no": 9,
+     "sv": "Därför tycker jag att folk bryr sig, men de har mindre tid.",
+     "h": "Därför tycker ja<s class=\"sil\">g</s> att folk bryr si<s class=\"sil\">g</s>, men de har mindre tid.",
+     "en": "That’s why I think people care, but they have less time."
+    },
+    {
+     "id": "y2428",
+     "no": 10,
      "sv": "Jag försöker alltid säga hej till mina grannar.",
      "h": "Ja<s class=\"sil\">g</s> försöker alltid säga hej till mina grannar.",
-     "en": "I always try to say hello to my neighbours."
-    },
-    {
-     "id": "y1159",
-     "no": 939,
-     "sv": "Så folk bryr sig, men de har mindre tid.",
-     "h": "Så folk bryr si<s class=\"sil\">g</s>, men de har mindre tid.",
-     "en": "So people care, but they have less time."
-    },
-    {
-     "id": "y1160",
-     "no": 940,
-     "sv": "Det var min åsikt.",
-     "h": "De<s class=\"sil\">t</s> var min åsikt.",
-     "en": "That was my opinion."
+     "en": "I always try to say hello to my neighbours.",
+     "opt": true
     }
    ],
    "q": [
@@ -6304,67 +6442,75 @@
    "en": "Too few immigrants in politics",
    "items": [
     {
-     "id": "y1161",
-     "no": 941,
-     "sv": "Ja, jag håller med.",
-     "h": "Ja, ja<s class=\"sil\">g</s> håller me<s class=\"sil\">d</s>.",
-     "en": "Yes, I agree."
+     "id": "y2429",
+     "no": 1,
+     "sv": "Jag håller med, det finns för få invandrare i politiken i Finland.",
+     "h": "Ja<s class=\"sil\">g</s> håller me<s class=\"sil\">d</s>, de<s class=\"sil\">t</s> finns för få invandrare i politiken i Finland.",
+     "en": "I agree, there are too few immigrants in politics in Finland."
     },
     {
-     "id": "y1162",
-     "no": 942,
-     "sv": "Det finns många invandrare i Finland.",
-     "h": "De<s class=\"sil\">t</s> finns många invandrare i Finland.",
-     "en": "There are many immigrants in Finland."
+     "id": "y2430",
+     "no": 2,
+     "sv": "Invandrare kan hjälpa till med frågor om jobb, språkkurser och skola.",
+     "h": "Invandrare kan <s class=\"sil\">h</s>jälpa till me<s class=\"sil\">d</s> frågor om jobb, språkkurser o<s class=\"sil\">ch</s> skola.",
+     "en": "Immigrants can help with issues about jobs, language courses and school."
     },
     {
-     "id": "y1163",
-     "no": 943,
-     "sv": "Men det finns få invandrare i politiken.",
-     "h": "Men de<s class=\"sil\">t</s> finns få invandrare i politiken.",
-     "en": "But there are few immigrants in politics."
+     "id": "y2431",
+     "no": 3,
+     "sv": "De kan också hjälpa till med frågor om lägenheter och familjer.",
+     "h": "De kan också <s class=\"sil\">h</s>jälpa till me<s class=\"sil\">d</s> frågor om lägenheter o<s class=\"sil\">ch</s> familjer.",
+     "en": "They can also help with issues about flats and families."
     },
     {
-     "id": "y1164",
-     "no": 944,
-     "sv": "Invandrare förstår andra invandrare.",
-     "h": "Invandrare förstår andra invandrare.",
-     "en": "Immigrants understand other immigrants."
+     "id": "y2432",
+     "no": 4,
+     "sv": "För det första förstår invandrare andra invandrare och deras problem.",
+     "h": "För de<s class=\"sil\">t</s> första förstår invandrare andra invandrare o<s class=\"sil\">ch</s> deras problem.",
+     "en": "Firstly, immigrants understand other immigrants and their problems."
     },
     {
-     "id": "y1165",
-     "no": 945,
-     "sv": "De kan hjälpa till med jobb och språk.",
-     "h": "De kan <s class=\"sil\">h</s>jälpa till me<s class=\"sil\">d</s> jobb o<s class=\"sil\">ch</s> språk.",
-     "en": "They can help with jobs and language."
+     "id": "y2433",
+     "no": 5,
+     "sv": "För det andra är det viktigt att alla röster hörs i ett land.",
+     "h": "För de<s class=\"sil\">t</s> andra är de<s class=\"sil\">t</s> vikti<s class=\"sil\">g</s>t att alla röster hörs i ett land.",
+     "en": "Secondly, it’s important that all voices are heard in a country."
     },
     {
-     "id": "y1166",
-     "no": 946,
-     "sv": "Det är viktigt att alla röster hörs.",
-     "h": "De<s class=\"sil\">t</s> är vikti<s class=\"sil\">g</s>t att alla röster hörs.",
-     "en": "It's important that all voices are heard."
+     "id": "y2434",
+     "no": 6,
+     "sv": "Om invandrare är med i politiken, känner de sig mer hemma i samhället.",
+     "h": "Om invandrare är me<s class=\"sil\">d</s> i politiken, känner de si<s class=\"sil\">g</s> mer hemma i samhället.",
+     "en": "If immigrants take part in politics, they feel more at home in society."
     },
     {
-     "id": "y1167",
-     "no": 947,
-     "sv": "Därför borde fler invandrare rösta.",
-     "h": "Därför borde fler invandrare rösta.",
-     "en": "That's why more immigrants should vote."
+     "id": "y2435",
+     "no": 7,
+     "sv": "Många vet inte hur politiken fungerar här.",
+     "h": "Många vet inte hur politiken fungerar här.",
+     "en": "Many don’t know how politics works here."
     },
     {
-     "id": "y1168",
-     "no": 948,
-     "sv": "Och några kan bli politiker.",
-     "h": "O<s class=\"sil\">ch</s> nå<s class=\"sil\">g</s>ra kan bli politiker.",
-     "en": "And some can become politicians."
+     "id": "y2436",
+     "no": 8,
+     "sv": "Till exempel röstade jag för första gången i Esbo, och det kändes viktigt.",
+     "h": "Till exempel röstade ja<s class=\"sil\">g</s> för första gången i Esbo, o<s class=\"sil\">ch</s> de<s class=\"sil\">t</s> kändes vikti<s class=\"sil\">g</s>t.",
+     "en": "For example, I voted for the first time in Espoo, and it felt important."
     },
     {
-     "id": "y1169",
-     "no": 949,
-     "sv": "Det var min åsikt.",
-     "h": "De<s class=\"sil\">t</s> var min åsikt.",
-     "en": "That was my opinion."
+     "id": "y2437",
+     "no": 9,
+     "sv": "Därför tycker jag att fler invandrare borde rösta, och några kan bli politiker.",
+     "h": "Därför tycker ja<s class=\"sil\">g</s> att fler invandrare borde rösta, o<s class=\"sil\">ch</s> nå<s class=\"sil\">g</s>ra kan bli politiker.",
+     "en": "That’s why I think more immigrants should vote, and some can become politicians."
+    },
+    {
+     "id": "y2438",
+     "no": 10,
+     "sv": "Jag vill själv lära mig mer om politiken i Finland.",
+     "h": "Ja<s class=\"sil\">g</s> vill själv lära mi<s class=\"sil\">g</s> mer om politiken i Finland.",
+     "en": "I want to learn more about politics in Finland myself.",
+     "opt": true
     }
    ],
    "q": [
@@ -6379,74 +6525,75 @@
    "en": "Taxes are too high.",
    "items": [
     {
-     "id": "y1170",
-     "no": 950,
-     "sv": "Jag håller delvis med.",
-     "h": "Ja<s class=\"sil\">g</s> håller delvis me<s class=\"sil\">d</s>.",
-     "en": "I partly agree."
+     "id": "y2439",
+     "no": 1,
+     "sv": "Jag håller delvis med, skatterna i Finland är höga, men de är inte för höga.",
+     "h": "Ja<s class=\"sil\">g</s> håller delvis me<s class=\"sil\">d</s>, skatterna i Finland är höga, men de är inte för höga.",
+     "en": "I partly agree, taxes in Finland are high, but they aren’t too high."
     },
     {
-     "id": "y1171",
-     "no": 951,
-     "sv": "Skatterna i Finland är höga.",
-     "h": "Skatterna i Finland är höga.",
-     "en": "Taxes in Finland are high."
+     "id": "y2440",
+     "no": 2,
+     "sv": "För det första får vi mycket tillbaka för skatterna.",
+     "h": "För de<s class=\"sil\">t</s> första får vi mycket tillbaka för skatterna.",
+     "en": "Firstly, we get a lot back for our taxes."
     },
     {
-     "id": "y1172",
-     "no": 952,
-     "sv": "Men vi får mycket tillbaka.",
-     "h": "Men vi får mycket tillbaka.",
-     "en": "But we get a lot back."
+     "id": "y2441",
+     "no": 3,
+     "sv": "Skolan är gratis, sjukvården är billig, och vägarna och bussarna är bra.",
+     "h": "Skolan är gratis, sjukvården är billi<s class=\"sil\">g</s>, o<s class=\"sil\">ch</s> vägarna o<s class=\"sil\">ch</s> bussarna är bra.",
+     "en": "School is free, healthcare is cheap, and the roads and buses are good."
     },
     {
-     "id": "y1173",
-     "no": 953,
-     "sv": "Skolan är gratis.",
-     "h": "Skolan är gratis.",
-     "en": "School is free."
+     "id": "y2442",
+     "no": 4,
+     "sv": "För det andra hjälper skatterna människor som är sjuka eller inte har jobb.",
+     "h": "För de<s class=\"sil\">t</s> andra <s class=\"sil\">h</s>jälper skatterna människor som är sjuka eller inte har jobb.",
+     "en": "Secondly, taxes help people who are ill or don’t have a job."
     },
     {
-     "id": "y1174",
-     "no": 954,
-     "sv": "Sjukvården är billig.",
-     "h": "Sjukvården är billi<s class=\"sil\">g</s>.",
-     "en": "Healthcare is cheap."
+     "id": "y2443",
+     "no": 5,
+     "sv": "Till exempel betalar jag mycket skatt på min lön, men jag vet vad pengarna går till.",
+     "h": "Till exempel betalar ja<s class=\"sil\">g</s> mycket skatt på min lön, men ja<s class=\"sil\">g</s> vet va<s class=\"sil\">d</s> pengarna går till.",
+     "en": "For example, I pay a lot of tax on my salary, but I know what the money goes to."
     },
     {
-     "id": "y1175",
-     "no": 955,
-     "sv": "Vägarna och bussarna är bra.",
-     "h": "Vägarna o<s class=\"sil\">ch</s> bussarna är bra.",
-     "en": "The roads and buses are good."
+     "id": "y2444",
+     "no": 6,
+     "sv": "I mitt hemland är skatterna lägre, men där får man mindre hjälp av staten.",
+     "h": "I mitt hemland är skatterna lägre, men där får man mindre <s class=\"sil\">h</s>jälp a<s class=\"sil\">v</s> staten.",
+     "en": "In my home country taxes are lower, but there you get less help from the state."
     },
     {
-     "id": "y1176",
-     "no": 956,
-     "sv": "I mitt hemland är skatterna lägre.",
-     "h": "I mitt hemland är skatterna lägre.",
-     "en": "In my home country taxes are lower."
+     "id": "y2445",
+     "no": 7,
+     "sv": "Man måste ofta betala själv för skola och läkare.",
+     "h": "Man måste ofta betala själv för skola o<s class=\"sil\">ch</s> läkare.",
+     "en": "You often have to pay yourself for school and doctors."
     },
     {
-     "id": "y1177",
-     "no": 957,
-     "sv": "Men där får man mindre hjälp.",
-     "h": "Men där får man mindre <s class=\"sil\">h</s>jälp.",
-     "en": "But there you get less help."
+     "id": "y2446",
+     "no": 8,
+     "sv": "Många människor betalar inte heller skatt.",
+     "h": "Många människor betalar inte heller skatt.",
+     "en": "Many people don’t pay tax either."
     },
     {
-     "id": "y1178",
-     "no": 958,
-     "sv": "Så jag tycker att skatterna är okej.",
-     "h": "Så ja<s class=\"sil\">g</s> tycker att skatterna är okej.",
-     "en": "So I think taxes are okay."
+     "id": "y2447",
+     "no": 9,
+     "sv": "Därför tycker jag att skatterna är okej, men staten måste använda pengarna på ett bra sätt.",
+     "h": "Därför tycker ja<s class=\"sil\">g</s> att skatterna är okej, men staten måste använda pengarna på ett bra sätt.",
+     "en": "That’s why I think taxes are okay, but the state must use the money well."
     },
     {
-     "id": "y1179",
-     "no": 959,
-     "sv": "Det var min åsikt.",
-     "h": "De<s class=\"sil\">t</s> var min åsikt.",
-     "en": "That was my opinion."
+     "id": "y2448",
+     "no": 10,
+     "sv": "Ibland tycker jag att skatten på mat och alkohol är för hög.",
+     "h": "Ibland tycker ja<s class=\"sil\">g</s> att skatten på mat o<s class=\"sil\">ch</s> alkohol är för hög.",
+     "en": "Sometimes I think the tax on food and alcohol is too high.",
+     "opt": true
     }
    ],
    "q": [
